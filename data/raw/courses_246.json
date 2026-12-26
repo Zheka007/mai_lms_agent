@@ -1,0 +1,3697 @@
+{
+  "courses": [
+    {
+      "id": 3327,
+      "fullname": "Методы и алгоритмы триангуляции в САЕ-системах",
+      "displayname": "Методы и алгоритмы триангуляции в САЕ-системах",
+      "shortname": "Триангуляция в CAE системах",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170083,
+      "summary": "<p>Дисциплина \"Методы и алгоритмы триангуляции в САЕ-системах\":</p>\n<h2> <span style=\"font-family:'times new roman', times, serif;\"> <span style=\"font-size:small;\">Рассматриваются основные подходы к триангуляции сложных плоских областей для последующего расчета в САЕ системах методом конечных элементов. Приводится  краткий обзор способов представления геометрических объектов.  Вводятся понятия генератора сеток, функции плотности и качества сетки конечных элементов, приводятся  способы  оценки качества. Дается описание применения   метода штрафных функций для формирования объединенного критерия оценки качества сетки КЭ. Приводится описание основных методов и алгоритмов формирования  сетки треугольных КЭ. Рассматривается задача оптимизации сетки КЭ и алгоритм оптимизации. </span></span></h2>\n<p><span> </span></p>\n<p><span style=\"font-size:13.6px;\">Тема 1    Задача дискретизации области и сеточные генераторы</span></p>\n<p>Тема 2.  Основные алгоритмы и методы формирования сетки конечных элементов.</p>\n<p>Тема 3. Оценка качества сетки конечных элементов.</p>\n<p>Тема 4. Оптимизация сетки конечных элементов</p>\n<p></p>\n<p></p>\n<p></p>\n<h2>   </h2>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15761,
+          "fullname": "Столярчук Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest"
+      ]
+    },
+    {
+      "id": 3423,
+      "fullname": "Системный анализ логистических систем (САЛС)",
+      "displayname": "Системный анализ логистических систем (САЛС)",
+      "shortname": "ПЛ",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170104,
+      "summary": "<p>Дисциплина \"<span>Системный анализ логистических систем (САЛС)</span>\"</p>\n<p>Тема1: Планирование потребностей в материалах</p>\n<p>Тема2: Материально-техническое обеспечение (Закупки)</p>\n<p>Тема3: Управление запасами</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15760,
+          "fullname": "Степаненко Андрей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 3424,
+      "fullname": "Технология разработки программного обеспечения",
+      "displayname": "Технология разработки программного обеспечения",
+      "shortname": "ТРПО609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170120,
+      "summary": "<p>Дисциплина \"<span>Технология разработки программного обеспечения</span>\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest"
+      ]
+    },
+    {
+      "id": 3426,
+      "fullname": "Техника безопасности при работе на ЭВМ",
+      "displayname": "Техника безопасности при работе на ЭВМ",
+      "shortname": "ТБ ЭВМ",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170118,
+      "summary": "<p></p><p>Электронный учебный курс разработан Игорем Владимировичем Власовым и размещен по адресу http://newedu24.com/moodle35/</p><p>Там же осуществляется учебный процесс со студентами МАИ (НИУ), обучающимися по кафедре 609.</p><br /><p>Данная дисциплина - курс дистанционного обучения \"Техника безопасности при работе на ЭВМ\" представляет собой инструктаж и тест по его итогам, проводимый перед началом работы на оборудовании учебных компьютерных классов МАИ. Курс содержит следующие темы:</p>\n<p>Тема 1. Некоторые положения охраны труда в РФ.</p>\n<p>Тема 2. Основы электро- и пожаробезопасности</p>\n<p>Тема 3. Охрана труда при работе на ПЭВМ</p>\n<p>Тема 4. Медицинские аспекты охраны труда при работе на ЭВТ</p>\n<p>Тема 5. Приемы оказания первой помощи пострадавшим</p>\n<p>Тема 6. Правила поведения учащихся в компьютерных классах МАИ.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 4074,
+      "fullname": "Сети ЭВМ и телекоммуникации",
+      "displayname": "Сети ЭВМ и телекоммуникации",
+      "shortname": "СЭиТ",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170106,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4075,
+      "fullname": "Современная организация систем обработки данных",
+      "displayname": "Современная организация систем обработки данных",
+      "shortname": "СОСОД609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170112,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4076,
+      "fullname": "Software Engineering",
+      "displayname": "Software Engineering",
+      "shortname": "SE",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170048,
+      "summary": "<p>Studying the software life cycle implementing methodology and the technologies being used.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "software-engineering-eng-609-450x300.jpg",
+          "filepath": "/",
+          "filesize": 30928,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/129406/course/overviewfiles/software-engineering-eng-609-450x300.jpg",
+          "timemodified": 1701896810,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        },
+        {
+          "id": 18218,
+          "fullname": "Константинов Илья Алексеевич"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4885,
+      "fullname": "АЯП 609 Бакалавриат ",
+      "displayname": "АЯП 609 Бакалавриат ",
+      "shortname": "Информатика 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4887,
+      "fullname": "Математические основы компьютерной графики",
+      "displayname": "Математические основы компьютерной графики",
+      "shortname": "Математические основы компьютерной графики 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170082,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15746,
+          "fullname": "Ампилов Владимир Иванович"
+        },
+        {
+          "id": 24531,
+          "fullname": "Кулаженкова Ксения Алексеевна"
+        },
+        {
+          "id": 65245,
+          "fullname": "Туев Антон Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4891,
+      "fullname": "Системы моделирования (6 семестр)",
+      "displayname": "Системы моделирования (6 семестр)",
+      "shortname": "Системы моделирования 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170110,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Системы моделирования.jpg",
+          "filepath": "/",
+          "filesize": 298260,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/186664/course/overviewfiles/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B%20%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.jpg",
+          "timemodified": 1584981398,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15747,
+          "fullname": "Борисов Сергей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4895,
+      "fullname": "Методы синтеза оптимальных проектных решений",
+      "displayname": "Методы синтеза оптимальных проектных решений",
+      "shortname": "Методы синтеза оптимальных проектных решений 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170086,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15748,
+          "fullname": "Бродский Александр Владимирович"
+        },
+        {
+          "id": 69403,
+          "fullname": "Воробьева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4900,
+      "fullname": "Методы оптимизации и принятия решений",
+      "displayname": "Методы оптимизации и принятия решений",
+      "shortname": "Методы оптимизации и принятия решений 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170085,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15748,
+          "fullname": "Бродский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4907,
+      "fullname": "Преддипломная практика бакалавров кафедры 609 2023 года выпуска",
+      "displayname": "Преддипломная практика бакалавров кафедры 609 2023 года выпуска",
+      "shortname": "FORTRAN",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170097,
+      "summary": "<p></p><p></p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4911,
+      "fullname": "Теория информационных систем и базы данных",
+      "displayname": "Теория информационных систем и базы данных",
+      "shortname": "Теория информационных систем и базы данных 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170117,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15753,
+          "fullname": "Кондрашов Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4915,
+      "fullname": " Теоретические основы информатики 4-й семестр",
+      "displayname": " Теоретические основы информатики 4-й семестр",
+      "shortname": " Теоретические основы информатики 4-й семестр 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170114,
+      "summary": "только для отчетов по ЛР, бакалавры, 1й курс",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15756,
+          "fullname": "Махорин Андрей Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4917,
+      "fullname": "Задачи и методы исследования операций при информатизации организаций",
+      "displayname": "Задачи и методы исследования операций при информатизации организаций",
+      "shortname": "Задачи и методы исследования операций при информатизации организаций 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15756,
+          "fullname": "Махорин Андрей Олегович"
+        },
+        {
+          "id": 15762,
+          "fullname": "Терентьев Максим Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4925,
+      "fullname": "Программирование, 4-й семестр",
+      "displayname": "Программирование, 4-й семестр",
+      "shortname": "Программирование 4-й семестр 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170099,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "lz4lms02.jpg",
+          "filepath": "/",
+          "filesize": 504069,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/187080/course/overviewfiles/lz4lms02.jpg",
+          "timemodified": 1602533891,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33933,
+          "fullname": "Абрамова Маргарита Андреевна"
+        },
+        {
+          "id": 43239,
+          "fullname": "Лесик Екатерина Сергеевна"
+        },
+        {
+          "id": 15759,
+          "fullname": "Станкевич Андрей Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4927,
+      "fullname": "Производственная логистика",
+      "displayname": "Производственная логистика",
+      "shortname": "Производственная логистика 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170105,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15760,
+          "fullname": "Степаненко Андрей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4930,
+      "fullname": "СAD/CAE-системы 6 семестр  (каф. 609, 09.03.01, гр. 308Б)",
+      "displayname": "СAD/CAE-системы 6 семестр  (каф. 609, 09.03.01, гр. 308Б)",
+      "shortname": "CAD/CAE-системы 6",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170043,
+      "summary": "<p></p><p align=\"center\"><b></b></p><p align=\"center\"><b>Аннотация программ\nдисциплины  </b><b><span lang=\"en-us\" xml:lang=\"en-us\">CAD</span>/</b><b><span lang=\"en-us\" xml:lang=\"en-us\">CAE</span><span lang=\"en-us\" xml:lang=\"en-us\"> </span>– системы</b></p>\n\n<p align=\"center\"><b>подготовки бакалавров\nпо направлениям </b></p>\n\n<p align=\"center\"><b>09.03.01</b> «Информатика\nи вычислительная техника» и  <b>27.03.03</b> «Системный\nанализ и управление»<b></b></p>\n\n<p> </p>\n\n<p>Дисциплина <b>CAD/CAE-системы</b> является частью\nБлока 1  дисциплин подготовки студентов\nпо направлениям <b>09.03.01</b>  и  <b>27.03.03</b>.\n Дисциплина реализуется в 6 институте МАИ  кафедрой 609.</p>\n\n<p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>подготовкой бакалавров в области\nиспользования CAD/CAE систем для решения проектно-конструкторских задач в\nобласти машиностроения, включающей \nанализ проектных решений с \nпомощью численных моделей, в частности, методом конечных элементов,\nалгоритмизацией метода конечных элементов, вопросами построения CAD/САЕ-систем,\nиспользующих метод конеяных элементов,  мграфическая\nи математическая обработка результатов вычислительных экспериментов, работы\nв  промышленных CAD/CAE –системах.</p><br clear=\"all\" /><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15747,
+          "fullname": "Борисов Сергей Анатольевич"
+        },
+        {
+          "id": 15761,
+          "fullname": "Столярчук Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4932,
+      "fullname": "Операционные системы",
+      "displayname": "Операционные системы",
+      "shortname": "Операционные системы 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170088,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15762,
+          "fullname": "Терентьев Максим Николаевич"
+        },
+        {
+          "id": 49349,
+          "fullname": "Николаев Михаил Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4934,
+      "fullname": " Организация ЭВМ",
+      "displayname": " Организация ЭВМ",
+      "shortname": " Организация ЭВМ 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170089,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15762,
+          "fullname": "Терентьев Максим Николаевич"
+        },
+        {
+          "id": 49349,
+          "fullname": "Николаев Михаил Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5295,
+      "fullname": "Автоматизация этапов жизненного цикла изделий",
+      "displayname": "Автоматизация этапов жизненного цикла изделий",
+      "shortname": "Автоматизация этапов жизненного цикла изделий 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15757,
+          "fullname": "Падалко Сергей Николаевич"
+        },
+        {
+          "id": 24722,
+          "fullname": "Теммоева Фатима Мурадиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5635,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "Информатика 609 Ермаков А.А.",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24722,
+          "fullname": "Теммоева Фатима Мурадиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5636,
+      "fullname": "Информационные технологии (6-126)",
+      "displayname": "Информационные технологии (6-126)",
+      "shortname": "1 курс 609 кафедра",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170059,
+      "summary": "<p><br /></p><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69403,
+          "fullname": "Воробьева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5639,
+      "fullname": "Теория информационных систем и базы данных",
+      "displayname": "Теория информационных систем и базы данных",
+      "shortname": "ТИС и БД",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170116,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24719,
+          "fullname": "Денисова Анастасия Николаевна"
+        },
+        {
+          "id": 15753,
+          "fullname": "Кондрашов Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5640,
+      "fullname": "Информационно-аналитические системы поддержки жизненного цикла изделий 8-й сесметр",
+      "displayname": "Информационно-аналитические системы поддержки жизненного цикла изделий 8-й сесметр",
+      "shortname": "Информационно-аналитические системы поддержки жизненного цикла изделий 8-й сесметр 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24719,
+          "fullname": "Денисова Анастасия Николаевна"
+        },
+        {
+          "id": 15753,
+          "fullname": "Кондрашов Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5641,
+      "fullname": "ИАСПППиУР 2 курс магистратура ",
+      "displayname": "ИАСПППиУР 2 курс магистратура ",
+      "shortname": "Информационно-аналитические системы поддержки принятия проектных и управленческих решений 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170076,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24719,
+          "fullname": "Денисова Анастасия Николаевна"
+        },
+        {
+          "id": 15753,
+          "fullname": "Кондрашов Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5642,
+      "fullname": "ИАСПЖЦИ 4 курс",
+      "displayname": "ИАСПЖЦИ 4 курс",
+      "shortname": "ИАСПЖЦИ 4 курс",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24719,
+          "fullname": "Денисова Анастасия Николаевна"
+        },
+        {
+          "id": 15753,
+          "fullname": "Кондрашов Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5643,
+      "fullname": "ИАСПЖЦИ 3 курс",
+      "displayname": "ИАСПЖЦИ 3 курс",
+      "shortname": "Информационно-аналитические системы поддержки жизненного цикла аэрокосмической техники 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24719,
+          "fullname": "Денисова Анастасия Николаевна"
+        },
+        {
+          "id": 15753,
+          "fullname": "Кондрашов Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5644,
+      "fullname": "Инфокоммуникационные систем",
+      "displayname": "Инфокоммуникационные систем",
+      "shortname": "Инфокоммуникационные систем 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24722,
+          "fullname": "Теммоева Фатима Мурадиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6090,
+      "fullname": "Основы автоматизированного проектирования технических систем",
+      "displayname": "Основы автоматизированного проектирования технических систем",
+      "shortname": " Основы автоматизированного проектирования технических систем",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170090,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Материалы самолета МС21 (1).jpg",
+          "filepath": "/",
+          "filesize": 178967,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/218348/course/overviewfiles/%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B%20%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%20%D0%9C%D0%A121%20%281%29.jpg",
+          "timemodified": 1584978550,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15747,
+          "fullname": "Борисов Сергей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7876,
+      "fullname": "Государственная итоговая аттестация бакалавриат 2020",
+      "displayname": "Государственная итоговая аттестация бакалавриат 2020",
+      "shortname": "ГИА Б 2020 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15752,
+          "fullname": "Ермаков Александр Александрович"
+        },
+        {
+          "id": 24373,
+          "fullname": "Кобзев Дмитрий Сергеевич"
+        },
+        {
+          "id": 15757,
+          "fullname": "Падалко Сергей Николаевич"
+        },
+        {
+          "id": 24722,
+          "fullname": "Теммоева Фатима Мурадиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7883,
+      "fullname": "Государственная итоговая аттестация магистратура 2020",
+      "displayname": "Государственная итоговая аттестация магистратура 2020",
+      "shortname": "ГИА М 2020 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15752,
+          "fullname": "Ермаков Александр Александрович"
+        },
+        {
+          "id": 24373,
+          "fullname": "Кобзев Дмитрий Сергеевич"
+        },
+        {
+          "id": 15757,
+          "fullname": "Падалко Сергей Николаевич"
+        },
+        {
+          "id": 24722,
+          "fullname": "Теммоева Фатима Мурадиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7901,
+      "fullname": "Государственная итоговая аттестация аспирантура 2020 09.06.01",
+      "displayname": "Государственная итоговая аттестация аспирантура 2020 09.06.01",
+      "shortname": "ГИА А 2020 090601",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15752,
+          "fullname": "Ермаков Александр Александрович"
+        },
+        {
+          "id": 15757,
+          "fullname": "Падалко Сергей Николаевич"
+        },
+        {
+          "id": 24722,
+          "fullname": "Теммоева Фатима Мурадиновна"
+        },
+        {
+          "id": 15782,
+          "fullname": "Палешкин Андрей Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8007,
+      "fullname": "Государственная итоговая аттестация аспирантура 2020 09.06.01",
+      "displayname": "Государственная итоговая аттестация аспирантура 2020 09.06.01",
+      "shortname": "ГИА А 2020 240601 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15752,
+          "fullname": "Ермаков Александр Александрович"
+        },
+        {
+          "id": 15757,
+          "fullname": "Падалко Сергей Николаевич"
+        },
+        {
+          "id": 24722,
+          "fullname": "Теммоева Фатима Мурадиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8144,
+      "fullname": "Выч. практика 1 курс (кафедра 609)",
+      "displayname": "Выч. практика 1 курс (кафедра 609)",
+      "shortname": "Пр1К609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170094,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24531,
+          "fullname": "Кулаженкова Ксения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8145,
+      "fullname": "Практика 2 курс (каф. 609)",
+      "displayname": "Практика 2 курс (каф. 609)",
+      "shortname": "Пр2К609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170095,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15761,
+          "fullname": "Столярчук Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8146,
+      "fullname": "Практика 3 курс  (каф. 609)",
+      "displayname": "Практика 3 курс  (каф. 609)",
+      "shortname": "ПР3К609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170096,
+      "summary": "<p>Дисциплина \"Методы моделирования\" читается для 2-го курса магистратуры каф.609 в 3-ем семестре</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15746,
+          "fullname": "Ампилов Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 9691,
+      "fullname": "Системы моделирования (7 семестр)",
+      "displayname": "Системы моделирования (7 семестр)",
+      "shortname": "Системы моделирования (7 семестр)",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170111,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Скриншот 15-09-2020 11.38.02.jpg",
+          "filepath": "/",
+          "filesize": 112368,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/488591/course/overviewfiles/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%2015-09-2020%2011.38.02.jpg",
+          "timemodified": 1600369832,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15747,
+          "fullname": "Борисов Сергей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9692,
+      "fullname": "Системы моделирования (5 семестр)",
+      "displayname": "Системы моделирования (5 семестр)",
+      "shortname": "Системы моделирования (5 семестр)",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170109,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Проекции 3.jpg",
+          "filepath": "/",
+          "filesize": 52093,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/488632/course/overviewfiles/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%203.jpg",
+          "timemodified": 1600372284,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15747,
+          "fullname": "Борисов Сергей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9755,
+      "fullname": "Программирование (5 семестр)",
+      "displayname": "Программирование (5 семестр)",
+      "shortname": "Пр5",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170100,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15762,
+          "fullname": "Терентьев Максим Николаевич"
+        },
+        {
+          "id": 24722,
+          "fullname": "Теммоева Фатима Мурадиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9985,
+      "fullname": "Программирование, 3-й семестр",
+      "displayname": "Программирование, 3-й семестр",
+      "shortname": "Пр3",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170098,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "553455.jpg",
+          "filepath": "/",
+          "filesize": 99459,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/527819/course/overviewfiles/553455.jpg",
+          "timemodified": 1602532226,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33933,
+          "fullname": "Абрамова Маргарита Андреевна"
+        },
+        {
+          "id": 43239,
+          "fullname": "Лесик Екатерина Сергеевна"
+        },
+        {
+          "id": 15759,
+          "fullname": "Станкевич Андрей Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10311,
+      "fullname": "Автоматизация жизненного цикла изделий (Эксплуатация)",
+      "displayname": "Автоматизация жизненного цикла изделий (Эксплуатация)",
+      "shortname": "АЖЦИ",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Hindenburg_disaster.jpg",
+          "filepath": "/",
+          "filesize": 93744,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/566054/course/overviewfiles/Hindenburg_disaster.jpg",
+          "timemodified": 1605691792,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15759,
+          "fullname": "Станкевич Андрей Михайлович"
+        },
+        {
+          "id": 69958,
+          "fullname": "Суворова Анна Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10417,
+      "fullname": "СAD/CAE-системы 5 семестр (каф. 609, 09.03.01, гр. 308Б)",
+      "displayname": "СAD/CAE-системы 5 семестр (каф. 609, 09.03.01, гр. 308Б)",
+      "shortname": "CAD/CAE-системы 5",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15747,
+          "fullname": "Борисов Сергей Анатольевич"
+        },
+        {
+          "id": 15761,
+          "fullname": "Столярчук Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10418,
+      "fullname": "CAD/CAE-системы 7 семестр (каф. 609, 09.03.01, 27.03.03)",
+      "displayname": "CAD/CAE-системы 7 семестр (каф. 609, 09.03.01, 27.03.03)",
+      "shortname": "CAD/CAE-системы 7",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15747,
+          "fullname": "Борисов Сергей Анатольевич"
+        },
+        {
+          "id": 15761,
+          "fullname": "Столярчук Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10722,
+      "fullname": "Информатика 1 курс",
+      "displayname": "Информатика 1 курс",
+      "shortname": "Инфа1",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15752,
+          "fullname": "Ермаков Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 12150,
+      "fullname": "Информационная безопасность (бакалавриат)",
+      "displayname": "Информационная безопасность (бакалавриат)",
+      "shortname": "ИБ609Б",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170074,
+      "summary": "<p></p><p>Дисциплина <u>Информационная безопасность</u>\nявляется частью <u>Блока 1 Дисциплины</u> \nподготовки студентов по направлению подготовки <u>09.04.01 Информатика\nи вычислительная техника.</u> Дисциплина реализуется на <u>6 институте «Московский\nавиационного института (национального исследовательского университета)»</u>\nкафедрой (кафедрами) <u>609</u>.</p>\n\n<p><a></a>В курсе лекций\nопределяется понятие информационной безопасности и ее основные составляющие, а\nтакже понятие важность и сложность проблемы информационной безопасности.</p>\n\n<p>Даются классификация типов информации и возможных\nтехнических каналов утечки, определения и критерии классификации угроз ИБ.</p>\n\n<p>Приводится обзор российского законодательства в\nобласти ИБ и рассматриваются наиболее важные законопроекты. Также есть краткий\nобзор зарубежного законодательства в области ИБ.</p>\n\n<p>В курсе лекций приводятся оценочные стандарты и\nтехнические спецификации, направленные на классификацию информационных систем и\nсредств защиты по требованиям безопасности и регламентирующих различные аспекты\nреализации средств защиты.</p>\n\n<p>Приводятся описания различных моделей доступа к\nинформации. Описывается организация работ по защите СВТ и АС от НСД.</p>\n\n<p>В курсе лекций описывается, в соответствии с\nдокументами ФСТЭК РФ девять классов защищенности АС от НСД к информации, каждый\nиз которых характеризуется определенной совокупностью требований к средствам\nзащиты.</p>\n\n<p>Дается описание стандарта <span lang=\"en-us\" xml:lang=\"en-us\">ISO</span>/<span lang=\"en-us\" xml:lang=\"en-us\">IEC</span> 15408 “Критерии оценки безопасности информационных\nтехнологий”, часто называемым “Общими критериями”.</p>\n\n<p>Раскрываются понятия: политика безопасности,\nпрограмма безопасности и синхронизация программы безопасности с жизненным\nциклом системы на предприятии.</p>\n\n<p>Дается понятие и состав мер процедурного уровня\nинформационной безопасности.</p>\n\n<p>Раскрываются понятия программно-технического\nуровня ИБ, особенности современных ИС, идентификация и аутентификация,\nуправление доступом, протоколирование и аудит, шифрование, контроль\nцелостности.</p>\n\n<p>Для автоматизированных систем рассматривается формальная\nпостановка задачи экранирования и анализа защищенности.</p><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64238,
+          "fullname": "Буряк Юрий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12171,
+      "fullname": "Основы программной инженерии",
+      "displayname": "Основы программной инженерии",
+      "shortname": "ОПИ609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170091,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12172,
+      "fullname": "Вычислительные системы",
+      "displayname": "Вычислительные системы",
+      "shortname": "ВС609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12173,
+      "fullname": "Команда ОПИ, ПИ, ТРПО",
+      "displayname": "Команда ОПИ, ПИ, ТРПО",
+      "shortname": "Команда ТРПО, ПИ, ОПИ",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170079,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "software-engineering-609-450x300.jpg",
+          "filepath": "/",
+          "filesize": 34327,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/666751/course/overviewfiles/software-engineering-609-450x300.jpg",
+          "timemodified": 1701702868,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12174,
+      "fullname": "Команда ВС, СОСОД",
+      "displayname": "Команда ВС, СОСОД",
+      "shortname": "Команда ВС, СОСОД",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170080,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "calculative-systems-609-450x300.jpg",
+          "filepath": "/",
+          "filesize": 43642,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/666752/course/overviewfiles/calculative-systems-609-450x300.jpg",
+          "timemodified": 1701707936,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12210,
+      "fullname": "Информатизация процессов жизненного цикла изделий",
+      "displayname": "Информатизация процессов жизненного цикла изделий",
+      "shortname": "Информатизация процессов жизненного цикла изделий",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15618,
+          "fullname": "Кулик Юрий Павлович"
+        },
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12224,
+      "fullname": "Системный анализ этапов жизненного цикла изделий (Эксплуатация)",
+      "displayname": "Системный анализ этапов жизненного цикла изделий (Эксплуатация)",
+      "shortname": "СА ЭЖЦИ экспл",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170108,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Hindenburg_disaster.jpg",
+          "filepath": "/",
+          "filesize": 93744,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/669110/course/overviewfiles/Hindenburg_disaster.jpg",
+          "timemodified": 1630680959,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33933,
+          "fullname": "Абрамова Маргарита Андреевна"
+        },
+        {
+          "id": 15759,
+          "fullname": "Станкевич Андрей Михайлович"
+        },
+        {
+          "id": 69958,
+          "fullname": "Суворова Анна Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12268,
+      "fullname": "Научный семинар по информатике и вычислительной технике",
+      "displayname": "Научный семинар по информатике и вычислительной технике",
+      "shortname": "НСИВТ609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170087,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "seminar-information-technology-609-450x300.jpg",
+          "filepath": "/",
+          "filesize": 43819,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/671503/course/overviewfiles/seminar-information-technology-609-450x300.jpg",
+          "timemodified": 1701890564,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15748,
+          "fullname": "Бродский Александр Владимирович"
+        },
+        {
+          "id": 64238,
+          "fullname": "Буряк Юрий Иванович"
+        },
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        },
+        {
+          "id": 15752,
+          "fullname": "Ермаков Александр Александрович"
+        },
+        {
+          "id": 15753,
+          "fullname": "Кондрашов Юрий Николаевич"
+        },
+        {
+          "id": 15757,
+          "fullname": "Падалко Сергей Николаевич"
+        },
+        {
+          "id": 15760,
+          "fullname": "Степаненко Андрей Юрьевич"
+        },
+        {
+          "id": 15762,
+          "fullname": "Терентьев Максим Николаевич"
+        },
+        {
+          "id": 69403,
+          "fullname": "Воробьева Валентина Васильевна"
+        },
+        {
+          "id": 24373,
+          "fullname": "Кобзев Дмитрий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12277,
+      "fullname": "Автоматизация поддержки принятия проектных и управленческих решений на этапах жизненного цикла аэрокосмической технике",
+      "displayname": "Автоматизация поддержки принятия проектных и управленческих решений на этапах жизненного цикла аэрокосмической технике",
+      "shortname": "Автоматизация поддержки принятия проектных и управленческих решений на этапах жизненного цикла",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15618,
+          "fullname": "Кулик Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12325,
+      "fullname": "Проектирование и сопровождение баз данных 114, 116",
+      "displayname": "Проектирование и сопровождение баз данных 114, 116",
+      "shortname": "ПиСБДмаг",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170103,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24719,
+          "fullname": "Денисова Анастасия Николаевна"
+        },
+        {
+          "id": 15753,
+          "fullname": "Кондрашов Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12326,
+      "fullname": "магистры 112М,113М,114М,116М, 102М, 103М",
+      "displayname": "магистры 112М,113М,114М,116М, 102М, 103М",
+      "shortname": "магистры 112М,113М,114М,116М, 102М, 103М",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 46945,
+          "fullname": "Ахмедов Исак Азизович"
+        },
+        {
+          "id": 49356,
+          "fullname": "Богатырева Елизавета Сергеевна"
+        },
+        {
+          "id": 75948,
+          "fullname": "Горбунов Глеб Леонидович"
+        },
+        {
+          "id": 24719,
+          "fullname": "Денисова Анастасия Николаевна"
+        },
+        {
+          "id": 15753,
+          "fullname": "Кондрашов Юрий Николаевич"
+        },
+        {
+          "id": 49379,
+          "fullname": "Лабыгин Денис Игоревич"
+        },
+        {
+          "id": 49349,
+          "fullname": "Николаев Михаил Сергеевич"
+        },
+        {
+          "id": 76449,
+          "fullname": "Чайковский Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12446,
+      "fullname": "Методы моделирования (каф. 609)",
+      "displayname": "Методы моделирования (каф. 609)",
+      "shortname": "ММ609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170084,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15761,
+          "fullname": "Столярчук Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12458,
+      "fullname": "Интеллектуальные системы",
+      "displayname": "Интеллектуальные системы",
+      "shortname": "ИС Бродский",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15748,
+          "fullname": "Бродский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12492,
+      "fullname": "Информационная безопасность (магистратура)",
+      "displayname": "Информационная безопасность (магистратура)",
+      "shortname": "ИБ609М",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170077,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64238,
+          "fullname": "Буряк Юрий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12501,
+      "fullname": "Программная инженерия",
+      "displayname": "Программная инженерия",
+      "shortname": "ПИ609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170101,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12502,
+      "fullname": "Программная инженерия (заочная)",
+      "displayname": "Программная инженерия (заочная)",
+      "shortname": "ПИ609ЗАОЧН",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170102,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12529,
+      "fullname": "Информатика 1 курс",
+      "displayname": "Информатика 1 курс",
+      "shortname": "ИНФ1ИНО",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24722,
+          "fullname": "Теммоева Фатима Мурадиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12540,
+      "fullname": "Информатика и ИКТ",
+      "displayname": "Информатика и ИКТ",
+      "shortname": "ИКТ",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170073,
+      "summary": "<p><br /></p><p>1</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12541,
+      "fullname": "Информатика. Введение в специальность",
+      "displayname": "Информатика. Введение в специальность",
+      "shortname": "ИВТ. Введение",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12639,
+      "fullname": "Основы технологий искусственного интеллекта в инженерной деятельности",
+      "displayname": "Основы технологий искусственного интеллекта в инженерной деятельности",
+      "shortname": "Основы технологий искусственного интеллекта в инженерной деятельности",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170093,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "6инсти.jpg",
+          "filepath": "/",
+          "filesize": 128742,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/692945/course/overviewfiles/6%D0%B8%D0%BD%D1%81%D1%82%D0%B8.jpg",
+          "timemodified": 1708019491,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12640,
+      "fullname": "Основы технологий искусственного интеллекта",
+      "displayname": "Основы технологий искусственного интеллекта",
+      "shortname": "Основы технологий искусственного интеллекта",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170092,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12707,
+      "fullname": "Теоретические основы информатики. Практические занятия",
+      "displayname": "Теоретические основы информатики. Практические занятия",
+      "shortname": "ТОИ.ПР",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170115,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24719,
+          "fullname": "Денисова Анастасия Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12724,
+      "fullname": "Информатика. ЛР. 1 курс",
+      "displayname": "Информатика. ЛР. 1 курс",
+      "shortname": "ИНФ_ЛР",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24722,
+          "fullname": "Теммоева Фатима Мурадиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12988,
+      "fullname": "Конференция SOICOM AEROSPACE 2021",
+      "displayname": "Конференция SOICOM AEROSPACE 2021",
+      "shortname": "SOICOM",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170081,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        },
+        {
+          "id": 15762,
+          "fullname": "Терентьев Максим Николаевич"
+        },
+        {
+          "id": 24316,
+          "fullname": "Богатырев Дмитрий Викторович"
+        },
+        {
+          "id": 15747,
+          "fullname": "Борисов Сергей Анатольевич"
+        },
+        {
+          "id": 15748,
+          "fullname": "Бродский Александр Владимирович"
+        },
+        {
+          "id": 64238,
+          "fullname": "Буряк Юрий Иванович"
+        },
+        {
+          "id": 69403,
+          "fullname": "Воробьева Валентина Васильевна"
+        },
+        {
+          "id": 15752,
+          "fullname": "Ермаков Александр Александрович"
+        },
+        {
+          "id": 15753,
+          "fullname": "Кондрашов Юрий Николаевич"
+        },
+        {
+          "id": 15756,
+          "fullname": "Махорин Андрей Олегович"
+        },
+        {
+          "id": 15757,
+          "fullname": "Падалко Сергей Николаевич"
+        },
+        {
+          "id": 15759,
+          "fullname": "Станкевич Андрей Михайлович"
+        },
+        {
+          "id": 15760,
+          "fullname": "Степаненко Андрей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13134,
+      "fullname": "История ИВТ",
+      "displayname": "История ИВТ",
+      "shortname": "История ИВТ 1 курс ",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170078,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13135,
+      "fullname": "Современные проблемы информатики и вычислительной техники",
+      "displayname": "Современные проблемы информатики и вычислительной техники",
+      "shortname": "Современные проблемы ИВТ",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170113,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "sovremennye-problemy-informatiki-i-vychislitelnoy-tehniki-609-450x300.jpg",
+          "filepath": "/",
+          "filesize": 42229,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/740186/course/overviewfiles/sovremennye-problemy-informatiki-i-vychislitelnoy-tehniki-609-450x300.jpg",
+          "timemodified": 1726063702,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13136,
+      "fullname": "Технологии искусственного интеллекта в инженерной и управленческой деятельности",
+      "displayname": "Технологии искусственного интеллекта в инженерной и управленческой деятельности",
+      "shortname": "Технологии искусственного интеллекта в инженерной и управленческой деятельности",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170119,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13285,
+      "fullname": "Автоматизация этапов жизненного цикла изделий (ИЛП)",
+      "displayname": "Автоматизация этапов жизненного цикла изделий (ИЛП)",
+      "shortname": "Автоматизация этапов жизненного цикла изделий (ИЛП)",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 75885,
+          "fullname": "Петров Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13286,
+      "fullname": "Системный анализ этапов жизненного цикла изделий",
+      "displayname": "Системный анализ этапов жизненного цикла изделий",
+      "shortname": "Системный анализ этапов жизненного цикла изделий",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170107,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15618,
+          "fullname": "Кулик Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13361,
+      "fullname": "СAD/CAE-системы 4 семестр (каф 609, 27.03.03, гр. 309Б, 314Б)",
+      "displayname": "СAD/CAE-системы 4 семестр (каф 609, 27.03.03, гр. 309Б, 314Б)",
+      "shortname": "СAD/CAE-системы 4",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15761,
+          "fullname": "Столярчук Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13362,
+      "fullname": "СAD/CAE-системы 5 семестр (каф 609, 27.03.03, гр. 309Б, 314Б)",
+      "displayname": "СAD/CAE-системы 5 семестр (каф 609, 27.03.03, гр. 309Б, 314Б)",
+      "shortname": "СAD/CAE-системы 5",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15761,
+          "fullname": "Столярчук Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13363,
+      "fullname": "СAD/CAE-системы 6 семестр (каф. 609, 27.03.03, гр. 309Б, 314Б)",
+      "displayname": "СAD/CAE-системы 6 семестр (каф. 609, 27.03.03, гр. 309Б, 314Б)",
+      "shortname": "СAD/CAE-системы 6",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15761,
+          "fullname": "Столярчук Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13471,
+      "fullname": "Информатика. Летняя практика 2024 (Пестов В.В.)",
+      "displayname": "Информатика. Летняя практика 2024 (Пестов В.В.)",
+      "shortname": "ИНФ.ЕА",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "kod.jpg",
+          "filepath": "/",
+          "filesize": 21613,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/748572/course/summary/kod.jpg",
+          "timemodified": 1688116915,
+          "mimetype": "image/jpeg",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24373,
+          "fullname": "Кобзев Дмитрий Сергеевич"
+        },
+        {
+          "id": 65245,
+          "fullname": "Туев Антон Анатольевич"
+        },
+        {
+          "id": 69960,
+          "fullname": "Пестов Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13472,
+      "fullname": "Информатика. Летняя практика 2024 (Суворова А.Б.)",
+      "displayname": "Информатика. Летняя практика 2024 (Суворова А.Б.)",
+      "shortname": "ИНФ.ВВ",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24373,
+          "fullname": "Кобзев Дмитрий Сергеевич"
+        },
+        {
+          "id": 69960,
+          "fullname": "Пестов Владимир Владимирович"
+        },
+        {
+          "id": 69958,
+          "fullname": "Суворова Анна Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13505,
+      "fullname": "Совещание ",
+      "displayname": "Совещание ",
+      "shortname": "Каф609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15746,
+          "fullname": "Ампилов Владимир Иванович"
+        },
+        {
+          "id": 15747,
+          "fullname": "Борисов Сергей Анатольевич"
+        },
+        {
+          "id": 15748,
+          "fullname": "Бродский Александр Владимирович"
+        },
+        {
+          "id": 64238,
+          "fullname": "Буряк Юрий Иванович"
+        },
+        {
+          "id": 69403,
+          "fullname": "Воробьева Валентина Васильевна"
+        },
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        },
+        {
+          "id": 24719,
+          "fullname": "Денисова Анастасия Николаевна"
+        },
+        {
+          "id": 24373,
+          "fullname": "Кобзев Дмитрий Сергеевич"
+        },
+        {
+          "id": 15753,
+          "fullname": "Кондрашов Юрий Николаевич"
+        },
+        {
+          "id": 24531,
+          "fullname": "Кулаженкова Ксения Алексеевна"
+        },
+        {
+          "id": 43272,
+          "fullname": "Одинцова Екатерина Игоревна"
+        },
+        {
+          "id": 15757,
+          "fullname": "Падалко Сергей Николаевич"
+        },
+        {
+          "id": 15759,
+          "fullname": "Станкевич Андрей Михайлович"
+        },
+        {
+          "id": 15760,
+          "fullname": "Степаненко Андрей Юрьевич"
+        },
+        {
+          "id": 15761,
+          "fullname": "Столярчук Владимир Александрович"
+        },
+        {
+          "id": 15762,
+          "fullname": "Терентьев Максим Николаевич"
+        },
+        {
+          "id": 15756,
+          "fullname": "Махорин Андрей Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13643,
+      "fullname": "Информационная безопасность  магистры",
+      "displayname": "Информационная безопасность  магистры",
+      "shortname": "Информационная безопасность  магистры",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64238,
+          "fullname": "Буряк Юрий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13644,
+      "fullname": "Защита информации",
+      "displayname": "Защита информации",
+      "shortname": "Защита информации 609каф",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64238,
+          "fullname": "Буряк Юрий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13781,
+      "fullname": "Компьютерные технологии (116, 117)",
+      "displayname": "Компьютерные технологии (116, 117)",
+      "shortname": "ИКТ2022",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69403,
+          "fullname": "Воробьева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13807,
+      "fullname": "Проектирование и сопровождение баз данных вечернее",
+      "displayname": "Проектирование и сопровождение баз данных вечернее",
+      "shortname": "Проектирование и сопровождение баз данных вечернее",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24719,
+          "fullname": "Денисова Анастасия Николаевна"
+        },
+        {
+          "id": 74679,
+          "fullname": "Кондрашов Юрий Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13808,
+      "fullname": "Прикладное 3D моделирование в инженерной практике",
+      "displayname": "Прикладное 3D моделирование в инженерной практике",
+      "shortname": "Прикладное 3Д моделирование в инженерной практике",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15747,
+          "fullname": "Борисов Сергей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13942,
+      "fullname": "СAD/CAE-системы 5 семестр 27.03.03 (гр. 309Б, 314Б)",
+      "displayname": "СAD/CAE-системы 5 семестр 27.03.03 (гр. 309Б, 314Б)",
+      "shortname": "СAD/CAE-системы 5 семестр 27.03.03 (гр. 309Б, гр. 314Б)",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15747,
+          "fullname": "Борисов Сергей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13943,
+      "fullname": "СAD/CAE-системы 6 семестр 27.03.03 (гр. 309Б, 314Б)",
+      "displayname": "СAD/CAE-системы 6 семестр 27.03.03 (гр. 309Б, 314Б)",
+      "shortname": "СAD/CAE-системы 6 семестр 27.03.03 (гр. 309Б, гр. 314Б)",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15747,
+          "fullname": "Борисов Сергей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13944,
+      "fullname": "СAD/CAE-системы (4 семестр) (гр. 209Б, 216Б)",
+      "displayname": "СAD/CAE-системы (4 семестр) (гр. 209Б, 216Б)",
+      "shortname": "СAD/CAE-системы 4 семестр (гр. 209Б)",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15747,
+          "fullname": "Борисов Сергей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13992,
+      "fullname": "Основы системной инженерии в аэрокосмической техники",
+      "displayname": "Основы системной инженерии в аэрокосмической техники",
+      "shortname": "Основы системной инженерии в аэрокосмической техники",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15618,
+          "fullname": "Кулик Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14114,
+      "fullname": "Практика 1 курс каф 609",
+      "displayname": "Практика 1 курс каф 609",
+      "shortname": "Практика 1 курс каф 609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24719,
+          "fullname": "Денисова Анастасия Николаевна"
+        },
+        {
+          "id": 24531,
+          "fullname": "Кулаженкова Ксения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14119,
+      "fullname": "Летняя практика, 2 курс БВ",
+      "displayname": "Летняя практика, 2 курс БВ",
+      "shortname": "ЛП2БВ",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "summer-practice-2cb-609-450x300.jpg",
+          "filepath": "/",
+          "filesize": 26123,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/903403/course/overviewfiles/summer-practice-2cb-609-450x300.jpg",
+          "timemodified": 1701713158,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14144,
+      "fullname": "Лабораторные работы АЯП 1 курс",
+      "displayname": "Лабораторные работы АЯП 1 курс",
+      "shortname": "Лабораторные работы АЯП 1 курс",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24531,
+          "fullname": "Кулаженкова Ксения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14170,
+      "fullname": "Введение в специальность каф. 609 60-108б",
+      "displayname": "Введение в специальность каф. 609 60-108б",
+      "shortname": "Введение в специальность каф. 609 60-108б",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15746,
+          "fullname": "Ампилов Владимир Иванович"
+        },
+        {
+          "id": 24531,
+          "fullname": "Кулаженкова Ксения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14181,
+      "fullname": "Введение в специальность 6О-109",
+      "displayname": "Введение в специальность 6О-109",
+      "shortname": "Введение в специальность 6О-109",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15746,
+          "fullname": "Ампилов Владимир Иванович"
+        },
+        {
+          "id": 24531,
+          "fullname": "Кулаженкова Ксения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14182,
+      "fullname": "Введение в специальность 6О-116б",
+      "displayname": "Введение в специальность 6О-116б",
+      "shortname": "Введение в специальность 6О-116б",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15746,
+          "fullname": "Ампилов Владимир Иванович"
+        },
+        {
+          "id": 24531,
+          "fullname": "Кулаженкова Ксения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14183,
+      "fullname": "Введение в специальность 6О-221С",
+      "displayname": "Введение в специальность 6О-221С",
+      "shortname": "Введение в специальность 6О-221С",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "vvedenie-v-specialnost-609-450x300.jpg",
+          "filepath": "/",
+          "filesize": 36191,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/923719/course/overviewfiles/vvedenie-v-specialnost-609-450x300.jpg",
+          "timemodified": 1701702499,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        },
+        {
+          "id": 24531,
+          "fullname": "Кулаженкова Ксения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14257,
+      "fullname": "Организация проектов информатизации предприятий",
+      "displayname": "Организация проектов информатизации предприятий",
+      "shortname": "Организация проектов информатизации предприятий",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43272,
+          "fullname": "Одинцова Екатерина Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14310,
+      "fullname": "Научный семинар по системному анализу и управлению",
+      "displayname": "Научный семинар по системному анализу и управлению",
+      "shortname": "Научный семинар магистров направления \"системный анализ и управление\"",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "seminar-system-alaysis-609-450x300.jpg",
+          "filepath": "/",
+          "filesize": 42857,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/940980/course/overviewfiles/seminar-system-alaysis-609-450x300.jpg",
+          "timemodified": 1701886082,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15748,
+          "fullname": "Бродский Александр Владимирович"
+        },
+        {
+          "id": 64238,
+          "fullname": "Буряк Юрий Иванович"
+        },
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        },
+        {
+          "id": 15753,
+          "fullname": "Кондрашов Юрий Николаевич"
+        },
+        {
+          "id": 15756,
+          "fullname": "Махорин Андрей Олегович"
+        },
+        {
+          "id": 15757,
+          "fullname": "Падалко Сергей Николаевич"
+        },
+        {
+          "id": 15760,
+          "fullname": "Степаненко Андрей Юрьевич"
+        },
+        {
+          "id": 15762,
+          "fullname": "Терентьев Максим Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14322,
+      "fullname": "Основы технологий искусственного интеллекта в общественных и деловых коммуникациях",
+      "displayname": "Основы технологий искусственного интеллекта в общественных и деловых коммуникациях",
+      "shortname": "Основы технологий искусственного интеллекта 609 каф",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Титульник курса_10.jpg",
+          "filepath": "/",
+          "filesize": 109565,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/953994/course/overviewfiles/%D0%A2%D0%B8%D1%82%D1%83%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20%D0%BA%D1%83%D1%80%D1%81%D0%B0_10.jpg",
+          "timemodified": 1761919199,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43272,
+          "fullname": "Одинцова Екатерина Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14414,
+      "fullname": "ИАСППР (114М)",
+      "displayname": "ИАСППР (114М)",
+      "shortname": "ИАСППР (114М)",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24719,
+          "fullname": "Денисова Анастасия Николаевна"
+        },
+        {
+          "id": 15753,
+          "fullname": "Кондрашов Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14415,
+      "fullname": "ИАСППР (112М и 102Мк)",
+      "displayname": "ИАСППР (112М и 102Мк)",
+      "shortname": "ИАСППР (112М и 102Мк)",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24719,
+          "fullname": "Денисова Анастасия Николаевна"
+        },
+        {
+          "id": 15753,
+          "fullname": "Кондрашов Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14448,
+      "fullname": "Методы синтеза оптимальных проектных решений модуль 2",
+      "displayname": "Методы синтеза оптимальных проектных решений модуль 2",
+      "shortname": "МСОПР модуль 2",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15748,
+          "fullname": "Бродский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14450,
+      "fullname": "Автоматизация поддержки принятия проектных и управленческих решений на этапах жизненного цикла аэрокосмической техники",
+      "displayname": "Автоматизация поддержки принятия проектных и управленческих решений на этапах жизненного цикла аэрокосмической техники",
+      "shortname": "Автоматизация поддержки принятия проектных и управленческих решений на этапах жизненного цикла аэрок",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15618,
+          "fullname": "Кулик Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14505,
+      "fullname": "Организация проектов информатизации предприятий ",
+      "displayname": "Организация проектов информатизации предприятий ",
+      "shortname": "Организация проектов информатизации предприятий (вечерники)",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43272,
+          "fullname": "Одинцова Екатерина Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14506,
+      "fullname": "Основы технологий искусственного интеллекта в инженерной деятельности",
+      "displayname": "Основы технологий искусственного интеллекта в инженерной деятельности",
+      "shortname": "ОТИИИД",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Одинцова-1.jpg",
+          "filepath": "/",
+          "filesize": 39714,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/976556/course/overviewfiles/%D0%9E%D0%B4%D0%B8%D0%BD%D1%86%D0%BE%D0%B2%D0%B0-1.jpg",
+          "timemodified": 1712152239,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14507,
+      "fullname": "Технологии искусственного интеллекта в инженерной и управленческой деятельности",
+      "displayname": "Технологии искусственного интеллекта в инженерной и управленческой деятельности",
+      "shortname": "Технологии искусственного интеллекта в инженерной и управленческой деятельности магистры",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Технологии ИИ_Титульник.jpg",
+          "filepath": "/",
+          "filesize": 141207,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/976557/course/overviewfiles/%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8%20%D0%98%D0%98_%D0%A2%D0%B8%D1%82%D1%83%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA.jpg",
+          "timemodified": 1742565684,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43272,
+          "fullname": "Одинцова Екатерина Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14508,
+      "fullname": "Организация проектов информатизации предприятий 321С",
+      "displayname": "Организация проектов информатизации предприятий 321С",
+      "shortname": "Организация проектов информатизации предприятий 321С",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ОП_титульник.jpg",
+          "filepath": "/",
+          "filesize": 131318,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/976558/course/overviewfiles/%D0%9E%D0%9F_%D1%82%D0%B8%D1%82%D1%83%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA.jpg",
+          "timemodified": 1740132273,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43272,
+          "fullname": "Одинцова Екатерина Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14509,
+      "fullname": "Искусственный интеллект в технических системах",
+      "displayname": "Искусственный интеллект в технических системах",
+      "shortname": "Основы технологий искусственного интеллекта в общественных и деловых коммуникация",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Титульник курса_6-7.jpg",
+          "filepath": "/",
+          "filesize": 119411,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/976559/course/overviewfiles/%D0%A2%D0%B8%D1%82%D1%83%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20%D0%BA%D1%83%D1%80%D1%81%D0%B0_6-7.jpg",
+          "timemodified": 1763990574,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43272,
+          "fullname": "Одинцова Екатерина Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14540,
+      "fullname": "ВКР Станкевич А.М.",
+      "displayname": "ВКР Станкевич А.М.",
+      "shortname": "ВКР Станкевич А.М.",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "pfdsdm.jpg",
+          "filepath": "/",
+          "filesize": 381382,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/978059/course/overviewfiles/pfdsdm.jpg",
+          "timemodified": 1709146622,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15759,
+          "fullname": "Станкевич Андрей Михайлович"
+        },
+        {
+          "id": 69958,
+          "fullname": "Суворова Анна Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14803,
+      "fullname": "Практика. Группы 308Б, 309Б, 316Б, 321С, 421С",
+      "displayname": "Практика. Группы 308Б, 309Б, 316Б, 321С, 421С",
+      "shortname": "Практика 3 курс 609 каф",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15762,
+          "fullname": "Терентьев Максим Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14884,
+      "fullname": "ИАСПЖЦИ 421С",
+      "displayname": "ИАСПЖЦИ 421С",
+      "shortname": "ИАСПЖЦИ 421С",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24719,
+          "fullname": "Денисова Анастасия Николаевна"
+        },
+        {
+          "id": 15753,
+          "fullname": "Кондрашов Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14919,
+      "fullname": "Системный анализ и автоматизация этапов ЖЦИ. Практика",
+      "displayname": "Системный анализ и автоматизация этапов ЖЦИ. Практика",
+      "shortname": "Системы моделирования 309б 316б",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "slide-8.jpg",
+          "filepath": "/",
+          "filesize": 66629,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1016970/course/overviewfiles/slide-8.jpg",
+          "timemodified": 1757947293,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69958,
+          "fullname": "Суворова Анна Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15071,
+      "fullname": "Методология разработки систем управления ресурсами",
+      "displayname": "Методология разработки систем управления ресурсами",
+      "shortname": "Методология разработки систем управления ресурсами",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "113_1135741_data_guru_software_x_pad_extreme_dance_pad.png",
+          "filepath": "/",
+          "filesize": 193219,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1050190/course/overviewfiles/113_1135741_data_guru_software_x_pad_extreme_dance_pad.png",
+          "timemodified": 1771580976,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15759,
+          "fullname": "Станкевич Андрей Михайлович"
+        },
+        {
+          "id": 69958,
+          "fullname": "Суворова Анна Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15074,
+      "fullname": "Летняя практика 2026 _122Б _123Б",
+      "displayname": "Летняя практика 2026 _122Б _123Б",
+      "shortname": "Информационно-коммуникационные технологии",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69403,
+          "fullname": "Воробьева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15079,
+      "fullname": "Проектно-исследовательская деятельность",
+      "displayname": "Проектно-исследовательская деятельность",
+      "shortname": "ПРИС",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "proektno-issledovatelskaya-deyatelnost-609-450x350.jpg",
+          "filepath": "/",
+          "filesize": 59800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1051303/course/overviewfiles/proektno-issledovatelskaya-deyatelnost-609-450x350.jpg",
+          "timemodified": 1739976765,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15087,
+      "fullname": "Информатизация процессов жизненного цикла изделий. ПЗ ЛР",
+      "displayname": "Информатизация процессов жизненного цикла изделий. ПЗ ЛР",
+      "shortname": "Информатизация процессов жизненного цикла изделий. ПЗ ЛР",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "эмблема курса Информатизация процессов ЖЦИ.jpg",
+          "filepath": "/",
+          "filesize": 38925,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1057646/course/overviewfiles/%D1%8D%D0%BC%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0%20%D0%BA%D1%83%D1%80%D1%81%D0%B0%20%D0%98%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D0%B2%20%D0%96%D0%A6%D0%98.jpg",
+          "timemodified": 1759696571,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69958,
+          "fullname": "Суворова Анна Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15162,
+      "fullname": "Учебно-исследовательская работа студентов",
+      "displayname": "Учебно-исследовательская работа студентов",
+      "shortname": "УИРС609",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "uirs.jpg",
+          "filepath": "/",
+          "filesize": 101075,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1111330/course/overviewfiles/uirs.jpg",
+          "timemodified": 1756671295,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15243,
+      "fullname": "Методы и инструменты проектирования, разработки и внедрения систем автоматизации жизненного цикла изделий ",
+      "displayname": "Методы и инструменты проектирования, разработки и внедрения систем автоматизации жизненного цикла изделий ",
+      "shortname": "Методы и инструменты проектирования, разработки и внедрения систем автоматизации жизненного цикла из",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "эмблема курса Методология разработки АСэЖЦИ 2.jpg",
+          "filepath": "/",
+          "filesize": 18909,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1123643/course/overviewfiles/%D1%8D%D0%BC%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0%20%D0%BA%D1%83%D1%80%D1%81%D0%B0%20%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8%20%D0%90%D0%A1%D1%8D%D0%96%D0%A6%D0%98%202.jpg",
+          "timemodified": 1759240694,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69958,
+          "fullname": "Суворова Анна Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15518,
+      "fullname": "Системный анализ этапов жизненного цикла изделий (ИЛП)",
+      "displayname": "Системный анализ этапов жизненного цикла изделий (ИЛП)",
+      "shortname": "Системный анализ этапов жизненного цикла изделий (ИЛП)",
+      "categoryid": 246,
+      "categoryname": "Кафедра 313 «Проектирование цифровых систем»",
+      "sortorder": 2170001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 75885,
+          "fullname": "Петров Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

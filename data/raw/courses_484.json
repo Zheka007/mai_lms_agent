@@ -1,0 +1,6687 @@
+{
+  "courses": [
+    {
+      "id": 4607,
+      "fullname": "Компьютерная графика",
+      "displayname": "Компьютерная графика",
+      "shortname": "Компьютерная графика",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200231,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15502,
+          "fullname": "Убейко Виктор Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4636,
+      "fullname": "Прикладные ИП в экономике",
+      "displayname": "Прикладные ИП в экономике",
+      "shortname": "Информационные технологии в менеджменте",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200233,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15494,
+          "fullname": "Вдовин Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 7298,
+      "fullname": "Моделирование экономических процессов 09.03.01.Б1 315",
+      "displayname": "Моделирование экономических процессов 09.03.01.Б1 315",
+      "shortname": "МЭП315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200230,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15550,
+          "fullname": "Рыжко Андрей Леонидович"
+        },
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8782,
+      "fullname": "Управление жизненным циклом ИС",
+      "displayname": "Управление жизненным циклом ИС",
+      "shortname": "Управление жизненным циклом ИС",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200229,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15550,
+          "fullname": "Рыжко Андрей Леонидович"
+        },
+        {
+          "id": 15528,
+          "fullname": "Бехтин Владимир Анатольевич"
+        },
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8784,
+      "fullname": "Моделирование бизнес-процессов",
+      "displayname": "Моделирование бизнес-процессов",
+      "shortname": "Моделирование бизнес-процессов",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200228,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15550,
+          "fullname": "Рыжко Андрей Леонидович"
+        },
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8785,
+      "fullname": "Программное обеспечение информационных систем",
+      "displayname": "Программное обеспечение информационных систем",
+      "shortname": "Программное обеспечение информационных систем",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200227,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50466,
+          "fullname": "Литвина Елена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8787,
+      "fullname": "Программирование на языках высокого уровня",
+      "displayname": "Программирование на языках высокого уровня",
+      "shortname": "Программирование на языках высокого уровня",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200226,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50466,
+          "fullname": "Литвина Елена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8789,
+      "fullname": "Корпоративные информационные системы",
+      "displayname": "Корпоративные информационные системы",
+      "shortname": "КИС",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200225,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15497,
+          "fullname": "Ковалев Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8790,
+      "fullname": "Информационная безопасность (бакалавриат)",
+      "displayname": "Информационная безопасность (бакалавриат)",
+      "shortname": "Информационная безопасность (бакалавриат)",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200224,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15497,
+          "fullname": "Ковалев Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8792,
+      "fullname": "Информационные технологии в менеджменте",
+      "displayname": "Информационные технологии в менеджменте",
+      "shortname": "Информационные технологии в менеджменте (Зиновьева)",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200232,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15496,
+          "fullname": "Зиновьева Елена Алексеевна"
+        },
+        {
+          "id": 15497,
+          "fullname": "Ковалев Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8793,
+      "fullname": "Информационные технологии в экономике",
+      "displayname": "Информационные технологии в экономике",
+      "shortname": "Информационные технологии в экономике",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200223,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15496,
+          "fullname": "Зиновьева Елена Алексеевна"
+        },
+        {
+          "id": 15494,
+          "fullname": "Вдовин Владимир Александрович"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8885,
+      "fullname": "Рынок информационных продуктов и услуг",
+      "displayname": "Рынок информационных продуктов и услуг",
+      "shortname": "Рынок информационных продуктов и услуг",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200222,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 35286,
+          "fullname": "Нехрест-Бобкова Анна Александровна"
+        },
+        {
+          "id": 15551,
+          "fullname": "Рыжко Наталия Андреевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9982,
+      "fullname": "Корпоративные информационные системы ",
+      "displayname": "Корпоративные информационные системы ",
+      "shortname": "Корпоративные информационные системы (зо) 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200221,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15493,
+          "fullname": "Афанасьева Ольга Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10660,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "Информатика 3О-122Бк",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200220,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10661,
+      "fullname": "Дискретная математика",
+      "displayname": "Дискретная математика",
+      "shortname": "Дискретная математика 3О-122Бк",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200219,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15556,
+          "fullname": "Щеулина Татьяна Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10714,
+      "fullname": "Информационное право 3О-122-Бк",
+      "displayname": "Информационное право 3О-122-Бк",
+      "shortname": "Информационное право 3О-122-Бк",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200218,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56419,
+          "fullname": "Ратникова Елена Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10922,
+      "fullname": "Основы экономической безопасности 38.03.05",
+      "displayname": "Основы экономической безопасности 38.03.05",
+      "shortname": "Основы экономической безопасности 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200217,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10923,
+      "fullname": "Компьютерная графика 38.03.05",
+      "displayname": "Компьютерная графика 38.03.05",
+      "shortname": "Компьютерная графика 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200216,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10925,
+      "fullname": "Документирование управленческой деятельности 38.03.05",
+      "displayname": "Документирование управленческой деятельности 38.03.05",
+      "shortname": "Документирование управленческой деятельности 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200215,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10926,
+      "fullname": "Моделирование экономических процессов 38.03.05",
+      "displayname": "Моделирование экономических процессов 38.03.05",
+      "shortname": "Моделирование экономических процессов 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200214,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10927,
+      "fullname": "Автоматизированное управление финансами 38.03.05",
+      "displayname": "Автоматизированное управление финансами 38.03.05",
+      "shortname": "Автоматизированное управление финансами 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200213,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10928,
+      "fullname": "Автоматизация бухгалтерского учета и аудита 38.03.05",
+      "displayname": "Автоматизация бухгалтерского учета и аудита 38.03.05",
+      "shortname": "Автоматизация бухгалтерского учета и аудита 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200212,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10929,
+      "fullname": "Системный анализ и исследование операций 38.03.05",
+      "displayname": "Системный анализ и исследование операций 38.03.05",
+      "shortname": "Системный анализ и исследование операций 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200211,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10930,
+      "fullname": "Теория оптимизации и численные методы 38.03.05",
+      "displayname": "Теория оптимизации и численные методы 38.03.05",
+      "shortname": "Теория оптимизации и численные методы 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200210,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10931,
+      "fullname": "Экономическая оценка инвестиций в ИТ-проекты 38.03.05",
+      "displayname": "Экономическая оценка инвестиций в ИТ-проекты 38.03.05",
+      "shortname": "Экономическая оценка инвестиций в ИТ-проекты 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200209,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 35286,
+          "fullname": "Нехрест-Бобкова Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10932,
+      "fullname": "Экономика эффективности внедрения информационных систем 38.03.05",
+      "displayname": "Экономика эффективности внедрения информационных систем 38.03.05",
+      "shortname": "Экономика эффективности внедрения информационных систем 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200208,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10933,
+      "fullname": "Объектно-ориентированный анализ и программирование 38.03.05",
+      "displayname": "Объектно-ориентированный анализ и программирование 38.03.05",
+      "shortname": "Объектно-ориентированный анализ и программирование 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200207,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10934,
+      "fullname": "Архитектура предприятия 38.03.05",
+      "displayname": "Архитектура предприятия 38.03.05",
+      "shortname": "Архитектура предприятия 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200206,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15550,
+          "fullname": "Рыжко Андрей Леонидович"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10935,
+      "fullname": "Управление разработкой ИС 38.03.05",
+      "displayname": "Управление разработкой ИС 38.03.05",
+      "shortname": "Управление разработкой ИС 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200205,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10936,
+      "fullname": "Бизнес-аналитика финансовой деятельности 38.03.05",
+      "displayname": "Бизнес-аналитика финансовой деятельности 38.03.05",
+      "shortname": "Бизнес-аналитика финансовой деятельности 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200204,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10937,
+      "fullname": "Бизнес-аналитика производственной деятельности 38.03.05",
+      "displayname": "Бизнес-аналитика производственной деятельности 38.03.05",
+      "shortname": "Бизнес-аналитика производственной деятельности 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200203,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10938,
+      "fullname": "Организация ЭВМ и систем 38.03.05",
+      "displayname": "Организация ЭВМ и систем 38.03.05",
+      "shortname": "Организация ЭВМ и систем 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200202,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10939,
+      "fullname": "Информационная безопасность 38.03.05",
+      "displayname": "Информационная безопасность 38.03.05",
+      "shortname": "Информационная безопасность 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200201,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10940,
+      "fullname": "Операционные системы 38.03.05",
+      "displayname": "Операционные системы 38.03.05",
+      "shortname": "Операционные системы 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200200,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10941,
+      "fullname": "Управление высокотехнологичным производством 38.03.05",
+      "displayname": "Управление высокотехнологичным производством 38.03.05",
+      "shortname": "Управление высокотехнологичным производством 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200199,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15478,
+          "fullname": "Суркова Екатерина Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10942,
+      "fullname": "Рынок информационных продуктов и услуг 38.03.05",
+      "displayname": "Рынок информационных продуктов и услуг 38.03.05",
+      "shortname": "Рынок информационных продуктов и услуг 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200198,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10943,
+      "fullname": "Экономика информационных систем 38.03.05",
+      "displayname": "Экономика информационных систем 38.03.05",
+      "shortname": "Экономика информационных систем 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200197,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 35286,
+          "fullname": "Нехрест-Бобкова Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10944,
+      "fullname": "Управление жизненным циклом ИС 38.03.05",
+      "displayname": "Управление жизненным циклом ИС 38.03.05",
+      "shortname": "Управление жизненным циклом ИС 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200196,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15497,
+          "fullname": "Ковалев Александр Михайлович"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10945,
+      "fullname": "Бизнес-аналитика при мониторинге экономической деятельности 38.03.05",
+      "displayname": "Бизнес-аналитика при мониторинге экономической деятельности 38.03.05",
+      "shortname": "Бизнес-аналитика при мониторинге экономической деятельности 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200195,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10946,
+      "fullname": "Финансово-экономический мониторинг информационных систем 38.03.05",
+      "displayname": "Финансово-экономический мониторинг информационных систем 38.03.05",
+      "shortname": "Финансово-экономический мониторинг информационных систем 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200194,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10947,
+      "fullname": "ИТ инновации в бизнесе 38.03.05",
+      "displayname": "ИТ инновации в бизнесе 38.03.05",
+      "shortname": "ИТ инновации в бизнесе 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200193,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15493,
+          "fullname": "Афанасьева Ольга Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10948,
+      "fullname": "Стандартизация и сертификация в информационной сфере 38.03.05",
+      "displayname": "Стандартизация и сертификация в информационной сфере 38.03.05",
+      "shortname": "Стандартизация и сертификация в информационной сфере 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200192,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15552,
+          "fullname": "Сергеева Ирина Анатольевна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10949,
+      "fullname": "Реинжиниринг бизнес-процессов 38.03.05",
+      "displayname": "Реинжиниринг бизнес-процессов 38.03.05",
+      "shortname": "Реинжиниринг бизнес-процессов 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200191,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10950,
+      "fullname": "Проектирование информационных систем 38.03.05",
+      "displayname": "Проектирование информационных систем 38.03.05",
+      "shortname": "Проектирование информационных систем 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200190,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10951,
+      "fullname": "Технология производства программных продуктов и услуг 38.03.05",
+      "displayname": "Технология производства программных продуктов и услуг 38.03.05",
+      "shortname": "Технология производства программных продуктов и услуг 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200189,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10952,
+      "fullname": "Исследование систем управления 38.03.05",
+      "displayname": "Исследование систем управления 38.03.05",
+      "shortname": "Исследование систем управления 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200188,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10953,
+      "fullname": "Информационный менеджмент 38.03.05",
+      "displayname": "Информационный менеджмент 38.03.05",
+      "shortname": "Информационный менеджмент 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200187,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 64244,
+          "fullname": "Тихомирова Анастасия Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10954,
+      "fullname": "Бизнес-аналитика инновационной деятельности 38.03.05",
+      "displayname": "Бизнес-аналитика инновационной деятельности 38.03.05",
+      "shortname": "Бизнес-аналитика инновационной деятельности 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200186,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10955,
+      "fullname": "Информационно - аналитические системы 38.03.05",
+      "displayname": "Информационно - аналитические системы 38.03.05",
+      "shortname": "Информационно - аналитические системы 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200185,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10956,
+      "fullname": "ИТ-консалтинг 38.03.05",
+      "displayname": "ИТ-консалтинг 38.03.05",
+      "shortname": "ИТ-консалтинг 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200184,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10957,
+      "fullname": "ИТ-аудит 38.03.05",
+      "displayname": "ИТ-аудит 38.03.05",
+      "shortname": "ИТ-аудит 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200183,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10958,
+      "fullname": "Инновационная безопасность 38.03.05",
+      "displayname": "Инновационная безопасность 38.03.05",
+      "shortname": "Инновационная безопасность 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200182,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10959,
+      "fullname": "Технологическая безопасность 38.03.05",
+      "displayname": "Технологическая безопасность 38.03.05",
+      "shortname": "Технологическая безопасность 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200181,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10960,
+      "fullname": "Корпоративные информационные системы 38.03.05",
+      "displayname": "Корпоративные информационные системы 38.03.05",
+      "shortname": "Корпоративные информационные системы 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200180,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10961,
+      "fullname": "Информационные системы 38.03.05",
+      "displayname": "Информационные системы 38.03.05",
+      "shortname": "Информационные системы в промышленности 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200179,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15550,
+          "fullname": "Рыжко Андрей Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10962,
+      "fullname": "Надежность, эргономика и качество автоматизированных систем обработки информации и управления 38.03.05",
+      "displayname": "Надежность, эргономика и качество автоматизированных систем обработки информации и управления 38.03.05",
+      "shortname": "Надежность, эргономика и качество автоматизированных систем обработки информации и управления 38.03.",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200178,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10963,
+      "fullname": "Метрология, стандартизация и сертификация в инфокоммуникациях 38.03.05",
+      "displayname": "Метрология, стандартизация и сертификация в инфокоммуникациях 38.03.05",
+      "shortname": "Метрология, стандартизация и сертификация в инфокоммуникациях 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200177,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10964,
+      "fullname": "Управление рисками в информационной среде 38.03.05",
+      "displayname": "Управление рисками в информационной среде 38.03.05",
+      "shortname": "Управление рисками в информационной среде 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200176,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 56419,
+          "fullname": "Ратникова Елена Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10965,
+      "fullname": "Рискология 38.03.05",
+      "displayname": "Рискология 38.03.05",
+      "shortname": "Рискология 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200175,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 56419,
+          "fullname": "Ратникова Елена Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10966,
+      "fullname": "Менеджмент ИТ-инноваций 38.03.05",
+      "displayname": "Менеджмент ИТ-инноваций 38.03.05",
+      "shortname": "Менеджмент ИТ-инноваций 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200174,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10967,
+      "fullname": "Управление инновационными процессами 38.03.05",
+      "displayname": "Управление инновационными процессами 38.03.05",
+      "shortname": "Управление инновационными процессами 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200173,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10968,
+      "fullname": "Трехмерное моделирование 38.03.05",
+      "displayname": "Трехмерное моделирование 38.03.05",
+      "shortname": "Трехмерное моделирование 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200172,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10969,
+      "fullname": "Управление электронным документооборотом 38.03.05",
+      "displayname": "Управление электронным документооборотом 38.03.05",
+      "shortname": "Управление электронным документооборотом 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200171,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10970,
+      "fullname": "Информационное обеспечение государственного и муниципального управления 38.03.05",
+      "displayname": "Информационное обеспечение государственного и муниципального управления 38.03.05",
+      "shortname": "Информационное обеспечение государственного и муниципального управления 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200170,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10971,
+      "fullname": "Государственное и муниципальное управление 38.03.05",
+      "displayname": "Государственное и муниципальное управление 38.03.05",
+      "shortname": "Государственное и муниципальное управление 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200169,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10972,
+      "fullname": "Логистическое управление высокотехнологичным производством 38.03.05",
+      "displayname": "Логистическое управление высокотехнологичным производством 38.03.05",
+      "shortname": "Логистическое управление высокотехнологичным производством 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200168,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10973,
+      "fullname": "Логистическое управление производством 38.03.05",
+      "displayname": "Логистическое управление производством 38.03.05",
+      "shortname": "Логистическое управление производством 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200167,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10974,
+      "fullname": "Эффективность ИТ 38.03.05",
+      "displayname": "Эффективность ИТ 38.03.05",
+      "shortname": "Эффективность ИТ 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200166,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10975,
+      "fullname": "Моделирование бизнес-процессов 38.03.05",
+      "displayname": "Моделирование бизнес-процессов 38.03.05",
+      "shortname": "Моделирование бизнес-процессов 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200165,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10976,
+      "fullname": "Рынки ИКТ и организация продаж 38.03.05",
+      "displayname": "Рынки ИКТ и организация продаж 38.03.05",
+      "shortname": "Рынки ИКТ и организация продаж 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200164,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10977,
+      "fullname": "Базы данных 38.03.05",
+      "displayname": "Базы данных 38.03.05",
+      "shortname": "Базы данных 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200163,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10978,
+      "fullname": "Стандартизация, сертификация и управление качеством ПО 38.03.05",
+      "displayname": "Стандартизация, сертификация и управление качеством ПО 38.03.05",
+      "shortname": "Стандартизация, сертификация и управление качеством ПО 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200162,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10979,
+      "fullname": "Электронный бизнес 38.03.05",
+      "displayname": "Электронный бизнес 38.03.05",
+      "shortname": "Электронный бизнес 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200161,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10980,
+      "fullname": "Управление информационными системами 38.03.05",
+      "displayname": "Управление информационными системами 38.03.05",
+      "shortname": "Управление информационными системами 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200160,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10981,
+      "fullname": "Экономика отрасли 38.03.05",
+      "displayname": "Экономика отрасли 38.03.05",
+      "shortname": "Экономика отрасли 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200159,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10982,
+      "fullname": "Алгоритмы и структуры данных 38.03.05",
+      "displayname": "Алгоритмы и структуры данных 38.03.05",
+      "shortname": "Алгоритмы и структуры данных 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200158,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10983,
+      "fullname": "Теория построения баз данных 38.03.05",
+      "displayname": "Теория построения баз данных 38.03.05",
+      "shortname": "Теория построения баз данных 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200157,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10984,
+      "fullname": "Бизнес-планирование 38.03.05",
+      "displayname": "Бизнес-планирование 38.03.05",
+      "shortname": "Бизнес-планирование 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200156,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10985,
+      "fullname": "Планирование на предприятии 38.03.05",
+      "displayname": "Планирование на предприятии 38.03.05",
+      "shortname": "Планирование на предприятии 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200155,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11051,
+      "fullname": "Информатика 09.03.01",
+      "displayname": "Информатика 09.03.01",
+      "shortname": "Информатика 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200154,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11052,
+      "fullname": "Программирование 09.03.01",
+      "displayname": "Программирование 09.03.01",
+      "shortname": "Программирование 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200153,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11053,
+      "fullname": "Операционные системы 09.03.01",
+      "displayname": "Операционные системы 09.03.01",
+      "shortname": "Операционные системы 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200152,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11054,
+      "fullname": "Защита информации 09.03.01",
+      "displayname": "Защита информации 09.03.01",
+      "shortname": "Защита информации 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200151,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11055,
+      "fullname": "Информационный менеджмент 09.03.01",
+      "displayname": "Информационный менеджмент 09.03.01",
+      "shortname": "Информационный менеджмент 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200150,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15536,
+          "fullname": "Калачанов Вячеслав Дмитриевич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15556,
+          "fullname": "Щеулина Татьяна Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11056,
+      "fullname": "Метрология, стандартизация и сертификация 09.03.01",
+      "displayname": "Метрология, стандартизация и сертификация 09.03.01",
+      "shortname": "Метрология, стандартизация и сертификация 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200149,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15552,
+          "fullname": "Сергеева Ирина Анатольевна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        },
+        {
+          "id": 15556,
+          "fullname": "Щеулина Татьяна Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11057,
+      "fullname": "Дискретная математика 09.03.01",
+      "displayname": "Дискретная математика 09.03.01",
+      "shortname": "Дискретная математика 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200148,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11058,
+      "fullname": "Математическая логика и теория алгоритмов 09.03.01",
+      "displayname": "Математическая логика и теория алгоритмов 09.03.01",
+      "shortname": "Математическая логика и теория алгоритмов 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200147,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11059,
+      "fullname": "Статистика 09.03.01",
+      "displayname": "Статистика 09.03.01",
+      "shortname": "Статистика 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200146,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15556,
+          "fullname": "Щеулина Татьяна Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11060,
+      "fullname": "Теория оптимизации 09.03.01",
+      "displayname": "Теория оптимизации 09.03.01",
+      "shortname": "Теория оптимизации 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200145,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11061,
+      "fullname": "Экономика и организация промышленности 09.03.01",
+      "displayname": "Экономика и организация промышленности 09.03.01",
+      "shortname": "Экономика и организация промышленности 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200144,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15546,
+          "fullname": "Максимовская Ирина Геннадиевна"
+        },
+        {
+          "id": 15556,
+          "fullname": "Щеулина Татьяна Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11062,
+      "fullname": "Базы данных 09.03.01",
+      "displayname": "Базы данных 09.03.01",
+      "shortname": "Базы данных 09.03.01 -315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200143,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11063,
+      "fullname": "Программное обеспечение информационных систем 09.03.01",
+      "displayname": "Программное обеспечение информационных систем 09.03.01",
+      "shortname": "Программное обеспечение информационных систем 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200142,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11064,
+      "fullname": "Компьютерная графика 09.03.01",
+      "displayname": "Компьютерная графика 09.03.01",
+      "shortname": "Компьютерная графика 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200141,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11065,
+      "fullname": "Автоматизированное управление финансами 09.03.01",
+      "displayname": "Автоматизированное управление финансами 09.03.01",
+      "shortname": "Автоматизированное управление финансами 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200140,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15548,
+          "fullname": "Новиков Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11066,
+      "fullname": "Автоматизация бухгалтерского учета и аудита 09.03.01",
+      "displayname": "Автоматизация бухгалтерского учета и аудита 09.03.01",
+      "shortname": "Автоматизация бухгалтерского учета и аудита 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200139,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15548,
+          "fullname": "Новиков Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11067,
+      "fullname": "Теория информационных ресурсов организации 09.03.01",
+      "displayname": "Теория информационных ресурсов организации 09.03.01",
+      "shortname": "Теория информационных ресурсов организации 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200138,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15550,
+          "fullname": "Рыжко Андрей Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11068,
+      "fullname": "Информационные системы 09.03.01",
+      "displayname": "Информационные системы 09.03.01",
+      "shortname": "Корпоративные информационные системы 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200137,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15550,
+          "fullname": "Рыжко Андрей Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11069,
+      "fullname": "Исследование систем управления 09.03.01",
+      "displayname": "Исследование систем управления 09.03.01",
+      "shortname": "Исследование систем управления 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200136,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11070,
+      "fullname": "Проектирование систем управления 09.03.01",
+      "displayname": "Проектирование систем управления 09.03.01",
+      "shortname": "Проектирование систем управления 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200135,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11071,
+      "fullname": "Реинжиниринг бизнес-процессов 09.03.01",
+      "displayname": "Реинжиниринг бизнес-процессов 09.03.01",
+      "shortname": "Реинжиниринг бизнес-процессов 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200134,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11072,
+      "fullname": "Экономика информационных систем 09.03.01",
+      "displayname": "Экономика информационных систем 09.03.01",
+      "shortname": "Экономика информационных систем 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200133,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15551,
+          "fullname": "Рыжко Наталия Андреевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11073,
+      "fullname": "Логистическое управление производством 09.03.01",
+      "displayname": "Логистическое управление производством 09.03.01",
+      "shortname": "Логистическое управление производством 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200132,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11074,
+      "fullname": "Технология производства программных продуктов и услуг 09.03.01",
+      "displayname": "Технология производства программных продуктов и услуг 09.03.01",
+      "shortname": "Технология производства программных продуктов и услуг 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200131,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11075,
+      "fullname": "Моделирование экономических процессов 38.03.05",
+      "displayname": "Моделирование экономических процессов 38.03.05",
+      "shortname": "Моделирование экономических процессов 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200130,
+      "summary": "<p>М3О-332Бк-18<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15550,
+          "fullname": "Рыжко Андрей Леонидович"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11076,
+      "fullname": "Государственное и муниципальное управление 09.03.01",
+      "displayname": "Государственное и муниципальное управление 09.03.01",
+      "shortname": "Государственное и муниципальное управление 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200129,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11077,
+      "fullname": "Документирование управленческой деятельности 09.03.01",
+      "displayname": "Документирование управленческой деятельности 09.03.01",
+      "shortname": "Документирование управленческой деятельности 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200128,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 56419,
+          "fullname": "Ратникова Елена Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11078,
+      "fullname": "Управление электронным документооборотом 09.03.01",
+      "displayname": "Управление электронным документооборотом 09.03.01",
+      "shortname": "Управление электронным документооборотом 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200127,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 56419,
+          "fullname": "Ратникова Елена Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11079,
+      "fullname": "Системный анализ и исследование операций 09.03.01",
+      "displayname": "Системный анализ и исследование операций 09.03.01",
+      "shortname": "Системный анализ и исследование операций 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200126,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15435,
+          "fullname": "Изюмова Ирина Вячеславовна"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11080,
+      "fullname": "Теория систем и принятия решений 09.03.01",
+      "displayname": "Теория систем и принятия решений 09.03.01",
+      "shortname": "Теория систем и принятия решений 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200125,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11081,
+      "fullname": "Информационные технологии 09.03.01",
+      "displayname": "Информационные технологии 09.03.01",
+      "shortname": "Информационные технологии 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200124,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11082,
+      "fullname": "Компьютерные технологии 09.03.01",
+      "displayname": "Компьютерные технологии 09.03.01",
+      "shortname": "Компьютерные технологии 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200123,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11083,
+      "fullname": "Качество информационных систем управления 09.03.01",
+      "displayname": "Качество информационных систем управления 09.03.01",
+      "shortname": "Качество информационных систем управления 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200122,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11084,
+      "fullname": "Надежность вычислительных систем 09.03.01",
+      "displayname": "Надежность вычислительных систем 09.03.01",
+      "shortname": "Надежность вычислительных систем 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200121,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11085,
+      "fullname": "2026 год. Экономическая оценка инвестиций в ИТ - проекты 38.03.05",
+      "displayname": "2026 год. Экономическая оценка инвестиций в ИТ - проекты 38.03.05",
+      "shortname": "Оценка экономической эффективности внедрения информационных систем 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200120,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11086,
+      "fullname": "Экономическая оценка инвестиций в ИТ-проекты 38.03.05",
+      "displayname": "Экономическая оценка инвестиций в ИТ-проекты 38.03.05",
+      "shortname": "Экономическая оценка инвестиций в ИТ-проекты 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200119,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15493,
+          "fullname": "Афанасьева Ольга Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11087,
+      "fullname": "Информационный контроллинг 09.03.01",
+      "displayname": "Информационный контроллинг 09.03.01",
+      "shortname": "Информационный контроллинг 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200118,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 29434,
+          "fullname": "Яковлев Андрей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11088,
+      "fullname": "Методы экономического учета в информационной среде 09.03.01",
+      "displayname": "Методы экономического учета в информационной среде 09.03.01",
+      "shortname": "Методы экономического учета в информационной среде 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200117,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 29434,
+          "fullname": "Яковлев Андрей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11089,
+      "fullname": "Управление рисками в информационной среде 09.03.01",
+      "displayname": "Управление рисками в информационной среде 09.03.01",
+      "shortname": "Управление рисками в информационной среде 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200116,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 56419,
+          "fullname": "Ратникова Елена Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11090,
+      "fullname": "Рискология 09.03.01",
+      "displayname": "Рискология 09.03.01",
+      "shortname": "Рискология 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200115,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 56419,
+          "fullname": "Ратникова Елена Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11091,
+      "fullname": "Моделирование информационных процессов 09.03.01",
+      "displayname": "Моделирование информационных процессов 09.03.01",
+      "shortname": "Моделирование информационных процессов 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200114,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        },
+        {
+          "id": 15550,
+          "fullname": "Рыжко Андрей Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11092,
+      "fullname": "Моделирование производственных процессов 09.03.01",
+      "displayname": "Моделирование производственных процессов 09.03.01",
+      "shortname": "Моделирование производственных процессов 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200113,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        },
+        {
+          "id": 15550,
+          "fullname": "Рыжко Андрей Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11093,
+      "fullname": "Инновационный менеджмент 09.03.01",
+      "displayname": "Инновационный менеджмент 09.03.01",
+      "shortname": "Инновационный менеджмент 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200112,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11094,
+      "fullname": "Управление инновационными проектами 09.03.01",
+      "displayname": "Управление инновационными проектами 09.03.01",
+      "shortname": "Управление инновационными проектами 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200111,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11095,
+      "fullname": "Информационное право 09.03.01",
+      "displayname": "Информационное право 09.03.01",
+      "shortname": "Информационное право 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200110,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 29434,
+          "fullname": "Яковлев Андрей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11096,
+      "fullname": "Бизнес-право 09.03.01",
+      "displayname": "Бизнес-право 09.03.01",
+      "shortname": "Бизнес-право 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200109,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 29434,
+          "fullname": "Яковлев Андрей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11097,
+      "fullname": "Рынок информационных продуктов и услуг 09.03.01",
+      "displayname": "Рынок информационных продуктов и услуг 09.03.01",
+      "shortname": "Рынок информационных продуктов и услуг 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200108,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15551,
+          "fullname": "Рыжко Наталия Андреевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11098,
+      "fullname": "Основы маркетинга 09.03.01",
+      "displayname": "Основы маркетинга 09.03.01",
+      "shortname": "Основы маркетинга 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200107,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11099,
+      "fullname": "Бизнес-планирование 09.03.01",
+      "displayname": "Бизнес-планирование 09.03.01",
+      "shortname": "Бизнес-планирование 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200106,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 29434,
+          "fullname": "Яковлев Андрей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11100,
+      "fullname": "Планирование на предприятии 09.03.01",
+      "displayname": "Планирование на предприятии 09.03.01",
+      "shortname": "Планирование на предприятии 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200105,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 29434,
+          "fullname": "Яковлев Андрей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11144,
+      "fullname": "Прикладные  информационные программы (в экономике) М5О-313Бк-21",
+      "displayname": "Прикладные  информационные программы (в экономике) М5О-313Бк-21",
+      "shortname": "Прикладные  информационные программы( в экономике)",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200104,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15494,
+          "fullname": "Вдовин Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11355,
+      "fullname": "Основы логистики 38.03.01",
+      "displayname": "Основы логистики 38.03.01",
+      "shortname": "Основы логистики 38.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200103,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11356,
+      "fullname": "Дифференциальные уравнения 38.03.05",
+      "displayname": "Дифференциальные уравнения 38.03.05",
+      "shortname": "Дифференциальные уравнения 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200102,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11357,
+      "fullname": "Электротехника и электроника 09.03.01",
+      "displayname": "Электротехника и электроника 09.03.01",
+      "shortname": "Электротехника и электроника 09.03.01 заочное",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200101,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11358,
+      "fullname": "Информационно-аналитические системы 38.03.05",
+      "displayname": "Информационно-аналитические системы 38.03.05",
+      "shortname": "Информационно-аналитические системы 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200100,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 35286,
+          "fullname": "Нехрест-Бобкова Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11359,
+      "fullname": "ИТ инновации",
+      "displayname": "ИТ инновации",
+      "shortname": "ИТ инновации 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200099,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15493,
+          "fullname": "Афанасьева Ольга Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11360,
+      "fullname": "Принятие управленческих решений 38.03.05",
+      "displayname": "Принятие управленческих решений 38.03.05",
+      "shortname": "Принятие управленческих решений 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200098,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11361,
+      "fullname": "Философия 38.03.01",
+      "displayname": "Философия 38.03.01",
+      "shortname": "Философия 38.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200097,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11362,
+      "fullname": "Сети ЭВМ и телекоммуникации 09.03.01",
+      "displayname": "Сети ЭВМ и телекоммуникации 09.03.01",
+      "shortname": "Сети ЭВМ и телекоммуникации 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200096,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15528,
+          "fullname": "Бехтин Владимир Анатольевич"
+        },
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11363,
+      "fullname": "Проектирование АСОИУ 38.03.05",
+      "displayname": "Проектирование АСОИУ 38.03.05",
+      "shortname": "Проектирование АСОИУ 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200095,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11364,
+      "fullname": "Психология 38.03.05",
+      "displayname": "Психология 38.03.05",
+      "shortname": "Психология 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200094,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11365,
+      "fullname": "Теория вероятностей и математическая статистика 09.03.01",
+      "displayname": "Теория вероятностей и математическая статистика 09.03.01",
+      "shortname": "Теория вероятностей и математическая статистика 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200093,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11366,
+      "fullname": "Линейная алгебра и аналитическая геометрия 38.03.05",
+      "displayname": "Линейная алгебра и аналитическая геометрия 38.03.05",
+      "shortname": "Линейная алгебра и аналитическая геометрия 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200092,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11367,
+      "fullname": "Высокоуровневые методы информатики и программирования",
+      "displayname": "Высокоуровневые методы информатики и программирования",
+      "shortname": "Высокоуровневые методы информатики и программирования",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200091,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11368,
+      "fullname": "Правовые основы информационной сферы 315",
+      "displayname": "Правовые основы информационной сферы 315",
+      "shortname": "Правовые основы информационной сферы 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200090,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11369,
+      "fullname": "Электронный бизнес 315",
+      "displayname": "Электронный бизнес 315",
+      "shortname": "Электронный бизнес 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200089,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11370,
+      "fullname": "Экономика и менеджмент СМИ",
+      "displayname": "Экономика и менеджмент СМИ",
+      "shortname": "Экономика и менеджмент СМИ",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200088,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11371,
+      "fullname": "Рынки ИКТ и организация продаж",
+      "displayname": "Рынки ИКТ и организация продаж",
+      "shortname": "Рынки ИКТ и организация продаж",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200087,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11372,
+      "fullname": "Стандартизация, сертификация и управление качеством ПО",
+      "displayname": "Стандартизация, сертификация и управление качеством ПО",
+      "shortname": "Стандартизация, сертификация и управление качеством ПО",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200086,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15552,
+          "fullname": "Сергеева Ирина Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11373,
+      "fullname": "Экономика 315",
+      "displayname": "Экономика 315",
+      "shortname": "Экономика 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200085,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11374,
+      "fullname": "Численные методы 315",
+      "displayname": "Численные методы 315",
+      "shortname": "Численные методы 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200084,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11375,
+      "fullname": "Информатика 315",
+      "displayname": "Информатика 315",
+      "shortname": "Информатика 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200083,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11376,
+      "fullname": "Социология 38.03.01",
+      "displayname": "Социология 38.03.01",
+      "shortname": "Социология 38.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200082,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11377,
+      "fullname": "Информационная безопасность управления авиапредприятиями",
+      "displayname": "Информационная безопасность управления авиапредприятиями",
+      "shortname": "Информационная безопасность управления авиапредприятиями",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200081,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11378,
+      "fullname": "Информационные техногогии в управлении авиационным предприятием",
+      "displayname": "Информационные техногогии в управлении авиационным предприятием",
+      "shortname": "Информационные техногогии в управлении авиационным предприятием",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200080,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11379,
+      "fullname": "Информационная безопасность и защита информационных ресурсов 09.04.01",
+      "displayname": "Информационная безопасность и защита информационных ресурсов 09.04.01",
+      "shortname": "Информационная безопасность и защита информационных ресурсов 09.04.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200079,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11380,
+      "fullname": "Методы оптимизации и принятия решений 315",
+      "displayname": "Методы оптимизации и принятия решений 315",
+      "shortname": "Методы оптимизации и принятия решений 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200078,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 64244,
+          "fullname": "Тихомирова Анастасия Михайловна"
+        },
+        {
+          "id": 15440,
+          "fullname": "Комарова Наталья Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11381,
+      "fullname": "История науки и техники по информатике и вычислительной технике 09.04.01",
+      "displayname": "История науки и техники по информатике и вычислительной технике 09.04.01",
+      "shortname": "История науки и техники по информатике и вычислительной технике 09.04.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200077,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11382,
+      "fullname": "Философия науки и управления 38.04.02",
+      "displayname": "Философия науки и управления 38.04.02",
+      "shortname": "Философия науки и управления 38.04.02",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200076,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11383,
+      "fullname": "Введение в авиационную и ракетно-космическую технику 315",
+      "displayname": "Введение в авиационную и ракетно-космическую технику 315",
+      "shortname": "Введение в авиационную и ракетно-космическую технику 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11384,
+      "fullname": "Моделирование производственных процессов 315",
+      "displayname": "Моделирование производственных процессов 315",
+      "shortname": "Моделирование производственных процессов 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11385,
+      "fullname": "Информационные системы, часть 2 (38.03.01)",
+      "displayname": "Информационные системы, часть 2 (38.03.01)",
+      "shortname": "Моделирование информационных процессов 38.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200073,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15550,
+          "fullname": "Рыжко Андрей Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11386,
+      "fullname": "Экономика предприятия 315",
+      "displayname": "Экономика предприятия 315",
+      "shortname": "Экономика предприятия 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11387,
+      "fullname": "Финансовый менеджмент 315",
+      "displayname": "Финансовый менеджмент 315",
+      "shortname": "Финансовый менеджмент 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11388,
+      "fullname": "Маркетинг 315",
+      "displayname": "Маркетинг 315",
+      "shortname": "Маркетинг 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11389,
+      "fullname": "Экономическая оценка инвестиций 38.03.01",
+      "displayname": "Экономическая оценка инвестиций 38.03.01",
+      "shortname": "Экономическая оценка инвестиций 38.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11390,
+      "fullname": "Экономическая теория 315",
+      "displayname": "Экономическая теория 315",
+      "shortname": "Экономическая теория 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11391,
+      "fullname": "Хозяйственное право 315",
+      "displayname": "Хозяйственное право 315",
+      "shortname": "Хозяйственное право 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11392,
+      "fullname": "Управление человеческими ресурсами 315",
+      "displayname": "Управление человеческими ресурсами 315",
+      "shortname": "Управление человеческими ресурсами 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11393,
+      "fullname": "Стратегический менеджмент 315",
+      "displayname": "Стратегический менеджмент 315",
+      "shortname": "Стратегический менеджмент 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11394,
+      "fullname": "Инвестиционный анализ 315",
+      "displayname": "Инвестиционный анализ 315",
+      "shortname": "Инвестиционный анализ 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11395,
+      "fullname": "Управление проектами 315",
+      "displayname": "Управление проектами 315",
+      "shortname": "Управление проектами 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15497,
+          "fullname": "Ковалев Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11396,
+      "fullname": "Организация производства 315",
+      "displayname": "Организация производства 315",
+      "shortname": "Организация производства 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11397,
+      "fullname": "Экономическое прогнозирование 315",
+      "displayname": "Экономическое прогнозирование 315",
+      "shortname": "Экономическое прогнозирование 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11398,
+      "fullname": "Современные проблемы информатики и вычислительной техники 09.04.01",
+      "displayname": "Современные проблемы информатики и вычислительной техники 09.04.01",
+      "shortname": "Современные проблемы информатики и вычислительной техники 09.04.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11399,
+      "fullname": "Информационное обеспечение АСУ 315",
+      "displayname": "Информационное обеспечение АСУ 315",
+      "shortname": "Информационное обеспечение АСУ 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11400,
+      "fullname": "Математические и инструментальные методы экономики 315",
+      "displayname": "Математические и инструментальные методы экономики 315",
+      "shortname": "Математические и инструментальные методы экономики 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11401,
+      "fullname": "Теория статистики 38.03.01",
+      "displayname": "Теория статистики 38.03.01",
+      "shortname": "Теория статистики 38.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11402,
+      "fullname": "Социально-экономическая статистика 38.03.01",
+      "displayname": "Социально-экономическая статистика 38.03.01",
+      "shortname": "Социально-экономическая статистика 38.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11403,
+      "fullname": "Теория организации 38.03.01",
+      "displayname": "Теория организации 38.03.01",
+      "shortname": "Теория организации 38.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11404,
+      "fullname": "Организационное поведение 38.03.01",
+      "displayname": "Организационное поведение 38.03.01",
+      "shortname": "Организационное поведение 38.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11405,
+      "fullname": "Финансовый учет 38.03.01",
+      "displayname": "Финансовый учет 38.03.01",
+      "shortname": "Финансовый учет 38.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11406,
+      "fullname": "Финансовый анализ 38.03.01",
+      "displayname": "Финансовый анализ 38.03.01",
+      "shortname": "Финансовый анализ 38.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11407,
+      "fullname": "Менеджмент 38.03.05",
+      "displayname": "Менеджмент 38.03.05",
+      "shortname": "Менеджмент 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11408,
+      "fullname": "Вычислительные системы 09.04.01",
+      "displayname": "Вычислительные системы 09.04.01",
+      "shortname": "Вычислительные системы 09.04.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11409,
+      "fullname": "Технология разработки программного обеспечения 09.04.01",
+      "displayname": "Технология разработки программного обеспечения 09.04.01",
+      "shortname": "Технология разработки программного обеспечения 09.04.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11410,
+      "fullname": "Организация ЭВМ 09.03.01",
+      "displayname": "Организация ЭВМ 09.03.01",
+      "shortname": "Организация ЭВМ 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11411,
+      "fullname": "Объектно-ориентированное программирование 315",
+      "displayname": "Объектно-ориентированное программирование 315",
+      "shortname": "Объектно-ориентированное программирование 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11412,
+      "fullname": "Программирование на языках высокого уровня 09.03.01",
+      "displayname": "Программирование на языках высокого уровня 09.03.01",
+      "shortname": "Программирование на языках высокого уровня 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11413,
+      "fullname": "Экономика защиты информации 315",
+      "displayname": "Экономика защиты информации 315",
+      "shortname": "Экономика защиты информации 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15543,
+          "fullname": "Кузовкин Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11414,
+      "fullname": "Правовые основы прикладной информатики 315",
+      "displayname": "Правовые основы прикладной информатики 315",
+      "shortname": "Правовые основы прикладной информатики 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11415,
+      "fullname": "Вычислительные системы, сети и телекоммуникации 38.03.05",
+      "displayname": "Вычислительные системы, сети и телекоммуникации 38.03.05",
+      "shortname": "Вычислительные системы, сети и телекоммуникации 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11416,
+      "fullname": "Программная инженерия 315",
+      "displayname": "Программная инженерия 315",
+      "shortname": "Программная инженерия 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11417,
+      "fullname": "Математические методы и модели в экономике 315",
+      "displayname": "Математические методы и модели в экономике 315",
+      "shortname": "Математические методы и модели в экономике 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11418,
+      "fullname": "Имитационное моделирование 315",
+      "displayname": "Имитационное моделирование 315",
+      "shortname": "Имитационное моделирование 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11419,
+      "fullname": "Прикладные ИС в экономике",
+      "displayname": "Прикладные ИС в экономике",
+      "shortname": "Прикладные ИС в экономике",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11420,
+      "fullname": "Экономика информатики",
+      "displayname": "Экономика информатики",
+      "shortname": "Экономика информатики",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11421,
+      "fullname": "Анализ и диагностика ФХД 315",
+      "displayname": "Анализ и диагностика ФХД 315",
+      "shortname": "Анализ и диагностика ФХД 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11422,
+      "fullname": "Компьютерные технологии и информатика 09.03.01",
+      "displayname": "Компьютерные технологии и информатика 09.03.01",
+      "shortname": "Компьютерные технологии и информатика 09.03.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11423,
+      "fullname": "Инженерная графика и начертательная геометрия 315",
+      "displayname": "Инженерная графика и начертательная геометрия 315",
+      "shortname": "Инженерная графика и начертательная геометрия 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11424,
+      "fullname": "Итоговая гос. аттестация 09.04.01",
+      "displayname": "Итоговая гос. аттестация 09.04.01",
+      "shortname": "Итоговая гос. аттестация 09.04.01",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11425,
+      "fullname": "Итоговая гос. аттестация 38.04.02",
+      "displayname": "Итоговая гос. аттестация 38.04.02",
+      "shortname": "Итоговая гос. аттестация 38.04.02",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11426,
+      "fullname": "Итоговая гос. аттестация 09.03.01",
+      "displayname": "Итоговая гос. аттестация 09.03.01",
+      "shortname": "Итоговая гос. аттестация 09.03.01 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11427,
+      "fullname": "Итоговая гос. аттестация 38.03.05",
+      "displayname": "Итоговая гос. аттестация 38.03.05",
+      "shortname": "Итоговая гос. аттестация 38.03.05",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11428,
+      "fullname": "Производственная практика 315",
+      "displayname": "Производственная практика 315",
+      "shortname": "Производственная практика 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11429,
+      "fullname": "Учебная практика (Профессионально-ознакомительная) 315",
+      "displayname": "Учебная практика (Профессионально-ознакомительная) 315",
+      "shortname": "Учебная практика (Профессионально-ознакомительная) 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11430,
+      "fullname": "Ознакомительная практика 315",
+      "displayname": "Ознакомительная практика 315",
+      "shortname": "Ознакомительная практика 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11431,
+      "fullname": "Научно-исследовательская работа 315",
+      "displayname": "Научно-исследовательская работа 315",
+      "shortname": "Научно-исследовательская работа 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11432,
+      "fullname": "Учебная практика (ознакомительная) 315",
+      "displayname": "Учебная практика (ознакомительная) 315",
+      "shortname": "Учебная практика (ознакомительная) 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11433,
+      "fullname": "Научно-исследовательская работа в семестре 315",
+      "displayname": "Научно-исследовательская работа в семестре 315",
+      "shortname": "Научно-исследовательская работа в семестре 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11434,
+      "fullname": "Научно-исследовательская практика I 315",
+      "displayname": "Научно-исследовательская практика I 315",
+      "shortname": "Научно-исследовательская практика I 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11435,
+      "fullname": "Научно-исследовательская практика II 3115",
+      "displayname": "Научно-исследовательская практика II 3115",
+      "shortname": "Научно-исследовательская практика II 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11436,
+      "fullname": "Педагогическая практика 315",
+      "displayname": "Педагогическая практика 315",
+      "shortname": "Педагогическая практика 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11437,
+      "fullname": "Учебно-производственная практика 315",
+      "displayname": "Учебно-производственная практика 315",
+      "shortname": "Учебно-производственная практика 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11438,
+      "fullname": "Производственная практика I 315",
+      "displayname": "Производственная практика I 315",
+      "shortname": "Производственная практика I 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11439,
+      "fullname": "Производственная практика II 315",
+      "displayname": "Производственная практика II 315",
+      "shortname": "Производственная практика II 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11440,
+      "fullname": "Вычислительная практика 315",
+      "displayname": "Вычислительная практика 315",
+      "shortname": "Вычислительная практика 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11441,
+      "fullname": "Учебная практика 315",
+      "displayname": "Учебная практика 315",
+      "shortname": "Учебная практика 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11442,
+      "fullname": "Преддипломная практика 315",
+      "displayname": "Преддипломная практика 315",
+      "shortname": "Преддипломная практика 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11443,
+      "fullname": "Технологическая (проектно-технологическая) 315",
+      "displayname": "Технологическая (проектно-технологическая) 315",
+      "shortname": "Технологическая (проектно-технологическая) 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11444,
+      "fullname": "Научно-исследовательская деятельность и подготовка научно-квалификационной работы (диссертации) 315",
+      "displayname": "Научно-исследовательская деятельность и подготовка научно-квалификационной работы (диссертации) 315",
+      "shortname": "Научно-исследовательская деятельность и подготовка научно-квалификационной работы (диссертации) 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11445,
+      "fullname": "Государственный экзамен 315",
+      "displayname": "Государственный экзамен 315",
+      "shortname": "Государственный экзамен 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11446,
+      "fullname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации) 315",
+      "displayname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации) 315",
+      "shortname": "Представление научного доклада об основных результатах подготовленной НКР 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11447,
+      "fullname": "Учебно - производственная практика 1 315",
+      "displayname": "Учебно - производственная практика 1 315",
+      "shortname": "Учебно - производственная практика 1 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11448,
+      "fullname": "Учебно - производственная практика 2 315",
+      "displayname": "Учебно - производственная практика 2 315",
+      "shortname": "Учебно - производственная практика 2 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11449,
+      "fullname": "Научно-исследовательская практика III 315",
+      "displayname": "Научно-исследовательская практика III 315",
+      "shortname": "Научно-исследовательская практика III 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11450,
+      "fullname": "Научно-исследовательская практика IV 315",
+      "displayname": "Научно-исследовательская практика IV 315",
+      "shortname": "Научно-исследовательская практика IV 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11451,
+      "fullname": "Научно-исследовательская практика 315",
+      "displayname": "Научно-исследовательская практика 315",
+      "shortname": "Научно-исследовательская практика 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11452,
+      "fullname": "Организационно - управленческая практика 315",
+      "displayname": "Организационно - управленческая практика 315",
+      "shortname": "Организационно - управленческая практика 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11455,
+      "fullname": "Экономика и организация производства",
+      "displayname": "Экономика и организация производства",
+      "shortname": "Экономика и организация производства 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15543,
+          "fullname": "Кузовкин Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11889,
+      "fullname": "М5З-102Бк-20 Информационные технологии в менеджменте",
+      "displayname": "М5З-102Бк-20 Информационные технологии в менеджменте",
+      "shortname": "Информационные технологии в менеджменте (заочное)",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200004,
+      "summary": "<p>Содержание дисциплины охватывает круг вопросов, связанных с <a></a>применением современных информационных технологий - систем\nуправления базами данных (СУБД) - для автоматизации решения прикладных задач\nэкономики и менеджмента предприятий и организаций<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15494,
+          "fullname": "Вдовин Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11994,
+      "fullname": "Основы маркетинга 3О-301, 302",
+      "displayname": "Основы маркетинга 3О-301, 302",
+      "shortname": "Основы маркетинга 3О-301, 302",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15556,
+          "fullname": "Щеулина Татьяна Валентиновна"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12518,
+      "fullname": "Системы искусственного интеллекта",
+      "displayname": "Системы искусственного интеллекта",
+      "shortname": "Системы искусственного интеллекта 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12519,
+      "fullname": "Технологическая (проектно-технологическая) практика",
+      "displayname": "Технологическая (проектно-технологическая) практика",
+      "shortname": "Технологическая (проектно-технологическая) практика 315",
+      "categoryid": 484,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2200001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

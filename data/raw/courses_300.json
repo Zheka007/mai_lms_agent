@@ -1,0 +1,446 @@
+{
+  "courses": [
+    {
+      "id": 7074,
+      "fullname": "Инженерная графика",
+      "displayname": "Инженерная графика",
+      "shortname": "Инженерная графика С01",
+      "categoryid": 300,
+      "categoryname": "Кафедра С-01 «Физика, теоретическая и прикладная механика»",
+      "sortorder": 4910014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17032,
+          "fullname": "Цыпылова Людмила Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7075,
+      "fullname": "Компьютерная графика",
+      "displayname": "Компьютерная графика",
+      "shortname": "Компьютерная графика С01",
+      "categoryid": 300,
+      "categoryname": "Кафедра С-01 «Физика, теоретическая и прикладная механика»",
+      "sortorder": 4910013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17021,
+          "fullname": "Барышников Олег Евгеньевич"
+        },
+        {
+          "id": 17032,
+          "fullname": "Цыпылова Людмила Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7076,
+      "fullname": "Инженерная и компьютерная графика",
+      "displayname": "Инженерная и компьютерная графика",
+      "shortname": "Инженерная и компьютерная графика С01",
+      "categoryid": 300,
+      "categoryname": "Кафедра С-01 «Физика, теоретическая и прикладная механика»",
+      "sortorder": 4910012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17032,
+          "fullname": "Цыпылова Людмила Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7128,
+      "fullname": "Физика (бакалавриат)",
+      "displayname": "Физика (бакалавриат)",
+      "shortname": "Физика Б С01",
+      "categoryid": 300,
+      "categoryname": "Кафедра С-01 «Физика, теоретическая и прикладная механика»",
+      "sortorder": 4910011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17023,
+          "fullname": "Власов Вадим Анатольевич"
+        },
+        {
+          "id": 50764,
+          "fullname": "Гришакин Виталий Тарасович"
+        },
+        {
+          "id": 17026,
+          "fullname": "Иншаков Сергей Иванович"
+        },
+        {
+          "id": 17027,
+          "fullname": "Кашеваров Алексей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7149,
+      "fullname": "Физика (специалитет)",
+      "displayname": "Физика (специалитет)",
+      "shortname": "Физика С С01",
+      "categoryid": 300,
+      "categoryname": "Кафедра С-01 «Физика, теоретическая и прикладная механика»",
+      "sortorder": 4910010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17023,
+          "fullname": "Власов Вадим Анатольевич"
+        },
+        {
+          "id": 50764,
+          "fullname": "Гришакин Виталий Тарасович"
+        },
+        {
+          "id": 17026,
+          "fullname": "Иншаков Сергей Иванович"
+        },
+        {
+          "id": 17027,
+          "fullname": "Кашеваров Алексей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7150,
+      "fullname": "Специальные главы физики (бакалавриат)",
+      "displayname": "Специальные главы физики (бакалавриат)",
+      "shortname": "Специальные главы физики Б С01",
+      "categoryid": 300,
+      "categoryname": "Кафедра С-01 «Физика, теоретическая и прикладная механика»",
+      "sortorder": 4910009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17022,
+          "fullname": "Виноградов Юрий Константинович"
+        },
+        {
+          "id": 17025,
+          "fullname": "Егоров Олег Константинович"
+        },
+        {
+          "id": 17026,
+          "fullname": "Иншаков Сергей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7151,
+      "fullname": "Специальные главы физики (специалитет)",
+      "displayname": "Специальные главы физики (специалитет)",
+      "shortname": "Специальные главы физики С С01",
+      "categoryid": 300,
+      "categoryname": "Кафедра С-01 «Физика, теоретическая и прикладная механика»",
+      "sortorder": 4910008,
+      "summary": "<p>Планируется изучить темы с 30 по 34 курса физики 4-го семестра</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Лекция9.jpg",
+          "filepath": "/",
+          "filesize": 3862190,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/275700/course/overviewfiles/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F9.jpg",
+          "timemodified": 1589829087,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17022,
+          "fullname": "Виноградов Юрий Константинович"
+        },
+        {
+          "id": 17025,
+          "fullname": "Егоров Олег Константинович"
+        },
+        {
+          "id": 17026,
+          "fullname": "Иншаков Сергей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7152,
+      "fullname": "Теоретическая механика",
+      "displayname": "Теоретическая механика",
+      "shortname": "Теоретическая механика С01",
+      "categoryid": 300,
+      "categoryname": "Кафедра С-01 «Физика, теоретическая и прикладная механика»",
+      "sortorder": 4910007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17024,
+          "fullname": "Дудин Георгий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7153,
+      "fullname": "Химия",
+      "displayname": "Химия",
+      "shortname": "Химия С01",
+      "categoryid": 300,
+      "categoryname": "Кафедра С-01 «Физика, теоретическая и прикладная механика»",
+      "sortorder": 4910006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17029,
+          "fullname": "Симунова Светлана Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7154,
+      "fullname": "Детали машин и основы конструирования (бакалавриат)",
+      "displayname": "Детали машин и основы конструирования (бакалавриат)",
+      "shortname": "Детали машин и основы конструирования Б С01",
+      "categoryid": 300,
+      "categoryname": "Кафедра С-01 «Физика, теоретическая и прикладная механика»",
+      "sortorder": 4910005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50764,
+          "fullname": "Гришакин Виталий Тарасович"
+        },
+        {
+          "id": 17028,
+          "fullname": "Наумов Сергей Михайлович"
+        },
+        {
+          "id": 17030,
+          "fullname": "Сурначев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7155,
+      "fullname": "Детали машин и основы конструирования (специалитет)",
+      "displayname": "Детали машин и основы конструирования (специалитет)",
+      "shortname": "Детали машин и основы конструирования С С01",
+      "categoryid": 300,
+      "categoryname": "Кафедра С-01 «Физика, теоретическая и прикладная механика»",
+      "sortorder": 4910004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50764,
+          "fullname": "Гришакин Виталий Тарасович"
+        },
+        {
+          "id": 17028,
+          "fullname": "Наумов Сергей Михайлович"
+        },
+        {
+          "id": 17030,
+          "fullname": "Сурначев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7156,
+      "fullname": "Сопротивление материалов (бакалавриат)",
+      "displayname": "Сопротивление материалов (бакалавриат)",
+      "shortname": "Сопротивление материалов Б С01",
+      "categoryid": 300,
+      "categoryname": "Кафедра С-01 «Физика, теоретическая и прикладная механика»",
+      "sortorder": 4910003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17031,
+          "fullname": "Федоров Денис Сергеевич"
+        },
+        {
+          "id": 17033,
+          "fullname": "Щербань Константин Степанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7157,
+      "fullname": "Сопротивление материалов (специалитет)",
+      "displayname": "Сопротивление материалов (специалитет)",
+      "shortname": "Сопротивление материалов  С01",
+      "categoryid": 300,
+      "categoryname": "Кафедра С-01 «Физика, теоретическая и прикладная механика»",
+      "sortorder": 4910002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17031,
+          "fullname": "Федоров Денис Сергеевич"
+        },
+        {
+          "id": 17033,
+          "fullname": "Щербань Константин Степанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7158,
+      "fullname": "Прочность конструкции ЛА",
+      "displayname": "Прочность конструкции ЛА",
+      "shortname": "Прочность конструкции ЛА С01",
+      "categoryid": 300,
+      "categoryname": "Кафедра С-01 «Физика, теоретическая и прикладная механика»",
+      "sortorder": 4910001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17028,
+          "fullname": "Наумов Сергей Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,143 @@
+{
+  "courses": [
+    {
+      "id": 6106,
+      "fullname": "Алгоритмические языки и программирование",
+      "displayname": "Алгоритмические языки и программирование",
+      "shortname": "АЯП",
+      "categoryid": 193,
+      "categoryname": "Кафедра 102 «Проектирование вертолетов»",
+      "sortorder": 880003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 18321,
+          "fullname": "Бунтов Михаил Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6596,
+      "fullname": "Методология научных исследований",
+      "displayname": "Методология научных исследований",
+      "shortname": "МНИ102",
+      "categoryid": 193,
+      "categoryname": "Кафедра 102 «Проектирование вертолетов»",
+      "sortorder": 880004,
+      "summary": "<p></p><p>Дисциплина Методология научных\nисследований нацелена на формирование у студентов: способности к обобщению, анализу и критическому\nосмыслению информации, ее систематизации и прогнозированию при постановке\nисследовательских задач и выборе инновационных путей их решения на основе\nметодологии научного познания, обучению и самоконтролю для приобретения новых\nзнаний и умений; владеть методами анализа и синтеза изучаемых явлений и\nпроцессов и способностью критически резюмировать информацию.</p>\n\n<p><br /></p><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "МНИ.jpg",
+          "filepath": "/",
+          "filesize": 46664,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/240329/course/overviewfiles/%D0%9C%D0%9D%D0%98.jpg",
+          "timemodified": 1729059887,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 45655,
+          "fullname": "Сафоклов Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6690,
+      "fullname": "Конструирование агрегатов вертолетов",
+      "displayname": "Конструирование агрегатов вертолетов",
+      "shortname": "Устройство ЛА: конструкция вертолетов 102",
+      "categoryid": 193,
+      "categoryname": "Кафедра 102 «Проектирование вертолетов»",
+      "sortorder": 880001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Башаров  Е.А..jpg",
+          "filepath": "/",
+          "filesize": 18058,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/251920/course/overviewfiles/%D0%91%D0%B0%D1%88%D0%B0%D1%80%D0%BE%D0%B2%20%20%D0%95.%D0%90..jpg",
+          "timemodified": 1790436414,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14881,
+          "fullname": "Башаров Евгений Анатольевич"
+        },
+        {
+          "id": 14890,
+          "fullname": "Ресинец Анатолий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 12273,
+      "fullname": "Управление проектами (project management)",
+      "displayname": "Управление проектами (project management)",
+      "shortname": "УП(pm)",
+      "categoryid": 193,
+      "categoryname": "Кафедра 102 «Проектирование вертолетов»",
+      "sortorder": 880002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Карттинка.jpg",
+          "filepath": "/",
+          "filesize": 68588,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/672704/course/overviewfiles/%D0%9A%D0%B0%D1%80%D1%82%D1%82%D0%B8%D0%BD%D0%BA%D0%B0.jpg",
+          "timemodified": 1729422235,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16942,
+          "fullname": "Гязова Марина Мухарбиевна"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

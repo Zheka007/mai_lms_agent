@@ -1,0 +1,3150 @@
+{
+  "courses": [
+    {
+      "id": 3962,
+      "fullname": "Электротехника и электроника 09.03.01",
+      "displayname": "Электротехника и электроника 09.03.01",
+      "shortname": "Электротехника и электроника 09.03.01",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160108,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3963,
+      "fullname": "Метрология, стандартизация и сертификация",
+      "displayname": "Метрология, стандартизация и сертификация",
+      "shortname": "МСИСБ21",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3964,
+      "fullname": "Микропроцессорные системы",
+      "displayname": "Микропроцессорные системы",
+      "shortname": "МСБ21",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "itk"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1556139600,
+      "enddate": 0,
+      "maxbytes": 0,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 1,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 3965,
+      "fullname": "Интерфейсы периферийных устройств",
+      "displayname": "Интерфейсы периферийных устройств",
+      "shortname": "ИПУБ21",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "itk"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1556139600,
+      "enddate": 0,
+      "maxbytes": 134217728,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 3966,
+      "fullname": "Эксплуатация ЭВМ и систем",
+      "displayname": "Эксплуатация ЭВМ и систем",
+      "shortname": "ЭЭиСБ21",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160107,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        },
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3967,
+      "fullname": "Технология разработки программного обеспечения",
+      "displayname": "Технология разработки программного обеспечения",
+      "shortname": "ТРПОБ21",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160085,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3968,
+      "fullname": "Инструментальные средства разработки ПО",
+      "displayname": "Инструментальные средства разработки ПО",
+      "shortname": "ИСРПОБ21",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160029,
+      "summary": "<p>Курс предназначен для изучения конфигурирования на платформе 1С: Предприятие 8.3. В процессе изучения курса студент получит навыки работы с основными объектами конфигурации как в режиме Конфигуратора, так и и в режиме 1С: Предприятие 8.3.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        },
+        {
+          "id": 58089,
+          "fullname": "Спандияр Сабинур Муратовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3969,
+      "fullname": "Алгоритмы и обработка данных",
+      "displayname": "Алгоритмы и обработка данных",
+      "shortname": "СиАОДБ21",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160076,
+      "summary": "<p>Дисциплина Алгоритмы и обработка данных является частью Блока 1 Дисциплины <span style=\"font-size:0.9375rem;\">дисциплин подготовки студентов по направлению подготовки 09.03.01 Информатика и </span><span style=\"font-size:0.9375rem;\">вычислительная техника. Дисциплина реализуется на «Восход» факультете «Московский </span><span style=\"font-size:0.9375rem;\">авиационного института (национального исследовательского университета)» кафедрой </span><span style=\"font-size:0.9375rem;\">(кафедрами) Б21.</span></p><p>Дисциплина нацелена на формирование следующих компетенций: ДПК-1.</p><p>Содержание дисциплины охватывает круг вопросов, связанных с: изучением <span style=\"font-size:0.9375rem;\">применяемых в программировании (и информатике) структур данных, их спецификации и </span><span style=\"font-size:0.9375rem;\">реализации, алгоритмов обработки данных и анализа этих алгоритмов, взаимосвязью </span><span style=\"font-size:0.9375rem;\">алгоритмов и структур данных.</span></p><p>Преподавание дисциплины предусматривает следующие формы организации учебного <span style=\"font-size:0.9375rem;\">процесса: Лекция, Лабораторная работа.</span></p><p>Программой дисциплины предусмотрены следующие виды контроля: промежуточная <span style=\"font-size:0.9375rem;\">аттестация в форме Зачет с оценкой (3 семестр).</span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        },
+        {
+          "id": 58089,
+          "fullname": "Спандияр Сабинур Муратовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3970,
+      "fullname": "Безопасность жизнедеятельности",
+      "displayname": "Безопасность жизнедеятельности",
+      "shortname": "БЖБ21",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16495,
+          "fullname": "Букешов Магауия Косаевич"
+        },
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        },
+        {
+          "id": 58089,
+          "fullname": "Спандияр Сабинур Муратовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3971,
+      "fullname": "Моделирование систем и процессов",
+      "displayname": "Моделирование систем и процессов",
+      "shortname": "МСиПБ21",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 7011,
+      "fullname": "Системы цифровой обработки сигналов",
+      "displayname": "Системы цифровой обработки сигналов",
+      "shortname": "Системы цифровой обработки сигналов Восход",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16509,
+          "fullname": "Просочкин Анатолий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7015,
+      "fullname": "Метрология, стандартизация и сертификация ЛА",
+      "displayname": "Метрология, стандартизация и сертификация ЛА",
+      "shortname": "МСС ЛА",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160044,
+      "summary": "<p>Метрология, стандартизация и сертификация</p><p>Содержание дисциплины охватывает круг вопросов, связанных с теоретическими основами и практическими вопросами метрологии, стандартизации и сертификации: изучением структурных схем, технических данных и конструкций измерительных приборов (осциллограф, генератор импульсов, частотомер, комбинированный прибор), изучением способов получения и обработки измерительной информации , системы допусков и посадок на линейные размеры. Общая трудоёмкость освоения дисциплины составляет 3 зачётных единиц, 108 часов. Программой дисциплины предусмотрено:</p><p></p><ul><li> 26 часов - лекции</li><li> 8 часов -  практические работы (2-е четырёхчасовые работы)</li><li> 16 часов -  лабораторные работы (4 работы)</li><li>22 часа - СРС </li></ul><p></p><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7018,
+      "fullname": "Компьютерная графика",
+      "displayname": "Компьютерная графика",
+      "shortname": "Компьютерная графика Восход",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16506,
+          "fullname": "Куратова Алена Владимировна"
+        },
+        {
+          "id": 16507,
+          "fullname": "Пак Владимир Вячеславович"
+        },
+        {
+          "id": 58089,
+          "fullname": "Спандияр Сабинур Муратовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7020,
+      "fullname": "Организация ЭВМ",
+      "displayname": "Организация ЭВМ",
+      "shortname": "Организация ЭВМ Восход",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        },
+        {
+          "id": 56440,
+          "fullname": "Слепова Альфия Шамилевна"
+        },
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        },
+        {
+          "id": 58089,
+          "fullname": "Спандияр Сабинур Муратовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7023,
+      "fullname": "Дискретная математика",
+      "displayname": "Дискретная математика",
+      "shortname": "Дискретная математика Восход",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16496,
+          "fullname": "Жуматаева Жанат Есиркеповна"
+        },
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7026,
+      "fullname": "Вычислительная техника и компьютерная графика (часть 2)",
+      "displayname": "Вычислительная техника и компьютерная графика (часть 2)",
+      "shortname": "Вычислительная техника и компьютерная графика (часть 2)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        },
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        },
+        {
+          "id": 56440,
+          "fullname": "Слепова Альфия Шамилевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7028,
+      "fullname": "Вычислительная техника и компьютерная графика",
+      "displayname": "Вычислительная техника и компьютерная графика",
+      "shortname": "Вычислительная техника и компьютерная графика",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        },
+        {
+          "id": 56440,
+          "fullname": "Слепова Альфия Шамилевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7029,
+      "fullname": "Архитектура вычислительных систем",
+      "displayname": "Архитектура вычислительных систем",
+      "shortname": "Архитектура вычислительных систем",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 92638,
+          "fullname": "Белоцерковский Алексей Николаевич"
+        },
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        },
+        {
+          "id": 43027,
+          "fullname": "Павлов Владислав Вадимович"
+        },
+        {
+          "id": 56440,
+          "fullname": "Слепова Альфия Шамилевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7030,
+      "fullname": "Сети и телекоммуникации",
+      "displayname": "Сети и телекоммуникации",
+      "shortname": "Сети и телекоммуникации",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16507,
+          "fullname": "Пак Владимир Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 7033,
+      "fullname": "Базы данных (часть 1)",
+      "displayname": "Базы данных (часть 1)",
+      "shortname": "Базы данных (часть 1)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16507,
+          "fullname": "Пак Владимир Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 7036,
+      "fullname": "Элементы и узлы ЭВМ",
+      "displayname": "Элементы и узлы ЭВМ",
+      "shortname": "Элементы и узлы ЭВМ Восход",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160110,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        },
+        {
+          "id": 92638,
+          "fullname": "Белоцерковский Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7038,
+      "fullname": "Операционные системы и сети ЭВМ",
+      "displayname": "Операционные системы и сети ЭВМ",
+      "shortname": "Операционные системы и сети ЭВМ",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        },
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        },
+        {
+          "id": 58089,
+          "fullname": "Спандияр Сабинур Муратовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7041,
+      "fullname": "Ассемблер",
+      "displayname": "Ассемблер",
+      "shortname": "Ассемблер",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7043,
+      "fullname": "Операционные системы",
+      "displayname": "Операционные системы",
+      "shortname": "Операционные системы Восход",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        },
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        },
+        {
+          "id": 58089,
+          "fullname": "Спандияр Сабинур Муратовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7044,
+      "fullname": "Математические методы в экономике (часть 2)",
+      "displayname": "Математические методы в экономике (часть 2)",
+      "shortname": "Математические методы в экономике Восход (часть 2)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7045,
+      "fullname": "Методы оптимизации",
+      "displayname": "Методы оптимизации",
+      "shortname": "Методы оптимизации",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7046,
+      "fullname": "Теория оптимизации и численные методы",
+      "displayname": "Теория оптимизации и численные методы",
+      "shortname": "Теория оптимизации и численные методы",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160081,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7047,
+      "fullname": "Системный анализ и исследование операций",
+      "displayname": "Системный анализ и исследование операций",
+      "shortname": "Системный анализ и исследование операций",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7048,
+      "fullname": "Системный анализ в менеджменте",
+      "displayname": "Системный анализ в менеджменте",
+      "shortname": "Системный анализ в менеджменте",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7049,
+      "fullname": "Теория принятия решений Восход",
+      "displayname": "Теория принятия решений Восход",
+      "shortname": "Теория принятия решений Восход",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160082,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7050,
+      "fullname": "Теория оптимального планирования и управления (часть 1)",
+      "displayname": "Теория оптимального планирования и управления (часть 1)",
+      "shortname": "Теория оптимального планирования и управления (часть 1)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160079,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        },
+        {
+          "id": 101167,
+          "fullname": "Арымбеков Диас Каниевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7051,
+      "fullname": "Проектирование информационных систем",
+      "displayname": "Проектирование информационных систем",
+      "shortname": "Проектирование информационных систем",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16496,
+          "fullname": "Жуматаева Жанат Есиркеповна"
+        },
+        {
+          "id": 58089,
+          "fullname": "Спандияр Сабинур Муратовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7052,
+      "fullname": "Объектно-ориентированное программирование",
+      "displayname": "Объектно-ориентированное программирование",
+      "shortname": "Объектно-ориентированное программирование Восход",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16496,
+          "fullname": "Жуматаева Жанат Есиркеповна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7053,
+      "fullname": "Защита информации",
+      "displayname": "Защита информации",
+      "shortname": "Защита информации",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        },
+        {
+          "id": 16496,
+          "fullname": "Жуматаева Жанат Есиркеповна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7054,
+      "fullname": "Системное программное обеспечение",
+      "displayname": "Системное программное обеспечение",
+      "shortname": "Системное программное обеспечение",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16496,
+          "fullname": "Жуматаева Жанат Есиркеповна"
+        },
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7055,
+      "fullname": "WEB-программирование",
+      "displayname": "WEB-программирование",
+      "shortname": "WEB-программирование",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160111,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16496,
+          "fullname": "Жуматаева Жанат Есиркеповна"
+        },
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7056,
+      "fullname": "Теория статистики",
+      "displayname": "Теория статистики",
+      "shortname": "Теория статистики",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160083,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16496,
+          "fullname": "Жуматаева Жанат Есиркеповна"
+        },
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7057,
+      "fullname": "Экология",
+      "displayname": "Экология",
+      "shortname": "Экология Восход",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160105,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16495,
+          "fullname": "Букешов Магауия Косаевич"
+        },
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7058,
+      "fullname": "Автоматика и управление",
+      "displayname": "Автоматика и управление",
+      "shortname": "Автоматика и управление",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7059,
+      "fullname": "Контрольно-испытательные системы летательных аппаратов",
+      "displayname": "Контрольно-испытательные системы летательных аппаратов",
+      "shortname": "Контрольно-испытательные системы летательных аппаратов",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7060,
+      "fullname": "Основы конструирования и автоматизации проектирования",
+      "displayname": "Основы конструирования и автоматизации проектирования",
+      "shortname": "Основы конструирования и автоматизации проектирования",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        },
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7061,
+      "fullname": "Компьютерные технологии",
+      "displayname": "Компьютерные технологии",
+      "shortname": "Компьютерные технологии Восход",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        },
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7637,
+      "fullname": "Математические методы в экономике",
+      "displayname": "Математические методы в экономике",
+      "shortname": "Математические методы в экономике Восход",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8106,
+      "fullname": "Учебная (вычислительная) практика 24.05.03 ОФО",
+      "displayname": "Учебная (вычислительная) практика 24.05.03 ОФО",
+      "shortname": "Учебная (вычислительная) практика 24.05.03 ОФО",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160095,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        },
+        {
+          "id": 58089,
+          "fullname": "Спандияр Сабинур Муратовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8203,
+      "fullname": "Учебная (профессионально-ознакомительная) практика 09.03.01 ОФО",
+      "displayname": "Учебная (профессионально-ознакомительная) практика 09.03.01 ОФО",
+      "shortname": "Учебная (профессионально-ознакомительная) практика 09.03.01 ОФО",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160096,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16507,
+          "fullname": "Пак Владимир Вячеславович"
+        },
+        {
+          "id": 16508,
+          "fullname": "Панасенко Мария Ивановна"
+        },
+        {
+          "id": 16496,
+          "fullname": "Жуматаева Жанат Есиркеповна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 9475,
+      "fullname": "Мультимедийные системы 09.03.01",
+      "displayname": "Мультимедийные системы 09.03.01",
+      "shortname": "Мультимедийные системы 09.03.01",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 92639,
+          "fullname": "Есиркепов Мейримжан Елубаевич"
+        },
+        {
+          "id": 16506,
+          "fullname": "Куратова Алена Владимировна"
+        },
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9476,
+      "fullname": "Средства и технологии малтимедиа",
+      "displayname": "Средства и технологии малтимедиа",
+      "shortname": "Средства и технологии малтимедиа",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16506,
+          "fullname": "Куратова Алена Владимировна"
+        },
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9477,
+      "fullname": "Сетевые технологии",
+      "displayname": "Сетевые технологии",
+      "shortname": "Сетевые технологии",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        },
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9478,
+      "fullname": "Системы автоматизированного проектирования",
+      "displayname": "Системы автоматизированного проектирования",
+      "shortname": "Системы автоматизированного проектирования",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16496,
+          "fullname": "Жуматаева Жанат Есиркеповна"
+        },
+        {
+          "id": 101165,
+          "fullname": "Жуматаева Камила Есиркеповна"
+        },
+        {
+          "id": 58089,
+          "fullname": "Спандияр Сабинур Муратовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9479,
+      "fullname": "Базы данных 09.03.01",
+      "displayname": "Базы данных 09.03.01",
+      "shortname": "Базы данных 09.03.01",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10763,
+          "fullname": "Квашнин Владимир Михайлович"
+        },
+        {
+          "id": 16507,
+          "fullname": "Пак Владимир Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9480,
+      "fullname": "Базы данных (часть 2)",
+      "displayname": "Базы данных (часть 2)",
+      "shortname": "Базы данных (часть 2)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16507,
+          "fullname": "Пак Владимир Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9481,
+      "fullname": "Сети и телекоммуникации 09.03.01",
+      "displayname": "Сети и телекоммуникации 09.03.01",
+      "shortname": "Сети и телекоммуникации 09.03.01",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16507,
+          "fullname": "Пак Владимир Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9482,
+      "fullname": "Космические системы и комплексы управления космическими аппаратами",
+      "displayname": "Космические системы и комплексы управления космическими аппаратами",
+      "shortname": "Космические системы и комплексы управления космическими аппаратами",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9483,
+      "fullname": "Системы искусственного интеллекта 09.03.01",
+      "displayname": "Системы искусственного интеллекта 09.03.01",
+      "shortname": "Системы искусственного интеллекта 09.03.01",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160073,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        },
+        {
+          "id": 58089,
+          "fullname": "Спандияр Сабинур Муратовна"
+        },
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9485,
+      "fullname": "Исследование операций 09.03.01",
+      "displayname": "Исследование операций 09.03.01",
+      "shortname": "Исследование операций 09.03.01",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9487,
+      "fullname": "Численные методы 09.03.01",
+      "displayname": "Численные методы 09.03.01",
+      "shortname": "Численные методы 09.03.01",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160104,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9488,
+      "fullname": "Исследование операций 01.03.04",
+      "displayname": "Исследование операций 01.03.04",
+      "shortname": "Исследование операций 01.03.04",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9489,
+      "fullname": "Моделирование систем и процессов",
+      "displayname": "Моделирование систем и процессов",
+      "shortname": "Моделирование систем и процессов",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9491,
+      "fullname": "Вычислительная техника и компьютерная графика (часть 1)",
+      "displayname": "Вычислительная техника и компьютерная графика (часть 1)",
+      "shortname": "Вычислительная техника и компьютерная графика (часть 1)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        },
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        },
+        {
+          "id": 56440,
+          "fullname": "Слепова Альфия Шамилевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9493,
+      "fullname": "Теория автоматов и формальных языков 09.03.01",
+      "displayname": "Теория автоматов и формальных языков 09.03.01",
+      "shortname": "Теория автоматов и формальных языков 09.03.01",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160078,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16496,
+          "fullname": "Жуматаева Жанат Есиркеповна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9496,
+      "fullname": "Электротехника и электроника 24.05.03",
+      "displayname": "Электротехника и электроника 24.05.03",
+      "shortname": "Электротехника и электроника 24.05.03",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160109,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9498,
+      "fullname": "Теоретические основы электротехники 01.03.04",
+      "displayname": "Теоретические основы электротехники 01.03.04",
+      "shortname": "Теоретические основы электротехники 01.03.04",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160077,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9499,
+      "fullname": "Моделирование систем 09.03.01",
+      "displayname": "Моделирование систем 09.03.01",
+      "shortname": "Моделирование систем 09.03.01",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9500,
+      "fullname": "Автоматизация испытаний ЛА",
+      "displayname": "Автоматизация испытаний ЛА",
+      "shortname": "Автоматизация испытаний ЛА",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9502,
+      "fullname": "Анализ и обработка данных 09.03.01",
+      "displayname": "Анализ и обработка данных 09.03.01",
+      "shortname": "Анализ и обработка данных 09.03.01",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9504,
+      "fullname": "Экология 38.03.02",
+      "displayname": "Экология 38.03.02",
+      "shortname": "Экология 38.03.02",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160106,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16495,
+          "fullname": "Букешов Магауия Косаевич"
+        },
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9505,
+      "fullname": "Теория управления",
+      "displayname": "Теория управления",
+      "shortname": "Теория управления",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160084,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9507,
+      "fullname": "Основы схемотехники 09.03.01",
+      "displayname": "Основы схемотехники 09.03.01",
+      "shortname": "Основы схемотехники 09.03.01",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16509,
+          "fullname": "Просочкин Анатолий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9508,
+      "fullname": "Аналого-цифровые вычислительные устройства",
+      "displayname": "Аналого-цифровые вычислительные устройства",
+      "shortname": "Аналого-цифровые вычислительные устройства",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160015,
+      "summary": "<p>Дисциплина \"Аналого-цифровые вычислительные устройства\" рассматривает основные способы и средства преобразования аналоговых сигналов в аналого-цифровых системах. В рамках данной дисциплины рассматриваются вопросы линейного и нелинейного преобразования сигналов, а также особенности построения цифроаналоговых и аналого-цифровых преобразователей, обеспечивающих взаимодействие цифровых систем с внешней средой. </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        },
+        {
+          "id": 43027,
+          "fullname": "Павлов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9587,
+      "fullname": "Физика ОЗФО (часть 3)",
+      "displayname": "Физика ОЗФО (часть 3)",
+      "shortname": "Физика ОЗФО (часть 3)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160103,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56432,
+          "fullname": "Авдошина Наталья Николаевна"
+        },
+        {
+          "id": 56434,
+          "fullname": "Гугина Светлана Юрьевна"
+        },
+        {
+          "id": 16508,
+          "fullname": "Панасенко Мария Ивановна"
+        },
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9593,
+      "fullname": "УИРС ОЗФО (4 курс)",
+      "displayname": "УИРС ОЗФО (4 курс)",
+      "shortname": "УИРС ОЗФО (4 курс)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160086,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9594,
+      "fullname": "УИРС ОЗФО (5 курс часть 1)",
+      "displayname": "УИРС ОЗФО (5 курс часть 1)",
+      "shortname": "УИРС ОЗФО (5 курс часть 1)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160087,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9595,
+      "fullname": "УИРС ОЗФО (6 курс)",
+      "displayname": "УИРС ОЗФО (6 курс)",
+      "shortname": "УИРС ОЗФО (6 курс)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160089,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9597,
+      "fullname": "УИРС ОФО (3 курс)",
+      "displayname": "УИРС ОФО (3 курс)",
+      "shortname": "УИРС ОФО (3 курс)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160090,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16488,
+          "fullname": "Колодяжная Ирина Николаевна"
+        },
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9598,
+      "fullname": "УИРС ОФО (4 курс)",
+      "displayname": "УИРС ОФО (4 курс)",
+      "shortname": "УИРС ОФО (4 курс)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160092,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9601,
+      "fullname": "УИРС ОФО (5 курс)",
+      "displayname": "УИРС ОФО (5 курс)",
+      "shortname": "УИРС ОФО (5 курс)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160093,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10784,
+      "fullname": "Системный анализ Восход",
+      "displayname": "Системный анализ Восход",
+      "shortname": "Системный анализ Восход",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10785,
+      "fullname": "Планирование эксперимента Восход",
+      "displayname": "Планирование эксперимента Восход",
+      "shortname": "Планирование эксперимента Восход",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        },
+        {
+          "id": 58089,
+          "fullname": "Спандияр Сабинур Муратовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10786,
+      "fullname": "Основы цифровой схемотехники",
+      "displayname": "Основы цифровой схемотехники",
+      "shortname": "Основы цифровой схемотехники",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        },
+        {
+          "id": 16509,
+          "fullname": "Просочкин Анатолий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10912,
+      "fullname": "Введение в авиационную и ракетно-космическую технику Восход",
+      "displayname": "Введение в авиационную и ракетно-космическую технику Восход",
+      "shortname": "Введение в авиационную и ракетно-космическую технику Восход",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16488,
+          "fullname": "Колодяжная Ирина Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10913,
+      "fullname": "Итоговая гос. аттестация 09.03.01",
+      "displayname": "Итоговая гос. аттестация 09.03.01",
+      "shortname": "Итоговая гос. аттестация 09.03.01",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10914,
+      "fullname": "Учебная практика (Профессионально-ознакомительная) 09.03.01 ОЗФО",
+      "displayname": "Учебная практика (Профессионально-ознакомительная) 09.03.01 ОЗФО",
+      "shortname": "Учебная практика (Профессионально-ознакомительная) 09.03.01 ОЗФО",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160100,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        },
+        {
+          "id": 16496,
+          "fullname": "Жуматаева Жанат Есиркеповна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10915,
+      "fullname": "Производственная практика 09.03.01 ОФО",
+      "displayname": "Производственная практика 09.03.01 ОФО",
+      "shortname": "Производственная практика 09.03.01 ОФО",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        },
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10916,
+      "fullname": "Производственная практика 09.03.01 ОЗФО",
+      "displayname": "Производственная практика 09.03.01 ОЗФО",
+      "shortname": "Производственная практика 09.03.01 ОЗФО",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16496,
+          "fullname": "Жуматаева Жанат Есиркеповна"
+        },
+        {
+          "id": 58089,
+          "fullname": "Спандияр Сабинур Муратовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10917,
+      "fullname": "Преддипломная практика 09.03.01 ОФО",
+      "displayname": "Преддипломная практика 09.03.01 ОФО",
+      "shortname": "Преддипломная практика 09.03.01 ОФО",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10918,
+      "fullname": "Преддипломная практика 09.03.01 ОЗФО",
+      "displayname": "Преддипломная практика 09.03.01 ОЗФО",
+      "shortname": "Преддипломная практика 09.03.01 ОЗФО",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16496,
+          "fullname": "Жуматаева Жанат Есиркеповна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10919,
+      "fullname": "Учебная практика (Вычислительная) 09.03.01 ОФО",
+      "displayname": "Учебная практика (Вычислительная) 09.03.01 ОФО",
+      "shortname": "Учебная практика (Вычислительная) 09.03.01 ОФО",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160099,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        },
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10920,
+      "fullname": "Учебная практика (Вычислительная) 09.03.01 ОЗФО (2 семестр)",
+      "displayname": "Учебная практика (Вычислительная) 09.03.01 ОЗФО (2 семестр)",
+      "shortname": "Учебная практика (Вычислительная) 09.03.01 ОЗФО (2 семестр)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160097,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10921,
+      "fullname": "Учебная практика (Вычислительная) 09.03.01 ОЗФО (4 семестр)",
+      "displayname": "Учебная практика (Вычислительная) 09.03.01 ОЗФО (4 семестр)",
+      "shortname": "Учебная практика (Вычислительная) 09.03.01 ОЗФО (4 семестр)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160098,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13167,
+      "fullname": "Теория оптимального планирования и управления (часть 2)",
+      "displayname": "Теория оптимального планирования и управления (часть 2)",
+      "shortname": "Теория оптимального планирования и управления (часть 2)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160080,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        },
+        {
+          "id": 101167,
+          "fullname": "Арымбеков Диас Каниевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13168,
+      "fullname": "УИРС ОФО (5 курс часть 2)",
+      "displayname": "УИРС ОФО (5 курс часть 2)",
+      "shortname": "УИРС ОФО (5 курс часть 2)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160094,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13169,
+      "fullname": "УИРС ОЗФО (5 курс часть 2)",
+      "displayname": "УИРС ОЗФО (5 курс часть 2)",
+      "shortname": "УИРС ОЗФО (5 курс часть 2)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160088,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13170,
+      "fullname": "УИРС ОФО (4 курс 2026)",
+      "displayname": "УИРС ОФО (4 курс 2026)",
+      "shortname": "УИРС ОФО (4 курс часть 2)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160091,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13261,
+      "fullname": "Методы оптимизации и принятия решений 09.04.01",
+      "displayname": "Методы оптимизации и принятия решений 09.04.01",
+      "shortname": "Методы оптимизации и принятия решений 09.04.01",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13263,
+      "fullname": "Научно-исследовательская работа 09.04.01",
+      "displayname": "Научно-исследовательская работа 09.04.01",
+      "shortname": "Научно-исследовательская работа 09.04.01",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16496,
+          "fullname": "Жуматаева Жанат Есиркеповна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13799,
+      "fullname": "Физика 1 курс",
+      "displayname": "Физика 1 курс",
+      "shortname": "Физика 1 курс",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160101,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13804,
+      "fullname": "Компьютерная графика ОФО",
+      "displayname": "Компьютерная графика ОФО",
+      "shortname": "Компьютерная графика ОФО",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13805,
+      "fullname": "Физика 2 курс",
+      "displayname": "Физика 2 курс",
+      "shortname": "Физика 2 курс",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160102,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13854,
+      "fullname": "Дискретная математика и математическая логика",
+      "displayname": "Дискретная математика и математическая логика",
+      "shortname": "ДМ и МЛ",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160027,
+      "summary": "<p>Дисциплина Дискретная математика и математическая логика является частью Блока 1\nДисциплины дисциплин подготовки студентов по направлению подготовки\n09.03.01 Информатика и вычислительная техника. Дисциплина реализуется на «Восход»\nфакультете «Московский авиационного института (национального исследовательского\nуниверситета)» кафедрой  Б21.\nДисциплина нацелена на формирование следующих компетенций: ПКР-3 , ДПК-1.\nСодержание дисциплины охватывает круг вопросов, связанных с: изучением элементов\nтеории множеств и комбинаторики, конечных графов, овладением навыками вычислительной\nобработки экспериментальных данных, основами математического моделирования в\nсоответствующей области знаний.\nПреподавание дисциплины предусматривает следующие формы организации учебного\nпроцесса: Лекция, Практическое занятие, Лабораторная работа.\nПрограммой дисциплины предусмотрены следующие виды контроля: промежуточная\nаттестация в форме Экзамен (2 семестр).\nОбщая трудоемкость освоения дисциплины составляет 4 зачетных единиц, 144 часов.\nПрограммой дисциплины предусмотрены лекционные (34 часов), практические (14 часов),\nлабораторные (8 часов) занятия и (52 часов) самостоятельной работы студента.<br /></p><p>Целью освоения дисциплины Дискретная математика и математическая логика является\nдостижение следующих результатов освоения(РО): </p><p> 1 З-1(ДПК1.1)\nЗнать основы математической логики и логики предикатов, методы формализации\nалгоритмов </p><p>2 В-1(ДПК1.1)\nВладеть приемами формализации, логического построения доказательств и решений </p><p>3 З-1(ПКР3.1)\nЗнать законы дискретной математики и математической логики\n4 В-1(ПКР3.1) </p><p>Владеть законами и методами теории автоматов для решения профессиональных задач\nПеречисленные РО являются этапом формирования следующих компетенций:</p><p>1 ПКР-3 Способен разрабатывать компоненты системных программных продуктов </p><p>2 ДПК-1 Способен применять знания математических и общеинженерных дисциплин для решения\nзадач проектирования и эксплуатации сложных технических систем </p><p>Индикаторы достижения компетенций, служащие для проверки сформированности части\nсоответствующей компетенции: </p><p>1 ДПК-1.1. Использует методы специальных разделов математики </p><p></p><p>2 ПКР-3.1. Демонстрирует знание основ формализации функций компонентов программных\nпродуктов </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13855,
+      "fullname": "Методы оптимизации и принятия решений ",
+      "displayname": "Методы оптимизации и принятия решений ",
+      "shortname": "Методы оптимизации и принятия решений 09.03.01",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13932,
+      "fullname": "Web-технологии",
+      "displayname": "Web-технологии",
+      "shortname": "Web-технологии \"Восход\"",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16507,
+          "fullname": "Пак Владимир Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13966,
+      "fullname": "Физика (2 часть) \"Электричество и электромагнетизм\" ОФО",
+      "displayname": "Физика (2 часть) \"Электричество и электромагнетизм\" ОФО",
+      "shortname": "Физика (2 часть) ОФО",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160010,
+      "summary": "<p></p><p><b>Данный курс включает в себя такую часть Физики как \"Электричество и электромагнетизм\":</b></p><p><i>- Лекции - 24 ч.</i><br /><i>- Практические занятия - 14 ч.</i><br /><i>- Лабораторные работы - 12 ч.</i><br /></p><p><i></i></p><p><i>Предусмотрены следующие виды контроля во 2 семестре: </i></p><p><i>- рубежный контроль в форме решения задач по пройденным темам;</i></p><p><i>- промежуточная аттестация в форме рейтинга (для групп ДВМ, ДЛ и ДМ), в форме экзамена (для группы ДЭ).</i></p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        },
+        {
+          "id": 10763,
+          "fullname": "Квашнин Владимир Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13967,
+      "fullname": "Физика (часть 2) ОЗФО",
+      "displayname": "Физика (часть 2) ОЗФО",
+      "shortname": "Физика (часть 2) ОЗФО",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14165,
+      "fullname": "﻿Прикладные задачи информатики",
+      "displayname": "﻿Прикладные задачи информатики",
+      "shortname": "﻿Прикладные задачи информатики",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14992,
+      "fullname": "Основы теории управления",
+      "displayname": "Основы теории управления",
+      "shortname": "Основы теории управления Б21",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15089,
+      "fullname": "Защита информации 09.03.01 ОФО",
+      "displayname": "Защита информации 09.03.01 ОФО",
+      "shortname": "Защита информации 09.03.01 ОФО",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Protect_Info.jpg",
+          "filepath": "/",
+          "filesize": 195395,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1058571/course/overviewfiles/Protect_Info.jpg",
+          "timemodified": 1743360775,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15121,
+      "fullname": "Вычислительная техника и компьютерная графика (часть 2)",
+      "displayname": "Вычислительная техника и компьютерная графика (часть 2)",
+      "shortname": "ВТиКГ (часть 2)",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15179,
+      "fullname": "Программирование на языке Python",
+      "displayname": "Программирование на языке Python",
+      "shortname": "ЯП Python",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56426,
+          "fullname": "Шестопалова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15256,
+      "fullname": "Информационные системы",
+      "displayname": "Информационные системы",
+      "shortname": "Информационные системы",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 58089,
+          "fullname": "Спандияр Сабинур Муратовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15562,
+      "fullname": "Объектно-ориентированное программирование",
+      "displayname": "Объектно-ориентированное программирование",
+      "shortname": "ООП С++",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15795,
+      "fullname": "Надежность, эргономика и качество АСОИУ ОЗФО",
+      "displayname": "Надежность, эргономика и качество АСОИУ ОЗФО",
+      "shortname": "Надежность, эргономика и качество АСОИУ",
+      "categoryid": 365,
+      "categoryname": "Кафедра Б21 «Вычислительные системы и технологии»",
+      "sortorder": 5160001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16499,
+          "fullname": "Мирошникова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

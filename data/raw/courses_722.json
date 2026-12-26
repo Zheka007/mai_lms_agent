@@ -1,0 +1,117 @@
+{
+  "courses": [
+    {
+      "id": 14814,
+      "fullname": "Тестирование по математическому анализу ",
+      "displayname": "Тестирование по математическому анализу ",
+      "shortname": "Тестирование по математическому анализу ",
+      "categoryid": 722,
+      "categoryname": "Подготовка в отряд космонавтов МАИ-ЦПК",
+      "sortorder": 340004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33791,
+          "fullname": "Егорова Мария Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk",
+        "self",
+        "self"
+      ]
+    },
+    {
+      "id": 14815,
+      "fullname": "Тестирование по физике",
+      "displayname": "Тестирование по физике",
+      "shortname": "Тестирование по физике",
+      "categoryid": 722,
+      "categoryname": "Подготовка в отряд космонавтов МАИ-ЦПК",
+      "sortorder": 340003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33791,
+          "fullname": "Егорова Мария Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk",
+        "self",
+        "self"
+      ]
+    },
+    {
+      "id": 14817,
+      "fullname": "Тестирование по английскому языку",
+      "displayname": "Тестирование по английскому языку",
+      "shortname": "Тест по английскому",
+      "categoryid": 722,
+      "categoryname": "Подготовка в отряд космонавтов МАИ-ЦПК",
+      "sortorder": 340002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33791,
+          "fullname": "Егорова Мария Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "category",
+        "self"
+      ]
+    },
+    {
+      "id": 14818,
+      "fullname": "Тестирование по предмету \"История отечественной космонавтики\"",
+      "displayname": "Тестирование по предмету \"История отечественной космонавтики\"",
+      "shortname": "Тестирование по истории космонавтики",
+      "categoryid": 722,
+      "categoryname": "Подготовка в отряд космонавтов МАИ-ЦПК",
+      "sortorder": 340001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33791,
+          "fullname": "Егорова Мария Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk",
+        "self",
+        "self"
+      ]
+    }
+  ],
+  "warnings": []
+}

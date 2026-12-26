@@ -1,0 +1,109 @@
+{
+  "courses": [
+    {
+      "id": 9442,
+      "fullname": "Аналитическое моделирование вычислительных систем",
+      "displayname": "Аналитическое моделирование вычислительных систем",
+      "shortname": "Аналитическое моделирование вычислительных систем",
+      "categoryid": 491,
+      "categoryname": "Аспирантура",
+      "sortorder": 1920004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9449,
+      "fullname": "Вычислительные машины, комплексы и компьютерные сети",
+      "displayname": "Вычислительные машины, комплексы и компьютерные сети",
+      "shortname": "Вычислительные машины, комплексы и компьютерные сети",
+      "categoryid": 491,
+      "categoryname": "Аспирантура",
+      "sortorder": 1920003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9523,
+      "fullname": "Аналитическое моделирование вычислительных систем (аспирантура)",
+      "displayname": "Аналитическое моделирование вычислительных систем (аспирантура)",
+      "shortname": "Аналитическое моделирование ВС (аспирантура)",
+      "categoryid": 491,
+      "categoryname": "Аспирантура",
+      "sortorder": 1920002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9780,
+      "fullname": "Научный семинар (аспирантура, Брехов)",
+      "displayname": "Научный семинар (аспирантура, Брехов)",
+      "shortname": "Научный семинар (аспирантура, Брехов)",
+      "categoryid": 491,
+      "categoryname": "Аспирантура",
+      "sortorder": 1920001,
+      "summary": "четверг 16:30 каждую неделю",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        },
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,2680 @@
+{
+  "courses": [
+    {
+      "id": 851,
+      "fullname": "Информатика, 2сем, МТМ, АТП-20",
+      "displayname": "Информатика, 2сем, МТМ, АТП-20",
+      "shortname": "И 3 Б ТиАОМ",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850049,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13.333333969116211px;background-color:rgb(238,244,251);\">Информатика</span>\" : архитектура и основные характеристики ПК; офисные<br />\nинформационные системы; электронные документы; презентации; локальные и<br />\nглобальные компьютерные сети; сервисы интернет.<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 852,
+      "fullname": "Информационно-компьютерные технологии в проектировании, 3сем, МТМ-19",
+      "displayname": "Информационно-компьютерные технологии в проектировании, 3сем, МТМ-19",
+      "shortname": "ИКТвПр 3сем МТМ-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850050,
+      "summary": "Дисциплина \"Информационные технологии в проектировании\" : модели и методы анализа в автоматизированных системах;<br />\nсистемные среды САПР и методики проектирования в автоматизированных системах;<br />\nсистемы автоматизированного проектирования<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 853,
+      "fullname": "Металлические материалы и технический прогресс (2)",
+      "displayname": "Металлические материалы и технический прогресс (2)",
+      "shortname": "ММиТП 2 Б ТиАОМ",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850054,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13.333333969116211px;background-color:rgb(238,244,251);\">Металлические материалы и технический прогресс</span>\" (2 з.е.): <span style=\"font-family:cambria, serif;font-size:12pt;\">теория чистых металлов; кристаллизация металлов; теория<br />\nметаллических сплавов; диаграммы состояния и структура двойных сплавов (ДС); диаграммы<br />\nсостояния и структура сплавов перитектического типа и сплавов с химическим<br />\nсоединением; железоуглеродистые сплавы — стали и чугуны — важнейшие<br />\nметаллические сплавы современной техники; диаграмма состояния железо-цементит</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 854,
+      "fullname": "Тв мод",
+      "displayname": "Тв мод",
+      "shortname": "ТвМод 3сем МТМ-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850083,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13.333333969116211px;background-color:rgb(238,244,251);\">Твердотельное моделирование</span>\" (3 з.е.): <span style=\"font-size:12pt;\">основы<br />\nмоделирования твердых тел; создание сложных тел и сборок; использование<br />\nспециализированных инструментов ; дополнительные возможности процесса<br />\nпроектирования твердых тел</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 855,
+      "fullname": "Физическое металловедение, 5сем, МТМ-18",
+      "displayname": "Физическое металловедение, 5сем, МТМ-18",
+      "shortname": "ФизМт 5сем МТМ-18",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850100,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13.333333969116211px;background-color:rgb(238,244,251);\"> Физическое металловедение</span>\" (6 з.е.): <span style=\"font-size:12pt;\">теория<br />\nчистых металлов; кристаллизация металлов; теория металлических сплавов; диаграммы<br />\nсостояния (ДС) и структура двойных сплавов; диаграммы состояния и структура<br />\nсплавов различного типа; железоуглеродистые сплавы — стали и чугуны; диаграмма<br />\nсостояния «железо-цементит»; физические свойства металлов и сплавов; теплофизические<br />\nсвойства металлов и сплавов; электрические и термоэлектрические свойства<br />\nметаллов; механические свойства металлов при статических испытаниях; физическая<br />\nприрода разрушения металлов и сплавов; усталость и выносливость металлов и<br />\nсплавов; жаропрочность металлов и сплавов; твердость металлов</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17188,
+          "fullname": "Габидуллин Эрнст Рустамович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 856,
+      "fullname": "Вычислительные машины и сети, 3сем, АТП-19",
+      "displayname": "Вычислительные машины и сети, 3сем, АТП-19",
+      "shortname": "ВМиС 3сем АТП-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850038,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13.333333969116211px;background-color:rgb(238,244,251);\">Вычислительные машины и сети</span>\" (4 з.е.): введение; основные понятия, принципы построения и<br />\nархитектура вычислительных машин; особенности архитектуры компьютеров; основы<br />\nпостроения микропроцессорных систем; микроконтроллеры и их применение в<br />\nуправлении объектами; основы организации вычислительных систем и сетей;<br />\nлокальные и распределенные системы обработки данных;  протоколы передачи информации; понятие о<br />\nтехнологии Internet/Intranet; средства и системы автоматического управления<br />\nпроцессами<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17189,
+          "fullname": "Грачев Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 857,
+      "fullname": "Защита интеллектуальной собственности",
+      "displayname": "Защита интеллектуальной собственности",
+      "shortname": "ЗИС 7-8сем МТМ АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850044,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13.333333969116211px;background-color:rgb(238,244,251);\">Защита интеллектуальной собственности</span>\" (3 з.е.): <span style=\"font-size:14pt;\">интеллектуальная<br />\nсобственность как объект правовой охраны; патентная защита изобретений,<br />\nполезных моделей, промышленных образцов; правовая защита товарных знаков; защита<br />\nавторского права; правовая охрана программ для ЭВМ и баз данных; покупка и<br />\nпродажа лицензий; патентная документация и ее использование</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17192,
+          "fullname": "Щугорев Юрий Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 858,
+      "fullname": "Теплотехника, 6сем, АТП-19",
+      "displayname": "Теплотехника, 6сем, АТП-19",
+      "shortname": "ТепТех, 6сем, АТП-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850092,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13.333333969116211px;background-color:rgb(238,244,251);\">Теплотехника</span>\" (2 з.е.): <span style=\"font-family:cambria, serif;\">основные виды<br />\nтеплообмена и методы их исследования; распространение тепла теплопроводностью; конвективный<br />\nтеплообмен; теплообмен излучением; сложный теплообмен; инженерные приложения в<br />\nтеплотехнических расчетах</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17188,
+          "fullname": "Габидуллин Эрнст Рустамович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 859,
+      "fullname": "Теория машин и механизмов, 3сем, АТП-19",
+      "displayname": "Теория машин и механизмов, 3сем, АТП-19",
+      "shortname": "ТМиМ 3сем АТП-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850090,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13.333333969116211px;background-color:rgb(238,244,251);\">Теория машин и механизмов</span>\" (2 з.е): <span style=\"font-family:cambria, serif;\">основы структурного<br />\nанализа механизмов; основы кинематического анализа механизмов; динамика;<br />\nкинетостатический и силовой анализ технических систем; механизмы с высшими<br />\nкинематическими парами</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17188,
+          "fullname": "Габидуллин Эрнст Рустамович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 860,
+      "fullname": "Информационные технологии цифрового моделирования, 3сем, АТП-19",
+      "displayname": "Информационные технологии цифрового моделирования, 3сем, АТП-19",
+      "shortname": "ИТЦМ 3сем АТП-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850051,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;background-color:rgb(238,244,251);\">Информационные технологии цифрового моделирования</span>\" : модели<br />\nи методы анализа в автоматизированных системах; системные среды САПР и методики<br />\nпроектирования в автоматизированных системах; системы автоматизированного<br />\nпроектирования<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 861,
+      "fullname": "Материаловедение 2сем, АТП",
+      "displayname": "Материаловедение 2сем, АТП",
+      "shortname": "Мт 2сем АТП-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850052,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13.333333969116211px;background-color:rgb(238,244,251);\">Материаловедение</span>\" (4 з.е.):<span style=\"background-color:rgb(238,244,251);\"> </span>атомно-кристаллическое строение твердых тел; кристаллизация<br />\nметаллов; деформация и рекристаллизация; диаграммы состояния металлических<br />\nсистем; механические испытания металлов; железо и его сплавы; основы технологии<br />\nтермической и химико-термической обработки стали; легированные стали и сплавы; цветные<br />\nметаллы и сплавы; неметаллические материалы<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 862,
+      "fullname": "Программирование и алгоритмизация, 4сем, АТП-19",
+      "displayname": "Программирование и алгоритмизация, 4сем, АТП-19",
+      "shortname": "ПиА 4сем АТП-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850071,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13.333333969116211px;background-color:rgb(238,244,251);\">Программирование и алгоритмизация</span>\" (4 з.е.): <span style=\"font-family:cambria, serif;\">основы алгоритмизации;<br />\nпрограмма на языке Turbo Pascal; линейные программы на языке Turbo Pascal; программирование<br />\nразветвлений на языке Turbo Pascal; циклические программы на языке Turbo Pascal;<br />\nструктурное и модульное программирование на языке Turbo Pascal; структуры данных<br />\nи алгоритмы их обработки на языке Turbo Pascal; введение в<br />\nобъектно-ориентированное программирование (ООП)</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13210,
+          "fullname": "Мамонов Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 863,
+      "fullname": "Теоретическая механика 2сем Ступино МТМ",
+      "displayname": "Теоретическая механика 2сем Ступино МТМ",
+      "shortname": "ТМех 2сем Ст МТМ",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850087,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13.333333969116211px;background-color:rgb(238,244,251);\">Теоретическая механика</span>\" (3 з.е.): кинематика, статика, динамика<br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17188,
+          "fullname": "Габидуллин Эрнст Рустамович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1127,
+      "fullname": "Технологические процессы автоматизированных производств, 6сем, АТП-19",
+      "displayname": "Технологические процессы автоматизированных производств, 6сем, АТП-19",
+      "shortname": "ТПАП 6сем  АТП-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850094,
+      "summary": "Дисциплина \"Технологические процессы автоматизированных производств\" (4 з.е.): <span style=\"font-family:cambria, serif;\">подготовительные<br />\nоперации при литье; технология литья различными способами; литейные дефекты и<br />\nсвойства сплавов; ковка заготовок; </span><span style=\"font-family:cambria, serif;\"> </span><span style=\"font-family:cambria, serif;\">технологические<br />\nоперации ковки; оборудование для ковки; технологические процессы ковки; объемная<br />\nштамповка; технологический процесс горячей объемной штамповки; оборудование для<br />\nгорячей объемной штамповки; прессование прутков и профилей; листовая и сортовая<br />\nпрокатка; технологические процессы обработки металлов резанием; основы<br />\nобработки металлов резанием; точение; фрезерование; строгание и долбление; сверление;<br />\nпротягивание; шлифование; металлообрабатывающие станки и их узлы</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1128,
+      "fullname": "Теория автоматического управления 5сем Ступино АТП",
+      "displayname": "Теория автоматического управления 5сем Ступино АТП",
+      "shortname": "ТАУ 5сем Ст АТП",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850088,
+      "summary": "Дисциплина \"Теория автоматического управления\" (3 з.е.): <span style=\"font-family:cambria, serif;\">основные понятия и<br />\nзадачи теории автоматического управления; математическое описание САУ и их<br />\nхарактеристики; типовые динамические звенья и их характеристики; устойчивость<br />\nсистем автоматического управления; анализ качества линейных непрерывных САУ; синтез<br />\nлинейных непрерывных САУ; точность</span><span style=\"font-family:cambria, serif;\"> </span><span style=\"font-family:cambria, serif;\">и<br />\nкачество САУ; методы повышения точности;</span><span style=\"font-family:cambria, serif;\"> </span><span style=\"font-family:cambria, serif;\">классические</span><span style=\"font-family:cambria, serif;\"> </span><span style=\"font-family:cambria, serif;\">методы синтеза<br />\nкорректирующих устройств; линейные</span><span style=\"font-family:cambria, serif;\"> </span><span style=\"font-family:cambria, serif;\">стационарные</span><span style=\"font-family:cambria, serif;\"> </span><span style=\"font-family:cambria, serif;\">системы<br />\nавтоматического управления при</span><span style=\"font-family:cambria, serif;\"> </span><span style=\"font-family:cambria, serif;\">случайных воздействиях; нелинейные системы</span><span style=\"font-family:cambria, serif;\"> </span><span style=\"font-family:cambria, serif;\">автоматического управления; дискретные<br />\nсистемы автоматического управления</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13210,
+          "fullname": "Мамонов Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1130,
+      "fullname": "Автоматизированные системы управления производством (4)",
+      "displayname": "Автоматизированные системы управления производством (4)",
+      "shortname": "АСУП4",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850033,
+      "summary": "Дисциплина \"Автоматизированные системы управления производством\" (4 з.е.): <span style=\"text-align:justify;text-indent:1cm;\">Основной целью является теория автоматизированного управления<br />\nна основе моделей </span><span lang=\"en-us\" style=\"text-align:justify;text-indent:1cm;\" xml:lang=\"en-us\">MRP</span><span style=\"text-align:justify;text-indent:1cm;\">/</span><span lang=\"en-us\" style=\"text-align:justify;text-indent:1cm;\" xml:lang=\"en-us\">ERP</span><span style=\"text-align:justify;text-indent:1cm;\">, </span><span lang=\"en-us\" style=\"text-align:justify;text-indent:1cm;\" xml:lang=\"en-us\">PLM</span><span style=\"text-align:justify;text-indent:1cm;\">, гибкого автоматизированного завода,<br />\nадаптивного автоматизированного управления с использованием функционального<br />\nанализа на основе бизнес-процессов. Дисциплина относится к циклу учебного<br />\nплана, направленному на всестороннюю подготовку студентов к решению одной из<br />\nосновных задач профессиональной деятельности бакалавров: освоение студентами основ<br />\nавтоматизированного управления.</span><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1131,
+      "fullname": "МиТКМ 1, 7сем, Прокатно-прессовое производство, МТМ-17",
+      "displayname": "МиТКМ 1, 7сем, Прокатно-прессовое производство, МТМ-17",
+      "shortname": "МиТКМ 1 7сем ПрПрПр МТМ-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850058,
+      "summary": "Дисциплина \"Материаловедение и технология конструкционных материалов\" (12 з.е): <span style=\"font-size:12pt;\">основные вопросы теории процессов ковки и объемной<br />\nштамповки; заготовки для ковки и штамповки; ковка заготовок; горячая объемная<br />\nштамповка; горячая объемная штамповка на</span><span style=\"font-size:12pt;\"> </span><span style=\"font-size:12pt;\">молотах; горячая объемная штамповка, на кривошипных горяче-штамповочных<br />\nпрессах; штамповка на гидравлических прессах</span><p class=\"MsoNormal\"><span style=\"font-size:12pt;\"></span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13459,
+          "fullname": "Овчинников Алексей Витальевич"
+        },
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1132,
+      "fullname": "Моделирование технологических процессов, 7сем, МТМ-17",
+      "displayname": "Моделирование технологических процессов, 7сем, МТМ-17",
+      "shortname": "МоделТП 7сем МТМ-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850061,
+      "summary": "Дисциплина \"Моделирование технологических процессов\" (4 з.е.): <span style=\"font-size:12pt;\">основные<br />\nпонятия, принципы построения моделей; математические схемы моделирования<br />\nсистем; формализация и алгоритмизация процессов функционирования систем; статистическое<br />\nмоделирование систем; оценка точности и достоверности результатов моделирования<br />\nсистем; моделирование с использованием типовых математических схем;<br />\nинструментальные средства реализации моделей; моделирование производственных<br />\nпроцессов и систем; </span><span style=\"font-size:12pt;\"> </span><span style=\"font-size:12pt;\">оптимизация<br />\nтехнологических процессов</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17188,
+          "fullname": "Габидуллин Эрнст Рустамович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1133,
+      "fullname": "Автоматизированные системы управления производством",
+      "displayname": "Автоматизированные системы управления производством",
+      "shortname": "АСУП 7сем МТМ АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850034,
+      "summary": "Дисциплина \"Автоматизированные системы управления производством\" (3 з.е.): <span style=\"text-align:justify;text-indent:1cm;\">Основной целью является теория автоматизированного управления<br />\nна основе моделей </span><span style=\"text-align:justify;text-indent:1cm;\" lang=\"en-us\" xml:lang=\"en-us\">MRP</span><span style=\"text-align:justify;text-indent:1cm;\">/</span><span style=\"text-align:justify;text-indent:1cm;\" lang=\"en-us\" xml:lang=\"en-us\">ERP</span><span style=\"text-align:justify;text-indent:1cm;\">, </span><span style=\"text-align:justify;text-indent:1cm;\" lang=\"en-us\" xml:lang=\"en-us\">PLM</span><span style=\"text-align:justify;text-indent:1cm;\">, гибкого автоматизированного завода,<br />\nадаптивного автоматизированного управления с использованием функционального<br />\nанализа на основе бизнес-процессов. Дисциплина относится к циклу учебного<br />\nплана, направленному на всестороннюю подготовку студентов к решению одной из<br />\nосновных задач профессиональной деятельности бакалавров: освоение студентами основ<br />\nавтоматизированного управления.</span><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17192,
+          "fullname": "Щугорев Юрий Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1134,
+      "fullname": "Современные материалы и технологии (4)",
+      "displayname": "Современные материалы и технологии (4)",
+      "shortname": "СМиТ 4 БВ ТиАОМ",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850077,
+      "summary": "Дисциплина \"Современные материалы и технологии\" (4 з.е.): современные материалы и технический прогресс; легкие сплавы;<br />\nсовременные авиационные стали; конструкционные композиционные материалы на<br />\nметаллической основе; сверхновые конструкционные материалы; композиционные<br />\nматериалы на полимерной основе; примеры эффективного применения новых<br />\nматериалов в технике; современные технологии получения металлических<br />\nматериалов; современные технологии литейного производства; современные<br />\nтехнологии обработки металлов давлением; современные технологии порошковой<br />\nметаллургии; современные технологии обработки резанием; современные технологии<br />\nсварки и пайки; современные технологии электроэрозионной обработки; современные<br />\nтехнологии упрочняющей обработки деталей машин; современные технологии<br />\nизготовления деталей из неметаллических материалов<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1135,
+      "fullname": "Основы инженерной и компьютерной графики 6сем Ступино Мен",
+      "displayname": "Основы инженерной и компьютерной графики 6сем Ступино Мен",
+      "shortname": "ОИКГ 6сем Ст Мен",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850070,
+      "summary": "<p class=\"MsoNormal\">Дисциплина \"Основы инженерной и компьютерной графики\" (3 з.е.): общие правила оформления чертежей; проекционное черчение; аксонометрические<br />\nпроекции; разделы машиностроительного черчения; простейшие графические<br />\nредакторы и знакомство с CAD системами </p> <br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1136,
+      "fullname": "Современные материалы и технологии (4)",
+      "displayname": "Современные материалы и технологии (4)",
+      "shortname": "СМиТ 4 Б ТиАОМ",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850076,
+      "summary": "Дисциплина \"Современные материалы и технологии\" (4 з.е.): современные материалы и технический прогресс; легкие сплавы;<br />\nсовременные авиационные стали; конструкционные композиционные материалы на<br />\nметаллической основе; сверхновые конструкционные материалы; композиционные<br />\nматериалы на полимерной основе; примеры эффективного применения новых<br />\nматериалов в технике; современные технологии получения металлических<br />\nматериалов; современные технологии литейного производства; современные<br />\nтехнологии обработки металлов давлением; современные технологии порошковой<br />\nметаллургии; современные технологии обработки резанием; современные технологии<br />\nсварки и пайки; современные технологии электроэрозионной обработки; современные<br />\nтехнологии упрочняющей обработки деталей машин; современные технологии<br />\nизготовления деталей из неметаллических материалов<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1137,
+      "fullname": "Схемотехника, 5сем, АТП-17",
+      "displayname": "Схемотехника, 5сем, АТП-17",
+      "shortname": "СхТех 5сем АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850082,
+      "summary": "Дисциплина \"Схемотехника\" (3 з.е.): <span style=\"font-family:cambria, serif;\">основные<br />\nхарактеристики сигналов; дискретизация информационных сигналов; сигнал как<br />\nслучайный процесс; сигнал и канал связи; элементы информационно-управляющих<br />\nсистем; аналоговые устройства; элементы информационно-управляющих систем;<br />\nцифровые устройства; элементы информационно-управляющих систем; кодирующие и<br />\nдекодирующие преобразователи; элементы информационно-управляющих систем;<br />\nцифровые процессоры обработки сигналов; информационно-управляющие системы и их<br />\nпроектирование</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17191,
+          "fullname": "Мамонов Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1138,
+      "fullname": "Механические системы и основы конструирования 4сем Ступино МТМ",
+      "displayname": "Механические системы и основы конструирования 4сем Ступино МТМ",
+      "shortname": "МСиОК 4сем Ст МТМ",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850056,
+      "summary": "Дисциплина \"Механические системы и основы конструирования\" (5 з.е.): <span style=\"font-family:arial, sans-serif;\">соединения;<br />\nмеханические передачи; валы и оси; подшипники; муфты</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14777,
+          "fullname": "Поляков Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1751,
+      "fullname": "📔Научные основы материаловедения",
+      "displayname": "📔Научные основы материаловедения",
+      "shortname": "НОМ 5сем МТМ-18",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850062,
+      "summary": "Дисциплина \"Научные основы материаловедения\" (6 з.е.): <span style=\"font-size:12pt;\">классификация<br />\nвидов термической обработки; отжиг первого рода; отжиг второго рода; закалка; старение<br />\nи отпуск; термомеханическая обработка; химико-термическая обработка; </span><span style=\"font-size:12pt;\"> </span><span style=\"font-size:12pt;\">железоуглеродистые сплавы; легированные стали<br />\nи сплавы; конструкционные стали; инструментальные стали; жаростойкие и<br />\nжаропрочные стали и сплавы; коррозионностойкие (нержавеющие) стали и сплавы; </span><span style=\"font-size:12pt;\"> </span><span style=\"font-size:12pt;\">износостойкие стали</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        },
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 1752,
+      "fullname": "Моделирование систем и процессов, 8сем, АТП-17",
+      "displayname": "Моделирование систем и процессов, 8сем, АТП-17",
+      "shortname": "МСиП 8сем АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850060,
+      "summary": "Дисциплина \"Моделирование систем и процессов\" (4 з.е.): <span style=\"font-family:arial, sans-serif;\">основные<br />\nпонятия, принципы построения моделей; математические схемы моделирования<br />\nсистем; формализация и алгоритмизация процессов функционирования систем; статистическое<br />\nмоделирование систем; оценка точности и достоверности результатов моделирования<br />\nсистем; моделирование с использованием типовых математических схем;<br />\nинструментальные средства реализации моделей; моделирование производственных<br />\nпроцессов и систем; </span><span style=\"font-family:arial, sans-serif;\"> </span><span style=\"font-family:arial, sans-serif;\">оптимизация<br />\nтехнологических процессов</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17188,
+          "fullname": "Габидуллин Эрнст Рустамович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1753,
+      "fullname": "Организация баз данных, 5сем, АТП-17",
+      "displayname": "Организация баз данных, 5сем, АТП-17",
+      "shortname": "ОБД 5сем АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850068,
+      "summary": "Дисциплина \"Организация баз данных\" (4 з.е.): <span style=\"font-family:arial, sans-serif;\">определение и<br />\nназначение баз данных; </span><span style=\"font-family:arial, sans-serif;\"> </span><span style=\"font-family:arial, sans-serif;\">системы<br />\nуправления базами данных; области применения баз данных; информационная модель<br />\nданных и ее состав; типы логических моделей баз данных; </span><span style=\"font-family:arial, sans-serif;\"> </span><span style=\"font-family:arial, sans-serif;\">типы взаимосвязей в модели; обеспечение<br />\nнепротиворечивости и целостности данных в базе; основы реляционной алгебры; нормализация<br />\nбаз данных; средства ускоренного доступа к данным; этапы проектирования баз<br />\nданных; проектирование базы данных на основе модели типа объект-отношение</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17189,
+          "fullname": "Грачев Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1754,
+      "fullname": "Твердотельное моделирование, 3сем,  МТМ-19",
+      "displayname": "Твердотельное моделирование, 3сем,  МТМ-19",
+      "shortname": "ТМ 4 Б ТиАОМ",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850084,
+      "summary": "Дисциплина \"Твердотельное моделирование\" : <span style=\"font-family:cambria, serif;\">основы моделирования<br />\nтвердых тел ; создание сложных тел и сборок; использование специализированных<br />\nинструментов ; дополнительные возможности процесса проектирования твердых тел</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1755,
+      "fullname": "Инф ()",
+      "displayname": "Инф ()",
+      "shortname": "Инф 1сем МТМ АТП-20",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        },
+        {
+          "id": 16816,
+          "fullname": "Коллеров Михаил Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1763,
+      "fullname": "Теория автоматического управления, 5-6сем, АТП-17",
+      "displayname": "Теория автоматического управления, 5-6сем, АТП-17",
+      "shortname": "ТАУ 5-6сем АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850089,
+      "summary": "Дисциплина \"Теория автоматического управления\" (4 з.е.): <span style=\"font-family:cambria, serif;\">основные понятия и<br />\nзадачи теории автоматического управления; математическое описание САУ и их<br />\nхарактеристики; типовые динамические звенья и их характеристики; устойчивость<br />\nсистем автоматического управления; анализ качества линейных непрерывных САУ; синтез<br />\nлинейных непрерывных САУ; точность</span><span style=\"font-family:cambria, serif;\"> </span><span style=\"font-family:cambria, serif;\">и<br />\nкачество САУ; методы повышения точности;</span><span style=\"font-family:cambria, serif;\"> </span><span style=\"font-family:cambria, serif;\">классические</span><span style=\"font-family:cambria, serif;\"> </span><span style=\"font-family:cambria, serif;\">методы синтеза<br />\nкорректирующих устройств; линейные</span><span style=\"font-family:cambria, serif;\"> </span><span style=\"font-family:cambria, serif;\">стационарные</span><span style=\"font-family:cambria, serif;\"> </span><span style=\"font-family:cambria, serif;\">системы<br />\nавтоматического управления при</span><span style=\"font-family:cambria, serif;\"> </span><span style=\"font-family:cambria, serif;\">случайных воздействиях; нелинейные системы</span><span style=\"font-family:cambria, serif;\"> </span><span style=\"font-family:cambria, serif;\">автоматического управления; дискретные<br />\nсистемы автоматического управления</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13210,
+          "fullname": "Мамонов Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2523,
+      "fullname": "Проектирование автоматизированных систем, 7-8 сем, АТП",
+      "displayname": "Проектирование автоматизированных систем, 7-8 сем, АТП",
+      "shortname": "ПАС 7сем АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850073,
+      "summary": "Дисциплина \"Проектирование автоматизированных систем\" (6 з.е.) - Стадии и этапы проектирования систем автоматизации управления. Проектная документация.  Автоматизированное проектирование систем автоматизации<br />\nи управления. Алгоритмы системы управления.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17191,
+          "fullname": "Мамонов Александр Сергеевич"
+        },
+        {
+          "id": 13210,
+          "fullname": "Мамонов Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6369,
+      "fullname": "Теоретическая механика 2сем Ступино АТП",
+      "displayname": "Теоретическая механика 2сем Ступино АТП",
+      "shortname": "ТМех 2сем Ст АТП",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850085,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17188,
+          "fullname": "Габидуллин Эрнст Рустамович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6371,
+      "fullname": "Теоретическая механика 2сем Ступино ДЛА",
+      "displayname": "Теоретическая механика 2сем Ступино ДЛА",
+      "shortname": "ТМех 2сем Ст ДЛА",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850086,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17188,
+          "fullname": "Габидуллин Эрнст Рустамович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6381,
+      "fullname": "Теплотехника и основы теплопередачи, 7сем, МТМ-17",
+      "displayname": "Теплотехника и основы теплопередачи, 7сем, МТМ-17",
+      "shortname": "ТеплОТ 7сем МТМ-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850093,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17188,
+          "fullname": "Габидуллин Эрнст Рустамович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6411,
+      "fullname": "Детали машин и основы конструирования 6сем Ступино ДЛА Веч",
+      "displayname": "Детали машин и основы конструирования 6сем Ступино ДЛА Веч",
+      "shortname": "ДМиОК 6сем Ст ДЛА В",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17188,
+          "fullname": "Габидуллин Эрнст Рустамович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6425,
+      "fullname": "Инженерная и компьютерная графика, 1 сем, ТСО-102Б (АТП)",
+      "displayname": "Инженерная и компьютерная графика, 1 сем, ТСО-102Б (АТП)",
+      "shortname": "ИиКГ 1сем АТП-20",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850047,
+      "summary": "<p>Дисциплина Инженерная и компьютерная графика является частью Блока 1 Дисциплины</p><p>дисциплин подготовки студентов по направлению подготовки 15.03.04 Автоматизация</p><p>технологических процессов и производств. Дисциплина реализуется на Ступино факультете</p><p>«Московский авиационного института (национального исследовательского университета)»</p><p>кафедрой (кафедрами) ТАОМ.</p><p>Дисциплина нацелена на формирование следующих компетенций: ОПК-11 ,ОК-7 ,ДПК-1</p><p>,ПК-5.</p><p>Содержание дисциплины охватывает круг вопросов, связанных с: профессиональной</p><p>инженерной деятельностью, и творческим мышлением.</p><p>Целями освоения дисциплины «Инженерная и компьютерная графика» являются :</p><p>профессиональная подготовка студентов с теоретической основой работы над чертежом –</p><p>языком техники, т.е. приобретение профессиональных навыков «технического общения»</p><p>посредством графических изображений;</p><p>выработка у студентов при работе с чертежами навыков владения приемами решения</p><p>метрических и позиционных задач графическими методами;</p><p>решение прямой и обратной задачи;</p><p>развитие пространственного представления и воображения, конструктивно-</p><p>геометрического мышления;</p><p>умение решать задачи, связанные с пространственными объектами;</p><p>формирование научного мышления, правильного понимания границ применимости,</p><p>преимуществ и недостатков графических методов решения задач</p><p>базовая общеинженерная подготовка в области инженерной графики, как основного</p><p>средства обмена технической информацией.</p><p>базовая общеинженерная подготовка в области инженерной графики, как основного</p><p>средства обмена технической информацией;</p><p>выработка знаний и навыков, необходимых для чтения чертежей деталей и сборочных</p><p>единиц, выполнения эскизов, рабочих чертежей деталей, составления конструкторской</p><p>документации в соответствии с ЕСКД, ГОСТами;</p><p>получение понятия о компьютерной графике на уровне пользователя;</p><p>ознакомление студентов с современными методами создания чертежей и выработка у них</p><p>начальных навыков работы в графических редакторах на ПК.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        },
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6455,
+      "fullname": "Автоматизированные системы технологической подготовки производства 8сем Ступино МТМ",
+      "displayname": "Автоматизированные системы технологической подготовки производства 8сем Ступино МТМ",
+      "shortname": "АСТПП 8сем Ст МТМ",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6542,
+      "fullname": "Начертательная геометрия и инженерная графика, 3сем,TCO-203",
+      "displayname": "Начертательная геометрия и инженерная графика, 3сем,TCO-203",
+      "shortname": "НГиИГ 3сем ДЛА-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850063,
+      "summary": "<p>Дисциплина является частью \"Блока 1 Дисциплины\" дисциплин подготовки студентов по направлению подготовки 24.03.05 \"Двигатели летательных аппаратов\". Дисциплина реализуется на \"Ступино\" факультете \"Московский авиационного института (национального исследовательского университета)\" кафедрой (кафедрами) \"ТАОМ\".</p><p>Дисциплина нацелена на формирование следующих компетенций: \"ОПК-2, ДПК-26, ПК-1, ПК-2\". Содержание дисциплины охватывает круг вопросов, связанных с: \" профессиональной инженерной деятельностью, и творческим мышлением.</p><p>Целями освоения дисциплины являются : <span style=\"font-size:0.9375rem;\">профессиональная подготовка студентов с теоретической основой работы над чертежом – языком техники, т.е. приобретение профессиональных навыков «технического общения» посредством графических изображений; выработка у студентов при работе с чертежами навыков владения приемами решения метрических  и позиционных задач графическими методами; решение прямой и обратной задачи; развитие пространственного представления и воображения, конструктивно-геометрического мышления; умение решать задачи, связанные с пространственными объектами; формирование  научного мышления, правильного понимания границ применимости, преимуществ и недостатков  графических методов решения задач базовая общеинженерная подготовка в области инженерной графики, как основного средства обмена технической информацией; выработка знаний и навыков, необходимых для чтения чертежей деталей и сборочных единиц, выполнения эскизов, рабочих чертежей деталей, составления конструкторской документации в соответствии с ЕСКД, ГОСТами; получение понятия о компьютерной графике на уровне пользователя; ознакомление студентов с современными методами создания чертежей и  выработка у них начальных навыков работы в графических редакторах на ПК.  </span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6543,
+      "fullname": "Начертательная геометрия и компьютерная графика 1, 1сем, ТСО-101Б (МТМ)",
+      "displayname": "Начертательная геометрия и компьютерная графика 1, 1сем, ТСО-101Б (МТМ)",
+      "shortname": "НГиКГ1 1сем МТМ-20",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850064,
+      "summary": "<p>Дисциплина Начертательная геометрия и компьютерная графика 1 является частью</p><p>Блока 1 Дисциплины дисциплин подготовки студентов по направлению подготовки</p><p>22.03.01 Материаловедение и технологии материалов. Дисциплина реализуется на</p><p>Ступино факультете «Московский авиационного института (национального</p><p>исследовательского университета)» кафедрой (кафедрами) ТАОМ.</p><p>Дисциплина нацелена на формирование следующих компетенций: ОПК-4 ,ПК-8 ,ПК-</p><p>17.</p><p>Содержание дисциплины охватывает круг вопросов, связанных с: профессиональной</p><p>инженерной деятельностью, и творческим мышлением.</p><p>Целями освоения дисциплины «Начертательная геометрия и компьютерная графика</p><p>1» являются :</p><p>профессиональная подготовка студентов с теоретической основой работы над</p><p>чертежом – языком техники, т.е. приобретение профессиональных навыков «технического</p><p>общения» посредством графических изображений;</p><p>выработка у студентов при работе с чертежами навыков владения приемами решения</p><p>метрических и позиционных задач графическими методами;</p><p>решение прямой и обратной задачи;</p><p>развитие пространственного представления и воображения, конструктивно-</p><p>геометрического мышления;</p><p>умение решать задачи, связанные с пространственными объектами;</p><p>формирование научного мышления, правильного понимания границ применимости,</p><p>преимуществ и недостатков графических методов решения задач</p><p>базовая общеинженерная подготовка в области инженерной графики, как основного</p><p>средства обмена технической информацией.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "НАЧ ГЕОМ.jpg",
+          "filepath": "/",
+          "filesize": 94164,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/239114/course/overviewfiles/%D0%9D%D0%90%D0%A7%20%D0%93%D0%95%D0%9E%D0%9C.jpg",
+          "timemodified": 1663170857,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        },
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6546,
+      "fullname": "Технологическое оборудование, 7сем, МТМ-17",
+      "displayname": "Технологическое оборудование, 7сем, МТМ-17",
+      "shortname": "ТехнолОборуд 7сем МТМ-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850095,
+      "summary": "<p>В курсе рассматривается структура технологического оборудования, применяемого на промышленных предприятиях для реализации технологий пластической деформации металлов и сплавов. Подробно изучаются типичные представители основных групп оборудования: молоты, кривошипные и гидравлические прессы, прокатные станы. Физические и механические принципы их функционирования. Курс включает четыре лабораторных работы и завершается простым зачётом.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Заставка курса ТехОборудОМД.jpg",
+          "filepath": "/",
+          "filesize": 182433,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/239179/course/overviewfiles/%D0%97%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BA%D1%83%D1%80%D1%81%D0%B0%20%D0%A2%D0%B5%D1%85%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%9E%D0%9C%D0%94.jpg",
+          "timemodified": 1609088180,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 13459,
+          "fullname": "Овчинников Алексей Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6547,
+      "fullname": "Физика и механика деформируемых тел, 5сем, МТМ-18",
+      "displayname": "Физика и механика деформируемых тел, 5сем, МТМ-18",
+      "shortname": "ФиМДТ 5сем МТМ-18",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850098,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13459,
+          "fullname": "Овчинников Алексей Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6548,
+      "fullname": "Электропривод и системы управления, 6сем АТП-17",
+      "displayname": "Электропривод и системы управления, 6сем АТП-17",
+      "shortname": "ЭПиСУ 6сем АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850101,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6550,
+      "fullname": "МиТКМ 1, 7сем, Технология термической обработки, МТМ-17",
+      "displayname": "МиТКМ 1, 7сем, Технология термической обработки, МТМ-17",
+      "shortname": "МиТКМ1 7сем ТТО МТМ-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6552,
+      "fullname": "Новые конструкционные и функциональные материалы 8сем Ступино МТМ",
+      "displayname": "Новые конструкционные и функциональные материалы 8сем Ступино МТМ",
+      "shortname": "НКиФМ 8сем Ст МТМ",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6558,
+      "fullname": "Технология конструкционных материалов, 6сем ДЛА-18",
+      "displayname": "Технология конструкционных материалов, 6сем ДЛА-18",
+      "shortname": "ТКМ 6сем ДЛА-18",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850096,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6559,
+      "fullname": "Детали машин и основы конструирования, 5сем, МТМ-18",
+      "displayname": "Детали машин и основы конструирования, 5сем, МТМ-18",
+      "shortname": "ДМиОК 5сем МТМ-18",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14777,
+          "fullname": "Поляков Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6561,
+      "fullname": "Детали машин и основы конструирования, 5сем, ДЛА-18",
+      "displayname": "Детали машин и основы конструирования, 5сем, ДЛА-18",
+      "shortname": "ДМиОК 5сем ДЛА-18",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14777,
+          "fullname": "Поляков Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6562,
+      "fullname": "Системы автоматизированного проектирования, 6сем, АТП-19",
+      "displayname": "Системы автоматизированного проектирования, 6сем, АТП-19",
+      "shortname": "САПр 6сем  АТП-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14777,
+          "fullname": "Поляков Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6563,
+      "fullname": "Системы с ЧПУ, 6-7сем, АТП-17",
+      "displayname": "Системы с ЧПУ, 6-7сем, АТП-17",
+      "shortname": "СЧПУ 6-7сем АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14777,
+          "fullname": "Поляков Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6564,
+      "fullname": "Сопротивление материалов, 3сем, МТМ-19",
+      "displayname": "Сопротивление материалов, 3сем, МТМ-19",
+      "shortname": "СМ 3сем МТМ-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850080,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14777,
+          "fullname": "Поляков Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7908,
+      "fullname": "Итоговая гос. аттестация, МТМ ТАОМ",
+      "displayname": "Итоговая гос. аттестация, МТМ ТАОМ",
+      "shortname": "ГИА МТМ ТАОМ",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850045,
+      "summary": "<p>Курс предназначен для организации on-line защит ВКР группой ТСО-401Б-16 (МТМ).<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Защита ВКР.jpg",
+          "filepath": "/",
+          "filesize": 311201,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/371148/course/overviewfiles/%D0%97%D0%B0%D1%89%D0%B8%D1%82%D0%B0%20%D0%92%D0%9A%D0%A0.jpg",
+          "timemodified": 1589891585,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17188,
+          "fullname": "Габидуллин Эрнст Рустамович"
+        },
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        },
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        },
+        {
+          "id": 14777,
+          "fullname": "Поляков Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8189,
+      "fullname": "Учебная практика 2, 4сем, МТМ-18",
+      "displayname": "Учебная практика 2, 4сем, МТМ-18",
+      "shortname": "УчПрак2 4сем МТМ-18",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850097,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Заставка.jpg",
+          "filepath": "/",
+          "filesize": 127415,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/451820/course/overviewfiles/%D0%97%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0.jpg",
+          "timemodified": 1594279473,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10153,
+      "fullname": "Автоматизация управления жизненным циклом продукции, 7сем, АТП-17",
+      "displayname": "Автоматизация управления жизненным циклом продукции, 7сем, АТП-17",
+      "shortname": "АУЖЦП 7сем АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14777,
+          "fullname": "Поляков Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10154,
+      "fullname": "Автоматизированные системы технологической подготовки производства, 7сем, МТМ-17",
+      "displayname": "Автоматизированные системы технологической подготовки производства, 7сем, МТМ-17",
+      "shortname": "АС ТПП 7сем МТМ-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10155,
+      "fullname": "Автоматизированные системы технологической подготовки производства, 7сем, АТП-17",
+      "displayname": "Автоматизированные системы технологической подготовки производства, 7сем, АТП-17",
+      "shortname": "АС ТПП 7сем АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10156,
+      "fullname": "Автоматизированные системы управления технологическими процессами, 7сем, АТП-17",
+      "displayname": "Автоматизированные системы управления технологическими процессами, 7сем, АТП-17",
+      "shortname": "АСУ ТП 7сем АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13210,
+          "fullname": "Мамонов Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10157,
+      "fullname": "Базы данных, 5сем, МТМ-18",
+      "displayname": "Базы данных, 5сем, МТМ-18",
+      "shortname": "БД 5сем МТМ-18",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17189,
+          "fullname": "Грачев Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10158,
+      "fullname": "🚀 Введение в авиационную и ракетно-космическую технику, 1сем, МТМ АТП",
+      "displayname": "🚀 Введение в авиационную и ракетно-космическую технику, 1сем, МТМ АТП",
+      "shortname": "АРКТ 1сем МТМ АТП-20",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850037,
+      "summary": "<p>Содержание дисциплины охватывает круг вопросов, связанных с историей развития авиационной и ракетно-космической техники, основами теории полета, типами летательных аппаратов (ЛА) и их энергетическими установками, устройством и принципом функционирования авиационных и ракетных двигателей.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        },
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10159,
+      "fullname": "Вычислительные машины и сети, 7сем, МТМ-17",
+      "displayname": "Вычислительные машины и сети, 7сем, МТМ-17",
+      "shortname": "ВМиС 7сем МТМ-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17189,
+          "fullname": "Грачев Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10160,
+      "fullname": "Диагностика и надежность автоматизированных систем, 7сем, АТП-17",
+      "displayname": "Диагностика и надежность автоматизированных систем, 7сем, АТП-17",
+      "shortname": "ДиНад 7сем АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10162,
+      "fullname": "Инженерная графика, 1сем, ТСО-103Б (ДЛА)",
+      "displayname": "Инженерная графика, 1сем, ТСО-103Б (ДЛА)",
+      "shortname": "ИнжГраф 1сем ДЛА-20",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850046,
+      "summary": "<p></p><p>Дисциплина является частью \"Блока 1 Дисциплины\" дисциплин подготовки студентов по направлению подготовки 24.03.05 \"Двигатели летательных аппаратов\". Дисциплина реализуется на \"Ступино\" факультете \"Московский авиационного института (национального исследовательского университета)\" кафедрой (кафедрами) \"ТАОМ\".</p><p>Дисциплина нацелена на формирование следующих компетенций: \"ОПК-2, ДПК-26, ПК-1, ПК-2\". Содержание дисциплины охватывает круг вопросов, связанных с: \" профессиональной инженерной деятельностью, и творческим мышлением.</p><p>Целями освоения дисциплины являются : профессиональная подготовка студентов с теоретической основой работы над чертежом – языком техники, т.е. приобретение профессиональных навыков «технического общения» посредством графических изображений; выработка у студентов при работе с чертежами навыков владения приемами решения метрических  и позиционных задач графическими методами; решение прямой и обратной задачи; развитие пространственного представления и воображения, конструктивно-геометрического мышления; умение решать задачи, связанные с пространственными объектами; формирование  научного мышления, правильного понимания границ применимости, преимуществ и недостатков  графических методов решения задач базовая общеинженерная подготовка в области инженерной графики, как основного средства обмена технической информацией; выработка знаний и навыков, необходимых для чтения чертежей деталей и сборочных единиц, выполнения эскизов, рабочих чертежей деталей, составления конструкторской документации в соответствии с ЕСКД, ГОСТами; получение понятия о компьютерной графике на уровне пользователя; ознакомление студентов с современными методами создания чертежей и  выработка у них начальных навыков работы в графических редакторах на ПК.  </p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        },
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10163,
+      "fullname": "Материаловедение, 5сем, ДЛА-18",
+      "displayname": "Материаловедение, 5сем, ДЛА-18",
+      "shortname": "Мт 5сем ДЛА-18",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10164,
+      "fullname": "МиТКМ 1, 7сем, Курсовая работа, КШП, МТМ-17",
+      "displayname": "МиТКМ 1, 7сем, Курсовая работа, КШП, МТМ-17",
+      "shortname": "МиТКМ 1 7сем КР КШП МТМ-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13459,
+          "fullname": "Овчинников Алексей Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10165,
+      "fullname": "Метрология, стандартизация и сертификация",
+      "displayname": "Метрология, стандартизация и сертификация",
+      "shortname": "МСС 5сем МТМ АТП ИВТ-18",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850055,
+      "summary": "<p></p><p><b>Целью </b>освоения дисциплины (модуля)\n«Метрология, стандартизация и сертификация» является получение студентами\nзнаний об измерениях, методах и средствах обеспечения их единства и способах\nдостижения требуемой точности, о стандартизации и создании системы\nнормативно-технической документации, об управлении качеством продукции, о\nпринципах и методах сертификации продукции, о теоретической метрологи, квалиметрии,\nстандартизации и сертификации, а также обучение их практическим навыкам работы\nс нормативно-технической документацией и средствами измерения физических величин.</p>\n\n<p>Для достижения\nпоставленной цели при изучении дисциплины решаются следующие <b>задачи</b>: \n</p>\n\n<p>-        \nИзучение физических величин, методов и средств их измерений.</p>\n\n<p>-        \nОсвоение методов оценки погрешности измерений, обработка\nрезультатов, выбор средств измерений.</p>\n\n<p>-        \nОзнакомление с основами обеспечения единства измерений.</p>\n\n<p>-        \nИзучение основ стандартизации, сертификации и взаимозаменяемости.</p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17192,
+          "fullname": "Щугорев Юрий Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10166,
+      "fullname": "Начертательная геометрия, 1сем, ТСО-103Б (ДЛА)",
+      "displayname": "Начертательная геометрия, 1сем, ТСО-103Б (ДЛА)",
+      "shortname": "НГ 1сем ДЛА",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850066,
+      "summary": "<p></p><p>Дисциплина является частью \"Блока 1 Дисциплины\" дисциплин подготовки студентов по направлению подготовки 24.03.05 \"Двигатели летательных аппаратов\". Дисциплина реализуется на \"Ступино\" факультете \"Московский авиационного института (национального исследовательского университета)\" кафедрой (кафедрами) \"ТАОМ\".</p><p>Дисциплина нацелена на формирование следующих компетенций: \"ОПК-2, ДПК-26, ПК-1, ПК-2\". Содержание дисциплины охватывает круг вопросов, связанных с: \" профессиональной инженерной деятельностью, и творческим мышлением.</p><p>Целями освоения дисциплины являются : профессиональная подготовка студентов с теоретической основой работы над чертежом – языком техники, т.е. приобретение профессиональных навыков «технического общения» посредством графических изображений; выработка у студентов при работе с чертежами навыков владения приемами решения метрических  и позиционных задач графическими методами; решение прямой и обратной задачи; развитие пространственного представления и воображения, конструктивно-геометрического мышления; умение решать задачи, связанные с пространственными объектами; формирование  научного мышления, правильного понимания границ применимости, преимуществ и недостатков  графических методов решения задач базовая общеинженерная подготовка в области инженерной графики, как основного средства обмена технической информацией; выработка знаний и навыков, необходимых для чтения чертежей деталей и сборочных единиц, выполнения эскизов, рабочих чертежей деталей, составления конструкторской документации в соответствии с ЕСКД, ГОСТами; получение понятия о компьютерной графике на уровне пользователя; ознакомление студентов с современными методами создания чертежей и  выработка у них начальных навыков работы в графических редакторах на ПК.  </p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "НАЧ ГЕОМ.jpg",
+          "filepath": "/",
+          "filesize": 94164,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/548743/course/overviewfiles/%D0%9D%D0%90%D0%A7%20%D0%93%D0%95%D0%9E%D0%9C.jpg",
+          "timemodified": 1663170926,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        },
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10167,
+      "fullname": "Начертательная геометрия и компьютерная графика 2, 3сем, МТМ-19",
+      "displayname": "Начертательная геометрия и компьютерная графика 2, 3сем, МТМ-19",
+      "shortname": "НГиКГ2 3сем МТМ-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850065,
+      "summary": "<p>Дисциплина Начертательная геометрия и компьютерная графика 2 является частью Блока</p><p>1 Дисциплины дисциплин подготовки студентов по направлению подготовки</p><p>22.03.01 Материаловедение и технологии материалов. Дисциплина реализуется на Ступино</p><p>факультете «Московский авиационного института (национального исследовательского</p><p>университета)» кафедрой (кафедрами) ТАОМ.</p><p>Дисциплина нацелена на формирование следующих компетенций: ПК-8 ,ПК-17.</p><p>Содержание дисциплины охватывает круг вопросов, связанных с: профессиональной</p><p>инженерной деятельностью, и творческим мышлением.</p><p>Целями освоения дисциплины являются :</p><p>профессиональная подготовка студентов с теоретической основой работы над чертежом –</p><p>языком техники, т.е. приобретение профессиональных навыков «технического общения»</p><p>посредством графических изображений;</p><p>выработка у студентов при работе с чертежами навыков владения приемами решения</p><p>метрических и позиционных задач графическими методами;</p><p>решение прямой и обратной задачи;</p><p>развитие пространственного представления и воображения, конструктивно-</p><p>геометрического мышления;</p><p>умение решать задачи, связанные с пространственными объектами;</p><p>формирование научного мышления, правильного понимания границ применимости,</p><p>преимуществ и недостатков графических методов решения задач</p><p>базовая общеинженерная подготовка в области инженерной графики, как основного</p><p>средства обмена технической информацией.</p><p>базовая общеинженерная подготовка в области инженерной графики, как основного</p><p>средства обмена технической информацией;</p><p>выработка знаний и навыков, необходимых для чтения чертежей деталей и сборочных</p><p>единиц, выполнения эскизов, рабочих чертежей деталей, составления конструкторской</p><p>документации в соответствии с ЕСКД, ГОСТами;</p><p>получение понятия о компьютерной графике на уровне пользователя;</p><p>ознакомление студентов с современными методами создания чертежей и выработка у них</p><p>начальных навыков работы в графических редакторах на ПК.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10168,
+      "fullname": "Организация инженерного труда",
+      "displayname": "Организация инженерного труда",
+      "shortname": "ОИТ 7сем МТМ-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17192,
+          "fullname": "Щугорев Юрий Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10169,
+      "fullname": "Программное обеспечение АСУ ТП, 7сем, АТП-17",
+      "displayname": "Программное обеспечение АСУ ТП, 7сем, АТП-17",
+      "shortname": "ПО АСУ ТП 7сем АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13210,
+          "fullname": "Мамонов Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10170,
+      "fullname": "Сопротивление материалов, 3сем, АТП-19",
+      "displayname": "Сопротивление материалов, 3сем, АТП-19",
+      "shortname": "СМ 3сем АТП-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850078,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14777,
+          "fullname": "Поляков Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10171,
+      "fullname": "Сопротивление материалов, 3сем, ДЛА-19",
+      "displayname": "Сопротивление материалов, 3сем, ДЛА-19",
+      "shortname": "СМ 3сем ДЛА-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850079,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14777,
+          "fullname": "Поляков Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10172,
+      "fullname": "Средства автоматизации и управления, 7сем, АТП-17",
+      "displayname": "Средства автоматизации и управления, 7сем, АТП-17",
+      "shortname": "САиУ 7сем АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850081,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13459,
+          "fullname": "Овчинников Алексей Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10173,
+      "fullname": "Теория механизмов и машин, 3сем, ДЛА-19",
+      "displayname": "Теория механизмов и машин, 3сем, ДЛА-19",
+      "shortname": "ТММ 3сем ДЛА-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850091,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17188,
+          "fullname": "Габидуллин Эрнст Рустамович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10174,
+      "fullname": "Физические методы исследования материалов, 7сем, МТМ-17",
+      "displayname": "Физические методы исследования материалов, 7сем, МТМ-17",
+      "shortname": "ФМИМ 7сем МТМ-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850099,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13459,
+          "fullname": "Овчинников Алексей Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10319,
+      "fullname": "Зачёт, Пименов С.С.",
+      "displayname": "Зачёт, Пименов С.С.",
+      "shortname": "ЗачПименов",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850028,
+      "summary": "<p>Промежуточный контроль и сдача задолженностей по дисциплинам Пименова С.С.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10639,
+      "fullname": "Новые конструкционные и функциональные материалы, 8сем, МТМ-17",
+      "displayname": "Новые конструкционные и функциональные материалы, 8сем, МТМ-17",
+      "shortname": "НКиФМ 8сем МТМ-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10642,
+      "fullname": "МиТКМ 1, 6сем, Кузнечно-штамповочное производство, МТМ-18",
+      "displayname": "МиТКМ 1, 6сем, Кузнечно-штамповочное производство, МТМ-18",
+      "shortname": "МиТКМ1 6сем КШП МТМ-18",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10643,
+      "fullname": "МиТКМ 2, 8сем, Технология термообработки, МТМ-17",
+      "displayname": "МиТКМ 2, 8сем, Технология термообработки, МТМ-17",
+      "shortname": "МиТКМ 2 8сем ТТО МТМ-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10644,
+      "fullname": "МиТКМ 2, 8сем, Цветные металлы и сплавы, МТМ-17",
+      "displayname": "МиТКМ 2, 8сем, Цветные металлы и сплавы, МТМ-17",
+      "shortname": "МиТКМ 2, 8сем, ЦвМетСплавы, МТМ-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11502,
+          "fullname": "Белова Светлана Борисовна"
+        },
+        {
+          "id": 14776,
+          "fullname": "Пименов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10645,
+      "fullname": "Материаловедение и технологии конструкционных материалов, 7-8сем, ДЛАвеч-17",
+      "displayname": "Материаловедение и технологии конструкционных материалов, 7-8сем, ДЛАвеч-17",
+      "shortname": "МиТКМ 7-8сем ДЛАвеч-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10646,
+      "fullname": "Детали машин и основы конструирования, 6-7сем, ДЛАвеч-17",
+      "displayname": "Детали машин и основы конструирования, 6-7сем, ДЛАвеч-17",
+      "shortname": "ДМиОК 6-7сем ДЛАвеч-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10647,
+      "fullname": "Сопротивление материалов, 4-5сем, ДЛАвеч-17",
+      "displayname": "Сопротивление материалов, 4-5сем, ДЛАвеч-17",
+      "shortname": "СопроМат 4-5сем ДЛАвеч-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17188,
+          "fullname": "Габидуллин Эрнст Рустамович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10655,
+      "fullname": "Интегрированные системы АСУ ТП, 8сем, АТП-17",
+      "displayname": "Интегрированные системы АСУ ТП, 8сем, АТП-17",
+      "shortname": "ИнтСисАСУТП 8сем АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13210,
+          "fullname": "Мамонов Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10658,
+      "fullname": "Управление качеством",
+      "displayname": "Управление качеством",
+      "shortname": "УК 8сем АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17192,
+          "fullname": "Щугорев Юрий Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10659,
+      "fullname": "Итоговая гос. аттестация, АТП ТАОМ",
+      "displayname": "Итоговая гос. аттестация, АТП ТАОМ",
+      "shortname": "ГИА АТП ТАОМ",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10676,
+      "fullname": "Производственная практика",
+      "displayname": "Производственная практика",
+      "shortname": "ПроизвПр 6сем МТМ-18",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17192,
+          "fullname": "Щугорев Юрий Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10679,
+      "fullname": "Научно-исследовательская работа, 8сем, АТП-17",
+      "displayname": "Научно-исследовательская работа, 8сем, АТП-17",
+      "shortname": "НИР 8сем АТП-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17191,
+          "fullname": "Мамонов Александр Сергеевич"
+        },
+        {
+          "id": 13210,
+          "fullname": "Мамонов Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10683,
+      "fullname": "Научно-исследовательская работа, 8сем, МТМ-17",
+      "displayname": "Научно-исследовательская работа, 8сем, МТМ-17",
+      "shortname": "НИР 8сем МТМ-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10684,
+      "fullname": "Производственная практика, 6сем, АТП-19",
+      "displayname": "Производственная практика, 6сем, АТП-19",
+      "shortname": "ПроизвПр 6сем АТП-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10726,
+      "fullname": "Преддипломная практика",
+      "displayname": "Преддипломная практика",
+      "shortname": "ПрДиплПракт 8сем МТМ-17",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17192,
+          "fullname": "Щугорев Юрий Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10727,
+      "fullname": "Преддипломная практика, 8сем, АТП-17",
+      "displayname": "Преддипломная практика, 8сем, АТП-17",
+      "shortname": "ПрДиплПр 8сем АТП-18",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17191,
+          "fullname": "Мамонов Александр Сергеевич"
+        },
+        {
+          "id": 13210,
+          "fullname": "Мамонов Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10728,
+      "fullname": "Учебная практика 2, 4сем, МТМ-19",
+      "displayname": "Учебная практика 2, 4сем, МТМ-19",
+      "shortname": "УчПракт2 4сем МТМ-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10731,
+      "fullname": "Учебная практика 2, 4сем, АТП-19",
+      "displayname": "Учебная практика 2, 4сем, АТП-19",
+      "shortname": "УчПракт2 4сем АТП-19",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17191,
+          "fullname": "Мамонов Александр Сергеевич"
+        },
+        {
+          "id": 13210,
+          "fullname": "Мамонов Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10751,
+      "fullname": "Ознакомительная практика 1, 2сем",
+      "displayname": "Ознакомительная практика 1, 2сем",
+      "shortname": "УчПракт1, 2сем ",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        },
+        {
+          "id": 13459,
+          "fullname": "Овчинников Алексей Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10752,
+      "fullname": "Учебная практика 1, 2сем, АТП-20",
+      "displayname": "Учебная практика 1, 2сем, АТП-20",
+      "shortname": "УчПракт1 2сем АТП-20",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17191,
+          "fullname": "Мамонов Александр Сергеевич"
+        },
+        {
+          "id": 13210,
+          "fullname": "Мамонов Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11996,
+      "fullname": "Детали машин и основы конструирования, МТМ-19, 4 с.",
+      "displayname": "Детали машин и основы конструирования, МТМ-19, 4 с.",
+      "shortname": "ДМиОК МТМ-19 4 с",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14777,
+          "fullname": "Поляков Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11997,
+      "fullname": "Детали машин и основы конструирования, АТП-19, 4 с.",
+      "displayname": "Детали машин и основы конструирования, АТП-19, 4 с.",
+      "shortname": "ДМиОК АТП-19 4 с",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14777,
+          "fullname": "Поляков Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11998,
+      "fullname": "Детали машин и основы конструирования, ДЛА-19, 4 с.",
+      "displayname": "Детали машин и основы конструирования, ДЛА-19, 4 с.",
+      "shortname": "ДМиОК ДЛА-19 4 с",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14777,
+          "fullname": "Поляков Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11999,
+      "fullname": "Детали машин и основы конструирования, МТМ-18, 6 с.",
+      "displayname": "Детали машин и основы конструирования, МТМ-18, 6 с.",
+      "shortname": "ДМиОК МТМ-18, 6 с",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14777,
+          "fullname": "Поляков Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12000,
+      "fullname": "Сопротивление материалов, 4 сем. (МТМ-19 и АТП-19)",
+      "displayname": "Сопротивление материалов, 4 сем. (МТМ-19 и АТП-19)",
+      "shortname": "СопроМат МТМ АТП-19 4 с",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850003,
+      "summary": "<p></p><p>Дисциплина\n«Сопротивление материалов» входит в цикл математических и естественных наук и\nтесно связана с физикой, высшей математикой и теоретической механикой. Знания и\nнавыки, полученные при освоении прикладной механики, используются при\nдальнейшем изучении дисциплины «Детали машин», и ряда других дисциплин,\nнаправленных на решение задач подготовки специалистов.</p>\n\n<p>Для усвоения\nстудентами курса «Сопротивления материалов» необходимо предварительное изучение\nследующих разделов смежных дисциплин:</p>\n\n<p>- из курса\nвысшей математики - правила построения и исследования графиков функций, понятия\nкривизны и радиуса кривизны, основные понятия и операции векторной алгебры,\nматрицы и операции над матрицами, дифференцирование и интегрирование функций,\nгеометрическая интерпретация производной, разложение функций в ряды, решение\nдифференциальных уравнений, основы теории вероятности и математической\nстатистики;</p>\n\n<p>- из курса\nфизики - понятия о силе, работе, мощности и энергии, законы сохранения энергии,\nзаконы Ньютона, законы трения;</p>\n\n<p>- из курса\nтеоретическая механика - понятие о системе сходящихся сил, системе параллельных\nсил и пар, системе пар и сил, как угодно расположенных на плоскости и в\nпространстве.</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Титул — копия.jpg",
+          "filepath": "/",
+          "filesize": 221997,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/640042/course/overviewfiles/%D0%A2%D0%B8%D1%82%D1%83%D0%BB%20%E2%80%94%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg",
+          "timemodified": 1618491679,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14777,
+          "fullname": "Поляков Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12490,
+      "fullname": "Информационно-компьютерные технологии в проектировании, 2 сем, МТМ",
+      "displayname": "Информационно-компьютерные технологии в проектировании, 2 сем, МТМ",
+      "shortname": "ИКТПр,2с,МТМ",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11557,
+          "fullname": "Нестеров Павел Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12709,
+      "fullname": "Сопромат-2020 г.н. (МТМ, АТП и ДЛА), 3 сем",
+      "displayname": "Сопромат-2020 г.н. (МТМ, АТП и ДЛА), 3 сем",
+      "shortname": "СопроМат3сем МТМ АТП ДЛА",
+      "categoryid": 149,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4850001,
+      "summary": "<p></p><p>Дисциплина «Сопротивление материалов» входит в цикл математических и естественных наук и тесно связана с физикой, высшей математикой и теоретической механикой. Знания и навыки, полученные при освоении сопротивления материалов, используются при дальнейшем изучении дисциплин «Детали машин», \"Основы проектирования машин и механизмов\" и ряда других дисциплин, направленных на решение задач подготовки специалистов.</p><p>Для усвоения студентами курса «Сопротивления материалов» необходимо предварительное изучение следующих разделов смежных дисциплин:</p><p>- из курса высшей математики - правила построения и исследования графиков функций, понятия кривизны и радиуса кривизны, основные понятия и операции векторной алгебры, матрицы и операции над матрицами, дифференцирование и интегрирование функций, геометрическая интерпретация производной, разложение функций в ряды, решение дифференциальных уравнений, основы теории вероятности и математической статистики;</p><p>- из курса физики - понятия о силе, работе, мощности и энергии, законы сохранения энергии, законы Ньютона, законы трения;</p><p>- из курса теоретическая механика - понятие о системе сходящихся сил, системе параллельных сил и пар, системе пар и сил, как угодно расположенных на плоскости и в пространстве.</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "219339-2.jpg",
+          "filepath": "/",
+          "filesize": 141806,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/702601/course/overviewfiles/219339-2.jpg",
+          "timemodified": 1634456794,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14777,
+          "fullname": "Поляков Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

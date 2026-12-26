@@ -1,0 +1,1467 @@
+{
+  "courses": [
+    {
+      "id": 14537,
+      "fullname": "Документы ",
+      "displayname": "Документы ",
+      "shortname": "Документы (ТЭЛ)",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 56536,
+          "fullname": "Банаева Людмила Николаевна"
+        },
+        {
+          "id": 57861,
+          "fullname": "Белов Федор Рудольфович"
+        },
+        {
+          "id": 84976,
+          "fullname": "Блоцкая Наталья Сергеевна"
+        },
+        {
+          "id": 56530,
+          "fullname": "Гладких Ольга Николаевна"
+        },
+        {
+          "id": 56540,
+          "fullname": "Ершова Елена Гарриковна"
+        },
+        {
+          "id": 84975,
+          "fullname": "Зверева Маргарита Сергеевна"
+        },
+        {
+          "id": 56531,
+          "fullname": "Ильченко Наталия Львовна"
+        },
+        {
+          "id": 16900,
+          "fullname": "Килярский Владимир Данилович"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 57514,
+          "fullname": "Лебедев Сергей Николаевич"
+        },
+        {
+          "id": 58686,
+          "fullname": "Пантелеев Владимир Владимирович"
+        },
+        {
+          "id": 58655,
+          "fullname": "Сухобок Александр Николаевич"
+        },
+        {
+          "id": 86755,
+          "fullname": "Сухов Александр Юрьевич"
+        },
+        {
+          "id": 86760,
+          "fullname": "Тимашева Дильбар Даяновна"
+        },
+        {
+          "id": 86754,
+          "fullname": "Тимченко Алексей Юрьевич"
+        },
+        {
+          "id": 58656,
+          "fullname": "Тихонов Валерий Михайлович"
+        },
+        {
+          "id": 48495,
+          "fullname": "Тоболина Татьяна Анатольевна"
+        },
+        {
+          "id": 46587,
+          "fullname": "Яковлев Святослав Аркадьевич"
+        },
+        {
+          "id": 41859,
+          "fullname": "Соломатин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14648,
+      "fullname": "БД.01 Русский язык",
+      "displayname": "БД.01 Русский язык",
+      "shortname": "БД.01",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56536,
+          "fullname": "Банаева Людмила Николаевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14649,
+      "fullname": "БД.02 Литература",
+      "displayname": "БД.02 Литература",
+      "shortname": "БД.02",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56536,
+          "fullname": "Банаева Людмила Николаевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14650,
+      "fullname": "БД.03 Иностранный язык",
+      "displayname": "БД.03 Иностранный язык",
+      "shortname": "БД.03",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56536,
+          "fullname": "Банаева Людмила Николаевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14651,
+      "fullname": "БД.04 История",
+      "displayname": "БД.04 История",
+      "shortname": "БД.04",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 58686,
+          "fullname": "Пантелеев Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14652,
+      "fullname": "БД.05 Обществознание",
+      "displayname": "БД.05 Обществознание",
+      "shortname": "БД.05",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56542,
+          "fullname": "Калишенко Валентина Дмитриевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14653,
+      "fullname": "БД.06 Химия",
+      "displayname": "БД.06 Химия",
+      "shortname": "БД.06",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56531,
+          "fullname": "Ильченко Наталия Львовна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14654,
+      "fullname": "БД.07 Биология",
+      "displayname": "БД.07 Биология",
+      "shortname": "БД.07",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14655,
+      "fullname": "БД.09 Физическая культура",
+      "displayname": "БД.09 Физическая культура",
+      "shortname": "Физкультура 1 курс",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 86756,
+          "fullname": "Бородкин Евгений Юрьевич"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14656,
+      "fullname": "БД.10 Основы безопасности и защиты Родины",
+      "displayname": "БД.10 Основы безопасности и защиты Родины",
+      "shortname": "ОБЖ",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 86755,
+          "fullname": "Сухов Александр Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14659,
+      "fullname": "БД.11 Информатика",
+      "displayname": "БД.11 Информатика",
+      "shortname": "Информатика 1 курс",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 86760,
+          "fullname": "Тимашева Дильбар Даяновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14661,
+      "fullname": "БД.08 География",
+      "displayname": "БД.08 География",
+      "shortname": "География",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14662,
+      "fullname": "ОГСЭ.01 Основы философии",
+      "displayname": "ОГСЭ.01 Основы философии",
+      "shortname": "ОГСЭ.01",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57861,
+          "fullname": "Белов Федор Рудольфович"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14663,
+      "fullname": "ОГСЭ.02 История",
+      "displayname": "ОГСЭ.02 История",
+      "shortname": "ОГСЭ.02",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 58686,
+          "fullname": "Пантелеев Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14664,
+      "fullname": "ОГСЭ.04 Физическая культура",
+      "displayname": "ОГСЭ.04 Физическая культура",
+      "shortname": "ОГСЭ.04",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 86756,
+          "fullname": "Бородкин Евгений Юрьевич"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14665,
+      "fullname": "ОГСЭ.03 Иностранный язык",
+      "displayname": "ОГСЭ.03 Иностранный язык",
+      "shortname": "ОГСЭ.03",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56536,
+          "fullname": "Банаева Людмила Николаевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14666,
+      "fullname": "ОГСЭ.05 Основы социологии и политологии",
+      "displayname": "ОГСЭ.05 Основы социологии и политологии",
+      "shortname": "ОГСЭ.05",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57861,
+          "fullname": "Белов Федор Рудольфович"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14667,
+      "fullname": "ЕН.01 Математика",
+      "displayname": "ЕН.01 Математика",
+      "shortname": "ЕН.01",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 86752,
+          "fullname": "Гусарова Татьяна Валерьевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14668,
+      "fullname": "ЕН.02 Информатика",
+      "displayname": "ЕН.02 Информатика",
+      "shortname": "ЕН.02",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 86760,
+          "fullname": "Тимашева Дильбар Даяновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14669,
+      "fullname": "ЕН.03 Химия",
+      "displayname": "ЕН.03 Химия",
+      "shortname": "ЕН.03",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84975,
+          "fullname": "Зверева Маргарита Сергеевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14670,
+      "fullname": "ОП.01 Авиационное законодательство",
+      "displayname": "ОП.01 Авиационное законодательство",
+      "shortname": "ОП.01",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 86754,
+          "fullname": "Тимченко Алексей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14671,
+      "fullname": "ОП.02 Инженерная графика",
+      "displayname": "ОП.02 Инженерная графика",
+      "shortname": "ОП.02",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 92217,
+          "fullname": "Чеха Татьяна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14672,
+      "fullname": "ОП.03  Гидравлика",
+      "displayname": "ОП.03  Гидравлика",
+      "shortname": "ОП.03",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84975,
+          "fullname": "Зверева Маргарита Сергеевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14673,
+      "fullname": "ОП.04 Аэродинамика летательных аппаратов",
+      "displayname": "ОП.04 Аэродинамика летательных аппаратов",
+      "shortname": "ОП.04 ",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84975,
+          "fullname": "Зверева Маргарита Сергеевна"
+        },
+        {
+          "id": 17888,
+          "fullname": "Красавин Егор Эдуардович"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14674,
+      "fullname": "ОП.05 Теория двигателей летательных аппаратов",
+      "displayname": "ОП.05 Теория двигателей летательных аппаратов",
+      "shortname": "ОП.05",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 86754,
+          "fullname": "Тимченко Алексей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14675,
+      "fullname": "ОП.06 Основы конструкции летательных аппаратов",
+      "displayname": "ОП.06 Основы конструкции летательных аппаратов",
+      "shortname": "ОП.06",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84975,
+          "fullname": "Зверева Маргарита Сергеевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14676,
+      "fullname": "ОП.07 Основы конструкции двигателей летательных аппаратов",
+      "displayname": "ОП.07 Основы конструкции двигателей летательных аппаратов",
+      "shortname": "ОП.07",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 86754,
+          "fullname": "Тимченко Алексей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14677,
+      "fullname": "ОП.08 Метрология, стандартизация и подтверждение качества",
+      "displayname": "ОП.08 Метрология, стандартизация и подтверждение качества",
+      "shortname": "ОП.08",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84976,
+          "fullname": "Блоцкая Наталья Сергеевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14678,
+      "fullname": "ОП.09 Безопасность жизнедеятельности",
+      "displayname": "ОП.09 Безопасность жизнедеятельности",
+      "shortname": "ОП.09",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 86755,
+          "fullname": "Сухов Александр Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14679,
+      "fullname": "ОП.10 Техническая механика",
+      "displayname": "ОП.10 Техническая механика",
+      "shortname": "ОП.10",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14680,
+      "fullname": "ОП.11 Электротехника и электроника",
+      "displayname": "ОП.11 Электротехника и электроника",
+      "shortname": "ОП.11",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 58656,
+          "fullname": "Тихонов Валерий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14681,
+      "fullname": "ОП.12 Материаловедение",
+      "displayname": "ОП.12 Материаловедение",
+      "shortname": "ОП.12",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 58655,
+          "fullname": "Сухобок Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14682,
+      "fullname": "ОП.13 Авиационная безопасность",
+      "displayname": "ОП.13 Авиационная безопасность",
+      "shortname": "ОП.13",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 86754,
+          "fullname": "Тимченко Алексей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14683,
+      "fullname": "ОП.14 Введение в специальность",
+      "displayname": "ОП.14 Введение в специальность",
+      "shortname": "ОП.14",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 86754,
+          "fullname": "Тимченко Алексей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14684,
+      "fullname": "МДК.01.01 Техническая эксплуатация и ремонт летательных аппаратов и двигателей",
+      "displayname": "МДК.01.01 Техническая эксплуатация и ремонт летательных аппаратов и двигателей",
+      "shortname": "МДК.01.01",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 86754,
+          "fullname": "Тимченко Алексей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14685,
+      "fullname": "МДК.01.02 Техническая эксплуатация и ремонт функциональных систем летательных аппаратов",
+      "displayname": "МДК.01.02 Техническая эксплуатация и ремонт функциональных систем летательных аппаратов",
+      "shortname": "МДК.01.02",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 86754,
+          "fullname": "Тимченко Алексей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14686,
+      "fullname": "УП.01.01 Учебная практика по модулю Эксплуатация и техническое обслуживание летательных аппаратов базового типа, их двигателей и функциональных систем",
+      "displayname": "УП.01.01 Учебная практика по модулю Эксплуатация и техническое обслуживание летательных аппаратов базового типа, их двигателей и функциональных систем",
+      "shortname": "УП.01.01",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14687,
+      "fullname": "ПП.01.01 Производственная практика по модулю Эксплуатация и техническое обслуживание летательных аппаратов базового типа, их двигателей и функциональных систем",
+      "displayname": "ПП.01.01 Производственная практика по модулю Эксплуатация и техническое обслуживание летательных аппаратов базового типа, их двигателей и функциональных систем",
+      "shortname": "ПП.01.01",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14688,
+      "fullname": "МДК.02.01 Обеспечение безопасности полетов и эффективности профессиональной деятельности",
+      "displayname": "МДК.02.01 Обеспечение безопасности полетов и эффективности профессиональной деятельности",
+      "shortname": "МДК.02.01",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14689,
+      "fullname": "УП.02.01 Учебная практика по модулю Организация и управление работой структурного подразделения",
+      "displayname": "УП.02.01 Учебная практика по модулю Организация и управление работой структурного подразделения",
+      "shortname": "УП.02.01",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14690,
+      "fullname": "ПП.02.01 Производственная практика по модулю Организация и управление работой структурного подразделения",
+      "displayname": "ПП.02.01 Производственная практика по модулю Организация и управление работой структурного подразделения",
+      "shortname": "ПП.02.01",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14691,
+      "fullname": "МДК.03.01 Подготовка ро рабочей профессии 10005 Авиационный механик по планеру и двигателям",
+      "displayname": "МДК.03.01 Подготовка ро рабочей профессии 10005 Авиационный механик по планеру и двигателям",
+      "shortname": "МДК.03.0",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 58655,
+          "fullname": "Сухобок Александр Николаевич"
+        },
+        {
+          "id": 86754,
+          "fullname": "Тимченко Алексей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14692,
+      "fullname": "УП.03.01 Учебная практика по модулю Выполнение работ по одной или нескольким профессиям рабочих, должностям служащих",
+      "displayname": "УП.03.01 Учебная практика по модулю Выполнение работ по одной или нескольким профессиям рабочих, должностям служащих",
+      "shortname": "УП.03.01",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 86754,
+          "fullname": "Тимченко Алексей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14693,
+      "fullname": "ПП.03.01 Производственная практика по модулю Выполнение работ по одной или нескольким профессиям рабочих, должностям служащих",
+      "displayname": "ПП.03.01 Производственная практика по модулю Выполнение работ по одной или нескольким профессиям рабочих, должностям служащих",
+      "shortname": "ПП.03.01",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14935,
+      "fullname": "БД.12 Индивидуальный проект",
+      "displayname": "БД.12 Индивидуальный проект",
+      "shortname": "Индивидуальный проект",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84975,
+          "fullname": "Зверева Маргарита Сергеевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14936,
+      "fullname": "ПД.01 Математика",
+      "displayname": "ПД.01 Математика",
+      "shortname": "Математика 1 курс",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 86760,
+          "fullname": "Тимашева Дильбар Даяновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14937,
+      "fullname": "ПД.02 Физика",
+      "displayname": "ПД.02 Физика",
+      "shortname": "Физика ",
+      "categoryid": 717,
+      "categoryname": "25.02.01 Техническая эксплуатация летательных аппаратов и двигателей",
+      "sortorder": 5250015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56540,
+          "fullname": "Ершова Елена Гарриковна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,1453 @@
+{
+  "courses": [
+    {
+      "id": 14538,
+      "fullname": "Документы ",
+      "displayname": "Документы ",
+      "shortname": "Документы (ТЭП)",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 56536,
+          "fullname": "Банаева Людмила Николаевна"
+        },
+        {
+          "id": 57861,
+          "fullname": "Белов Федор Рудольфович"
+        },
+        {
+          "id": 84976,
+          "fullname": "Блоцкая Наталья Сергеевна"
+        },
+        {
+          "id": 56530,
+          "fullname": "Гладких Ольга Николаевна"
+        },
+        {
+          "id": 56540,
+          "fullname": "Ершова Елена Гарриковна"
+        },
+        {
+          "id": 84975,
+          "fullname": "Зверева Маргарита Сергеевна"
+        },
+        {
+          "id": 56531,
+          "fullname": "Ильченко Наталия Львовна"
+        },
+        {
+          "id": 16900,
+          "fullname": "Килярский Владимир Данилович"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 57514,
+          "fullname": "Лебедев Сергей Николаевич"
+        },
+        {
+          "id": 58686,
+          "fullname": "Пантелеев Владимир Владимирович"
+        },
+        {
+          "id": 58655,
+          "fullname": "Сухобок Александр Николаевич"
+        },
+        {
+          "id": 86755,
+          "fullname": "Сухов Александр Юрьевич"
+        },
+        {
+          "id": 86760,
+          "fullname": "Тимашева Дильбар Даяновна"
+        },
+        {
+          "id": 86754,
+          "fullname": "Тимченко Алексей Юрьевич"
+        },
+        {
+          "id": 58656,
+          "fullname": "Тихонов Валерий Михайлович"
+        },
+        {
+          "id": 48495,
+          "fullname": "Тоболина Татьяна Анатольевна"
+        },
+        {
+          "id": 41859,
+          "fullname": "Соломатин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14699,
+      "fullname": "БД.01 Русский язык",
+      "displayname": "БД.01 Русский язык",
+      "shortname": "БД 01",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56530,
+          "fullname": "Гладких Ольга Николаевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14700,
+      "fullname": "БД.02 Литература",
+      "displayname": "БД.02 Литература",
+      "shortname": "БД 02",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56530,
+          "fullname": "Гладких Ольга Николаевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14701,
+      "fullname": "БД.03 Иностранный язык",
+      "displayname": "БД.03 Иностранный язык",
+      "shortname": "БД 03",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56536,
+          "fullname": "Банаева Людмила Николаевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14702,
+      "fullname": "БД.04 История",
+      "displayname": "БД.04 История",
+      "shortname": "БД 04",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56543,
+          "fullname": "Кондрашкина Ольга Ивановна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14703,
+      "fullname": "БД.05 Обществознание",
+      "displayname": "БД.05 Обществознание",
+      "shortname": "БД 05",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56542,
+          "fullname": "Калишенко Валентина Дмитриевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14704,
+      "fullname": "БД.06 Естествознание",
+      "displayname": "БД.06 Естествознание",
+      "shortname": "БД 06",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56531,
+          "fullname": "Ильченко Наталия Львовна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14705,
+      "fullname": "БД.07 Астрономия",
+      "displayname": "БД.07 Астрономия",
+      "shortname": "БД 07",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14706,
+      "fullname": "БД.08 Физическая культура",
+      "displayname": "БД.08 Физическая культура",
+      "shortname": "БД 08",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14707,
+      "fullname": "БД.09 Основы безопасности жизнедеятельности",
+      "displayname": "БД.09 Основы безопасности жизнедеятельности",
+      "shortname": "БД 09",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14708,
+      "fullname": "БД 10 Родной язык",
+      "displayname": "БД 10 Родной язык",
+      "shortname": "БД 10",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56530,
+          "fullname": "Гладких Ольга Николаевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14709,
+      "fullname": "ПД.01 Математика",
+      "displayname": "ПД.01 Математика",
+      "shortname": "ПД 01",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14710,
+      "fullname": "ПД.02 Информатика",
+      "displayname": "ПД.02 Информатика",
+      "shortname": "ПД 02",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 86760,
+          "fullname": "Тимашева Дильбар Даяновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14711,
+      "fullname": "ПД.03 Физика",
+      "displayname": "ПД.03 Физика",
+      "shortname": "ПД 03 ",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56540,
+          "fullname": "Ершова Елена Гарриковна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14712,
+      "fullname": "География",
+      "displayname": "География",
+      "shortname": "География ТЭЭ",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56542,
+          "fullname": "Калишенко Валентина Дмитриевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14713,
+      "fullname": "ОГСЭ.01 Основы философии",
+      "displayname": "ОГСЭ.01 Основы философии",
+      "shortname": "ОГСЭ 01",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57861,
+          "fullname": "Белов Федор Рудольфович"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14714,
+      "fullname": "ОГСЭ.02 История",
+      "displayname": "ОГСЭ.02 История",
+      "shortname": "ОГСЭ 02",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56543,
+          "fullname": "Кондрашкина Ольга Ивановна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14715,
+      "fullname": "ОГСЭ.03 Иностранный язык",
+      "displayname": "ОГСЭ.03 Иностранный язык",
+      "shortname": "ОГСЭ 03",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56536,
+          "fullname": "Банаева Людмила Николаевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14716,
+      "fullname": "ОГСЭ.04 Физическая культура",
+      "displayname": "ОГСЭ.04 Физическая культура",
+      "shortname": "ОГСЭ 04",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14717,
+      "fullname": "ОГСЭ.05 Социология и политология",
+      "displayname": "ОГСЭ.05 Социология и политология",
+      "shortname": "ОГСЭ 05",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57861,
+          "fullname": "Белов Федор Рудольфович"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14718,
+      "fullname": "ЕН.01 Математика",
+      "displayname": "ЕН.01 Математика",
+      "shortname": "ЕН 01",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14719,
+      "fullname": "ЕН.02 Информатика",
+      "displayname": "ЕН.02 Информатика",
+      "shortname": "ЕН 02",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14720,
+      "fullname": "ЕН.03 Физика",
+      "displayname": "ЕН.03 Физика",
+      "shortname": "ЕН 03",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56540,
+          "fullname": "Ершова Елена Гарриковна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14721,
+      "fullname": "ОП.01 Электротехника",
+      "displayname": "ОП.01 Электротехника",
+      "shortname": "ОП 01",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 93894,
+          "fullname": "Кравченко Владимир Николаевич"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 58656,
+          "fullname": "Тихонов Валерий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14722,
+      "fullname": "ОП.02 Электронная техника",
+      "displayname": "ОП.02 Электронная техника",
+      "shortname": "ОП 02",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260025,
+      "summary": "<p><b style=\"font-size:0.9375rem;\">ОП.02 Электронная техника</b><br /></p><p><span>Настоящий курс предназначен для обучающихся по специальности 25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов</span></p><p><span>Лекции - 90 часов</span><br />Практические занятия и лабораторные работы - 36 часов<br />Самостоятельная работа - 64 часа</p><p><br />Форма промежуточного контроля - экзамен<br /><u>Форма итогового контроля - экзамен </u><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 93894,
+          "fullname": "Кравченко Владимир Николаевич"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 41859,
+          "fullname": "Соломатин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14723,
+      "fullname": "ОП.03 Инженерная графика",
+      "displayname": "ОП.03 Инженерная графика",
+      "shortname": "ОП 03",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14724,
+      "fullname": "ОП.04 Материаловедение",
+      "displayname": "ОП.04 Материаловедение",
+      "shortname": "ОП 04",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 58655,
+          "fullname": "Сухобок Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14725,
+      "fullname": "ОП.05 Техническая механика",
+      "displayname": "ОП.05 Техническая механика",
+      "shortname": "ОП 05 ",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14726,
+      "fullname": "ОП.06 Автоматика и управление",
+      "displayname": "ОП.06 Автоматика и управление",
+      "shortname": "ОП 06",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 41859,
+          "fullname": "Соломатин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14727,
+      "fullname": "ОП.07 Метрология, стандартизация и подтверждение качества",
+      "displayname": "ОП.07 Метрология, стандартизация и подтверждение качества",
+      "shortname": "ОП 07",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84976,
+          "fullname": "Блоцкая Наталья Сергеевна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14728,
+      "fullname": "ОП.08 Техническая эксплуатация авиационного оборудования",
+      "displayname": "ОП.08 Техническая эксплуатация авиационного оборудования",
+      "shortname": "ОП 08",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14729,
+      "fullname": "ОП.09 Безопасность жизнедеятельности",
+      "displayname": "ОП.09 Безопасность жизнедеятельности",
+      "shortname": "ОП 09",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14730,
+      "fullname": "ОП.10 Аэродинамика летательных аппаратов",
+      "displayname": "ОП.10 Аэродинамика летательных аппаратов",
+      "shortname": "ОП 10",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17888,
+          "fullname": "Красавин Егор Эдуардович"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14731,
+      "fullname": "ОП.11 Авиационное законодательство",
+      "displayname": "ОП.11 Авиационное законодательство",
+      "shortname": "ОП 11",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14732,
+      "fullname": "ОП.12 Авиационная безопасность",
+      "displayname": "ОП.12 Авиационная безопасность",
+      "shortname": "ОП 12",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14733,
+      "fullname": "ОП.13 Введение в специальность",
+      "displayname": "ОП.13 Введение в специальность",
+      "shortname": "ОП 13",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14736,
+      "fullname": "МДК.01.01 Летательные аппараты и двигатели",
+      "displayname": "МДК.01.01 Летательные аппараты и двигатели",
+      "shortname": "МДК 01 01",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17888,
+          "fullname": "Красавин Егор Эдуардович"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14737,
+      "fullname": "МДК.01.02 Цифровые технологии",
+      "displayname": "МДК.01.02 Цифровые технологии",
+      "shortname": "МДК 01 02",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 41859,
+          "fullname": "Соломатин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14738,
+      "fullname": "МДК.01.03 Электрооборудование воздушных судов",
+      "displayname": "МДК.01.03 Электрооборудование воздушных судов",
+      "shortname": "МДК 01 03",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14739,
+      "fullname": "МДК.01.04 Приборное оборудование воздушных судов",
+      "displayname": "МДК.01.04 Приборное оборудование воздушных судов",
+      "shortname": "МДК 01 04",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 64290,
+          "fullname": "Сергеев Владимир Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14740,
+      "fullname": "МДК.01.05 Радиоэлектронное оборудование воздушных судов.",
+      "displayname": "МДК.01.05 Радиоэлектронное оборудование воздушных судов.",
+      "shortname": "МДК 01 05 ",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14741,
+      "fullname": "МДК.01.06 Подготовка специалистов по техническому обслуживанию авиационного и радиоэлектронного оборудования воздушного судна",
+      "displayname": "МДК.01.06 Подготовка специалистов по техническому обслуживанию авиационного и радиоэлектронного оборудования воздушного судна",
+      "shortname": "МДК 01 06",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 86383,
+          "fullname": "Джаясумана Маллика Араччиге Гаян Суранга"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 70463,
+          "fullname": "Самсонов Александр Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14742,
+      "fullname": "УП.01.01 Учебная практика модуля Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов",
+      "displayname": "УП.01.01 Учебная практика модуля Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов",
+      "shortname": "УП 01 01",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14743,
+      "fullname": "ПП.01.03 Производственная практика модуля Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов",
+      "displayname": "ПП.01.03 Производственная практика модуля Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов",
+      "shortname": "ПП 01 03",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 86383,
+          "fullname": "Джаясумана Маллика Араччиге Гаян Суранга"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14744,
+      "fullname": "ПП.01.04 Производственная практика модуля Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов",
+      "displayname": "ПП.01.04 Производственная практика модуля Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов",
+      "shortname": "ПП 01 04",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 64289,
+          "fullname": "Сухомлинов Вадим Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14745,
+      "fullname": "ПП.01.05 Производственная практика модуля Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов",
+      "displayname": "ПП.01.05 Производственная практика модуля Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов",
+      "shortname": "ПП 01 05",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14746,
+      "fullname": "МДК.02.01 Подготовка по  рабочей профессии 10007 Авиационный механик по приборам и электрооборудованию",
+      "displayname": "МДК.02.01 Подготовка по  рабочей профессии 10007 Авиационный механик по приборам и электрооборудованию",
+      "shortname": "МДК 02 01",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14747,
+      "fullname": "УП.02.01 Учебная практика модуля Подготовка рабочей профессии 10007 Авиационный механик по приборам и электрооборудованию",
+      "displayname": "УП.02.01 Учебная практика модуля Подготовка рабочей профессии 10007 Авиационный механик по приборам и электрооборудованию",
+      "shortname": "УП 02 01",
+      "categoryid": 718,
+      "categoryname": "25.02.03 Техническая эксплуатация электрифицированных и пилотажно-навигационных комплексов ",
+      "sortorder": 5260048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,1228 @@
+{
+  "courses": [
+    {
+      "id": 6282,
+      "fullname": "Корпоративные информационные системы",
+      "displayname": "Корпоративные информационные системы",
+      "shortname": "Корпоративные информационные системы",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "заставка.gif",
+          "filepath": "/",
+          "filesize": 7003,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/228065/course/overviewfiles/%D0%B7%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0.gif",
+          "timemodified": 1609841919,
+          "mimetype": "image/gif"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6296,
+      "fullname": "Научный семинар по информатике и вычислительной технике",
+      "displayname": "Научный семинар по информатике и вычислительной технике",
+      "shortname": "Научный семинар по информатике и ВТ",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        },
+        {
+          "id": 16329,
+          "fullname": "Жигалов Владимир Иванович"
+        },
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6297,
+      "fullname": "Научный семинар по программной инженерии",
+      "displayname": "Научный семинар по программной инженерии",
+      "shortname": "Научный семинар по программной инженерии",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6316,
+      "fullname": "Современные проблемы программной инженерии",
+      "displayname": "Современные проблемы программной инженерии",
+      "shortname": "Современные проблемы программной инженерии",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6330,
+      "fullname": "Управление данными и облачные технологии",
+      "displayname": "Управление данными и облачные технологии",
+      "shortname": "Управление данными и облачные технологии",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 9080,
+      "fullname": "СППИ (старый)",
+      "displayname": "СППИ (старый)",
+      "shortname": "СППИ (старый)",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9081,
+      "fullname": "Избранные главы программной инженерии",
+      "displayname": "Избранные главы программной инженерии",
+      "shortname": "Технология разработки сложных программных систем",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910039,
+      "summary": "<p>Курс  \"Избранные главы программной инженерии\" предназначен для первого года обучения по программам специального высшего образования (магистратуры) по специальности \"Программная инженерия\" 09.04.04. Задача курса - повторение и углубление ключевых тем программной инженерии, а также сглаживание различий, которые могли накопиться в трактовке этих тем при обучении по различным профилям бакалавреата. Данная редакция курса освещает темы: \"Качество программного обеспечени\", \"Сложность программного обеспечения\", \"Безопасность программного обеспечения\" \"Теоретические и практические аспекты программной инженерии\". Рассмотрение первой из указанных тем актуально, поскольку понятие качества играет роль важного системообразующего элемента при изучении программной инженерии как в целом, так и в её частностях. Сложность и безопасность - это качества, которые приобретают особую актуальность в связи с  совершающимся в наши дни переходом на отечественное программное обеспечение. 4-я тема особо важна при выборе темптики и формировании плана магистерской диссертационной работы. </p><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "SA and SWE.png",
+          "filepath": "/",
+          "filesize": 17285,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/470652/course/overviewfiles/SA%20and%20SWE.png",
+          "timemodified": 1734256337,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        },
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9084,
+      "fullname": "Вычислительные системы",
+      "displayname": "Вычислительные системы",
+      "shortname": "Вычислительные системы (Звонарева)",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16329,
+          "fullname": "Жигалов Владимир Иванович"
+        },
+        {
+          "id": 15162,
+          "fullname": "Звонарева Галина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9087,
+      "fullname": "Методическая и нормативная документация и стандарты научной деятельности при разработке ПО АСОИУ",
+      "displayname": "Методическая и нормативная документация и стандарты научной деятельности при разработке ПО АСОИУ",
+      "shortname": "Методическая и нормативная документация и стандарты научной деятельности при разработке ПО АСОИУ",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9410,
+      "fullname": "Управление качеством программных систем",
+      "displayname": "Управление качеством программных систем",
+      "shortname": "Управление качеством ПС",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        },
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9450,
+      "fullname": "Интеллектуальные системы",
+      "displayname": "Интеллектуальные системы",
+      "shortname": "Интеллектуальные системы (304)",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        },
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        },
+        {
+          "id": 15174,
+          "fullname": "Трембач Василий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9469,
+      "fullname": "Информационная безопасность",
+      "displayname": "Информационная безопасность",
+      "shortname": "Информационная безопасность (304)",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        },
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9470,
+      "fullname": "Информационные системы и обработка данных",
+      "displayname": "Информационные системы и обработка данных",
+      "shortname": "Информационные системы и обработка данных",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15173,
+          "fullname": "Ткачев Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9492,
+      "fullname": "Проектирование и сопровождение баз данных",
+      "displayname": "Проектирование и сопровождение баз данных",
+      "shortname": "Проектирование и сопровождение баз данных",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15173,
+          "fullname": "Ткачев Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9501,
+      "fullname": "Технологии разработки программного обеспечения",
+      "displayname": "Технологии разработки программного обеспечения",
+      "shortname": "Технологии разработки программного обеспечения",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910031,
+      "summary": "<p></p><p>Данный курс нацелен на изучение основ разработки программного обеспечения. </p><p>На данный момент в нем запланировано 8 лекций:</p><p>Лекции 1-2. Ознакомительная. Технологии групповой разработкой программного обеспечения. В первую очередь рассматриваются вопросы связанные с личным опытом слушателей.</p><p>Лекция 3. Методы управления бригадой программистов. Гибкие методологии и другие</p><p>Лекция 4. Системы контроля версий.</p><p>Лекция 5. Рефакторинг, реинжениринг. Код-ревью.</p><p>Лекция 6. UML. Паттерны. Анти-паттерны</p><p>Лекция 7-8. Введение в архитектуры программного обеспечения. Зачем нужны, какие задачи решают, рассмотрение базовых архитектур.</p><p>Лекция 9. Тестирование и сопровождение программного обеспечения.</p><p>В рамках курса (на практических и лабораторных занятиях) предлагается сделать одну большую программу. Особенностями выполнения данной работы служит: </p><p>1). Командная работа (бригада 4-6 человек), так как задание достаточно сложное. Требуется обязательно разработать клиент-серверное с каким-нибудь архитектурным решением. При этом задание, которое необходимо выполнить многогранное и требует реализации своего алгоритма, т.е. не существует общепринятого решения данной задачи.</p><p>2). Работа проводится по гибкой методологии разработки, т.е. окончательно неизвестно что будет конечным заданием для сдачи лабораторной работы. Студенты должны научиться работать в изменяющихся требованиях к разрабатываемому программному обеспечению. Т.е. постоянное обсуждение разработанного продукта между студентами из бригады и преподавателя позволяет модифицировать начальное задание. </p><br /><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "bb79944f29a2dae905121351a2316053.png",
+          "filepath": "/",
+          "filesize": 1159260,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/477663/course/overviewfiles/bb79944f29a2dae905121351a2316053.png",
+          "timemodified": 1608195187,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9503,
+      "fullname": "Технология разработки программного обеспечения",
+      "displayname": "Технология разработки программного обеспечения",
+      "shortname": "Технология разработки программного обеспечения (магистратура)",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910030,
+      "summary": "<p>Данный курс нацелен на изучение основ разработки программного обеспечения. </p><p>На данный момент в нем запланировано 8 лекций:</p><p>Лекции 1-2. Ознакомительная. Технологии групповой разработкой программного обеспечения. В первую очередь рассматриваются вопросы связанные с личным опытом слушателей.</p><p>Лекция 3. Методы управления бригадой программистов. Гибкие методологии и другие</p><p>Лекция 4. Системы контроля версий.</p><p>Лекция 5. Рефакторинг, реинжениринг. Код-ревью.</p><p>Лекция 6. UML. Паттерны. Анти-паттерны</p><p>Лекция 7-8. Введение в архитектуры программного обеспечения. Зачем нужны, какие задачи решают, рассмотрение базовых архитектур.</p><p>Лекция 9. Тестирование и сопровождение программного обеспечения.</p><p>В рамках курса (на практических и лабораторных занятиях) предлагается сделать одну большую программу. Особенностями выполнения данной работы служит: </p><p>1). Командная работа (бригада 4-6 человек), так как задание достаточно сложное. Требуется обязательно разработать клиент-серверное с каким-нибудь архитектурным решением. При этом задание, которое необходимо выполнить многогранное и требует реализации своего алгоритма, т.е. не существует общепринятого решения данной задачи.</p><p>2). Работа проводится по гибкой методологии разработки, т.е. окончательно неизвестно что будет конечным заданием для сдачи лабораторной работы. Студенты должны научиться работать в изменяющихся требованиях к разрабатываемому программному обеспечению. Т.е. постоянное обсуждение разработанного продукта между студентами из бригады и преподавателя позволяет модифицировать начальное задание.  </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "bb79944f29a2dae905121351a2316053.png",
+          "filepath": "/",
+          "filesize": 1159260,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/477669/course/overviewfiles/bb79944f29a2dae905121351a2316053.png",
+          "timemodified": 1608195104,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9506,
+      "fullname": "Человеко-машинное взаимодействие",
+      "displayname": "Человеко-машинное взаимодействие",
+      "shortname": "Человеко-машинное взаимодействие",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15166,
+          "fullname": "Мурсенков Павел Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9824,
+      "fullname": "Пересдача (магистратура, Брехов)",
+      "displayname": "Пересдача (магистратура, Брехов)",
+      "shortname": "Пересдача (магистратура, Брехов)",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910028,
+      "summary": "<p>Пересдача по различным дисциплинам Брехова О.М. для студентов групп М3О-206М-19, М3О-208М-19:<br /></p><ul><li>Блэквуд А.И.</li><li>Шигаров П.А.</li><li>Блинков А.Д.</li><li>Смирнов И.Н.</li></ul>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9914,
+      "fullname": "Методы оптимизации и принятия решений (курсовая работа)",
+      "displayname": "Методы оптимизации и принятия решений (курсовая работа)",
+      "shortname": "Методы оптимизации и принятия решений (курсовая работа)",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10754,
+      "fullname": "Системотехническое проектирование АСОИУ",
+      "displayname": "Системотехническое проектирование АСОИУ",
+      "shortname": "Системотехническое проектирование АСОИУ",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910026,
+      "summary": "<p>весенний семестр 2021<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10760,
+      "fullname": "Встраиваемые вычислительные системы (магистратура)",
+      "displayname": "Встраиваемые вычислительные системы (магистратура)",
+      "shortname": "Встраиваемые вычислительные системы",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910025,
+      "summary": "<p>весенний семестр 2021<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10763,
+      "fullname": "Методы моделирования",
+      "displayname": "Методы моделирования",
+      "shortname": "Методы моделир.",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910024,
+      "summary": "<p>весенний семестр 2021<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "заставка.png",
+          "filepath": "/",
+          "filesize": 31252,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/583972/course/overviewfiles/%D0%B7%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0.png",
+          "timemodified": 1608202189,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        },
+        {
+          "id": 16329,
+          "fullname": "Жигалов Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10765,
+      "fullname": "Основы управления программными системами",
+      "displayname": "Основы управления программными системами",
+      "shortname": "Основы управления программными системами",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910023,
+      "summary": "<p>весенний семестр 2021</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10766,
+      "fullname": "Методология научных исследований",
+      "displayname": "Методология научных исследований",
+      "shortname": "Методология науч. исследований",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910022,
+      "summary": "<p>весенний семестр 2021</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11163,
+      "fullname": "Системотехническое проектирование АСОИУ 20/21",
+      "displayname": "Системотехническое проектирование АСОИУ 20/21",
+      "shortname": "Системотехническое проектирование АСОИУ 20/21",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11684,
+      "fullname": "Экспертные системы (магистратура)",
+      "displayname": "Экспертные системы (магистратура)",
+      "shortname": "Экспертные системы (магистратура)",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        },
+        {
+          "id": 15174,
+          "fullname": "Трембач Василий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11817,
+      "fullname": "Системы массового обслуживания",
+      "displayname": "Системы массового обслуживания",
+      "shortname": "СМО 304",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "заставка.png",
+          "filepath": "/",
+          "filesize": 25169,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/614347/course/overviewfiles/%D0%B7%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0.png",
+          "timemodified": 1613026348,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11905,
+      "fullname": "Надёжность вычислительных систем",
+      "displayname": "Надёжность вычислительных систем",
+      "shortname": "Надёжность вычислительных систем",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15173,
+          "fullname": "Ткачев Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12119,
+      "fullname": "бесполезное старьё",
+      "displayname": "бесполезное старьё",
+      "shortname": "бесполезное старьё",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13205,
+      "fullname": "Методы и алгоритмы прогнозирования случайный процессов",
+      "displayname": "Методы и алгоритмы прогнозирования случайный процессов",
+      "shortname": "Методы и алгоритмы прогнозирования случайный процессов",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13417,
+      "fullname": "Управление данными и облачные технологии (УДИОТ маг 22)",
+      "displayname": "Управление данными и облачные технологии (УДИОТ маг 22)",
+      "shortname": "УДИОТ маг 22",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13941,
+      "fullname": "Облачные технологии 2023/2024",
+      "displayname": "Облачные технологии 2023/2024",
+      "shortname": "Облачные технологии 2023/2024",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910014,
+      "summary": "<p>М3О-106М-22, М3О-107М-22, М3О-108М-22<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15153,
+          "fullname": "Алещенко Алла Степановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13979,
+      "fullname": "Методы оптимизации и принятия решений",
+      "displayname": "Методы оптимизации и принятия решений",
+      "shortname": "Методы оптимизации ипринятия решений",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14260,
+      "fullname": "Методы моделирования 2023/2024",
+      "displayname": "Методы моделирования 2023/2024",
+      "shortname": "Методы моделирования 2023/2024",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15854,
+          "fullname": "Ким Роман Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14261,
+      "fullname": "Основы управления программными системами 2023/2024",
+      "displayname": "Основы управления программными системами 2023/2024",
+      "shortname": "Основы управления программными системами 2023/2024",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15854,
+          "fullname": "Ким Роман Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14262,
+      "fullname": "Телекоммуникационные системы и сети 2023/2024",
+      "displayname": "Телекоммуникационные системы и сети 2023/2024",
+      "shortname": "Телекоммуникационные системы и сети 2023/2024",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14938,
+      "fullname": "Курсовая (Гагарин) СВО-24",
+      "displayname": "Курсовая (Гагарин) СВО-24",
+      "shortname": "Курсовая СВО-24",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15259,
+      "fullname": "Разработка безопасного ПО",
+      "displayname": "Разработка безопасного ПО",
+      "shortname": "РБПО",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69731,
+          "fullname": "Буянов Сергей Васильевич"
+        },
+        {
+          "id": 101566,
+          "fullname": "Горбунов Михаил Михайлович"
+        },
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15298,
+      "fullname": "Верификация и валидация вычислительных систем",
+      "displayname": "Верификация и валидация вычислительных систем",
+      "shortname": "Верификация и валидация вычислительных систем",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69731,
+          "fullname": "Буянов Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15454,
+      "fullname": "Проектно-исследовательская деятельность",
+      "displayname": "Проектно-исследовательская деятельность",
+      "shortname": "Проектно-исследовательская деятельность",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69731,
+          "fullname": "Буянов Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15470,
+      "fullname": "Проектно-исследовательская деятельность (Жигалов В.И.)",
+      "displayname": "Проектно-исследовательская деятельность (Жигалов В.И.)",
+      "shortname": "ПИСД",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16329,
+          "fullname": "Жигалов Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15520,
+      "fullname": "Автоматизация проектирования и реверс-инжиниринг",
+      "displayname": "Автоматизация проектирования и реверс-инжиниринг",
+      "shortname": "Автопрори",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56404,
+          "fullname": "Ратников Максим Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15535,
+      "fullname": "Управление программными системами",
+      "displayname": "Управление программными системами",
+      "shortname": "Управление программными системами",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15542,
+      "fullname": "Проектно-исследовательская деятельность (Филимонов И.А.)",
+      "displayname": "Проектно-исследовательская деятельность (Филимонов И.А.)",
+      "shortname": "ПИД Фил",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15820,
+      "fullname": "Системный анализ и методы оптимизации",
+      "displayname": "Системный анализ и методы оптимизации",
+      "shortname": "САМО",
+      "categoryid": 490,
+      "categoryname": "Магистратура",
+      "sortorder": 1910001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

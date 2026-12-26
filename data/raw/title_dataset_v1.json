@@ -1,0 +1,427 @@
+{
+  "scope": "normalized full title equality, non-archive courses",
+  "normalization": "lower; ё -> е; collapse whitespace",
+  "catalog_sha256": "62d1b0ab9ec74d4bd092e35e00d9e03949e626b71f8f74527c6862a4066af676",
+  "cases": [
+    {
+      "query": "основы построения интеллектуальных систем",
+      "expected_ids": [
+        15492
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "уирс 8-й семестр охапкин а.с.",
+      "expected_ids": [
+        5858
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "государственный экзамен (з, 05.16.05 омд)",
+      "expected_ids": [
+        10614
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "бакалавры",
+      "expected_ids": [
+        6108
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "методы и средства моделирования ткс (весна 2020/2021)",
+      "expected_ids": [
+        4544
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "основы устройства комплексов летательных аппаратов и систем",
+      "expected_ids": [
+        2046,
+        5831,
+        6902,
+        10137,
+        12594
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "специализированное программное обеспечение и методы искусственного интеллекта в проектировании инфокоммуникационных сетей и систем",
+      "expected_ids": [
+        8753
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "теоретическая механика (м6о-108,109,112,113бв+т12-101бв)",
+      "expected_ids": [
+        14637
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "проектирование систем машинного обучения",
+      "expected_ids": [
+        14457
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "информационные технологии в экспериментальных теплофизических исследованиях",
+      "expected_ids": [
+        5341,
+        13315
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "учебные пособия для студентов",
+      "expected_ids": [
+        13987
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "устройства свч и антенны (ч.2), терехин о.в.",
+      "expected_ids": [
+        5015
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "организация связей с общественностью",
+      "expected_ids": [
+        9818,
+        11570
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "опц.11 безопасность жизнедеятельности",
+      "expected_ids": [
+        6204
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "нормативно-правовое обеспечение обучения инвалидов и лиц с ограниченными возможностями здоровья в системе высшего образования",
+      "expected_ids": [
+        14816
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "управление интеллектуальной собственностью (сво)",
+      "expected_ids": [
+        8846
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "проблемы безопасности мобильных приложений",
+      "expected_ids": [
+        5941
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "информационная поддержка жизненного цикла изделия 4",
+      "expected_ids": [
+        6568
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "элементы технологии разработки систем управления ла",
+      "expected_ids": [
+        4751
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "основы развития организационно-экономических систем (с21)",
+      "expected_ids": [
+        11328
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "введение в специальность (3)",
+      "expected_ids": [
+        535
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "теория оптимизации и численные методы (с21 семестр4)",
+      "expected_ids": [
+        11322
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "экономика и организация промышленности (специалитет) 1 факультет",
+      "expected_ids": [
+        10508
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "бизнес-аналитика производственной деятельности 38.03.05",
+      "expected_ids": [
+        10937
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "государственный экзамен 05.02.23",
+      "expected_ids": [
+        10564
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "пд.02 информатика",
+      "expected_ids": [
+        6174,
+        6769,
+        6989,
+        7663,
+        7710,
+        7830,
+        7937,
+        14710
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "техническая эксплуатация летательного аппарата и систем",
+      "expected_ids": [
+        6515
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "компьютерные технологии и информатика 09.03.01",
+      "expected_ids": [
+        11422
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "средства рэб для защиты ла (весна 2020/2021)",
+      "expected_ids": [
+        11669
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "организация систем информационной безопасности предприятия",
+      "expected_ids": [
+        12153
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "методы и средства проектирования информационных систем и технологий",
+      "expected_ids": [
+        2978,
+        4671
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "мультипроектное управление в корпорациях",
+      "expected_ids": [
+        5342
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "математические и компьютерные модели мехатроники",
+      "expected_ids": [
+        11036
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "управление в социальных и экономических системах (магистратура)",
+      "expected_ids": [
+        4441
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "технология производства самолетов (лабораторные работы)",
+      "expected_ids": [
+        6489
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "летные испытания самолетов",
+      "expected_ids": [
+        4780,
+        4862,
+        12833
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "организационный менеджмент очное",
+      "expected_ids": [
+        12146
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "электротехника и электроника (весна 2022-2023)",
+      "expected_ids": [
+        5440
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "2021 прин. пос. мат. мод. 8ф. 1к. маг пм (красинский а.я., мирошкин в.л.))",
+      "expected_ids": [
+        11872
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "цифровые устройства и микропроцессоры (заочная форма обучения осень 21/22)",
+      "expected_ids": [
+        12015
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "экспертные системы",
+      "expected_ids": [
+        480,
+        4389,
+        6941
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "аспирантура (институт №8, рыбаков к.а.)",
+      "expected_ids": [
+        7566
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "программирование на с/с++",
+      "expected_ids": [
+        6947
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "дпо основы 3d-моделирования в siemens nx",
+      "expected_ids": [
+        12909
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "линейные и нелинейные уравнения физики 2 (3)",
+      "expected_ids": [
+        187,
+        1938
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "физика (часть 1)",
+      "expected_ids": [
+        1414
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "история социальной работы (очное обучение)",
+      "expected_ids": [
+        716
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "современные технологии сварки давлением",
+      "expected_ids": [
+        4913,
+        9280
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "уирс, 5 курс",
+      "expected_ids": [
+        7872
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    },
+    {
+      "query": "organization and technology of testing",
+      "expected_ids": [
+        14421
+      ],
+      "category": "exact_title",
+      "judgment_complete": true
+    }
+  ]
+}

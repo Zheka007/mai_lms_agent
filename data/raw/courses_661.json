@@ -1,0 +1,164 @@
+{
+  "courses": [
+    {
+      "id": 13375,
+      "fullname": "Современное состояние двигателестроения в России и основные направления развития",
+      "displayname": "Современное состояние двигателестроения в России и основные направления развития",
+      "shortname": "ССД",
+      "categoryid": 661,
+      "categoryname": "Кафедра 201 «Теория воздушно-реактивных двигателей»",
+      "sortorder": 1120007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13376,
+      "fullname": "Тенденции и перспективы реализации новых проектов в двигателестроении",
+      "displayname": "Тенденции и перспективы реализации новых проектов в двигателестроении",
+      "shortname": "Перспективы",
+      "categoryid": 661,
+      "categoryname": "Кафедра 201 «Теория воздушно-реактивных двигателей»",
+      "sortorder": 1120006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13377,
+      "fullname": "Особенности подготовки, разработки, написания и оформления выпускных квалификационных работ",
+      "displayname": "Особенности подготовки, разработки, написания и оформления выпускных квалификационных работ",
+      "shortname": "ВКР_особенности",
+      "categoryid": 661,
+      "categoryname": "Кафедра 201 «Теория воздушно-реактивных двигателей»",
+      "sortorder": 1120005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13378,
+      "fullname": "Пути создания и развития перспективных силовых и энергетических установок летательных аппаратов",
+      "displayname": "Пути создания и развития перспективных силовых и энергетических установок летательных аппаратов",
+      "shortname": "Пути_создания",
+      "categoryid": 661,
+      "categoryname": "Кафедра 201 «Теория воздушно-реактивных двигателей»",
+      "sortorder": 1120004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13379,
+      "fullname": "Двигательные и энергетические установки ЛА",
+      "displayname": "Двигательные и энергетические установки ЛА",
+      "shortname": "ДиЭУ_ЛА",
+      "categoryid": 661,
+      "categoryname": "Кафедра 201 «Теория воздушно-реактивных двигателей»",
+      "sortorder": 1120003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13998,
+      "fullname": "Спецглавы гидрогазодинамики",
+      "displayname": "Спецглавы гидрогазодинамики",
+      "shortname": "СпецГл_ГГД",
+      "categoryid": 661,
+      "categoryname": "Кафедра 201 «Теория воздушно-реактивных двигателей»",
+      "sortorder": 1120002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 47748,
+          "fullname": "Кучеров Никита Александрович"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15467,
+      "fullname": "Проектирование и технологии производства воздушно-реактивных двигателей",
+      "displayname": "Проектирование и технологии производства воздушно-реактивных двигателей",
+      "shortname": "ДПО_ПиТП ВРД",
+      "categoryid": 661,
+      "categoryname": "Кафедра 201 «Теория воздушно-реактивных двигателей»",
+      "sortorder": 1120001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

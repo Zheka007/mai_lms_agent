@@ -1,0 +1,96 @@
+{
+  "courses": [
+    {
+      "id": 10032,
+      "fullname": "Аспирантура",
+      "displayname": "Аспирантура",
+      "shortname": "Аспирантура",
+      "categoryid": 239,
+      "categoryname": "Институт №6 «Аэрокосмический»",
+      "sortorder": 3040002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15772,
+          "fullname": "Заговорчев Владимир Александрович"
+        },
+        {
+          "id": 15696,
+          "fullname": "Кузнецова Галина Владимировна"
+        },
+        {
+          "id": 15782,
+          "fullname": "Палешкин Андрей Вячеславович"
+        },
+        {
+          "id": 33791,
+          "fullname": "Егорова Мария Сергеевна"
+        },
+        {
+          "id": 15700,
+          "fullname": "Морозова Татьяна Анатольевна"
+        },
+        {
+          "id": 15626,
+          "fullname": "Нетелев Андрей Викторович"
+        },
+        {
+          "id": 15654,
+          "fullname": "Парафесь Сергей Гаврилович"
+        },
+        {
+          "id": 15675,
+          "fullname": "Русских Сергей Владимирович"
+        },
+        {
+          "id": 15762,
+          "fullname": "Терентьев Максим Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 15684,
+      "fullname": "Гидрогазоаэродинамика",
+      "displayname": "Гидрогазоаэродинамика",
+      "shortname": "Гидрогазоаэродинамика ЛК, ЛР",
+      "categoryid": 239,
+      "categoryname": "Институт №6 «Аэрокосмический»",
+      "sortorder": 3040001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15738,
+          "fullname": "Майкова Наталья Всеволодовна"
+        },
+        {
+          "id": 46731,
+          "fullname": "Шелков Кирилл Андреевич"
+        },
+        {
+          "id": 15745,
+          "fullname": "Юрьев Александр Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

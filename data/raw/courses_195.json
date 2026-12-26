@@ -1,0 +1,2365 @@
+{
+  "courses": [
+    {
+      "id": 3670,
+      "fullname": "МАГИСТРАТУРА ",
+      "displayname": "МАГИСТРАТУРА ",
+      "shortname": "МАГИСТРАТУРА.",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900080,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "guest",
+        "itk"
+      ]
+    },
+    {
+      "id": 3671,
+      "fullname": "ТЕХНОЛОГИЧЕСКОЕ ПРОЕКТИРОВАНИЕ ВЫСОКОРЕСУРСНЫХ КОНСТРУКЦИЙ",
+      "displayname": "ТЕХНОЛОГИЧЕСКОЕ ПРОЕКТИРОВАНИЕ ВЫСОКОРЕСУРСНЫХ КОНСТРУКЦИЙ",
+      "shortname": "БАКАЛАВРИАТ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900081,
+      "summary": "БАКАЛАВРИАТ",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14916,
+          "fullname": "Бехметьев Вячеслав Иванович"
+        },
+        {
+          "id": 45655,
+          "fullname": "Сафоклов Борис Борисович"
+        },
+        {
+          "id": 50406,
+          "fullname": "Громашев Андрей Геннадьевич"
+        },
+        {
+          "id": 16237,
+          "fullname": "Карапетян Тигран Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "itk"
+      ]
+    },
+    {
+      "id": 3672,
+      "fullname": "Управление проектами",
+      "displayname": "Управление проектами",
+      "shortname": "104_к3(ук)",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900082,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 12952,
+          "fullname": "Гришаева Светлана Андреевна"
+        },
+        {
+          "id": 14923,
+          "fullname": "Денискина Антонина Робертовна"
+        },
+        {
+          "id": 45655,
+          "fullname": "Сафоклов Борис Борисович"
+        },
+        {
+          "id": 50392,
+          "fullname": "Артамонов Игорь Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6112,
+      "fullname": "УПРАВЛЕНИЕ КАЧЕСТВОМ (Магистратура)",
+      "displayname": "УПРАВЛЕНИЕ КАЧЕСТВОМ (Магистратура)",
+      "shortname": "104ук-М",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900079,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6140,
+      "fullname": "Технология изготовления авиационных конструкций из ПКМ",
+      "displayname": "Технология изготовления авиационных конструкций из ПКМ",
+      "shortname": "ТПКМ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900078,
+      "summary": "<p>Курс направлен на ознакомление с характеристиками композиционных материалов, особенностью технологического проектирования процессов изготовления конструкций из композиционных материалов с учетом особенностей методов проектирования данных конструкций.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6142,
+      "fullname": "ВСЕОБЩЕЕ УПРАВЛЕНИЕ КАЧЕСТВОМ",
+      "displayname": "ВСЕОБЩЕЕ УПРАВЛЕНИЕ КАЧЕСТВОМ",
+      "shortname": "ВсУК",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900077,
+      "summary": "<p>преподаватель Денискина Антонина Робертовна</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14923,
+          "fullname": "Денискина Антонина Робертовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6143,
+      "fullname": "Аудит качества",
+      "displayname": "Аудит качества",
+      "shortname": "АУДИТ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900076,
+      "summary": "Учебно-методический комплекс по дисциплине \" Аудит качества\"",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6144,
+      "fullname": "СРЕДСТВА И МЕТОДЫ УПРАВЛЕНИЯ КАЧЕСТВОМ",
+      "displayname": "СРЕДСТВА И МЕТОДЫ УПРАВЛЕНИЯ КАЧЕСТВОМ",
+      "shortname": "СиМ УК",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900075,
+      "summary": "<p>преподаватель Денискина Антонина Робертовна</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14923,
+          "fullname": "Денискина Антонина Робертовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6145,
+      "fullname": "СЕРТИФИКАЦИЯ СИСТЕМ КАЧЕСТВА",
+      "displayname": "СЕРТИФИКАЦИЯ СИСТЕМ КАЧЕСТВА",
+      "shortname": "ССК",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900074,
+      "summary": "<p>преподаватель Абызов Валерий Геннадьевич</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50389,
+          "fullname": "Абызов Валерий Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6148,
+      "fullname": "Технология производства",
+      "displayname": "Технология производства",
+      "shortname": "Технология производства",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900073,
+      "summary": "<p>Курс направлен на ознакомление с базовыми подходами по технологическому проектированию, изучению базовых технологий изготовления деталей, методов и средств сборки.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6226,
+      "fullname": "ТЕХНОЛОГИЯ ПРОИЗВОДСТВА САМОЛЕТОВ (вертолетов)",
+      "displayname": "ТЕХНОЛОГИЯ ПРОИЗВОДСТВА САМОЛЕТОВ (вертолетов)",
+      "shortname": "ТПС104",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900072,
+      "summary": "<p>Преподаватель Агеева Елена Анатольевна</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50391,
+          "fullname": "Агеева Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6227,
+      "fullname": "УПРАВЛЕНИЕ КАЧЕСТВОМ",
+      "displayname": "УПРАВЛЕНИЕ КАЧЕСТВОМ",
+      "shortname": "104УК",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900071,
+      "summary": "<p>преподаватель Бехметьев Вячеслав Иванович (Панкина Галина Владимировна)</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14916,
+          "fullname": "Бехметьев Вячеслав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6228,
+      "fullname": "ТЕХНОЛОГИЯ ПРОИЗВОДСТВА ВЕРТОЛЕТОВ",
+      "displayname": "ТЕХНОЛОГИЯ ПРОИЗВОДСТВА ВЕРТОЛЕТОВ",
+      "shortname": "ТПВ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900070,
+      "summary": "<p>Преподаватель Виноградова Марина Борисовна</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50400,
+          "fullname": "Виноградова Марина Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6229,
+      "fullname": "УПРАВЛЕНИЕ КАЧЕСТВОМ",
+      "displayname": "УПРАВЛЕНИЕ КАЧЕСТВОМ",
+      "shortname": "у.к",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900069,
+      "summary": "<p><img src=\"https://lms.mai.ru/webservice/pluginfile.php/226214/course/summary/250px-Tqm.jpg\" alt=\"МОДЕЛЬ TQM\" width=\"250\" height=\"180\" class=\"img-responsive atto_image_button_text-top\" /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "250px-Tqm.jpg",
+          "filepath": "/",
+          "filesize": 13903,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/226214/course/summary/250px-Tqm.jpg",
+          "timemodified": 1602792866,
+          "mimetype": "image/jpeg",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [
+        {
+          "filename": "slide-12.jpg",
+          "filepath": "/",
+          "filesize": 146944,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/226214/course/overviewfiles/slide-12.jpg",
+          "timemodified": 1602791825,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 46683,
+          "fullname": "Блохина Ирина Алексеевна"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        },
+        {
+          "id": 30737,
+          "fullname": "Маликов Иван Олегович"
+        },
+        {
+          "id": 45655,
+          "fullname": "Сафоклов Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6232,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "104инф",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900068,
+      "summary": "<p>Преподаватель Виноградова Марина Борисовна</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50400,
+          "fullname": "Виноградова Марина Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6241,
+      "fullname": "Всеобщее управление качеством",
+      "displayname": "Всеобщее управление качеством",
+      "shortname": "104вук",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900067,
+      "summary": "<p>Преподаватель Мирошниченко Павел Владимирович</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16105,
+          "fullname": "Мирошниченко Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6243,
+      "fullname": "Управление качеством в промышленности",
+      "displayname": "Управление качеством в промышленности",
+      "shortname": "УКвП",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900066,
+      "summary": "<p>Преподаватель Головин Дмитрий Леонидович</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6245,
+      "fullname": "Информационные технологии в управлении качеством и защита информации",
+      "displayname": "Информационные технологии в управлении качеством и защита информации",
+      "shortname": "ИТ в УК и ЗЛ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900065,
+      "summary": "<p>Преподаватель Денискин Юрий Иванович</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16100,
+          "fullname": "Денискин Юрий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6255,
+      "fullname": "Автоматизация производственных процессов в авиастроении",
+      "displayname": "Автоматизация производственных процессов в авиастроении",
+      "shortname": "АППвА",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900064,
+      "summary": "<p>Преподаватель Бехметьев Вячеслав Иванович</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14916,
+          "fullname": "Бехметьев Вячеслав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6257,
+      "fullname": "Информационные технологии в управлении качеством и защита информации",
+      "displayname": "Информационные технологии в управлении качеством и защита информации",
+      "shortname": "ИТвУКиЗИ104",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900063,
+      "summary": "<p>Преподаватель Денискина Антонина Робертовна</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14923,
+          "fullname": "Денискина Антонина Робертовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6266,
+      "fullname": "Технологическая подготовка производства",
+      "displayname": "Технологическая подготовка производства",
+      "shortname": "ТехПодг",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900062,
+      "summary": "<p>Преподаватель Головин Дмитрий Леонидович</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6325,
+      "fullname": "СЕРТИФИКАЦИЯ СИСТЕМ КАЧЕСТВА",
+      "displayname": "СЕРТИФИКАЦИЯ СИСТЕМ КАЧЕСТВА",
+      "shortname": "ССК104",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900061,
+      "summary": "<p>ПРЕПОДАВАТЕЛЬ Карапетян Тигран Сергевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16237,
+          "fullname": "Карапетян Тигран Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6385,
+      "fullname": "ТЕХНОЛОГИЯ ПРОИЗВОДСТВ КОНСТРУКЦИЙ ИЗ КОМПОЗИЦИОННЫХ МАТЕРИАЛОВ",
+      "displayname": "ТЕХНОЛОГИЯ ПРОИЗВОДСТВ КОНСТРУКЦИЙ ИЗ КОМПОЗИЦИОННЫХ МАТЕРИАЛОВ",
+      "shortname": "ТПКиКМ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900060,
+      "summary": "<p>преподаватель Артемьев Андрей Вячеславович</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50393,
+          "fullname": "Артемьев Андрей Вячеславович"
+        },
+        {
+          "id": 50435,
+          "fullname": "Резниченко Вячеслав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6403,
+      "fullname": "ТЕХНОЛОГИЧЕСКОЕ ПРОЕКТИРОВАНИЕ ЛА",
+      "displayname": "ТЕХНОЛОГИЧЕСКОЕ ПРОЕКТИРОВАНИЕ ЛА",
+      "shortname": "104.ТПС",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900059,
+      "summary": "<p>Преподаватель Кондрашов Валентин Захарович</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14916,
+          "fullname": "Бехметьев Вячеслав Иванович"
+        },
+        {
+          "id": 50435,
+          "fullname": "Резниченко Вячеслав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6489,
+      "fullname": "ТЕХНОЛОГИЯ ПРОИЗВОДСТВА САМОЛЕТОВ (Лабораторные работы)",
+      "displayname": "ТЕХНОЛОГИЯ ПРОИЗВОДСТВА САМОЛЕТОВ (Лабораторные работы)",
+      "shortname": "ТПС.104.",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900058,
+      "summary": "<p>ПРЕПОДАВАТЕЛЬ Фокин Николай Иванович</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50448,
+          "fullname": "Фокин Николай Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6490,
+      "fullname": "ТЕХНОЛОГИЯ ПРОИЗВОДСТВА САМОЛЕТОВ",
+      "displayname": "ТЕХНОЛОГИЯ ПРОИЗВОДСТВА САМОЛЕТОВ",
+      "shortname": "ТПС.ЛБ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900057,
+      "summary": "<p>Преподаватель Медведев Сергей Алексеевич</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50424,
+          "fullname": "Медведев Сергей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6491,
+      "fullname": "ПРОЦЕССЫ ИЗГОТОВЛЕНИЯ КОНСТРУКЦИЙ ИЗ КМ",
+      "displayname": "ПРОЦЕССЫ ИЗГОТОВЛЕНИЯ КОНСТРУКЦИЙ ИЗ КМ",
+      "shortname": "ПИКИКМ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900056,
+      "summary": "<p>Преподаватели: </p><p>Кривонос Валерий Васильевич (Лекции)</p><p>Артемьев Андрей Вячеславович (ЛР) </p><p> </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50393,
+          "fullname": "Артемьев Андрей Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6590,
+      "fullname": "ИНФОРМАЦИОННАЯ ПОДДЕРЖКА ЖИЗНЕННОГО ЦИКЛА ИЗДЕЛИЯ",
+      "displayname": "ИНФОРМАЦИОННАЯ ПОДДЕРЖКА ЖИЗНЕННОГО ЦИКЛА ИЗДЕЛИЯ",
+      "shortname": "ИП ЖЦИ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900055,
+      "summary": "<p>Преподаватель Денискин Юрий Иванович</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16100,
+          "fullname": "Денискин Юрий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6591,
+      "fullname": "СИСТЕМА АВТОМАТИЗИРОВАННОГО ПРОЕКТИРОВАНИЯ",
+      "displayname": "СИСТЕМА АВТОМАТИЗИРОВАННОГО ПРОЕКТИРОВАНИЯ",
+      "shortname": "САПР104",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900054,
+      "summary": "<p>Преподаватель Григорьев Евгений Вячеславович</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6592,
+      "fullname": "Технология производства самолетов",
+      "displayname": "Технология производства самолетов",
+      "shortname": "Тпс... 104",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900053,
+      "summary": "<p>Преподаватель Агеева Елена Анатольевна</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50391,
+          "fullname": "Агеева Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6708,
+      "fullname": "Материаловедение и конструкционные материалы",
+      "displayname": "Материаловедение и конструкционные материалы",
+      "shortname": "МиКМ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/252969/course/overviewfiles/1.jpg",
+          "timemodified": 1585911695,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50431,
+          "fullname": "Петухов Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6714,
+      "fullname": "Основы прогрессивных технологий",
+      "displayname": "Основы прогрессивных технологий",
+      "shortname": "ОПТ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253041/course/overviewfiles/1.jpg",
+          "timemodified": 1585912408,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14916,
+          "fullname": "Бехметьев Вячеслав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6715,
+      "fullname": "Моделирование инженерных задач",
+      "displayname": "Моделирование инженерных задач",
+      "shortname": "Моделирование ИЗ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253078/course/overviewfiles/1.jpg",
+          "timemodified": 1585913097,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14916,
+          "fullname": "Бехметьев Вячеслав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6716,
+      "fullname": "Компьютерные средства оценки технологичности конструкции",
+      "displayname": "Компьютерные средства оценки технологичности конструкции",
+      "shortname": "КСО ТК",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253091/course/overviewfiles/1.jpg",
+          "timemodified": 1585913527,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 45655,
+          "fullname": "Сафоклов Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6717,
+      "fullname": "Статистические методы в управлении качеством",
+      "displayname": "Статистические методы в управлении качеством",
+      "shortname": "Стат методы в УК",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253143/course/overviewfiles/1.jpg",
+          "timemodified": 1585914468,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15934,
+          "fullname": "Битюков Юрий Иванович"
+        },
+        {
+          "id": 14923,
+          "fullname": "Денискина Антонина Робертовна"
+        },
+        {
+          "id": 45655,
+          "fullname": "Сафоклов Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1585947600,
+      "enddate": 1617483600,
+      "maxbytes": 134217728,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 6718,
+      "fullname": "Методы и средства измерений, испытаний и контроля",
+      "displayname": "Методы и средства измерений, испытаний и контроля",
+      "shortname": "Методы и средства измерений, испытыний, контроля",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253157/course/overviewfiles/1.jpg",
+          "timemodified": 1585914683,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 45655,
+          "fullname": "Сафоклов Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6719,
+      "fullname": "Технология производства и эксплуатации систем кондиционирования воздуха",
+      "displayname": "Технология производства и эксплуатации систем кондиционирования воздуха",
+      "shortname": "Технология производства и эксплуатации СКВ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253171/course/overviewfiles/1.jpg",
+          "timemodified": 1585915167,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50406,
+          "fullname": "Громашев Андрей Геннадьевич"
+        },
+        {
+          "id": 50409,
+          "fullname": "Донюков Игорь Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6720,
+      "fullname": "Контрольно-измерительное оборудование",
+      "displayname": "Контрольно-измерительное оборудование",
+      "shortname": "Контрольно-измерительное оборудование",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253228/course/overviewfiles/1.jpg",
+          "timemodified": 1585916094,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50406,
+          "fullname": "Громашев Андрей Геннадьевич"
+        },
+        {
+          "id": 50409,
+          "fullname": "Донюков Игорь Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6721,
+      "fullname": "Производство элементов ЛА из композиционных материалов",
+      "displayname": "Производство элементов ЛА из композиционных материалов",
+      "shortname": "Производство элементов ЛА из КМ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253248/course/overviewfiles/1.jpg",
+          "timemodified": 1585916520,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50435,
+          "fullname": "Резниченко Вячеслав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6722,
+      "fullname": "Квалиметрия",
+      "displayname": "Квалиметрия",
+      "shortname": "Квалиметрия",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900043,
+      "summary": "<p>Учебно -методический комплекса по дисциплине \" Квалиметрия\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253288/course/overviewfiles/1.jpg",
+          "timemodified": 1585916961,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 14925,
+          "fullname": "Иванов Михаил Карпович"
+        },
+        {
+          "id": 56528,
+          "fullname": "Панкина Галина Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6723,
+      "fullname": "Технология обработки конструкционных материалов",
+      "displayname": "Технология обработки конструкционных материалов",
+      "shortname": "ТОКМ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253292/course/overviewfiles/1.jpg",
+          "timemodified": 1585917119,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50409,
+          "fullname": "Донюков Игорь Александрович"
+        },
+        {
+          "id": 50448,
+          "fullname": "Фокин Николай Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6724,
+      "fullname": "Технологии и системы технической эксплуатации ВС",
+      "displayname": "Технологии и системы технической эксплуатации ВС",
+      "shortname": "Технологии и системы тех эксплуатации ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253296/course/overviewfiles/1.jpg",
+          "timemodified": 1585917283,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50414,
+          "fullname": "Кабаков Виталий Валериевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6725,
+      "fullname": "Процессы изготовления деталей самолетов",
+      "displayname": "Процессы изготовления деталей самолетов",
+      "shortname": "Процессы изготовления деталей ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253327/course/overviewfiles/1.jpg",
+          "timemodified": 1585917527,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6726,
+      "fullname": "Управление процессами",
+      "displayname": "Управление процессами",
+      "shortname": "УПр",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900039,
+      "summary": "<p>Учебно-методический комплекс по дисциплине \"Управление процессами\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253333/course/overviewfiles/1.jpg",
+          "timemodified": 1585917697,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 14925,
+          "fullname": "Иванов Михаил Карпович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6727,
+      "fullname": "Монтаж и испытания систем оборудования",
+      "displayname": "Монтаж и испытания систем оборудования",
+      "shortname": "Монтаж и испытания ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253338/course/overviewfiles/1.jpg",
+          "timemodified": 1585917940,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50409,
+          "fullname": "Донюков Игорь Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6728,
+      "fullname": "Новые информационные технологии производства летательных аппаратов",
+      "displayname": "Новые информационные технологии производства летательных аппаратов",
+      "shortname": "Информационные технолгии производства ЛА",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253359/course/overviewfiles/1.jpg",
+          "timemodified": 1585918181,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50400,
+          "fullname": "Виноградова Марина Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6729,
+      "fullname": "Теория игр и исследование операций",
+      "displayname": "Теория игр и исследование операций",
+      "shortname": "Теория игр и ИО",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253363/course/overviewfiles/1.jpg",
+          "timemodified": 1585918381,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14923,
+          "fullname": "Денискина Антонина Робертовна"
+        },
+        {
+          "id": 15934,
+          "fullname": "Битюков Юрий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6730,
+      "fullname": "Технология изготовления авиационных конструкций из ПКМ",
+      "displayname": "Технология изготовления авиационных конструкций из ПКМ",
+      "shortname": "Технология изготовления конструкций из ПКМ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 294205,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253367/course/overviewfiles/1.jpg",
+          "timemodified": 1585918540,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56524,
+          "fullname": "Юргенсон Сергей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7204,
+      "fullname": "Компьютерные средства оценки технологичности конструкции",
+      "displayname": "Компьютерные средства оценки технологичности конструкции",
+      "shortname": "КСОТК",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900034,
+      "summary": "<p>Преподаватель - Сафоклов Борис Борисович</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7311,
+      "fullname": "Технологическое обеспечение изготовления высокоресурсных конструкций",
+      "displayname": "Технологическое обеспечение изготовления высокоресурсных конструкций",
+      "shortname": "ТОИВК",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900033,
+      "summary": "<p>Преподаватель -Коробейников Е.В.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41906,
+          "fullname": "Коробейников Евгений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7401,
+      "fullname": "Технология производства самолетов (вертолетов)",
+      "displayname": "Технология производства самолетов (вертолетов)",
+      "shortname": "ТПСВ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900032,
+      "summary": "<p>консультация, КП, Зачет, Васильев С.П.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50409,
+          "fullname": "Донюков Игорь Александрович"
+        },
+        {
+          "id": 16237,
+          "fullname": "Карапетян Тигран Сергеевич"
+        },
+        {
+          "id": 26682,
+          "fullname": "Торопылина Екатерина Юрьевна"
+        },
+        {
+          "id": 50445,
+          "fullname": "Уваров Юрий Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7439,
+      "fullname": "Технология производства самолетов",
+      "displayname": "Технология производства самолетов",
+      "shortname": "ТПС (ЛАЗ)",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900031,
+      "summary": "<p><br /></p><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14916,
+          "fullname": "Бехметьев Вячеслав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7441,
+      "fullname": "Теоретические основы технологии самолетостроения",
+      "displayname": "Теоретические основы технологии самолетостроения",
+      "shortname": "ТОТС",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900030,
+      "summary": "<p>МЛВ-201Бк-18<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50409,
+          "fullname": "Донюков Игорь Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7442,
+      "fullname": "Технологическое моделирование ресурсных конструкций",
+      "displayname": "Технологическое моделирование ресурсных конструкций",
+      "shortname": "ТМРК",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900029,
+      "summary": "<p>М1О-110М-19<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7444,
+      "fullname": "Технология производства и эксплуатации систем кондиционирования воздуха",
+      "displayname": "Технология производства и эксплуатации систем кондиционирования воздуха",
+      "shortname": "ТПиЭСКВ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900028,
+      "summary": "<p>МЛВ-401Бк-16<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50409,
+          "fullname": "Донюков Игорь Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7445,
+      "fullname": "Информационная поддержка жизненного цикла изделия",
+      "displayname": "Информационная поддержка жизненного цикла изделия",
+      "shortname": "ИПЖЦИ(ЛАЗ)",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900027,
+      "summary": "<b>Группа МЛВ-501Бк-16 (осень 2020, весна 2021 уч. года - дипломники)<br /></b><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14916,
+          "fullname": "Бехметьев Вячеслав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7446,
+      "fullname": "Материаловедение и технология материалов",
+      "displayname": "Материаловедение и технология материалов",
+      "shortname": "МиТМ (104)",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900026,
+      "summary": "<p>М1О-209С-18<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7447,
+      "fullname": "Введение в специальность",
+      "displayname": "Введение в специальность",
+      "shortname": "ВвС (104)",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900025,
+      "summary": "<p>М1О-104С-19 (КР)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48720,
+          "fullname": "Гуров Виктор Александрович"
+        },
+        {
+          "id": 14923,
+          "fullname": "Денискина Антонина Робертовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7448,
+      "fullname": "Процессы изготовления конструкций из КМ",
+      "displayname": "Процессы изготовления конструкций из КМ",
+      "shortname": "ПИК из КМ (104)",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900024,
+      "summary": "<p>1О-504С-15<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7449,
+      "fullname": "Технологическое обеспечение изготовления высокоресурсных конструкций",
+      "displayname": "Технологическое обеспечение изготовления высокоресурсных конструкций",
+      "shortname": "ТОИВРК",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900023,
+      "summary": "<p>М1О-210М-18<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7450,
+      "fullname": "Введение в авиационную и ракетно-космическую технику",
+      "displayname": "Введение в авиационную и ракетно-космическую технику",
+      "shortname": "КР (ВАРКТ)",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900022,
+      "summary": "<p>М1О-104Б-19<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7456,
+      "fullname": "Всеобщее управление качеством",
+      "displayname": "Всеобщее управление качеством",
+      "shortname": "TQM(104)",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900021,
+      "summary": "<p>М1О-111М-19<br /></p><p>Преподаватель Мирошниченко П.В.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16105,
+          "fullname": "Мирошниченко Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7459,
+      "fullname": "Статистические методы в управлении качеством",
+      "displayname": "Статистические методы в управлении качеством",
+      "shortname": "СМвУК(104)",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900020,
+      "summary": "<p>М1О-211М-19<br /></p><p>Мирошниченко П.В.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16105,
+          "fullname": "Мирошниченко Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7579,
+      "fullname": "Производственно-технологическая практика IV",
+      "displayname": "Производственно-технологическая практика IV",
+      "shortname": "ПТП4",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7580,
+      "fullname": "Технологическая практика",
+      "displayname": "Технологическая практика",
+      "shortname": "ТП104",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7581,
+      "fullname": "Педагогическая практика",
+      "displayname": "Педагогическая практика",
+      "shortname": "ПП 104",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7582,
+      "fullname": "Производственно-технологическая практика",
+      "displayname": "Производственно-технологическая практика",
+      "shortname": "ПТП 104",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7583,
+      "fullname": "Производственно-технологическая практика I",
+      "displayname": "Производственно-технологическая практика I",
+      "shortname": "ПТП 1",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7584,
+      "fullname": "Производственно-конструкторская практика II",
+      "displayname": "Производственно-конструкторская практика II",
+      "shortname": "ПТП 2 104",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7585,
+      "fullname": "Производственная практика II",
+      "displayname": "Производственная практика II",
+      "shortname": "ПП 2 104",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7586,
+      "fullname": "Учебная практика",
+      "displayname": "Учебная практика",
+      "shortname": "УП 104",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7587,
+      "fullname": "ДИПЛОМ",
+      "displayname": "ДИПЛОМ",
+      "shortname": "ДП 104",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900011,
+      "summary": "<p><b>Защита ВКР студентами-дипломниками ЛАЗ им. П.А.Воронина в дистанционном режиме.</b></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14916,
+          "fullname": "Бехметьев Вячеслав Иванович"
+        },
+        {
+          "id": 57454,
+          "fullname": "Бредихин Валерий Иванович"
+        },
+        {
+          "id": 50409,
+          "fullname": "Донюков Игорь Александрович"
+        },
+        {
+          "id": 57457,
+          "fullname": "Зимин Максим Анатольевич"
+        },
+        {
+          "id": 57458,
+          "fullname": "Коршунов Алексей Николаевич"
+        },
+        {
+          "id": 57459,
+          "fullname": "Лобачева Ирина Алексеевна"
+        },
+        {
+          "id": 57455,
+          "fullname": "Лысенко Алексей Витальевич"
+        },
+        {
+          "id": 57453,
+          "fullname": "Филатов Андрей Анатольевич"
+        },
+        {
+          "id": 57456,
+          "fullname": "Фролов Роман Николаевич"
+        },
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7588,
+      "fullname": "Аспирантура",
+      "displayname": "Аспирантура",
+      "shortname": "PHD",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16264,
+          "fullname": "Пономарев Виктор Федорович"
+        },
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10023,
+      "fullname": "Технология производства ЛА",
+      "displayname": "Технология производства ЛА",
+      "shortname": "Технология производства ЛА 104",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50435,
+          "fullname": "Резниченко Вячеслав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11904,
+      "fullname": "\t Алгоритмические языки и программирование",
+      "displayname": "\t Алгоритмические языки и программирование",
+      "shortname": "АЯиП104",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900008,
+      "summary": "<p><a href=\"https://mai.ru/education/schedule/detail.php?group=%D0%9C1%D0%92-101%D0%91%D0%BA-20\">М1В-101Бк-20</a><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 45655,
+          "fullname": "Сафоклов Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12265,
+      "fullname": "Научно-исследовательская работа (104 каф)",
+      "displayname": "Научно-исследовательская работа (104 каф)",
+      "shortname": "НИРС 104",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12266,
+      "fullname": "Технология производства конструкций из композиционных материалов",
+      "displayname": "Технология производства конструкций из композиционных материалов",
+      "shortname": "ТПККМ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50393,
+          "fullname": "Артемьев Андрей Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12267,
+      "fullname": "Вычислительная практика",
+      "displayname": "Вычислительная практика",
+      "shortname": "ВП 104",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12738,
+      "fullname": "Материаловедение и технология конструкционных материалов",
+      "displayname": "Материаловедение и технология конструкционных материалов",
+      "shortname": "МиКТМ",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900004,
+      "summary": "<p>Группа  М1О-103Б-21</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12966,
+      "fullname": "Управление качеством авиационных проектов",
+      "displayname": "Управление качеством авиационных проектов",
+      "shortname": "УКАП",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16105,
+          "fullname": "Мирошниченко Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13322,
+      "fullname": "Технология производства самолетов (вертолетов)",
+      "displayname": "Технология производства самолетов (вертолетов)",
+      "shortname": "ТПС(В)",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900002,
+      "summary": "<p><img src=\"https://lms.mai.ru/webservice/pluginfile.php/742553/course/summary/%D0%A2%D0%9F%D0%A1.jpg\" alt=\"ТПС\" width=\"500\" height=\"282\" class=\"img-responsive atto_image_button_text-bottom\" /><br /></p><p>СТУДЕНТЫ 3-го курса -СПЕЦИАЛИТЕТ,</p><p>СТУДЕНТЫ 3-го курса - БАКАЛАВРЫ (Ки)</p><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "ТПС.jpg",
+          "filepath": "/",
+          "filesize": 631070,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/742553/course/summary/%D0%A2%D0%9F%D0%A1.jpg",
+          "timemodified": 1644479526,
+          "mimetype": "image/jpeg",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13770,
+      "fullname": "Технологическое проектирование летательных аппаратов",
+      "displayname": "Технологическое проектирование летательных аппаратов",
+      "shortname": "SBB",
+      "categoryid": 195,
+      "categoryname": "Кафедра 104 «Технологическое проектирование и управление качеством»",
+      "sortorder": 900001,
+      "summary": "<p>Технологическое проектирование летательных аппаратов<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 45655,
+          "fullname": "Сафоклов Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

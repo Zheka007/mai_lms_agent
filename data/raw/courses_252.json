@@ -1,0 +1,1250 @@
+{
+  "courses": [
+    {
+      "id": 4333,
+      "fullname": "Информатика ",
+      "displayname": "Информатика ",
+      "shortname": "Информатика 1 поток",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15814,
+          "fullname": "Козлова Нина Михайловна"
+        },
+        {
+          "id": 15818,
+          "fullname": "Кривилев Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4334,
+      "fullname": "Введение в авиационную и космическую технику",
+      "displayname": "Введение в авиационную и космическую технику",
+      "shortname": "Введение в АКТ",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30119,
+          "fullname": "Макарин Михаил Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1584478800,
+      "enddate": 1616014800,
+      "maxbytes": 134217728,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 4335,
+      "fullname": "Компьютерные технологии (2 курс)",
+      "displayname": "Компьютерные технологии (2 курс)",
+      "shortname": "КТ (2к)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30119,
+          "fullname": "Макарин Михаил Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1584478800,
+      "enddate": 1616014800,
+      "maxbytes": 134217728,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 4336,
+      "fullname": "Учебно-исследовательская работа студентов (2 курс)",
+      "displayname": "Учебно-исследовательская работа студентов (2 курс)",
+      "shortname": "УИРС (2к)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30119,
+          "fullname": "Макарин Михаил Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1584478800,
+      "enddate": 1616014800,
+      "maxbytes": 134217728,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 4337,
+      "fullname": "Основы автоматики и теории управления (для 301,302)",
+      "displayname": "Основы автоматики и теории управления (для 301,302)",
+      "shortname": "Основы АиТУ (301, 302)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30295,
+          "fullname": "Кириллов Алексей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1584478800,
+      "enddate": 1616014800,
+      "maxbytes": 0,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 8,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 4339,
+      "fullname": "Основы автоматики и теории управления",
+      "displayname": "Основы автоматики и теории управления",
+      "shortname": "ТАУ (Федотов)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "c97e5cb2d1eb350bf69e164e4dbac4fc.jpg",
+          "filepath": "/",
+          "filesize": 36275,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/173379/course/overviewfiles/c97e5cb2d1eb350bf69e164e4dbac4fc.jpg",
+          "timemodified": 1584706787,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15827,
+          "fullname": "Синявская Юлия Адольфовна"
+        },
+        {
+          "id": 15829,
+          "fullname": "Степанов Вилен Степанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4340,
+      "fullname": "Прикладная механика жидкости и газа",
+      "displayname": "Прикладная механика жидкости и газа",
+      "shortname": "ПМЖиГ",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15822,
+          "fullname": "Оболенский Юрий Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4342,
+      "fullname": "Механика жидкости и газа в элементах следящих приводов",
+      "displayname": "Механика жидкости и газа в элементах следящих приводов",
+      "shortname": "МЖиГвЭСП",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15832,
+          "fullname": "Чащин Владислав Алексеевич"
+        },
+        {
+          "id": 15815,
+          "fullname": "Кондратьев Александр Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4343,
+      "fullname": "Аналоговые, дискретные и микропроцессорные устройства систем приводов (3 курс)",
+      "displayname": "Аналоговые, дискретные и микропроцессорные устройства систем приводов (3 курс)",
+      "shortname": "АДиМУСП (3к)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15826,
+          "fullname": "Серебряный Дмитрий Эмильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4344,
+      "fullname": "Учебно-исследовательская работа студентов (3 курс)",
+      "displayname": "Учебно-исследовательская работа студентов (3 курс)",
+      "shortname": "УИРС (3к)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15826,
+          "fullname": "Серебряный Дмитрий Эмильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4345,
+      "fullname": "Основы проектирования робототехнических систем (3 курс)",
+      "displayname": "Основы проектирования робототехнических систем (3 курс)",
+      "shortname": "ОПРС (3к)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15832,
+          "fullname": "Чащин Владислав Алексеевич"
+        },
+        {
+          "id": 15809,
+          "fullname": "Алексеенков Артем Сергеевич"
+        },
+        {
+          "id": 43236,
+          "fullname": "Кутейникова Екатерина Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4347,
+      "fullname": "Бортовое оборудование ЛА (очно-заочное)",
+      "displayname": "Бортовое оборудование ЛА (очно-заочное)",
+      "shortname": "БОЛА (о-з)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15830,
+          "fullname": "Сухоруков Роман Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4349,
+      "fullname": "Основы проектирования робототехнических систем (очно-заочное)",
+      "displayname": "Основы проектирования робототехнических систем (очно-заочное)",
+      "shortname": "ОПРС (о-з)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15828,
+          "fullname": "Сперанский Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4351,
+      "fullname": "Учебно-исследовательская работа студентов (очно-заочное 3 курс)",
+      "displayname": "Учебно-исследовательская работа студентов (очно-заочное 3 курс)",
+      "shortname": "УИРС (о-з, 3к)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15817,
+          "fullname": "Корнилов Валерий Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4352,
+      "fullname": "Информационные технологии подготовки производства",
+      "displayname": "Информационные технологии подготовки производства",
+      "shortname": "МСУАКиС",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15827,
+          "fullname": "Синявская Юлия Адольфовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4354,
+      "fullname": "Основы статистической динамики",
+      "displayname": "Основы статистической динамики",
+      "shortname": "ОСД",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15827,
+          "fullname": "Синявская Юлия Адольфовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4356,
+      "fullname": "Аналоговые, дискретные и микропроцессорные устройства систем приводов (очное и очно-заочное 4 курс)",
+      "displayname": "Аналоговые, дискретные и микропроцессорные устройства систем приводов (очное и очно-заочное 4 курс)",
+      "shortname": "АДиМУСП (о, о-з, 4к)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15818,
+          "fullname": "Кривилев Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4358,
+      "fullname": "Основы проектирования робототехнических систем ( 4 курс)",
+      "displayname": "Основы проектирования робототехнических систем ( 4 курс)",
+      "shortname": "ОПРС (4к)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15828,
+          "fullname": "Сперанский Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4361,
+      "fullname": "Основы конструирования узлов и механизмов следящих приводов (очное)",
+      "displayname": "Основы конструирования узлов и механизмов следящих приводов (очное)",
+      "shortname": "ОКУиМСП (о)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4362,
+      "fullname": "Основы конструирования узлов и механизмов следящих приводов (очно-заочное)",
+      "displayname": "Основы конструирования узлов и механизмов следящих приводов (очно-заочное)",
+      "shortname": "ОКУиМСП (о-з)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15829,
+          "fullname": "Степанов Вилен Степанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4365,
+      "fullname": "Бортовое оборудование ЛА (для групп 403, 404)",
+      "displayname": "Бортовое оборудование ЛА (для групп 403, 404)",
+      "shortname": "БОЛА (403,404)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15809,
+          "fullname": "Алексеенков Артем Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4366,
+      "fullname": "Бортовое оборудование ЛА (очно-заочное)",
+      "displayname": "Бортовое оборудование ЛА (очно-заочное)",
+      "shortname": "БОЛА (о-з, 4к)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15820,
+          "fullname": "Лалабеков Валентин Иванович"
+        },
+        {
+          "id": 43236,
+          "fullname": "Кутейникова Екатерина Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4367,
+      "fullname": "Методы резервирования приводных систем",
+      "displayname": "Методы резервирования приводных систем",
+      "shortname": "МРПС",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15822,
+          "fullname": "Оболенский Юрий Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4368,
+      "fullname": "Учебно-исследовательская работа студентов (очное и очно-заочное 4 курс)",
+      "displayname": "Учебно-исследовательская работа студентов (очное и очно-заочное 4 курс)",
+      "shortname": "УИРС (о, о-з, 4к)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15817,
+          "fullname": "Корнилов Валерий Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4370,
+      "fullname": "Бортовое оборудование ЛА ( для групп 401, 402)",
+      "displayname": "Бортовое оборудование ЛА ( для групп 401, 402)",
+      "shortname": "БОЛА (401, 402)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4372,
+      "fullname": "Основы автоматики и теории управления (очно-заочное)",
+      "displayname": "Основы автоматики и теории управления (очно-заочное)",
+      "shortname": "Основы АиТУ (о-з)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15827,
+          "fullname": "Синявская Юлия Адольфовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4373,
+      "fullname": "Исполнительные механизмы ЛА ",
+      "displayname": "Исполнительные механизмы ЛА ",
+      "shortname": "Исп. мех. ЛА",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15820,
+          "fullname": "Лалабеков Валентин Иванович"
+        },
+        {
+          "id": 43236,
+          "fullname": "Кутейникова Екатерина Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4374,
+      "fullname": "Исполнительные механизмы систем автоматического управления ЛА",
+      "displayname": "Исполнительные механизмы систем автоматического управления ЛА",
+      "shortname": "ИПСАУЛА",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4375,
+      "fullname": "Спецтехнология",
+      "displayname": "Спецтехнология",
+      "shortname": "Спец.тех.",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15829,
+          "fullname": "Степанов Вилен Степанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4376,
+      "fullname": "Динамика следящих систем",
+      "displayname": "Динамика следящих систем",
+      "shortname": "Динамика СП",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30295,
+          "fullname": "Кириллов Алексей Анатольевич"
+        },
+        {
+          "id": 15814,
+          "fullname": "Козлова Нина Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "self",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4378,
+      "fullname": "Бортовое оборудование ЛА (очное 5 курс)",
+      "displayname": "Бортовое оборудование ЛА (очное 5 курс)",
+      "shortname": "БОЛА (о, 5к)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15821,
+          "fullname": "Ларин Александр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4379,
+      "fullname": "Методы комплексирования приводных систем",
+      "displayname": "Методы комплексирования приводных систем",
+      "shortname": "МКПС",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15833,
+          "fullname": "Шеваль Валерий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4381,
+      "fullname": "Проектирование приводных систем",
+      "displayname": "Проектирование приводных систем",
+      "shortname": "ППС",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15816,
+          "fullname": "Константинов Сергей Валентинович"
+        },
+        {
+          "id": 15821,
+          "fullname": "Ларин Александр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4382,
+      "fullname": "Статистическая динамика систем приводов",
+      "displayname": "Статистическая динамика систем приводов",
+      "shortname": "Стат. динам. СП",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15817,
+          "fullname": "Корнилов Валерий Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4385,
+      "fullname": "Учебно-исследовательская работа студентов (очное 5 курс)",
+      "displayname": "Учебно-исследовательская работа студентов (очное 5 курс)",
+      "shortname": "УИРС (о, 5к)",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15817,
+          "fullname": "Корнилов Валерий Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4386,
+      "fullname": "Исполнительные механизмы САУ ЛА",
+      "displayname": "Исполнительные механизмы САУ ЛА",
+      "shortname": "ИМ САУ ЛА",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15812,
+          "fullname": "Карев Владислав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6493,
+      "fullname": "Приводы систем управления",
+      "displayname": "Приводы систем управления",
+      "shortname": "Приводы систем управления",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15812,
+          "fullname": "Карев Владислав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10567,
+      "fullname": "Информационные технологии подготовки производства авиационных робототехнических систем",
+      "displayname": "Информационные технологии подготовки производства авиационных робототехнических систем",
+      "shortname": "Информационные технологии подготовки производства авиационных робототехнических систем 702",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15827,
+          "fullname": "Синявская Юлия Адольфовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10569,
+      "fullname": "Системы приводов",
+      "displayname": "Системы приводов",
+      "shortname": "Системы приводов 702",
+      "categoryid": 252,
+      "categoryname": "Кафедра 702 «Системы приводов авиационно-космической техники»",
+      "sortorder": 3230001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15815,
+          "fullname": "Кондратьев Александр Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

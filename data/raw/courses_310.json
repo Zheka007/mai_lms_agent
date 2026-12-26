@@ -1,0 +1,83 @@
+{
+  "courses": [
+    {
+      "id": 6643,
+      "fullname": "Делопроизводство и документооборот (Стрела)",
+      "displayname": "Делопроизводство и документооборот (Стрела)",
+      "shortname": "ДиД (Стрела С-18)",
+      "categoryid": 310,
+      "categoryname": "Кафедра С-18 «Экономика и социальный менеджмент предприятий и регионов»",
+      "sortorder": 5010002,
+      "summary": "<p>Делопроизводство и документооборот<br /></p><p>Лекций - 26 ч</p><p>Практика - 24 ч</p><p>Форма итогового контроля - экзамен</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 17167,
+          "fullname": "Воронина Наталья Федоровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6682,
+      "fullname": "Основы менеджмента (заочное)",
+      "displayname": "Основы менеджмента (заочное)",
+      "shortname": "Основы менеджмента З С17",
+      "categoryid": 310,
+      "categoryname": "Кафедра С-18 «Экономика и социальный менеджмент предприятий и регионов»",
+      "sortorder": 5010003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56573,
+          "fullname": "Арефьев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6687,
+      "fullname": "Организационное поведение (заочное)",
+      "displayname": "Организационное поведение (заочное)",
+      "shortname": "Организационное поведение З С17",
+      "categoryid": 310,
+      "categoryname": "Кафедра С-18 «Экономика и социальный менеджмент предприятий и регионов»",
+      "sortorder": 5010001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56573,
+          "fullname": "Арефьев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

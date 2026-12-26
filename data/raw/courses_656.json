@@ -1,0 +1,42 @@
+{
+  "courses": [
+    {
+      "id": 13344,
+      "fullname": "С623/6 сем.",
+      "displayname": "С623/6 сем.",
+      "shortname": "С623/6 сем.",
+      "categoryid": 656,
+      "categoryname": "6 семестр",
+      "sortorder": 5940001,
+      "summary": "<p>1 неделя</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64214,
+          "fullname": "Казанцев Валерий Владимирович"
+        },
+        {
+          "id": 64243,
+          "fullname": "Лунев Михаил Львович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 56614,
+          "fullname": "Шевченко Тарас Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

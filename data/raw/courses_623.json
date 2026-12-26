@@ -1,0 +1,95 @@
+{
+  "courses": [
+    {
+      "id": 12992,
+      "fullname": "Комиссия 15.12.2021",
+      "displayname": "Комиссия 15.12.2021",
+      "shortname": "ИС",
+      "categoryid": 623,
+      "categoryname": "Комиссия по контролю за отчислением студентов",
+      "sortorder": 1440002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19182,
+          "fullname": "Ермакова Мария Олеговна"
+        },
+        {
+          "id": 18793,
+          "fullname": "Горбунов Артем Александрович"
+        },
+        {
+          "id": 18981,
+          "fullname": "Дворяк Павел Анатольевич"
+        },
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        },
+        {
+          "id": 15082,
+          "fullname": "Назаренко Игорь Петрович"
+        },
+        {
+          "id": 43323,
+          "fullname": "Трошев Сергей Хамзяевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13824,
+      "fullname": "Комиссия 10.03.2023",
+      "displayname": "Комиссия 10.03.2023",
+      "shortname": "КО_02.12",
+      "categoryid": 623,
+      "categoryname": "Комиссия по контролю за отчислением студентов",
+      "sortorder": 1440001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        },
+        {
+          "id": 18793,
+          "fullname": "Горбунов Артем Александрович"
+        },
+        {
+          "id": 18981,
+          "fullname": "Дворяк Павел Анатольевич"
+        },
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        },
+        {
+          "id": 15082,
+          "fullname": "Назаренко Игорь Петрович"
+        },
+        {
+          "id": 43323,
+          "fullname": "Трошев Сергей Хамзяевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

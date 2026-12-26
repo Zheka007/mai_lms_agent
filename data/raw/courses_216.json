@@ -1,0 +1,2667 @@
+{
+  "courses": [
+    {
+      "id": 3356,
+      "fullname": "Спутниковые навигационные измерения",
+      "displayname": "Спутниковые навигационные измерения",
+      "shortname": "СНИ",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930105,
+      "summary": "<p>Дисциплина \"Спутниковые навигационные измерения\" посвящена рассмотрению основ построения, функционирования, режимов работы, перспектив развития современных спутниковых навигационных систем.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15185,
+          "fullname": "Кошелев Борис Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest"
+      ]
+    },
+    {
+      "id": 3482,
+      "fullname": "Спутниковые навигационные технологии",
+      "displayname": "Спутниковые навигационные технологии",
+      "shortname": "СпНавТех",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930104,
+      "summary": "<p>Курс \"Спутниковые навигационные технологии\". Список основных тем:</p>\n<p>1) Назначение и типы спутниковых навигационных систем. Характеристика сегментов спутниковых навигационных систем</p>\n<p>2)  Основные принципы формирования навигационной информации в спутниковых навигационных системах </p>\n<p>3) Точностные характеристики спутниковых навигационных систем</p>\n<p>4) Спутниковые системы посадки</p>\n<p>5) Инерциально-спутниковые навигационные системы</p>\n<p class=\"main\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15185,
+          "fullname": "Кошелев Борис Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3983,
+      "fullname": "Микропроцессорная техника в приборах, системах и комплексах",
+      "displayname": "Микропроцессорная техника в приборах, системах и комплексах",
+      "shortname": "МТвПСК",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930103,
+      "summary": "<p>Курс: Микропроцессорная техника в приборах, системах и комплексах</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30325,
+          "fullname": "Ушаков Андрей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5550,
+      "fullname": "МСС (305)",
+      "displayname": "МСС (305)",
+      "shortname": "Метрология, стандартизация и сертификация (305)",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930102,
+      "summary": "<p>проект обобщённого курса для двух разных потоков<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15068,
+          "fullname": "Бурова Аделия Юрьевна"
+        },
+        {
+          "id": 15148,
+          "fullname": "Мишин Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5551,
+      "fullname": "Преддипломная практика - Новичков В.М.",
+      "displayname": "Преддипломная практика - Новичков В.М.",
+      "shortname": "Преддипломная практика - Новичков В.М.",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930101,
+      "summary": "<p>Выполнения задания и зачёт по преддипломной практике<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5583,
+      "fullname": "Надёжность измерительно-вычислительных комплексов (осень)",
+      "displayname": "Надёжность измерительно-вычислительных комплексов (осень)",
+      "shortname": "Курс: Надежность ИВК",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930100,
+      "summary": "<p>осенний семестр - группа М3О-405С<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15068,
+          "fullname": "Бурова Аделия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5586,
+      "fullname": "Авиационные приборы и ИВК (осень)",
+      "displayname": "Авиационные приборы и ИВК (осень)",
+      "shortname": "Курс: Авиационные приборы и ИВК",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930099,
+      "summary": "<p>осенний семестр - группа М3О-506С<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6372,
+      "fullname": "Испытания приборов и систем",
+      "displayname": "Испытания приборов и систем",
+      "shortname": "Испытания приборов и систем",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930098,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15180,
+          "fullname": "Антонов Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6373,
+      "fullname": "Математические методы оптимизации в приборах и измерительных системах",
+      "displayname": "Математические методы оптимизации в приборах и измерительных системах",
+      "shortname": "Математические методы оптимизации в приборах и измерительных системах",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930097,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15180,
+          "fullname": "Антонов Дмитрий Александрович"
+        },
+        {
+          "id": 15189,
+          "fullname": "Пронькин Андрей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6374,
+      "fullname": "Теория случайных процессов",
+      "displayname": "Теория случайных процессов",
+      "shortname": "Антонов Теория случайных процессов",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930096,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15180,
+          "fullname": "Антонов Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6375,
+      "fullname": "Моделирование систем",
+      "displayname": "Моделирование систем",
+      "shortname": "Моделирование систем",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930095,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15180,
+          "fullname": "Антонов Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6376,
+      "fullname": "Цифровые информационно-измерительные системы",
+      "displayname": "Цифровые информационно-измерительные системы",
+      "shortname": "Цифровые измерительно-управляющие системы",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930094,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15181,
+          "fullname": "Афонин Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6378,
+      "fullname": "Электроника",
+      "displayname": "Электроника",
+      "shortname": "Электроника Афонин",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930093,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15181,
+          "fullname": "Афонин Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6379,
+      "fullname": "Микропроцессорная техника в приборах, системах и комплексах М3О-503С-16",
+      "displayname": "Микропроцессорная техника в приборах, системах и комплексах М3О-503С-16",
+      "shortname": "Микропроцессорная техника в приборах, системах и комплексах",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930092,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15181,
+          "fullname": "Афонин Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6380,
+      "fullname": "Системы приборного оборудования",
+      "displayname": "Системы приборного оборудования",
+      "shortname": "Системы приборного оборудования",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930091,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15181,
+          "fullname": "Афонин Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6382,
+      "fullname": "УИРС М3О-305С-17",
+      "displayname": "УИРС М3О-305С-17",
+      "shortname": "УИРС Белобжеский",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930090,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6383,
+      "fullname": "УИРС М3О-405С-16",
+      "displayname": "УИРС М3О-405С-16",
+      "shortname": "УИРС М3О-405С-16",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930089,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6384,
+      "fullname": "Искусственный интеллект и экспертные системы",
+      "displayname": "Искусственный интеллект и экспертные системы",
+      "shortname": "Искусственный интеллект и экспертные системы",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930088,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6388,
+      "fullname": "Автономные навигационные системы",
+      "displayname": "Автономные навигационные системы",
+      "shortname": "Автономные навигационные системы",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930087,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15182,
+          "fullname": "Веремеенко Константин Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6389,
+      "fullname": "Алгоритм формирования сигналов в оптико-электронных приборах",
+      "displayname": "Алгоритм формирования сигналов в оптико-электронных приборах",
+      "shortname": "Алгоритм формирования сигналов в оптико-электронных приборах",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930086,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15149,
+          "fullname": "Нгуен Ныы Ман"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6390,
+      "fullname": "Алгоритмические языки и программирование",
+      "displayname": "Алгоритмические языки и программирование",
+      "shortname": "Кузнецов Алгоритмические языки и программирование",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930085,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6392,
+      "fullname": "Алгоритмы измерительно-вычислительных комплексов",
+      "displayname": "Алгоритмы измерительно-вычислительных комплексов",
+      "shortname": "Алгоритмы измерительно-вычислительных комплексов",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930084,
+      "summary": "<p>весенний семестр - Выполнение заданий по лабораторным работам, по курсовой работе и экзамен по курсу<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19867,
+          "fullname": "Калинина Ольга Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6393,
+      "fullname": "Аппаратное обеспечение пилотажно-навигационных комплексов",
+      "displayname": "Аппаратное обеспечение пилотажно-навигационных комплексов",
+      "shortname": "Аппаратное обеспечение пилотажно-навигационных комплексов",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930083,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15185,
+          "fullname": "Кошелев Борис Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6395,
+      "fullname": "Базы и банки данных",
+      "displayname": "Базы и банки данных",
+      "shortname": "Базы и банки данных 305С-17",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930082,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6396,
+      "fullname": "Базы и банки данных 406С-16",
+      "displayname": "Базы и банки данных 406С-16",
+      "shortname": "Базы и банки данных 406",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930081,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6397,
+      "fullname": "Бортовое и наземное оборудование беспилотных аппаратов",
+      "displayname": "Бортовое и наземное оборудование беспилотных аппаратов",
+      "shortname": "Бортовое и наземное оборудование беспилотных аппаратов",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930080,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15182,
+          "fullname": "Веремеенко Константин Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6398,
+      "fullname": "Бортовое оборудование летательных аппаратов 3О-506С-15",
+      "displayname": "Бортовое оборудование летательных аппаратов 3О-506С-15",
+      "shortname": "3О-506С-15 Бортовое оборудование летательных аппаратов",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930079,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15149,
+          "fullname": "Нгуен Ныы Ман"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6399,
+      "fullname": "Бортовое оборудование летательных аппаратов М3О-406С-16",
+      "displayname": "Бортовое оборудование летательных аппаратов М3О-406С-16",
+      "shortname": "М3О-406С-16 Бортовое оборудование летательных аппаратов",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930078,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6400,
+      "fullname": "Гироскопические датчики систем ориентации и навигации       ",
+      "displayname": "Гироскопические датчики систем ориентации и навигации       ",
+      "shortname": "Гироскопические датчики систем ориентации и навигации       ",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930077,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15190,
+          "fullname": "Черноморский Александр Исаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6401,
+      "fullname": "Динамика полета и автоматическое управление летательными аппаратами",
+      "displayname": "Динамика полета и автоматическое управление летательными аппаратами",
+      "shortname": "Динамика полета и автоматическое управление летательными аппаратами",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930076,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15146,
+          "fullname": "Костюков Вячеслав Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6404,
+      "fullname": "Инерциальные датчики систем управления М3О-304С-17",
+      "displayname": "Инерциальные датчики систем управления М3О-304С-17",
+      "shortname": "М3О-304С-17 Инерциальные датчики систем управления",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15190,
+          "fullname": "Черноморский Александр Исаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6405,
+      "fullname": "Инерциальные датчики систем управления М3О-404С-18",
+      "displayname": "Инерциальные датчики систем управления М3О-404С-18",
+      "shortname": "М3О-403С-16 Инерциальные датчики систем управления",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15190,
+          "fullname": "Черноморский Александр Исаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6406,
+      "fullname": "Инерциальные навигационные системы",
+      "displayname": "Инерциальные навигационные системы",
+      "shortname": "Инерциальные навигационные системы",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930073,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15182,
+          "fullname": "Веремеенко Константин Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6407,
+      "fullname": "Интеллектуализированные приборные комплексы",
+      "displayname": "Интеллектуализированные приборные комплексы",
+      "shortname": "Интеллектуализированные приборные комплексы",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15152,
+          "fullname": "Сурков Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6412,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "Испытания приборов и систем 405С-16",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6413,
+      "fullname": "Компьютерные технологии. Обработка изображения",
+      "displayname": "Компьютерные технологии. Обработка изображения",
+      "shortname": "Компьютерные технологии. Обработка изображения",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15149,
+          "fullname": "Нгуен Ныы Ман"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6414,
+      "fullname": "Метрологическое обеспечение измерений в системах ориентации и навигации",
+      "displayname": "Метрологическое обеспечение измерений в системах ориентации и навигации",
+      "shortname": "Метрологическое обеспечение измерений в системах ориентации и навигации",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15187,
+          "fullname": "Мельников Валерий Ефимович"
+        },
+        {
+          "id": 50768,
+          "fullname": "Хорев Тимофей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6415,
+      "fullname": "Метрология и измерительная техника",
+      "displayname": "Метрология и измерительная техника",
+      "shortname": "Метрология и измерительная техника",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15148,
+          "fullname": "Мишин Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6416,
+      "fullname": "Метрология и стандартизация",
+      "displayname": "Метрология и стандартизация",
+      "shortname": "Метрология и стандартизация",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15148,
+          "fullname": "Мишин Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6417,
+      "fullname": "Метрология, стандартизация и сертификация М3О-205Б-20, М3О-206Б-20",
+      "displayname": "Метрология, стандартизация и сертификация М3О-205Б-20, М3О-206Б-20",
+      "shortname": "М3О-205Б-18, М3О-206Б-18 Метрология, стандартизация и сертификация",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15148,
+          "fullname": "Мишин Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6418,
+      "fullname": "Метрология, стандартизация и сертификация 4 курс",
+      "displayname": "Метрология, стандартизация и сертификация 4 курс",
+      "shortname": "Метрология, стандартизация и сертификация 4 курс",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930065,
+      "summary": "<p>весенний семестр - Выполнение заданий по лабораторным работам и зачёт по курсу<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15068,
+          "fullname": "Бурова Аделия Юрьевна"
+        },
+        {
+          "id": 19867,
+          "fullname": "Калинина Ольга Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6420,
+      "fullname": "Метрология, стандартизация и сертификация М3О-212Б-20, М3О-214Б-20, М3О-221Б-20",
+      "displayname": "Метрология, стандартизация и сертификация М3О-212Б-20, М3О-214Б-20, М3О-221Б-20",
+      "shortname": "М3О-212Б-18, М3О-214Б-18, М3О-221Б-18 Метрология, стандартизация и сертификация",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930064,
+      "summary": "<p>весенний семестр - Выполнение заданий по лабораторным работам, к практическим занятиям и зачёт по курсу<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15148,
+          "fullname": "Мишин Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6422,
+      "fullname": "Микропроцессорная техника в приборах, системах и комплексах М3О-404С-17",
+      "displayname": "Микропроцессорная техника в приборах, системах и комплексах М3О-404С-17",
+      "shortname": "Микропроцессорная техника в навигационных приборах и системах",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15181,
+          "fullname": "Афонин Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6423,
+      "fullname": "Микропроцессорная техника в приборах, системах и комплексах 405С-18",
+      "displayname": "Микропроцессорная техника в приборах, системах и комплексах 405С-18",
+      "shortname": "Микропроцессорная техника в приборах, системах и комплексах 405С-16",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30325,
+          "fullname": "Ушаков Андрей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6424,
+      "fullname": "Микропроцессорная техника и ИВК",
+      "displayname": "Микропроцессорная техника и ИВК",
+      "shortname": "Микропроцессорная техника и ИВК",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30325,
+          "fullname": "Ушаков Андрей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6426,
+      "fullname": "Микропроцессорная техника и измерительно-вычислительные комплексы",
+      "displayname": "Микропроцессорная техника и измерительно-вычислительные комплексы",
+      "shortname": "Микропроцессорная техника и измерительно-вычислительные комплексы",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30325,
+          "fullname": "Ушаков Андрей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6427,
+      "fullname": "Моделирование систем М3О-405С-18",
+      "displayname": "Моделирование систем М3О-405С-18",
+      "shortname": "Моделирование систем М3О-405С-16",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15149,
+          "fullname": "Нгуен Ныы Ман"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6429,
+      "fullname": "Моделирование, идентификация и оптимизация",
+      "displayname": "Моделирование, идентификация и оптимизация",
+      "shortname": "Моделирование, идентификация и оптимизация",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15146,
+          "fullname": "Костюков Вячеслав Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6431,
+      "fullname": "Навигационное обеспечение высокоточных систем",
+      "displayname": "Навигационное обеспечение высокоточных систем",
+      "shortname": "Навигационное обеспечение высокоточных систем",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15146,
+          "fullname": "Костюков Вячеслав Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6432,
+      "fullname": "Приборы и навигационные системы ЛА",
+      "displayname": "Приборы и навигационные системы ЛА",
+      "shortname": "Навигационные системы беспилотных ЛА",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6434,
+      "fullname": "Оптимизация систем оснащения летательных аппаратов",
+      "displayname": "Оптимизация систем оснащения летательных аппаратов",
+      "shortname": "Оптимизация систем оснащения летательных аппаратов",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15143,
+          "fullname": "Гуреев Владимир Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6435,
+      "fullname": "Основы теории пилотажно-навигационных систем",
+      "displayname": "Основы теории пилотажно-навигационных систем",
+      "shortname": "Основы теории пилотажно-навигационных систем",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6436,
+      "fullname": "Навигационные системы беспилотных ЛА",
+      "displayname": "Навигационные системы беспилотных ЛА",
+      "shortname": "НС БЛА",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6437,
+      "fullname": "Основы теории пилотжано-навигационных систем",
+      "displayname": "Основы теории пилотжано-навигационных систем",
+      "shortname": "Основы теории пилотажно-навигационных систем, М3О-301С-17, М3О-302С-17",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6438,
+      "fullname": "Основы цифровой обработки информации",
+      "displayname": "Основы цифровой обработки информации",
+      "shortname": "Основы цифровой обработки информации",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15149,
+          "fullname": "Нгуен Ныы Ман"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6440,
+      "fullname": "Приборы и датчики высотно- скоростных параметров",
+      "displayname": "Приборы и датчики высотно- скоростных параметров",
+      "shortname": "Приборы и датчики высотно- скоростных параметров",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15144,
+          "fullname": "Захарян Рамаз Рафаэлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6441,
+      "fullname": "Приборы и навигационные системы ЛА",
+      "displayname": "Приборы и навигационные системы ЛА",
+      "shortname": "Приборы и навигационные системы ЛА",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15189,
+          "fullname": "Пронькин Андрей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6442,
+      "fullname": "Программно-аппаратная отработка ИВК",
+      "displayname": "Программно-аппаратная отработка ИВК",
+      "shortname": "Программно-аппаратная отработка ИВК",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15152,
+          "fullname": "Сурков Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6443,
+      "fullname": "Проектирование приборных комплексов",
+      "displayname": "Проектирование приборных комплексов",
+      "shortname": "Проектирование приборных комплексов",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6444,
+      "fullname": "Расчет и проектирование инерциальных датчиков",
+      "displayname": "Расчет и проектирование инерциальных датчиков",
+      "shortname": "Расчет и проектирование инерциальных датчиков",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15187,
+          "fullname": "Мельников Валерий Ефимович"
+        },
+        {
+          "id": 30172,
+          "fullname": "Петрухин Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6446,
+      "fullname": "Системы аналитических вычислений",
+      "displayname": "Системы аналитических вычислений",
+      "shortname": "Системы аналитических вычислений",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15189,
+          "fullname": "Пронькин Андрей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6447,
+      "fullname": "Системы гироскопической ориентации и стабилизации",
+      "displayname": "Системы гироскопической ориентации и стабилизации",
+      "shortname": "Системы гироскопической ориентации и стабилизации",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15184,
+          "fullname": "Корягин Лев Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6448,
+      "fullname": "Системы компьютерных вычислении М3О-103С-19",
+      "displayname": "Системы компьютерных вычислении М3О-103С-19",
+      "shortname": "Системы компьютерных вычислений М3О-103С-19",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15189,
+          "fullname": "Пронькин Андрей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6449,
+      "fullname": "Системы компьютерных вычислений М3О-104С-19",
+      "displayname": "Системы компьютерных вычислений М3О-104С-19",
+      "shortname": "Системы компьютерных вычислений М3О-104С-19",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15189,
+          "fullname": "Пронькин Андрей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6450,
+      "fullname": "Системы приборного оборудования 1О-505С-15, 1О-506С-15",
+      "displayname": "Системы приборного оборудования 1О-505С-15, 1О-506С-15",
+      "shortname": "Системы приборного оборудования 1О-505С-15, 1О-506С-15",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15185,
+          "fullname": "Кошелев Борис Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6451,
+      "fullname": "Системы приборного оборудования 1О-501,2,3,11С-17",
+      "displayname": "Системы приборного оборудования 1О-501,2,3,11С-17",
+      "shortname": "Системы приборного оборудования 1О-504С-15",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15185,
+          "fullname": "Кошелев Борис Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6453,
+      "fullname": "Системы приборного оборудования 1В-501С-15",
+      "displayname": "Системы приборного оборудования 1В-501С-15",
+      "shortname": "Системы приборного оборудования 1В-501С-15",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15189,
+          "fullname": "Пронькин Андрей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6454,
+      "fullname": "Специальные задачи проектирования навигационных систем и комплексов",
+      "displayname": "Специальные задачи проектирования навигационных систем и комплексов",
+      "shortname": "Специальные задачи проектирования навигационных систем и комплексов",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15182,
+          "fullname": "Веремеенко Константин Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6456,
+      "fullname": "Теория случайных процессов М3О-237Бк-18",
+      "displayname": "Теория случайных процессов М3О-237Бк-18",
+      "shortname": "Теория случайных процесс М3О-237Бк-18ов",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15180,
+          "fullname": "Антонов Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6457,
+      "fullname": "УИРС М3О-205С-18",
+      "displayname": "УИРС М3О-205С-18",
+      "shortname": "УИРС М3О-205С-18",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15143,
+          "fullname": "Гуреев Владимир Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6458,
+      "fullname": "Пилотажно-навигационные приборы и системы",
+      "displayname": "Пилотажно-навигационные приборы и системы",
+      "shortname": "УИРС М3О-404С-16",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6459,
+      "fullname": "УИРС М3О-304С-17",
+      "displayname": "УИРС М3О-304С-17",
+      "shortname": "УИРС М3О-304С-17",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15185,
+          "fullname": "Кошелев Борис Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6460,
+      "fullname": "УИРС М3О-403С-16",
+      "displayname": "УИРС М3О-403С-16",
+      "shortname": "УИРС М3О-403С-16",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15187,
+          "fullname": "Мельников Валерий Ефимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6461,
+      "fullname": "УИРС М3О-203С-18",
+      "displayname": "УИРС М3О-203С-18",
+      "shortname": "УИРС М3О-203С-18",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15189,
+          "fullname": "Пронькин Андрей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6462,
+      "fullname": "УИРС М3О-204С-18",
+      "displayname": "УИРС М3О-204С-18",
+      "shortname": "УИРС М3О-204С-18",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15189,
+          "fullname": "Пронькин Андрей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6463,
+      "fullname": "УИРС 3О-506С-15",
+      "displayname": "УИРС 3О-506С-15",
+      "shortname": "УИРС 3О-506С-15",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6464,
+      "fullname": "УИРС М3О-406С-16",
+      "displayname": "УИРС М3О-406С-16",
+      "shortname": "УИРС М3О-406С-16",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6465,
+      "fullname": "УИРС М3О-306С-17",
+      "displayname": "УИРС М3О-306С-17",
+      "shortname": "УИРС М3О-306С-17",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15143,
+          "fullname": "Гуреев Владимир Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6466,
+      "fullname": "УИРС М3О-206С-18",
+      "displayname": "УИРС М3О-206С-18",
+      "shortname": "УИРС М3О-206С-18",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15143,
+          "fullname": "Гуреев Владимир Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6468,
+      "fullname": "Цифровые сети ИВК",
+      "displayname": "Цифровые сети ИВК",
+      "shortname": "Цифровые сети ИВК",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15146,
+          "fullname": "Костюков Вячеслав Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6469,
+      "fullname": "Цифровые сети систем управления летательных аппаратов",
+      "displayname": "Цифровые сети систем управления летательных аппаратов",
+      "shortname": "Цифровые сети систем управления летательных аппаратов",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15146,
+          "fullname": "Костюков Вячеслав Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6470,
+      "fullname": "Микропроцессорная техника в приборах, системах и комплексах М3О-404С-17",
+      "displayname": "Микропроцессорная техника в приборах, системах и комплексах М3О-404С-17",
+      "shortname": "Электроника навигационных приборов и систем ",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15181,
+          "fullname": "Афонин Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6471,
+      "fullname": "Элементы навигационных приборов и систем М3О-203С-18",
+      "displayname": "Элементы навигационных приборов и систем М3О-203С-18",
+      "shortname": "Элементы навигационных приборов и систем М3О-203С-18",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15187,
+          "fullname": "Мельников Валерий Ефимович"
+        },
+        {
+          "id": 50768,
+          "fullname": "Хорев Тимофей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6472,
+      "fullname": "Элементы навигационных приборов и систем М3О-237Бк-18",
+      "displayname": "Элементы навигационных приборов и систем М3О-237Бк-18",
+      "shortname": "Элементы навигационных приборов и систем М3О-237Бк-18",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15187,
+          "fullname": "Мельников Валерий Ефимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6473,
+      "fullname": "Элементы приборов и систем ориентации и навигации М3О-204С-18",
+      "displayname": "Элементы приборов и систем ориентации и навигации М3О-204С-18",
+      "shortname": "Элементы приборов и систем ориентации и навигации М3О-204С-18",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15187,
+          "fullname": "Мельников Валерий Ефимович"
+        },
+        {
+          "id": 50768,
+          "fullname": "Хорев Тимофей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7650,
+      "fullname": "Преддипломная практика (М3О-503С-15)",
+      "displayname": "Преддипломная практика (М3О-503С-15)",
+      "shortname": "ПП С 305",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15182,
+          "fullname": "Веремеенко Константин Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 13846,
+      "fullname": "Пилотажно-навигационные датчики, приборы и системы.",
+      "displayname": "Пилотажно-навигационные датчики, приборы и системы.",
+      "shortname": "Пилотажно-навигационные датчики, приборы и системы. . Поток 1.",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13849,
+      "fullname": "Навигационные системы - каф 307",
+      "displayname": "Навигационные системы - каф 307",
+      "shortname": "ПНДПиС 2",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13850,
+      "fullname": "Основы теории пилотажно-навигационных систем М3О-401С-19",
+      "displayname": "Основы теории пилотажно-навигационных систем М3О-401С-19",
+      "shortname": "Основы теории пилотажно-навигационных систем М3О-401С-19",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13851,
+      "fullname": "Пилотажно-навигационные приборы и системы",
+      "displayname": "Пилотажно-навигационные приборы и системы",
+      "shortname": "Пилотажно-навигационные приборы и системы",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13853,
+      "fullname": "Пилотажно-навигационные приборы и системы М9О-303Б-22",
+      "displayname": "Пилотажно-навигационные приборы и системы М9О-303Б-22",
+      "shortname": "Пилотажно-навигационные приборы и системы М3О-303Б-20",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14097,
+      "fullname": "Основы теории пилотажно-навигационных систем  М3О-305БВ-23",
+      "displayname": "Основы теории пилотажно-навигационных систем  М3О-305БВ-23",
+      "shortname": "ОТПНС  М3О-301С-21",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14098,
+      "fullname": "Основы теории пилотажно-навигационных систем   М3О-302БВ-23",
+      "displayname": "Основы теории пилотажно-навигационных систем   М3О-302БВ-23",
+      "shortname": "ОТПНС  М3О-302С-20",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14099,
+      "fullname": "Основы теории пилотажно-навигационных систем  М3О-304БВ-23",
+      "displayname": "Основы теории пилотажно-навигационных систем  М3О-304БВ-23",
+      "shortname": "ОТПНС  М3О-303С-20",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14100,
+      "fullname": "Основы теории пилотажно-навигационных систем  М3О-303БВ-23",
+      "displayname": "Основы теории пилотажно-навигационных систем  М3О-303БВ-23",
+      "shortname": "ОТПНС  М3О-304С-21",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14101,
+      "fullname": "Основы теории пилотажно-навигационных систем  М3О-301БВ-23",
+      "displayname": "Основы теории пилотажно-навигационных систем  М3О-301БВ-23",
+      "shortname": "ОТПНС  М3О-305С-20",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14800,
+      "fullname": "Инерциальные навигационные системы",
+      "displayname": "Инерциальные навигационные системы",
+      "shortname": "Инерциальные навигационные системы - 2024",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15133,
+      "fullname": "Основы теории пилотажно-навигационных систем",
+      "displayname": "Основы теории пилотажно-навигационных систем",
+      "shortname": "ОТПНС 2025",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15492,
+      "fullname": "Основы построения интеллектуальных систем",
+      "displayname": "Основы построения интеллектуальных систем",
+      "shortname": "ОПИС",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15186,
+          "fullname": "Кузнецов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15637,
+      "fullname": "Основы теории пилотажно-навигационных систем М3О-306БВ-23",
+      "displayname": "Основы теории пилотажно-навигационных систем М3О-306БВ-23",
+      "shortname": "ОТПНС М3О-306БВ-23",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        },
+        {
+          "id": 15186,
+          "fullname": "Кузнецов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15638,
+      "fullname": "Основы теории пилотажно-навигационных систем  М9О-307БВ-23",
+      "displayname": "Основы теории пилотажно-навигационных систем  М9О-307БВ-23",
+      "shortname": "ОТПНС  М9О-307БВ-23",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15640,
+      "fullname": "Объектно-ориентированные языки программирования в прикладных задачах навигации - М3О-245БВ-24",
+      "displayname": "Объектно-ориентированные языки программирования в прикладных задачах навигации - М3О-245БВ-24",
+      "shortname": "ООЯП-М3О-245БВ-24",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15186,
+          "fullname": "Кузнецов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15641,
+      "fullname": "Объектно-ориентированные языки программирования в прикладных задачах навигации - М3О-243БВ-24",
+      "displayname": "Объектно-ориентированные языки программирования в прикладных задачах навигации - М3О-243БВ-24",
+      "shortname": "ООЯП-М3О-243БВ-24",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15186,
+          "fullname": "Кузнецов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15642,
+      "fullname": "Объектно-ориентированные языки программирования в прикладных задачах навигации - М3О-246БВ-24",
+      "displayname": "Объектно-ориентированные языки программирования в прикладных задачах навигации - М3О-246БВ-24",
+      "shortname": "ООЯП-М3О-246БВ-24",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15186,
+          "fullname": "Кузнецов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15645,
+      "fullname": "Основы теории пилотажно-навигационных систем М37-310БВ-23",
+      "displayname": "Основы теории пилотажно-навигационных систем М37-310БВ-23",
+      "shortname": "ОТПНС-М7О-310БВ-23",
+      "categoryid": 216,
+      "categoryname": "Кафедра 305 «Автоматизированные комплексы систем ориентации и навигации»",
+      "sortorder": 1930001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15183,
+          "fullname": "Жарков Максим Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

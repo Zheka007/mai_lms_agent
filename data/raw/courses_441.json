@@ -1,0 +1,156 @@
+{
+  "courses": [
+    {
+      "id": 7536,
+      "fullname": "Педагогическая практика",
+      "displayname": "Педагогическая практика",
+      "shortname": "ПедП109",
+      "categoryid": 441,
+      "categoryname": "Аспирантура",
+      "sortorder": 1050007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7537,
+      "fullname": "Государственный экзамен",
+      "displayname": "Государственный экзамен",
+      "shortname": "ГЭ",
+      "categoryid": 441,
+      "categoryname": "Аспирантура",
+      "sortorder": 1050006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7538,
+      "fullname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации)",
+      "displayname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации)",
+      "shortname": "НД",
+      "categoryid": 441,
+      "categoryname": "Аспирантура",
+      "sortorder": 1050005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7539,
+      "fullname": "Научно-исследовательская практика",
+      "displayname": "Научно-исследовательская практика",
+      "shortname": "НИП109",
+      "categoryid": 441,
+      "categoryname": "Аспирантура",
+      "sortorder": 1050004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7540,
+      "fullname": "Научно-исследовательская деятельность и подготовка научно-квалификационной работы (диссертации)",
+      "displayname": "Научно-исследовательская деятельность и подготовка научно-квалификационной работы (диссертации)",
+      "shortname": "Ра",
+      "categoryid": 441,
+      "categoryname": "Аспирантура",
+      "sortorder": 1050003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7541,
+      "fullname": "Диплом",
+      "displayname": "Диплом",
+      "shortname": "Диплом109асп",
+      "categoryid": 441,
+      "categoryname": "Аспирантура",
+      "sortorder": 1050002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10776,
+      "fullname": "Проектирование, конструкция и производство летательных аппаратов",
+      "displayname": "Проектирование, конструкция и производство летательных аппаратов",
+      "shortname": "ПКи ПЛА",
+      "categoryid": 441,
+      "categoryname": "Аспирантура",
+      "sortorder": 1050001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

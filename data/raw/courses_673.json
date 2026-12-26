@@ -1,0 +1,38 @@
+{
+  "courses": [
+    {
+      "id": 13811,
+      "fullname": "Тайм-менеджмент",
+      "displayname": "Тайм-менеджмент",
+      "shortname": "ТаймМенеджментДПО",
+      "categoryid": 673,
+      "categoryname": "Психология профессиональной деятельности",
+      "sortorder": 3710001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        },
+        {
+          "id": 38,
+          "fullname": "Трусова Евгения Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

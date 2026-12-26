@@ -1,0 +1,61 @@
+{
+  "courses": [
+    {
+      "id": 15798,
+      "fullname": "Основы геодезии и авиационного мониторинга земной поверхности воздушного пространства",
+      "displayname": "Основы геодезии и авиационного мониторинга земной поверхности воздушного пространства",
+      "shortname": "ОГиАМЗПВП АМФЦПК",
+      "categoryid": 801,
+      "categoryname": "Амурский многофункциональный центр профессиональных квалификаций",
+      "sortorder": 5290002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 25117,
+          "fullname": "Аревков Максим Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 15799,
+      "fullname": "Авиационная метеорология и метрологическое обеспечение полетов",
+      "displayname": "Авиационная метеорология и метрологическое обеспечение полетов",
+      "shortname": "АМиМОП АМФЦПК",
+      "categoryid": 801,
+      "categoryname": "Амурский многофункциональный центр профессиональных квалификаций",
+      "sortorder": 5290001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

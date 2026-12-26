@@ -1,0 +1,2163 @@
+{
+  "courses": [
+    {
+      "id": 4219,
+      "fullname": "Комбинаторный анализ",
+      "displayname": "Комбинаторный анализ",
+      "shortname": "Комбинаторный анализ 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15697,
+          "fullname": "Малинина Наталия Леонидовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5645,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "Информатика 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15682,
+          "fullname": "Ахрамович Сергей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5646,
+      "fullname": "Системный анализ",
+      "displayname": "Системный анализ",
+      "shortname": "Системный анализ 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140073,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15683,
+          "fullname": "Бобронников Владимир Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5647,
+      "fullname": "Статистическая динамика",
+      "displayname": "Статистическая динамика",
+      "shortname": "Статистическая динамика 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15683,
+          "fullname": "Бобронников Владимир Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5648,
+      "fullname": "Теория автоматического управления",
+      "displayname": "Теория автоматического управления",
+      "shortname": "Теория автоматического управления 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15712,
+          "fullname": "Шальнов Сергей Анатольевич"
+        },
+        {
+          "id": 15699,
+          "fullname": "Моисеев Дмитрий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 5649,
+      "fullname": "Теория автоматического управления",
+      "displayname": "Теория автоматического управления",
+      "shortname": "Теория автоматического управления Тепцов В.А.",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43317,
+          "fullname": "Тепцов Вадим Антонович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5650,
+      "fullname": "Теория и технология программирования 2-й семестр",
+      "displayname": "Теория и технология программирования 2-й семестр",
+      "shortname": "Теория и технология программирования 2-й семестр 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56600,
+          "fullname": "Зонов Николай Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5652,
+      "fullname": "Теория и технология программирования 4-й семестр",
+      "displayname": "Теория и технология программирования 4-й семестр",
+      "shortname": "Теория и технология программирования 4-й семестр 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5655,
+      "fullname": "Элементы СУ ЛА",
+      "displayname": "Элементы СУ ЛА",
+      "shortname": "Элементы СУ ЛА 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Рис. 1.2_Структурная схема БСУ КА.png",
+          "filepath": "/",
+          "filesize": 40277,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/208555/course/overviewfiles/%D0%A0%D0%B8%D1%81.%201.2_%D0%A1%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%BD%D0%B0%D1%8F%20%D1%81%D1%85%D0%B5%D0%BC%D0%B0%20%D0%91%D0%A1%D0%A3%20%D0%9A%D0%90.png",
+          "timemodified": 1714083280,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30284,
+          "fullname": "Смольянинов Юрий Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5657,
+      "fullname": "Численные методы и методы оптимизации",
+      "displayname": "Численные методы и методы оптимизации",
+      "shortname": "Численные методы и методы оптимизации 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56600,
+          "fullname": "Зонов Николай Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5658,
+      "fullname": "Численные методы",
+      "displayname": "Численные методы",
+      "shortname": "Численные методы 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56600,
+          "fullname": "Зонов Николай Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5659,
+      "fullname": "Управление движением ЛА",
+      "displayname": "Управление движением ЛА",
+      "shortname": "Управление движением ЛА 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15700,
+          "fullname": "Морозова Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5660,
+      "fullname": "Технология системного моделирования",
+      "displayname": "Технология системного моделирования",
+      "shortname": "Технология системного моделирования 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15713,
+          "fullname": "Шмигирилов Сергей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5662,
+      "fullname": "Теория полета",
+      "displayname": "Теория полета",
+      "shortname": "Теория полета 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15617,
+          "fullname": "Константинов Михаил Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5663,
+      "fullname": "Статистическая динамика 4-й семестр",
+      "displayname": "Статистическая динамика 4-й семестр",
+      "shortname": "Статистическая динамика 4-й семестр 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15703,
+          "fullname": "Пельтихин Александр Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5664,
+      "fullname": "Системы компьютерной математики",
+      "displayname": "Системы компьютерной математики",
+      "shortname": "Системы компьютерной математики 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15713,
+          "fullname": "Шмигирилов Сергей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5665,
+      "fullname": "Системный анализ и принятие решений",
+      "displayname": "Системный анализ и принятие решений",
+      "shortname": "Системный анализ и принятие решений 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15605,
+          "fullname": "Воронцов Виктор Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5666,
+      "fullname": "Системный анализ (аспирантура) Кафедра 604",
+      "displayname": "Системный анализ (аспирантура) Кафедра 604",
+      "shortname": "Системный анализ (аспиранты) 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140058,
+      "summary": "<p>Курс системного анализа для аспирантов<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Diatchouk_math.jpg",
+          "filepath": "/",
+          "filesize": 163100,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/208846/course/overviewfiles/Diatchouk_math.jpg",
+          "timemodified": 1585062417,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15834,
+          "fullname": "Дьячук Анна Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5667,
+      "fullname": "Программирование и основы алгоритмизации 3-й сем",
+      "displayname": "Программирование и основы алгоритмизации 3-й сем",
+      "shortname": "Часть 1",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140057,
+      "summary": "<h5>Часть 2</h5><p></p><ul><li>Лекции</li><li>Практические занятия</li><li><span style=\"font-size:0.9375rem;\">Экзамен</span><br /></li></ul><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15711,
+          "fullname": "Федоров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5668,
+      "fullname": "Основы теории управления",
+      "displayname": "Основы теории управления",
+      "shortname": "ОТУ 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15699,
+          "fullname": "Моисеев Дмитрий Викторович"
+        },
+        {
+          "id": 15703,
+          "fullname": "Пельтихин Александр Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5669,
+      "fullname": "Оптимизация ОТС",
+      "displayname": "Оптимизация ОТС",
+      "shortname": "Оптимизация ОТС 604 Усачов В.Е.",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15710,
+          "fullname": "Усачов Валерий Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5670,
+      "fullname": "Оптимизация ОТС 604 Федоров АВ",
+      "displayname": "Оптимизация ОТС 604 Федоров АВ",
+      "shortname": "Оптимизация ОТС 604 Федоров А.В.",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140054,
+      "summary": "<h5><br /></h5><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15711,
+          "fullname": "Федоров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5671,
+      "fullname": "Оптимизация АКС",
+      "displayname": "Оптимизация АКС",
+      "shortname": "Оптимизация АКС 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56600,
+          "fullname": "Зонов Николай Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5672,
+      "fullname": "Оптимальное управление ЛА",
+      "displayname": "Оптимальное управление ЛА",
+      "shortname": "Оптимальное управление ЛА 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15710,
+          "fullname": "Усачов Валерий Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5673,
+      "fullname": "Надежность аэрокосмических систем",
+      "displayname": "Надежность аэрокосмических систем",
+      "shortname": "Надежность аэрокосмических систем 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15687,
+          "fullname": "Гришин Вячеслав Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5674,
+      "fullname": "Моделирование систем",
+      "displayname": "Моделирование систем",
+      "shortname": "Моделирование систем 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15713,
+          "fullname": "Шмигирилов Сергей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5675,
+      "fullname": "Модели ОТС космического назначения и процессов их функционирования",
+      "displayname": "Модели ОТС космического назначения и процессов их функционирования",
+      "shortname": "Модели ОТС космического назначения и процессов их функционирования 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ОТС.jpg",
+          "filepath": "/",
+          "filesize": 55363,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/209176/course/overviewfiles/%D0%9E%D0%A2%D0%A1.jpg",
+          "timemodified": 1599155617,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30284,
+          "fullname": "Смольянинов Юрий Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5676,
+      "fullname": "Методы экспериментальных исследований аэрокосмических систем",
+      "displayname": "Методы экспериментальных исследований аэрокосмических систем",
+      "shortname": "Методы экспериментальных исследований АКС 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15703,
+          "fullname": "Пельтихин Александр Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 5677,
+      "fullname": "Методы оптимизации",
+      "displayname": "Методы оптимизации",
+      "shortname": "Методы оптимизации 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5678,
+      "fullname": "Методы математического моделирования (аспирантура)",
+      "displayname": "Методы математического моделирования (аспирантура)",
+      "shortname": "Методы математического моделирования (аспирантура) 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140046,
+      "summary": "<p>Методы математического моделирования для аспирантов<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15708,
+          "fullname": "Старков Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5679,
+      "fullname": "Методы исследования эффективности АКС",
+      "displayname": "Методы исследования эффективности АКС",
+      "shortname": "Методы исследования эффективности АКС 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15695,
+          "fullname": "Кузнецов Юрий Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5680,
+      "fullname": "Компьютерный анализ и синтез систем",
+      "displayname": "Компьютерный анализ и синтез систем",
+      "shortname": "Компьютерный анализ и синтез систем 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140044,
+      "summary": "<p>Компьютерный анализ и синтез систем</p><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15690,
+          "fullname": "Жорняк Александр Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5681,
+      "fullname": "Исследование операций в ОТС",
+      "displayname": "Исследование операций в ОТС",
+      "shortname": "Исследование операций в ОТС 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15687,
+          "fullname": "Гришин Вячеслав Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5682,
+      "fullname": "Компьютерные и информационные технологии, каф.604",
+      "displayname": "Компьютерные и информационные технологии, каф.604",
+      "shortname": "Информатика 604 Жорняк А.Г.",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15690,
+          "fullname": "Жорняк Александр Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5683,
+      "fullname": "Интегрированные бортовые СУ",
+      "displayname": "Интегрированные бортовые СУ",
+      "shortname": "Интегрированные бортовые СУ 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56601,
+          "fullname": "Розин Петр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5684,
+      "fullname": "Дополнительные главы информатики",
+      "displayname": "Дополнительные главы информатики",
+      "shortname": "Дополнительные главы информатики 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56600,
+          "fullname": "Зонов Николай Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5685,
+      "fullname": "Динамическое проектирование СУ ЛА",
+      "displayname": "Динамическое проектирование СУ ЛА",
+      "shortname": "Динамическое проектирование СУ ЛА 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56601,
+          "fullname": "Розин Петр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5686,
+      "fullname": "Динамика летательных аппаратов",
+      "displayname": "Динамика летательных аппаратов",
+      "shortname": "Динамика летательных аппаратов 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15700,
+          "fullname": "Морозова Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5687,
+      "fullname": "ГИС-технологии в АКС",
+      "displayname": "ГИС-технологии в АКС",
+      "shortname": "ГИС-технологии в АКС 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Спутник снимает.jpg",
+          "filepath": "/",
+          "filesize": 61111,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/209317/course/overviewfiles/%D0%A1%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%20%D1%81%D0%BD%D0%B8%D0%BC%D0%B0%D0%B5%D1%82.jpg",
+          "timemodified": 1599155254,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30284,
+          "fullname": "Смольянинов Юрий Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5688,
+      "fullname": "Введение в исследование операций",
+      "displayname": "Введение в исследование операций",
+      "shortname": "Введение в исследование операций 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15697,
+          "fullname": "Малинина Наталия Леонидовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6391,
+      "fullname": "Программирование и основы алгоритмизации 4-й семестр",
+      "displayname": "Программирование и основы алгоритмизации 4-й семестр",
+      "shortname": "Часть 3",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140035,
+      "summary": "<h5><b>Моделирование сложных динамических систем</b></h5><p><b>Часть 3</b></p><p></p><ul><li><b>Лекции</b></li><li><b>Практические занятия</b></li><li><b>Курсовая работа</b></li><li><b>Зачет с оценкой</b></li></ul>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6394,
+      "fullname": "Программирование и основы алгоритмизации 5-й семестр",
+      "displayname": "Программирование и основы алгоритмизации 5-й семестр",
+      "shortname": "Программирование и основы алгоритмизации 6-й семестр 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140034,
+      "summary": "<h5><b>Программирование задач моделирования движения КА</b></h5><p></p><ul><li>Лекции 16 час</li><li>Практические занятия 16 час</li><li>Экзамен</li></ul><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15711,
+          "fullname": "Федоров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6649,
+      "fullname": "Численные методы (Демидова)",
+      "displayname": "Численные методы (Демидова)",
+      "shortname": "Численные методы (Демидова)",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        },
+        {
+          "id": 15697,
+          "fullname": "Малинина Наталия Леонидовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6660,
+      "fullname": "Основы математических знаний",
+      "displayname": "Основы математических знаний",
+      "shortname": "Основы математических знаний",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7875,
+      "fullname": "Государственная итоговая аттестация бакалавриат 2020г. 24.03.03 «Баллистика и гидроаэродинамика» каф.604",
+      "displayname": "Государственная итоговая аттестация бакалавриат 2020г. 24.03.03 «Баллистика и гидроаэродинамика» каф.604",
+      "shortname": "ГИА Б 2020 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15700,
+          "fullname": "Морозова Татьяна Анатольевна"
+        },
+        {
+          "id": 15690,
+          "fullname": "Жорняк Александр Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7882,
+      "fullname": "Государственная итоговая аттестация магистратура 2020г. 24.04.03 «Баллистика и гидроаэродинамика» каф.604",
+      "displayname": "Государственная итоговая аттестация магистратура 2020г. 24.04.03 «Баллистика и гидроаэродинамика» каф.604",
+      "shortname": "ГИА М 2020 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15700,
+          "fullname": "Морозова Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7887,
+      "fullname": "Государственная итоговая аттестация специалитет 2020г. 27.05.01 «Специальные организационно – технические системы» каф.604",
+      "displayname": "Государственная итоговая аттестация специалитет 2020г. 27.05.01 «Специальные организационно – технические системы» каф.604",
+      "shortname": "ГИА С 2020 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15700,
+          "fullname": "Морозова Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8006,
+      "fullname": "Государственная итоговая аттестация аспирантура 2020 09.06.01",
+      "displayname": "Государственная итоговая аттестация аспирантура 2020 09.06.01",
+      "shortname": "ГИА А 2020 240601 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15700,
+          "fullname": "Морозова Татьяна Анатольевна"
+        },
+        {
+          "id": 15782,
+          "fullname": "Палешкин Андрей Вячеславович"
+        },
+        {
+          "id": 15708,
+          "fullname": "Старков Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8881,
+      "fullname": "Управление в технических системах",
+      "displayname": "Управление в технических системах",
+      "shortname": "Управление в технических системах",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140027,
+      "summary": "<p>Рассмотрение типовых постановок задач синтеза и изложение двух методов синтеза для линейных непрерывных САУ. </p><p>Изучение основных свойств систем управления на лабораторных работах. </p><p>Изложение основ теории цифровых систем управления.  </p><p>Решение задач анализа и синтеза непрерывных и дискретных систем в курсовой работе и на практических занятиях.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "computer-4829133__340.png",
+          "filepath": "/",
+          "filesize": 75020,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/467979/course/overviewfiles/computer-4829133__340.png",
+          "timemodified": 1599132153,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30284,
+          "fullname": "Смольянинов Юрий Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8882,
+      "fullname": "Автоматика и управление",
+      "displayname": "Автоматика и управление",
+      "shortname": "Автоматика и управление 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "По ступеням.jpg",
+          "filepath": "/",
+          "filesize": 38528,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/467980/course/overviewfiles/%D0%9F%D0%BE%20%D1%81%D1%82%D1%83%D0%BF%D0%B5%D0%BD%D1%8F%D0%BC.jpg",
+          "timemodified": 1599131661,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30284,
+          "fullname": "Смольянинов Юрий Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9700,
+      "fullname": "Исследование операций в аэрокосмических системах 5 семестр",
+      "displayname": "Исследование операций в аэрокосмических системах 5 семестр",
+      "shortname": "Исследование операций в аэрокосмических системах 5 семестр",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15697,
+          "fullname": "Малинина Наталия Леонидовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9701,
+      "fullname": "Введение в исследование операций 604-3",
+      "displayname": "Введение в исследование операций 604-3",
+      "shortname": "Введение в исследование операций 604-3",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15697,
+          "fullname": "Малинина Наталия Леонидовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9702,
+      "fullname": "Теория автоматического управления",
+      "displayname": "Теория автоматического управления",
+      "shortname": "Теория автоматического управления Воронина Т.И.",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12317,
+      "fullname": "Введение в исследование операций 604-1",
+      "displayname": "Введение в исследование операций 604-1",
+      "shortname": "Введение в исследование операций 604-1",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15697,
+          "fullname": "Малинина Наталия Леонидовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12318,
+      "fullname": "Введение в исследование операций 604-2",
+      "displayname": "Введение в исследование операций 604-2",
+      "shortname": "Введение в исследование операций 604-2",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15697,
+          "fullname": "Малинина Наталия Леонидовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12545,
+      "fullname": " Методы оптимизации (ЦНИИмаш)",
+      "displayname": " Методы оптимизации (ЦНИИмаш)",
+      "shortname": " Методы оптимизации (ЦНИИмаш)",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15708,
+          "fullname": "Старков Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12546,
+      "fullname": " Вычислительные машины, системы и сети",
+      "displayname": " Вычислительные машины, системы и сети",
+      "shortname": " Вычислительные машины, системы и сети",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15708,
+          "fullname": "Старков Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12637,
+      "fullname": "Программирование и основы алгоритмизации 5-й семестр",
+      "displayname": "Программирование и основы алгоритмизации 5-й семестр",
+      "shortname": "Программирование и основы алгоритмизации 5-й семестр",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15711,
+          "fullname": "Федоров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12645,
+      "fullname": "Теория автоматического управления осень ",
+      "displayname": "Теория автоматического управления осень ",
+      "shortname": "Теория автоматического управления осень ",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15703,
+          "fullname": "Пельтихин Александр Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12700,
+      "fullname": "Интеллектуальные технологии и представление знаний",
+      "displayname": "Интеллектуальные технологии и представление знаний",
+      "shortname": "Интеллектуальные технологии и представление знаний",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15708,
+          "fullname": "Старков Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12832,
+      "fullname": "Аэрогидродинамика каф.105 для гр 301Б и 307Б",
+      "displayname": "Аэрогидродинамика каф.105 для гр 301Б и 307Б",
+      "shortname": "Аэрогидродинамика каф.105 для гр 301Б и 307Б",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15879,
+          "fullname": "Перминов Сергей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12935,
+      "fullname": "Заседание кафедры 604",
+      "displayname": "Заседание кафедры 604",
+      "shortname": "Заседание кафедры",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15683,
+          "fullname": "Бобронников Владимир Тимофеевич"
+        },
+        {
+          "id": 15605,
+          "fullname": "Воронцов Виктор Александрович"
+        },
+        {
+          "id": 62973,
+          "fullname": "Горбатенко Дмитрий Станиславович"
+        },
+        {
+          "id": 15834,
+          "fullname": "Дьячук Анна Константиновна"
+        },
+        {
+          "id": 15690,
+          "fullname": "Жорняк Александр Геннадьевич"
+        },
+        {
+          "id": 56600,
+          "fullname": "Зонов Николай Иванович"
+        },
+        {
+          "id": 15697,
+          "fullname": "Малинина Наталия Леонидовна"
+        },
+        {
+          "id": 15698,
+          "fullname": "Малышев Вениамин Васильевич"
+        },
+        {
+          "id": 15699,
+          "fullname": "Моисеев Дмитрий Викторович"
+        },
+        {
+          "id": 15700,
+          "fullname": "Морозова Татьяна Анатольевна"
+        },
+        {
+          "id": 15708,
+          "fullname": "Старков Александр Владимирович"
+        },
+        {
+          "id": 15713,
+          "fullname": "Шмигирилов Сергей Юрьевич"
+        },
+        {
+          "id": 40790,
+          "fullname": "Василевский Владислав Владимирович"
+        },
+        {
+          "id": 15684,
+          "fullname": "Вишнякова Лариса Владимировна"
+        },
+        {
+          "id": 15850,
+          "fullname": "Евдокименков Вениамин Николаевич"
+        },
+        {
+          "id": 15772,
+          "fullname": "Заговорчев Владимир Александрович"
+        },
+        {
+          "id": 15692,
+          "fullname": "Казмерчук Павел Владимирович"
+        },
+        {
+          "id": 15693,
+          "fullname": "Калашников Алексей Игоревич"
+        },
+        {
+          "id": 15694,
+          "fullname": "Кан Анна Владимировна"
+        },
+        {
+          "id": 15617,
+          "fullname": "Константинов Михаил Сергеевич"
+        },
+        {
+          "id": 15776,
+          "fullname": "Коробовский Александр Валентинович"
+        },
+        {
+          "id": 70151,
+          "fullname": "Костюченко Екатерина Александровна"
+        },
+        {
+          "id": 15857,
+          "fullname": "Красильщиков Михаил Наумович"
+        },
+        {
+          "id": 15695,
+          "fullname": "Кузнецов Юрий Леонидович"
+        },
+        {
+          "id": 15696,
+          "fullname": "Кузнецова Галина Владимировна"
+        },
+        {
+          "id": 30296,
+          "fullname": "Матюшин Максим Михайлович"
+        },
+        {
+          "id": 15701,
+          "fullname": "Новиков Виктор Аркадьевич"
+        },
+        {
+          "id": 15703,
+          "fullname": "Пельтихин Александр Васильевич"
+        },
+        {
+          "id": 15631,
+          "fullname": "Петухов Вячеслав Георгиевич"
+        },
+        {
+          "id": 15705,
+          "fullname": "Почукаев Владимир Николаевич"
+        },
+        {
+          "id": 24984,
+          "fullname": "Пронина Полина Федоровна"
+        },
+        {
+          "id": 15706,
+          "fullname": "Разумный Юрий Николаевич"
+        },
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        },
+        {
+          "id": 56601,
+          "fullname": "Розин Петр Евгеньевич"
+        },
+        {
+          "id": 14840,
+          "fullname": "Садретдинова Эльнара Рамилевна"
+        },
+        {
+          "id": 30284,
+          "fullname": "Смольянинов Юрий Алексеевич"
+        },
+        {
+          "id": 43317,
+          "fullname": "Тепцов Вадим Антонович"
+        },
+        {
+          "id": 15710,
+          "fullname": "Усачов Валерий Евгеньевич"
+        },
+        {
+          "id": 29824,
+          "fullname": "Усовик Игорь Вячеславович"
+        },
+        {
+          "id": 15711,
+          "fullname": "Федоров Александр Викторович"
+        },
+        {
+          "id": 46876,
+          "fullname": "Черкашина Эллина Александровна"
+        },
+        {
+          "id": 43344,
+          "fullname": "Юдин Андрей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14252,
+      "fullname": "Информационные технологии (207БВ) каф.604",
+      "displayname": "Информационные технологии (207БВ) каф.604",
+      "shortname": "Информационные технологии  . М6О-207Б",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15690,
+          "fullname": "Жорняк Александр Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14253,
+      "fullname": "Информационные технологии 307Б",
+      "displayname": "Информационные технологии 307Б",
+      "shortname": "Информационные технологии 307Б ",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15690,
+          "fullname": "Жорняк Александр Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14497,
+      "fullname": "Системный анализ, магистратура",
+      "displayname": "Системный анализ, магистратура",
+      "shortname": "Системный анализ, 2 институт ",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140011,
+      "summary": "Теоретические и практические занятия по курсу \"Системный анализ\" для магистрантов Институтов 1, 2, 3, 4, 6, 7, 10, 12 Московского авиационного института (национального исследовательского университета).",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Схема3.jpg",
+          "filepath": "/",
+          "filesize": 135697,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/975937/course/overviewfiles/%D0%A1%D1%85%D0%B5%D0%BC%D0%B03.jpg",
+          "timemodified": 1769162745,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15834,
+          "fullname": "Дьячук Анна Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14641,
+      "fullname": "Магистры 604 каф",
+      "displayname": "Магистры 604 каф",
+      "shortname": "Магистры 604 каф",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15690,
+          "fullname": "Жорняк Александр Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15094,
+      "fullname": "«Технологии искусственного интеллекта (каф. 604)»",
+      "displayname": "«Технологии искусственного интеллекта (каф. 604)»",
+      "shortname": "«Технологии искусственного интеллекта (каф. 604)»",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15690,
+          "fullname": "Жорняк Александр Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15220,
+      "fullname": "Прикладные информационные технологии (604)",
+      "displayname": "Прикладные информационные технологии (604)",
+      "shortname": "Прикладные информационные технологии (604)",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15690,
+          "fullname": "Жорняк Александр Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15221,
+      "fullname": "Компьютерные технологии(604)",
+      "displayname": "Компьютерные технологии(604)",
+      "shortname": "Интеллектуальные технологии и представление знание(604)",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140007,
+      "summary": "магистры, группа 111св-25",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15690,
+          "fullname": "Жорняк Александр Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15678,
+      "fullname": "Технологии искусственного интеллекта",
+      "displayname": "Технологии искусственного интеллекта",
+      "shortname": "Технологии искусственного интеллекта ЛК,ЛР",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15690,
+          "fullname": "Жорняк Александр Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15680,
+      "fullname": "Цифровое проектирование",
+      "displayname": "Цифровое проектирование",
+      "shortname": "Цифровое проектирование ЛК,ЛР",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15690,
+          "fullname": "Жорняк Александр Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15683,
+      "fullname": "Информационная поддержка жизненного цикла изделия",
+      "displayname": "Информационная поддержка жизненного цикла изделия",
+      "shortname": "Информационная поддержка жизненного цикла изделия ЛК, ПЗ",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15690,
+          "fullname": "Жорняк Александр Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15720,
+      "fullname": "Управление сверхбольшими потоками данных в космических системах",
+      "displayname": "Управление сверхбольшими потоками данных в космических системах",
+      "shortname": "Управление сверхбольшими потоками данных в космических системах",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15708,
+          "fullname": "Старков Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15854,
+      "fullname": "Прикладные системы искусственного интеллекта",
+      "displayname": "Прикладные системы искусственного интеллекта",
+      "shortname": "Прикладные системы искусственного интеллекта",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15690,
+          "fullname": "Жорняк Александр Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15869,
+      "fullname": "Интеллектуальные технологии принятия решений в жизненном цикле больших систем",
+      "displayname": "Интеллектуальные технологии принятия решений в жизненном цикле больших систем",
+      "shortname": "ИТПРвЖЦБС 604",
+      "categoryid": 243,
+      "categoryname": "Кафедра 604 «Системный анализ и управление»",
+      "sortorder": 3140001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43290,
+          "fullname": "Разумов Дмитрий Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

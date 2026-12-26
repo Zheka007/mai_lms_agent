@@ -1,0 +1,2336 @@
+{
+  "courses": [
+    {
+      "id": 4641,
+      "fullname": "ОСЕНЬ_Управление качеством",
+      "displayname": "ОСЕНЬ_Управление качеством",
+      "shortname": "УК, Институт № 2",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 15069,
+          "fullname": "Карепин Петр Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5148,
+      "fullname": "Введение в \"Стандартизацию и метрологию\"",
+      "displayname": "Введение в \"Стандартизацию и метрологию\"",
+      "shortname": "Введение в СМ_бывшСС",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2021-09-06_184148.png",
+          "filepath": "/",
+          "filesize": 33137,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/193086/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2021-09-06_184148.png",
+          "timemodified": 1630942911,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 19182,
+          "fullname": "Ермакова Мария Олеговна"
+        },
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        },
+        {
+          "id": 15072,
+          "fullname": "Мышелов Евгений Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5153,
+      "fullname": "Общая теория измерений",
+      "displayname": "Общая теория измерений",
+      "shortname": "ОТИ (207)",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "оти_3.JPG",
+          "filepath": "/",
+          "filesize": 27852,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/193309/course/overviewfiles/%D0%BE%D1%82%D0%B8_3.JPG",
+          "timemodified": 1726342439,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5160,
+      "fullname": "Статистика в двигателестроении",
+      "displayname": "Статистика в двигателестроении",
+      "shortname": "С_ДЛА",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "стат.JPG",
+          "filepath": "/",
+          "filesize": 39357,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/193403/course/overviewfiles/%D1%81%D1%82%D0%B0%D1%82.JPG",
+          "timemodified": 1790665650,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5162,
+      "fullname": "Экономика качества, стандартизации, сертификации",
+      "displayname": "Экономика качества, стандартизации, сертификации",
+      "shortname": "ЭКСС",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "экс.JPG",
+          "filepath": "/",
+          "filesize": 35187,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/193502/course/overviewfiles/%D1%8D%D0%BA%D1%81.JPG",
+          "timemodified": 1726339252,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8777,
+      "fullname": "Защита интеллектуальной собственности и патентоведение",
+      "displayname": "Защита интеллектуальной собственности и патентоведение",
+      "shortname": "ЗИС_207_осень_205М",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400060,
+      "summary": "<p>М2О-205М-20</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2022-09-08 164228.png",
+          "filepath": "/",
+          "filesize": 47869,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/466840/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202022-09-08%20164228.png",
+          "timemodified": 1662644340,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8778,
+      "fullname": "Метрологическое обеспечение технических измерений",
+      "displayname": "Метрологическое обеспечение технических измерений",
+      "shortname": "МО ТИ_207_осень_110М",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400059,
+      "summary": "<p>М2О-110М-21<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2021-11-08_155525.png",
+          "filepath": "/",
+          "filesize": 65913,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/466842/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2021-11-08_155525.png",
+          "timemodified": 1636376127,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15066,
+          "fullname": "Батанов Михаил Семенович"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8779,
+      "fullname": "Методы и средства контроля и измерений",
+      "displayname": "Методы и средства контроля и измерений",
+      "shortname": "МиСКиИ_207_ОЗ",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "СнимокМиСКиИв.JPG",
+          "filepath": "/",
+          "filesize": 41766,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/466885/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%D0%9C%D0%B8%D0%A1%D0%9A%D0%B8%D0%98%D0%B2.JPG",
+          "timemodified": 1788960148,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19182,
+          "fullname": "Ермакова Мария Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8781,
+      "fullname": "Экономика качества",
+      "displayname": "Экономика качества",
+      "shortname": "ЭК_207_осень_601С-20",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400057,
+      "summary": "<p>М2В-601С-20</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19182,
+          "fullname": "Ермакова Мария Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8800,
+      "fullname": "Метрология",
+      "displayname": "Метрология",
+      "shortname": "М_207_осень_305Б",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "м.JPG",
+          "filepath": "/",
+          "filesize": 26092,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/467090/course/overviewfiles/%D0%BC.JPG",
+          "timemodified": 1726341771,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8835,
+      "fullname": "Взаимозаменяемость и нормирование точности",
+      "displayname": "Взаимозаменяемость и нормирование точности",
+      "shortname": "ВиНТ_207_осень_305Б",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "винт 3.JPG",
+          "filepath": "/",
+          "filesize": 29447,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/467273/course/overviewfiles/%D0%B2%D0%B8%D0%BD%D1%82%203.JPG",
+          "timemodified": 1725809703,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8942,
+      "fullname": "Методы и средства измерений и контроля",
+      "displayname": "Методы и средства измерений и контроля",
+      "shortname": "МиСИиК_207_осень",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400055,
+      "summary": "<p>М2О-407Бв-23</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "мк26.JPG",
+          "filepath": "/",
+          "filesize": 37855,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/469263/course/overviewfiles/%D0%BC%D0%BA26.JPG",
+          "timemodified": 1790665936,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19182,
+          "fullname": "Ермакова Мария Олеговна"
+        },
+        {
+          "id": 66010,
+          "fullname": "Караваева Жанна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8988,
+      "fullname": "Технология разработки стандартов и нормативной документации",
+      "displayname": "Технология разработки стандартов и нормативной документации",
+      "shortname": "ТРСиНД_207_осень_ббак4",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2022-09-08 173412.png",
+          "filepath": "/",
+          "filesize": 49360,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/469886/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202022-09-08%20173412.png",
+          "timemodified": 1662647443,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8989,
+      "fullname": "Организация и технология сертификационных испытаний АКТ",
+      "displayname": "Организация и технология сертификационных испытаний АКТ",
+      "shortname": "ОиТСИ_207_осень_бак4",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2022-09-08 173720.png",
+          "filepath": "/",
+          "filesize": 48592,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/469906/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202022-09-08%20173720.png",
+          "timemodified": 1662647630,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15065,
+          "fullname": "Афанасьев Владимир Алексеевич"
+        },
+        {
+          "id": 15068,
+          "fullname": "Бурова Аделия Юрьевна"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 19182,
+          "fullname": "Ермакова Мария Олеговна"
+        },
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8990,
+      "fullname": "Метрология, стандартизация и сертификация авиационной техники",
+      "displayname": "Метрология, стандартизация и сертификация авиационной техники",
+      "shortname": "МСиС АТ_207_осень_поток 7+3",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400050,
+      "summary": "<p>М3О-406С-18, </p><p></p><p>М7О-401С-18,  М7О-402С-18, М7О-403С-18, М7О-404С-18,  М7О-406С-18, <span style=\"font-size:0.9375rem;\">М7О-407С-18, М7О-408С-18, М7О-409С-18</span></p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2021-09-07_115557.png",
+          "filepath": "/",
+          "filesize": 52757,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/469908/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2021-09-07_115557.png",
+          "timemodified": 1631004998,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15068,
+          "fullname": "Бурова Аделия Юрьевна"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 15070,
+          "fullname": "Мирзоян Ирина Николаевна"
+        },
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8991,
+      "fullname": "Метрология, стандартизация и сертификация авиационной техники",
+      "displayname": "Метрология, стандартизация и сертификация авиационной техники",
+      "shortname": "МСиС АТ_207_осень_вечерка 7",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок7в.PNG",
+          "filepath": "/",
+          "filesize": 32365,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/469909/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA7%D0%B2.PNG",
+          "timemodified": 1756974506,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15068,
+          "fullname": "Бурова Аделия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8992,
+      "fullname": "Современные проблемы устойчивого развития, безопасность и конкурентоспособность",
+      "displayname": "Современные проблемы устойчивого развития, безопасность и конкурентоспособность",
+      "shortname": "СПУР_207_осень_105М",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2023-09-05 130050.JPG",
+          "filepath": "/",
+          "filesize": 78981,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/469931/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202023-09-05%20130050.JPG",
+          "timemodified": 1693907598,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8993,
+      "fullname": "Научный семинар по проблемам стандартизации и метрологии",
+      "displayname": "Научный семинар по проблемам стандартизации и метрологии",
+      "shortname": "НС_207_осень_205М",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400048,
+      "summary": "<p>М2О-205М-20</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2021-09-07_002959.png",
+          "filepath": "/",
+          "filesize": 37949,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/469932/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2021-09-07_002959.png",
+          "timemodified": 1630963805,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8994,
+      "fullname": "Интегрированные системы менеджмента",
+      "displayname": "Интегрированные системы менеджмента",
+      "shortname": "ИСМ_207_осень_205М",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "исм.JPG",
+          "filepath": "/",
+          "filesize": 31090,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/469933/course/overviewfiles/%D0%B8%D1%81%D0%BC.JPG",
+          "timemodified": 1726343806,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8995,
+      "fullname": "Аудит систем менеджмента",
+      "displayname": "Аудит систем менеджмента",
+      "shortname": "АСМ_207_осень_205М",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400046,
+      "summary": "<p>М2О-205М-20</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2021-09-07_003628.png",
+          "filepath": "/",
+          "filesize": 29868,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/469961/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2021-09-07_003628.png",
+          "timemodified": 1630964193,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 15069,
+          "fullname": "Карепин Петр Алексеевич"
+        },
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8996,
+      "fullname": "Правовые и экономические основы сертификации, аккредитации и лицензирования в системах менеджмента",
+      "displayname": "Правовые и экономические основы сертификации, аккредитации и лицензирования в системах менеджмента",
+      "shortname": "ПиЭОС_207_осень_205М",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400045,
+      "summary": "<p>М2О-205М-20</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2021-09-07_004055.png",
+          "filepath": "/",
+          "filesize": 44448,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/469981/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2021-09-07_004055.png",
+          "timemodified": 1630964460,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 15070,
+          "fullname": "Мирзоян Ирина Николаевна"
+        },
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9001,
+      "fullname": "Система отраслевых стандартов менеджмента качества в аэрокосмической промышленности",
+      "displayname": "Система отраслевых стандартов менеджмента качества в аэрокосмической промышленности",
+      "shortname": "СО СМК_207_осень_205М",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "отрасл.JPG",
+          "filepath": "/",
+          "filesize": 38959,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/470093/course/overviewfiles/%D0%BE%D1%82%D1%80%D0%B0%D1%81%D0%BB.JPG",
+          "timemodified": 1726344021,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9002,
+      "fullname": "Управление качеством",
+      "displayname": "Управление качеством",
+      "shortname": "УК_207_осень_бак 4",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2022-09-08 174041.png",
+          "filepath": "/",
+          "filesize": 43829,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/470104/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202022-09-08%20174041.png",
+          "timemodified": 1662647868,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9003,
+      "fullname": "Метрология, стандартизация и сертификация",
+      "displayname": "Метрология, стандартизация и сертификация",
+      "shortname": "МСС_207_осень_2В-201Б",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400066,
+      "summary": "<p>М2В-201Б-19</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15068,
+          "fullname": "Бурова Аделия Юрьевна"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9004,
+      "fullname": "Метрология, стандартизация и сертификация",
+      "displayname": "Метрология, стандартизация и сертификация",
+      "shortname": "МСС_207_осень_2В-301Б",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2023-09-28 122140.png",
+          "filepath": "/",
+          "filesize": 35596,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/470145/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202023-09-28%20122140.png",
+          "timemodified": 1695893001,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15068,
+          "fullname": "Бурова Аделия Юрьевна"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9044,
+      "fullname": "Современные направления менеджмента",
+      "displayname": "Современные направления менеджмента",
+      "shortname": "СНМ_207_осень_105М",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400070,
+      "summary": "<p>М2О-105М-20<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9068,
+      "fullname": "Метрология, стандартизация и сертификация",
+      "displayname": "Метрология, стандартизация и сертификация",
+      "shortname": "МСС_207_осень_фак 6",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400042,
+      "summary": "<p>М6О-501С-1</p><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок501с.PNG",
+          "filepath": "/",
+          "filesize": 50191,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/470452/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA501%D1%81.PNG",
+          "timemodified": 1756972443,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9070,
+      "fullname": "Метрология, стандартизация и сертификация",
+      "displayname": "Метрология, стандартизация и сертификация",
+      "shortname": "МСС_207_осень_1 фак",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400041,
+      "summary": "<p>М1О-204Б-20<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2021-09-06_142235.png",
+          "filepath": "/",
+          "filesize": 32709,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/470466/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2021-09-06_142235.png",
+          "timemodified": 1630927360,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15068,
+          "fullname": "Бурова Аделия Юрьевна"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9071,
+      "fullname": "Метрология, стандартизация и сертификация",
+      "displayname": "Метрология, стандартизация и сертификация",
+      "shortname": "МСС_207_осень_фак 9",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400039,
+      "summary": "<p>М9О-304Б-19<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2022-09-08 183831.png",
+          "filepath": "/",
+          "filesize": 46851,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/470467/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202022-09-08%20183831.png",
+          "timemodified": 1662651301,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9075,
+      "fullname": "Метрология и стандартизация",
+      "displayname": "Метрология и стандартизация",
+      "shortname": "МиС_207_осень_фак 6, 1",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок1+6.PNG",
+          "filepath": "/",
+          "filesize": 29023,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/470507/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA1%2B6.PNG",
+          "timemodified": 1756974292,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15068,
+          "fullname": "Бурова Аделия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9560,
+      "fullname": "Взаимозаменяемость и нормирование точности",
+      "displayname": "Взаимозаменяемость и нормирование точности",
+      "shortname": "ВиНТ_207_осень_2В-301С",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400067,
+      "summary": "<p>М2В-301С-18</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок301с20.JPG",
+          "filepath": "/",
+          "filesize": 67803,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/479678/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA301%D1%8120.JPG",
+          "timemodified": 1662389846,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11485,
+      "fullname": "ПЕРЕСДАЧИ",
+      "displayname": "ПЕРЕСДАЧИ",
+      "shortname": "П207",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 54175,
+          "fullname": "Арапов Николай Васильевич"
+        },
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12282,
+      "fullname": "Метрология, стандартизация и сертификация",
+      "displayname": "Метрология, стандартизация и сертификация",
+      "shortname": "МСС_207_осень_фак6,7",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок6+7.PNG",
+          "filepath": "/",
+          "filesize": 35230,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/673270/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA6%2B7.PNG",
+          "timemodified": 1756973853,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15068,
+          "fullname": "Бурова Аделия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12284,
+      "fullname": "Современные практические вопросы стандартизации",
+      "displayname": "Современные практические вопросы стандартизации",
+      "shortname": "СПВР_207_осень_107М",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400036,
+      "summary": "<p>М2О-105М-21</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "2.png",
+          "filepath": "/",
+          "filesize": 185436,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/673397/course/overviewfiles/2.png",
+          "timemodified": 1695734544,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12285,
+      "fullname": "Физические основы измерений",
+      "displayname": "Физические основы измерений",
+      "shortname": "ФОИ_207_осень_поток_магистры",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400035,
+      "summary": "<br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2022-09-08 164524.png",
+          "filepath": "/",
+          "filesize": 53331,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/673423/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202022-09-08%20164524.png",
+          "timemodified": 1662644517,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12286,
+      "fullname": "Метрологическое обеспечение и сертификационные испытания двигателей ЛА",
+      "displayname": "Метрологическое обеспечение и сертификационные испытания двигателей ЛА",
+      "shortname": "МО СИ ДЛА_осень_207_аспирантура",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400034,
+      "summary": "<p>М2О-207А-20</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "2.png",
+          "filepath": "/",
+          "filesize": 72616,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/673447/course/overviewfiles/2.png",
+          "timemodified": 1695760806,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15065,
+          "fullname": "Афанасьев Владимир Алексеевич"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12301,
+      "fullname": "Метрологическое обеспечение производства",
+      "displayname": "Метрологическое обеспечение производства",
+      "shortname": "МОП_207_осень_105М",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400033,
+      "summary": "<p>М2О-105М-21</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2021-09-07_104714.png",
+          "filepath": "/",
+          "filesize": 35090,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/673769/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2021-09-07_104714.png",
+          "timemodified": 1631000840,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15066,
+          "fullname": "Батанов Михаил Семенович"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12306,
+      "fullname": "Управление качеством",
+      "displayname": "Управление качеством",
+      "shortname": "УК_осень_207",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "12.png",
+          "filepath": "/",
+          "filesize": 62433,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/673835/course/overviewfiles/12.png",
+          "timemodified": 1695764907,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12320,
+      "fullname": "Метрология, стандартизация и сертификация",
+      "displayname": "Метрология, стандартизация и сертификация",
+      "shortname": "МСС_осень_207_стрела",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "мсс з.PNG",
+          "filepath": "/",
+          "filesize": 55761,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/674038/course/overviewfiles/%D0%BC%D1%81%D1%81%20%D0%B7.PNG",
+          "timemodified": 1761217707,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 54175,
+          "fullname": "Арапов Николай Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12324,
+      "fullname": "Метрология, стандартизация и сертификация",
+      "displayname": "Метрология, стандартизация и сертификация",
+      "shortname": "МС_осень_207_стрела",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "13.png",
+          "filepath": "/",
+          "filesize": 67979,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/674052/course/overviewfiles/13.png",
+          "timemodified": 1695765686,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 54175,
+          "fullname": "Арапов Николай Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12445,
+      "fullname": "Метрология",
+      "displayname": "Метрология",
+      "shortname": "М",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400069,
+      "summary": "<p>М2О-305Б-19</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13148,
+      "fullname": "Организация и технология испытаний",
+      "displayname": "Организация и технология испытаний",
+      "shortname": "ОТИ_",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "оти.JPG",
+          "filepath": "/",
+          "filesize": 28251,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/740531/course/overviewfiles/%D0%BE%D1%82%D0%B8.JPG",
+          "timemodified": 1726342087,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13601,
+      "fullname": "Педагогический практикум",
+      "displayname": "Педагогический практикум",
+      "shortname": "Педагогический практикум",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "пп-2.PNG",
+          "filepath": "/",
+          "filesize": 44624,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/776125/course/overviewfiles/%D0%BF%D0%BF-2.PNG",
+          "timemodified": 1790746650,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13647,
+      "fullname": "Методы оценки эффективности работ в области стандартизации и метрологии",
+      "displayname": "Методы оценки эффективности работ в области стандартизации и метрологии",
+      "shortname": "МОЭРвОСиМ",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "моэф.JPG",
+          "filepath": "/",
+          "filesize": 35426,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/778073/course/overviewfiles/%D0%BC%D0%BE%D1%8D%D1%84.JPG",
+          "timemodified": 1726339928,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13648,
+      "fullname": "Метрология и стандартизация",
+      "displayname": "Метрология и стандартизация",
+      "shortname": "МиС_1фак_спец_3_22/23",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2023-09-26 124451.JPG",
+          "filepath": "/",
+          "filesize": 86102,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/778180/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202023-09-26%20124451.JPG",
+          "timemodified": 1695721011,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13650,
+      "fullname": "Метрология и стандартизация",
+      "displayname": "Метрология и стандартизация",
+      "shortname": "МиС_Ухтомка_1_22/23",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2023-09-19 185641.JPG",
+          "filepath": "/",
+          "filesize": 30920,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/778219/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202023-09-19%20185641.JPG",
+          "timemodified": 1695138523,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13651,
+      "fullname": "Обработка результатов измерений",
+      "displayname": "Обработка результатов измерений",
+      "shortname": "ОРИ_210М_22/23",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2022-09-08 164707.png",
+          "filepath": "/",
+          "filesize": 45144,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/778286/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202022-09-08%20164707.png",
+          "timemodified": 1662644618,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13657,
+      "fullname": "Организация и технология сертификационных испытаний АКТ",
+      "displayname": "Организация и технология сертификационных испытаний АКТ",
+      "shortname": "ОиТСИЛА_207_2о405б",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "8.png",
+          "filepath": "/",
+          "filesize": 67346,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/778321/course/overviewfiles/8.png",
+          "timemodified": 1695762727,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13660,
+      "fullname": "Метрология, стандартизация и сертификация авиационной техники",
+      "displayname": "Метрология, стандартизация и сертификация авиационной техники",
+      "shortname": "МСС АТ_7ф_",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2022-09-08 181515.png",
+          "filepath": "/",
+          "filesize": 60415,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/778383/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202022-09-08%20181515.png",
+          "timemodified": 1662649906,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13661,
+      "fullname": "Метрология, стандартизация и сертификация авиационной техники",
+      "displayname": "Метрология, стандартизация и сертификация авиационной техники",
+      "shortname": "МСС_3+7_",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2023-09-28 122931.png",
+          "filepath": "/",
+          "filesize": 50422,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/778384/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202023-09-28%20122931.png",
+          "timemodified": 1695893404,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13662,
+      "fullname": "Метрология, стандартизация и сертификация авиационной техники",
+      "displayname": "Метрология, стандартизация и сертификация авиационной техники",
+      "shortname": "МСС АТ_7_1-4",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2022-09-08 182538.png",
+          "filepath": "/",
+          "filesize": 56823,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/778385/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202022-09-08%20182538.png",
+          "timemodified": 1662650529,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13663,
+      "fullname": "Метрология, стандартизация и сертификация авиационной техники",
+      "displayname": "Метрология, стандартизация и сертификация авиационной техники",
+      "shortname": "МСС_7С",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2023-09-28 165302.png",
+          "filepath": "/",
+          "filesize": 38540,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/778397/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202023-09-28%20165302.png",
+          "timemodified": 1695909205,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14169,
+      "fullname": "Обработка результатов измерений",
+      "displayname": "Обработка результатов измерений",
+      "shortname": "ОРИ_210М",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ори.JPG",
+          "filepath": "/",
+          "filesize": 30858,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/923167/course/overviewfiles/%D0%BE%D1%80%D0%B8.JPG",
+          "timemodified": 1726340232,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14211,
+      "fullname": "Метрологическое обеспечение производства",
+      "displayname": "Метрологическое обеспечение производства",
+      "shortname": "МОП_107М",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2023-09-12 132958.JPG",
+          "filepath": "/",
+          "filesize": 35742,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/925660/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202023-09-12%20132958.JPG",
+          "timemodified": 1694514144,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14271,
+      "fullname": "Метрология и стандартизация",
+      "displayname": "Метрология и стандартизация",
+      "shortname": "МС_В1",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "вечер1.PNG",
+          "filepath": "/",
+          "filesize": 36626,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/932084/course/overviewfiles/%D0%B2%D0%B5%D1%87%D0%B5%D1%801.PNG",
+          "timemodified": 1756910539,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 54175,
+          "fullname": "Арапов Николай Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14272,
+      "fullname": "Защита интеллектуальной собственности и патентоведение",
+      "displayname": "Защита интеллектуальной собственности и патентоведение",
+      "shortname": "ЗИСиП",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "зис.JPG",
+          "filepath": "/",
+          "filesize": 33316,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/932204/course/overviewfiles/%D0%B7%D0%B8%D1%81.JPG",
+          "timemodified": 1726338284,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14275,
+      "fullname": "Метрология и метрологическое обеспечение",
+      "displayname": "Метрология и метрологическое обеспечение",
+      "shortname": "МиМО",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "4.png",
+          "filepath": "/",
+          "filesize": 105831,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/932239/course/overviewfiles/4.png",
+          "timemodified": 1695736699,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14276,
+      "fullname": "Основы технического регулирования",
+      "displayname": "Основы технического регулирования",
+      "shortname": "ОТР_205Б",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "4.png",
+          "filepath": "/",
+          "filesize": 62144,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/932494/course/overviewfiles/4.png",
+          "timemodified": 1695761517,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14277,
+      "fullname": "Технология разработки стандартов и нормативной документации",
+      "displayname": "Технология разработки стандартов и нормативной документации",
+      "shortname": "ТРСиНД_405Б",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "6.png",
+          "filepath": "/",
+          "filesize": 70145,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/932495/course/overviewfiles/6.png",
+          "timemodified": 1695762240,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14278,
+      "fullname": "Метрология, стандартизация и сертификация",
+      "displayname": "Метрология, стандартизация и сертификация",
+      "shortname": "МиС-207стрела",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "стрела___.PNG",
+          "filepath": "/",
+          "filesize": 56131,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/932497/course/overviewfiles/%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%B0___.PNG",
+          "timemodified": 1756910155,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 54175,
+          "fullname": "Арапов Николай Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14422,
+      "fullname": "Технология разработки стандартов и нормативной документации",
+      "displayname": "Технология разработки стандартов и нормативной документации",
+      "shortname": "ТРСиНД22",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "трст.JPG",
+          "filepath": "/",
+          "filesize": 33337,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/974546/course/overviewfiles/%D1%82%D1%80%D1%81%D1%82.JPG",
+          "timemodified": 1726343612,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14857,
+      "fullname": "Взаимозаменяемость и нормирование точности",
+      "displayname": "Взаимозаменяемость и нормирование точности",
+      "shortname": "ВИНТ305Б",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "винт 3.JPG",
+          "filepath": "/",
+          "filesize": 29447,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1009049/course/overviewfiles/%D0%B2%D0%B8%D0%BD%D1%82%203.JPG",
+          "timemodified": 1725809905,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14880,
+      "fullname": "Методы системного и функционального анализа",
+      "displayname": "Методы системного и функционального анализа",
+      "shortname": "МСиФА",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимоксиф.PNG",
+          "filepath": "/",
+          "filesize": 28806,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1010038/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%D1%81%D0%B8%D1%84.PNG",
+          "timemodified": 1756973185,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14881,
+      "fullname": "Метрологическое обеспечение жизненного цикла изделий",
+      "displayname": "Метрологическое обеспечение жизненного цикла изделий",
+      "shortname": "МО ЖЦИ",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "мо жци.PNG",
+          "filepath": "/",
+          "filesize": 53537,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1010040/course/overviewfiles/%D0%BC%D0%BE%20%D0%B6%D1%86%D0%B8.PNG",
+          "timemodified": 1759830214,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19182,
+          "fullname": "Ермакова Мария Олеговна"
+        },
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14882,
+      "fullname": "Системы менеджмента качества",
+      "displayname": "Системы менеджмента качества",
+      "shortname": "смк_4",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "смк.JPG",
+          "filepath": "/",
+          "filesize": 28453,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1010045/course/overviewfiles/%D1%81%D0%BC%D0%BA.JPG",
+          "timemodified": 1726340495,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14883,
+      "fullname": "Сертификация и управление качеством разработки ДЛА",
+      "displayname": "Сертификация и управление качеством разработки ДЛА",
+      "shortname": "Си УКДЛА",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "сиук.JPG",
+          "filepath": "/",
+          "filesize": 33008,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1010046/course/summary/%D1%81%D0%B8%D1%83%D0%BA.JPG",
+          "timemodified": 1726340781,
+          "mimetype": "image/jpeg",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [
+        {
+          "filename": "сиук.JPG",
+          "filepath": "/",
+          "filesize": 33008,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1010046/course/overviewfiles/%D1%81%D0%B8%D1%83%D0%BA.JPG",
+          "timemodified": 1726340781,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14934,
+      "fullname": "Научно-технический фронтир",
+      "displayname": "Научно-технический фронтир",
+      "shortname": "НТФ_207",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "107.JPG",
+          "filepath": "/",
+          "filesize": 28850,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1019505/course/overviewfiles/107.JPG",
+          "timemodified": 1789132314,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14942,
+      "fullname": "Управление НИР",
+      "displayname": "Управление НИР",
+      "shortname": "У_НИР_207",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "упнир_26.PNG",
+          "filepath": "/",
+          "filesize": 41649,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1019965/course/overviewfiles/%D1%83%D0%BF%D0%BD%D0%B8%D1%80_26.PNG",
+          "timemodified": 1790846961,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14984,
+      "fullname": "Управление интеллектуальной собственностью",
+      "displayname": "Управление интеллектуальной собственностью",
+      "shortname": "УИС_СВ",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "УИС Св.PNG",
+          "filepath": "/",
+          "filesize": 56811,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1024347/course/summary/%D0%A3%D0%98%D0%A1%20%D0%A1%D0%B2.PNG",
+          "timemodified": 1730216242,
+          "mimetype": "image/png",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [
+        {
+          "filename": "уис_26.PNG",
+          "filepath": "/",
+          "filesize": 61959,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1024347/course/overviewfiles/%D1%83%D0%B8%D1%81_26.PNG",
+          "timemodified": 1790172022,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15070,
+          "fullname": "Мирзоян Ирина Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15064,
+      "fullname": "Метрология и стандартизация",
+      "displayname": "Метрология и стандартизация",
+      "shortname": "МС_2БВ",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "2Бв25.JPG",
+          "filepath": "/",
+          "filesize": 68264,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1048565/course/overviewfiles/2%D0%91%D0%B225.JPG",
+          "timemodified": 1788266322,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15068,
+          "fullname": "Бурова Аделия Юрьевна"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 19182,
+          "fullname": "Ермакова Мария Олеговна"
+        },
+        {
+          "id": 66010,
+          "fullname": "Караваева Жанна Александровна"
+        },
+        {
+          "id": 38722,
+          "fullname": "Катанов Максим Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15253,
+      "fullname": "Цифровизация работ по метрологическому обеспечению машиностроительных предприятий",
+      "displayname": "Цифровизация работ по метрологическому обеспечению машиностроительных предприятий",
+      "shortname": "ЦР МО МП",
+      "categoryid": 449,
+      "categoryname": "Осенний семестр",
+      "sortorder": 1400001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "цифр25.PNG",
+          "filepath": "/",
+          "filesize": 60142,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1126324/course/overviewfiles/%D1%86%D0%B8%D1%84%D1%8025.PNG",
+          "timemodified": 1790846682,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,89 @@
+{
+  "courses": [
+    {
+      "id": 15848,
+      "fullname": "Методы оптимизации в задачах логистики",
+      "displayname": "Методы оптимизации в задачах логистики",
+      "shortname": "МО_ЗЛ",
+      "categoryid": 804,
+      "categoryname": "Аспирантура (факультативы)",
+      "sortorder": 3410003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50738,
+          "fullname": "Рассказова Варвара Андреевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15849,
+      "fullname": "Анализ и управление рисками",
+      "displayname": "Анализ и управление рисками",
+      "shortname": "АиУР",
+      "categoryid": 804,
+      "categoryname": "Аспирантура (факультативы)",
+      "sortorder": 3410002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50737,
+          "fullname": "Игнатов Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15850,
+      "fullname": "Бизнес-аналитика и визуализация данных на базе технологий искусственного интеллекта в управлении производством",
+      "displayname": "Бизнес-аналитика и визуализация данных на базе технологий искусственного интеллекта в управлении производством",
+      "shortname": "БА_ВД",
+      "categoryid": 804,
+      "categoryname": "Аспирантура (факультативы)",
+      "sortorder": 3410001,
+      "summary": "<p dir=\"ltr\" style=\"text-align:left;\">Факультатив для аспирантов</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "БА_В.jpg",
+          "filepath": "/",
+          "filesize": 37785,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1219311/course/overviewfiles/%D0%91%D0%90_%D0%92.jpg",
+          "timemodified": 1791123967,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

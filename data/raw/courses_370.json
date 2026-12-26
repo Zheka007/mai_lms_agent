@@ -1,0 +1,185 @@
+{
+  "courses": [
+    {
+      "id": 3992,
+      "fullname": "Алгоритмические языки и программирование",
+      "displayname": "Алгоритмические языки и программирование",
+      "shortname": "ИКТ_АЯиП1",
+      "categoryid": 370,
+      "categoryname": "Информационно-коммуникационные технологии",
+      "sortorder": 100001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3994,
+      "fullname": "Программирование микроконтроллеров",
+      "displayname": "Программирование микроконтроллеров",
+      "shortname": "ИКТ_ПМ1",
+      "categoryid": 370,
+      "categoryname": "Информационно-коммуникационные технологии",
+      "sortorder": 100007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3997,
+      "fullname": "Web-технологии",
+      "displayname": "Web-технологии",
+      "shortname": "ИКТ_WТ1",
+      "categoryid": 370,
+      "categoryname": "Информационно-коммуникационные технологии",
+      "sortorder": 100009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4001,
+      "fullname": "Объектно-ориентированное программирование",
+      "displayname": "Объектно-ориентированное программирование",
+      "shortname": "ИКТ_ООП1",
+      "categoryid": 370,
+      "categoryname": "Информационно-коммуникационные технологии",
+      "sortorder": 100005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4002,
+      "fullname": "Базы данных",
+      "displayname": "Базы данных",
+      "shortname": "ИКТ_БД1",
+      "categoryid": 370,
+      "categoryname": "Информационно-коммуникационные технологии",
+      "sortorder": 100003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4003,
+      "fullname": "Архитектура ЭВМ",
+      "displayname": "Архитектура ЭВМ",
+      "shortname": "ИКТ_АЭВМ1",
+      "categoryid": 370,
+      "categoryname": "Информационно-коммуникационные технологии",
+      "sortorder": 100002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4004,
+      "fullname": "Операционные системы",
+      "displayname": "Операционные системы",
+      "shortname": "ИКТ_ОС1",
+      "categoryid": 370,
+      "categoryname": "Информационно-коммуникационные технологии",
+      "sortorder": 100006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4005,
+      "fullname": "Защита информации",
+      "displayname": "Защита информации",
+      "shortname": "ИКТ_ЗИ1",
+      "categoryid": 370,
+      "categoryname": "Информационно-коммуникационные технологии",
+      "sortorder": 100004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4006,
+      "fullname": "Сети ЭВМ и телекоммуникации",
+      "displayname": "Сети ЭВМ и телекоммуникации",
+      "shortname": "ИКТ_СЭВМиТ1",
+      "categoryid": 370,
+      "categoryname": "Информационно-коммуникационные технологии",
+      "sortorder": 100008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

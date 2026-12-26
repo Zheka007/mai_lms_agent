@@ -1,0 +1,163 @@
+{
+  "courses": [
+    {
+      "id": 12539,
+      "fullname": "Консультация по ВКР_Батанов М.С.",
+      "displayname": "Консультация по ВКР_Батанов М.С.",
+      "shortname": "ВКР_207_Б",
+      "categoryid": 207,
+      "categoryname": "Кафедра 207 «Метрология, стандартизация и сертификация»",
+      "sortorder": 1380004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2021-11-02_173105.png",
+          "filepath": "/",
+          "filesize": 55153,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/688026/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2021-11-02_173105.png",
+          "timemodified": 1635863467,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15066,
+          "fullname": "Батанов Михаил Семенович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12899,
+      "fullname": "Консультации ВКР_Монахова В.П.",
+      "displayname": "Консультации ВКР_Монахова В.П.",
+      "shortname": "Вкр_вп",
+      "categoryid": 207,
+      "categoryname": "Кафедра 207 «Метрология, стандартизация и сертификация»",
+      "sortorder": 1380003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2021-11-02_172253.png",
+          "filepath": "/",
+          "filesize": 55214,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/716835/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2021-11-02_172253.png",
+          "timemodified": 1635862976,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15192,
+      "fullname": "Защита ВКР",
+      "displayname": "Защита ВКР",
+      "shortname": "Защита ВКР",
+      "categoryid": 207,
+      "categoryname": "Кафедра 207 «Метрология, стандартизация и сертификация»",
+      "sortorder": 1380002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        },
+        {
+          "id": 14972,
+          "fullname": "Агульник Алексей Борисович"
+        },
+        {
+          "id": 18793,
+          "fullname": "Горбунов Артем Александрович"
+        },
+        {
+          "id": 14978,
+          "fullname": "Киктев Сергей Игоревич"
+        },
+        {
+          "id": 43323,
+          "fullname": "Трошев Сергей Хамзяевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15672,
+      "fullname": "Фундаментальная дисциплина \"Метрология и стандартизация\" ",
+      "displayname": "Фундаментальная дисциплина \"Метрология и стандартизация\" ",
+      "shortname": "ФД",
+      "categoryid": 207,
+      "categoryname": "Кафедра 207 «Метрология, стандартизация и сертификация»",
+      "sortorder": 1380001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15068,
+          "fullname": "Бурова Аделия Юрьевна"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 19182,
+          "fullname": "Ермакова Мария Олеговна"
+        },
+        {
+          "id": 66010,
+          "fullname": "Караваева Жанна Александровна"
+        },
+        {
+          "id": 38722,
+          "fullname": "Катанов Максим Андреевич"
+        },
+        {
+          "id": 14851,
+          "fullname": "Монахова Вероника Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,39 @@
+{
+  "courses": [
+    {
+      "id": 14154,
+      "fullname": "Системное программное обеспечение",
+      "displayname": "Системное программное обеспечение",
+      "shortname": "Системное программное обеспечение ППП",
+      "categoryid": 708,
+      "categoryname": "Программист",
+      "sortorder": 240001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20726,
+          "fullname": "Бондаренко Елизавета Дмитриевна"
+        },
+        {
+          "id": 15103,
+          "fullname": "Кананадзе Сергей Сергеевич"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

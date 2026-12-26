@@ -1,0 +1,2339 @@
+{
+  "courses": [
+    {
+      "id": 5231,
+      "fullname": "Термодинамика и теплопередача",
+      "displayname": "Термодинамика и теплопередача",
+      "shortname": "ТТ",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "9ф.PNG",
+          "filepath": "/",
+          "filesize": 15993,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/196121/course/summary/9%D1%84.PNG",
+          "timemodified": 1612869117,
+          "mimetype": "image/png",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [
+        {
+          "filename": "9ф.PNG",
+          "filepath": "/",
+          "filesize": 15993,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/196121/course/overviewfiles/9%D1%84.PNG",
+          "timemodified": 1612869117,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 58690,
+          "fullname": "Семенов Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5246,
+      "fullname": "Термодинамика и теплопередача",
+      "displayname": "Термодинамика и теплопередача",
+      "shortname": "ТТ (для инст 6)",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-10_091543.png",
+          "filepath": "/",
+          "filesize": 70083,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/196727/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-10_091543.png",
+          "timemodified": 1644473748,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 29428,
+          "fullname": "Маслова Дарья Владимировна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 58690,
+          "fullname": "Семенов Александр Анатольевич"
+        },
+        {
+          "id": 63643,
+          "fullname": "Киселёв Владимир Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5281,
+      "fullname": "Термодинамика и теплопередача",
+      "displayname": "Термодинамика и теплопередача",
+      "shortname": "ТТ (инст 1)",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-10_090739.png",
+          "filepath": "/",
+          "filesize": 70063,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/197774/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-10_090739.png",
+          "timemodified": 1644473265,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 29428,
+          "fullname": "Маслова Дарья Владимировна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 58690,
+          "fullname": "Семенов Александр Анатольевич"
+        },
+        {
+          "id": 15045,
+          "fullname": "Солнцев Михаил Вячеславович"
+        },
+        {
+          "id": 15046,
+          "fullname": "Сотник Евгений Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5299,
+      "fullname": "Тепловая защита гиперзвуковых ЛА и двигательных установок",
+      "displayname": "Тепловая защита гиперзвуковых ЛА и двигательных установок",
+      "shortname": "ТЗГ ЛА и ДУ",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_213247.png",
+          "filepath": "/",
+          "filesize": 60125,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/197989/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_213247.png",
+          "timemodified": 1644431569,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5315,
+      "fullname": "Методы решения задач теплообмена",
+      "displayname": "Методы решения задач теплообмена",
+      "shortname": "МРЗТ",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_220644.png",
+          "filepath": "/",
+          "filesize": 51803,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/198194/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_220644.png",
+          "timemodified": 1644433606,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 63643,
+          "fullname": "Киселёв Владимир Павлович"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 47756,
+          "fullname": "Грибиненко Дмитрий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5317,
+      "fullname": "Теплообменные аппараты",
+      "displayname": "Теплообменные аппараты",
+      "shortname": "ТА",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_215847.png",
+          "filepath": "/",
+          "filesize": 45849,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/198207/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_215847.png",
+          "timemodified": 1644433129,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 63643,
+          "fullname": "Киселёв Владимир Павлович"
+        },
+        {
+          "id": 15040,
+          "fullname": "Неверов Александр Сергеевич"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5321,
+      "fullname": "Рабочие процессы в авиационных и ракетных двигателях",
+      "displayname": "Рабочие процессы в авиационных и ракетных двигателях",
+      "shortname": "РП в АиРД_204_весна",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_205208.png",
+          "filepath": "/",
+          "filesize": 54473,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/198257/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_205208.png",
+          "timemodified": 1644429129,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 15038,
+          "fullname": "Молчанов Александр Михайлович"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5332,
+      "fullname": "Основы теории и расчета криогенных систем двигательных установок ЛА",
+      "displayname": "Основы теории и расчета криогенных систем двигательных установок ЛА",
+      "shortname": "ОТиРКСДУ (204)",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_202208.png",
+          "filepath": "/",
+          "filesize": 55860,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/198409/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_202208.png",
+          "timemodified": 1644427331,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 15047,
+          "fullname": "Фирсов Валерий Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5337,
+      "fullname": "Тепло- и массообмен на каталитически активной поверхности",
+      "displayname": "Тепло- и массообмен на каталитически активной поверхности",
+      "shortname": "ТиМ КАП",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_215627.png",
+          "filepath": "/",
+          "filesize": 59413,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/198456/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_215627.png",
+          "timemodified": 1644432989,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 63643,
+          "fullname": "Киселёв Владимир Павлович"
+        },
+        {
+          "id": 15041,
+          "fullname": "Никитин Петр Васильевич"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5345,
+      "fullname": "Термодинамика ",
+      "displayname": "Термодинамика ",
+      "shortname": "Т (для 2О-205Б)",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_205534.png",
+          "filepath": "/",
+          "filesize": 43112,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/198529/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_205534.png",
+          "timemodified": 1644429348,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 15037,
+          "fullname": "Меснянкин Сергей Юрьевич"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5352,
+      "fullname": "Термодинамика и теплопередача",
+      "displayname": "Термодинамика и теплопередача",
+      "shortname": "ТТ (1О-301Б)",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_215006.png",
+          "filepath": "/",
+          "filesize": 46823,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/198634/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_215006.png",
+          "timemodified": 1644432607,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 29428,
+          "fullname": "Маслова Дарья Владимировна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 15046,
+          "fullname": "Сотник Евгений Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5364,
+      "fullname": "УИРС",
+      "displayname": "УИРС",
+      "shortname": "УИРС (204)",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_214225.png",
+          "filepath": "/",
+          "filesize": 46791,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/198786/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_214225.png",
+          "timemodified": 1644432146,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 15047,
+          "fullname": "Фирсов Валерий Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5385,
+      "fullname": "Основы прикладной гидро- и аэродинамики",
+      "displayname": "Основы прикладной гидро- и аэродинамики",
+      "shortname": "ОПГиЭ",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_203507.png",
+          "filepath": "/",
+          "filesize": 51093,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/200060/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_203507.png",
+          "timemodified": 1644428110,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15033,
+          "fullname": "Донских Виктор Владимирович"
+        },
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 58690,
+          "fullname": "Семенов Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5386,
+      "fullname": "Современные программные средства инженерного моделирования двигателей летательных аппаратов",
+      "displayname": "Современные программные средства инженерного моделирования двигателей летательных аппаратов",
+      "shortname": "СПСИМДЛА",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_203050.png",
+          "filepath": "/",
+          "filesize": 74251,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/200075/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_203050.png",
+          "timemodified": 1644427853,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 58688,
+          "fullname": "Пашков Олег Анатольевич"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 15049,
+          "fullname": "Янышев Дмитрий Сергеевич"
+        },
+        {
+          "id": 12770,
+          "fullname": "Андросович Ирина Вячеславовна"
+        },
+        {
+          "id": 63643,
+          "fullname": "Киселёв Владимир Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5740,
+      "fullname": "Термодинамика и теплопередача",
+      "displayname": "Термодинамика и теплопередача",
+      "shortname": "ТТ (для М 1ф)",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_215428.png",
+          "filepath": "/",
+          "filesize": 46804,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/209739/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_215428.png",
+          "timemodified": 1644432870,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 29428,
+          "fullname": "Маслова Дарья Владимировна"
+        },
+        {
+          "id": 15040,
+          "fullname": "Неверов Александр Сергеевич"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5741,
+      "fullname": "Термодинамика и теплопередача",
+      "displayname": "Термодинамика и теплопередача",
+      "shortname": "ТТ (Ухтомка)",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_214649.png",
+          "filepath": "/",
+          "filesize": 46884,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/209756/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_214649.png",
+          "timemodified": 1644432412,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7094,
+      "fullname": "Теория и техника теплофизического эксперимента",
+      "displayname": "Теория и техника теплофизического эксперимента",
+      "shortname": "ТиТ ТЭ",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_202521.png",
+          "filepath": "/",
+          "filesize": 49575,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/267729/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_202521.png",
+          "timemodified": 1644427524,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 15042,
+          "fullname": "Паневин Вячеслав Игоревич"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7254,
+      "fullname": "Thermodynamics",
+      "displayname": "Thermodynamics",
+      "shortname": "Thermodynamics",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Титул.jpg",
+          "filepath": "/",
+          "filesize": 55355,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/288958/course/overviewfiles/%D0%A2%D0%B8%D1%82%D1%83%D0%BB.jpg",
+          "timemodified": 1587474816,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 63643,
+          "fullname": "Киселёв Владимир Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7255,
+      "fullname": "CFD software packages",
+      "displayname": "CFD software packages",
+      "shortname": "CFD software packages",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7256,
+      "fullname": "Numerical modelling of thermal physics tasks",
+      "displayname": "Numerical modelling of thermal physics tasks",
+      "shortname": "Numerical modelling of thermal physics tasks",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 15038,
+          "fullname": "Молчанов Александр Михайлович"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7266,
+      "fullname": "Special chapters in Thermophysics and Solid State Mechanics",
+      "displayname": "Special chapters in Thermophysics and Solid State Mechanics",
+      "shortname": "Special chapters in Thermophysics and Solid State Mechanics",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 15038,
+          "fullname": "Молчанов Александр Михайлович"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 11764,
+      "fullname": "Термодинамика",
+      "displayname": "Термодинамика",
+      "shortname": "Т_2С",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_210002.png",
+          "filepath": "/",
+          "filesize": 57366,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/613050/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_210002.png",
+          "timemodified": 1644429818,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 15037,
+          "fullname": "Меснянкин Сергей Юрьевич"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 7870,
+          "fullname": "Гвоздева Мария Алексеевна"
+        },
+        {
+          "id": 9404,
+          "fullname": "Земляная Виктория Андреевна"
+        },
+        {
+          "id": 42486,
+          "fullname": "Коваленко Александр Сергеевич"
+        },
+        {
+          "id": 60216,
+          "fullname": "Полетаев Артур Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11779,
+      "fullname": "Специальные главы термодинамики и теплопередачи",
+      "displayname": "Специальные главы термодинамики и теплопередачи",
+      "shortname": "СТИТ_204_1В-302С",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_201826.png",
+          "filepath": "/",
+          "filesize": 47967,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/613387/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_201826.png",
+          "timemodified": 1644427118,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11780,
+      "fullname": "Специальные главы термодинамики и теплопередачи",
+      "displayname": "Специальные главы термодинамики и теплопередачи",
+      "shortname": "СТиТ_2О-304Б",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "304Б.PNG",
+          "filepath": "/",
+          "filesize": 17457,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/613390/course/overviewfiles/304%D0%91.PNG",
+          "timemodified": 1612868521,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 15045,
+          "fullname": "Солнцев Михаил Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11795,
+      "fullname": "Термодинамика и теплопередача",
+      "displayname": "Термодинамика и теплопередача",
+      "shortname": "ТТ_1фак_ин на рус",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ин.JPG",
+          "filepath": "/",
+          "filesize": 63417,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/613945/course/overviewfiles/%D0%B8%D0%BD.JPG",
+          "timemodified": 1612897591,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 58690,
+          "fullname": "Семенов Александр Анатольевич"
+        },
+        {
+          "id": 15046,
+          "fullname": "Сотник Евгений Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11796,
+      "fullname": "Методы расчета и проектирования теплообменных аппаратов повышенной эффективности",
+      "displayname": "Методы расчета и проектирования теплообменных аппаратов повышенной эффективности",
+      "shortname": "МРиПТАПЭ_маг",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "2М.JPG",
+          "filepath": "/",
+          "filesize": 69387,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/613978/course/overviewfiles/2%D0%9C.JPG",
+          "timemodified": 1612899350,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 15040,
+          "fullname": "Неверов Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11797,
+      "fullname": "Научный семинар по авиационным и ракетным двигателям",
+      "displayname": "Научный семинар по авиационным и ракетным двигателям",
+      "shortname": "НС_204_Маг",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_201036.png",
+          "filepath": "/",
+          "filesize": 49640,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/613980/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_201036.png",
+          "timemodified": 1644426640,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11799,
+      "fullname": "Инженерное моделирование рабочих параметров двигательных установок ЛА",
+      "displayname": "Инженерное моделирование рабочих параметров двигательных установок ЛА",
+      "shortname": "ИМРПДУЛА_204",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_213651.png",
+          "filepath": "/",
+          "filesize": 64116,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/613986/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_213651.png",
+          "timemodified": 1644431813,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 63643,
+          "fullname": "Киселёв Владимир Павлович"
+        },
+        {
+          "id": 15038,
+          "fullname": "Молчанов Александр Михайлович"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11800,
+      "fullname": "Теория теплообменных процессов",
+      "displayname": "Теория теплообменных процессов",
+      "shortname": "ТТП_204",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "об.JPG",
+          "filepath": "/",
+          "filesize": 49411,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/613989/course/overviewfiles/%D0%BE%D0%B1.JPG",
+          "timemodified": 1612900856,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 15040,
+          "fullname": "Неверов Александр Сергеевич"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11801,
+      "fullname": "Основы теплотехнического эксперимента",
+      "displayname": "Основы теплотехнического эксперимента",
+      "shortname": "ОТЭ_204",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310024,
+      "summary": "<p>Дисциплина <b>«Основы теплотехнического эксперимента»</b> <span style=\"font-size:0.9375rem;\">является частью </span><span style=\"font-size:0.9375rem;\">Блока 1</span><span style=\"font-size:0.9375rem;\"> дисциплин подготовки студентов по направлению\nподготовки </span><span style=\"font-size:0.9375rem;\">24.03.05 <b>Двигатели летательных аппаратов</b>.</span><span style=\"font-size:0.9375rem;\"> Дисциплина\nреализуется на </span><span style=\"font-size:0.9375rem;\">2 институте «Московский авиационного института (национального\nисследовательского университета)»</span><span style=\"font-size:0.9375rem;\"> кафедрой  </span><span style=\"font-size:0.9375rem;\">204</span><span style=\"font-size:0.9375rem;\">.</span></p><p>Дисциплина нацелена на формирование следующих\nкомпетенций<span>: <a></a><span>П</span></span>СК-1.5, ПСК-1.6, ПСК-1.7.</p>\n\n<p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a><span><b>изучением  современного состояния и перспектив развития теории и техники теплофизического\nэксперимента. </b></span></p><p>Трудоемкость дисциплины включает в себя: </p><p>1) лекции (количество: 17);<br /><span style=\"font-size:0.9375rem;\">2) практические занятия (количество: 17);<br /></span><span style=\"font-size:0.9375rem;\">3) самостоятельную работу студентов (в количестве 60 часов);<br />4) экзамен, по окончании курса. </span></p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "эксп.JPG",
+          "filepath": "/",
+          "filesize": 50507,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/613993/course/overviewfiles/%D1%8D%D0%BA%D1%81%D0%BF.JPG",
+          "timemodified": 1612901026,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 15042,
+          "fullname": "Паневин Вячеслав Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11802,
+      "fullname": "Тепловое состояние элементов конструкции ДУ",
+      "displayname": "Тепловое состояние элементов конструкции ДУ",
+      "shortname": "ТСЭКДУ_2-4",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_221130.png",
+          "filepath": "/",
+          "filesize": 52816,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/613999/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_221130.png",
+          "timemodified": 1644433892,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 15045,
+          "fullname": "Солнцев Михаил Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11881,
+      "fullname": "Термодинамика",
+      "displayname": "Термодинамика",
+      "shortname": "Т_2Б",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_211927.png",
+          "filepath": "/",
+          "filesize": 55373,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/616004/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_211927.png",
+          "timemodified": 1644430769,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 15037,
+          "fullname": "Меснянкин Сергей Юрьевич"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11919,
+      "fullname": "Термодинамика",
+      "displayname": "Термодинамика",
+      "shortname": "Т_для 211Бки",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_212837.png",
+          "filepath": "/",
+          "filesize": 43027,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/621278/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_212837.png",
+          "timemodified": 1644431318,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11972,
+      "fullname": "Термодинамика и теплопередача",
+      "displayname": "Термодинамика и теплопередача",
+      "shortname": "ТТ_1фак_бки",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_221941.png",
+          "filepath": "/",
+          "filesize": 50259,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/633165/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_221941.png",
+          "timemodified": 1644434383,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 29428,
+          "fullname": "Маслова Дарья Владимировна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 58690,
+          "fullname": "Семенов Александр Анатольевич"
+        },
+        {
+          "id": 15046,
+          "fullname": "Сотник Евгений Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13210,
+      "fullname": "Тепломассообмен в криогенных двигательных установках ЛА",
+      "displayname": "Тепломассообмен в криогенных двигательных установках ЛА",
+      "shortname": "ТКДУЛА_204_весна_аспирантура",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-08_175958.png",
+          "filepath": "/",
+          "filesize": 56195,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/741487/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-08_175958.png",
+          "timemodified": 1644332400,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 15047,
+          "fullname": "Фирсов Валерий Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13257,
+      "fullname": "Термодинамика и теплопередача ",
+      "displayname": "Термодинамика и теплопередача ",
+      "shortname": "ТТ_204_весна 22",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_200235.png",
+          "filepath": "/",
+          "filesize": 56988,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/741638/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_200235.png",
+          "timemodified": 1644426159,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 29428,
+          "fullname": "Маслова Дарья Владимировна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13306,
+      "fullname": "Энерго-массообмен при воздействии гетерогенных потоков с элементами конструкции высокоскоростных ЛА",
+      "displayname": "Энерго-массообмен при воздействии гетерогенных потоков с элементами конструкции высокоскоростных ЛА",
+      "shortname": "Э-М_204_весна_204М",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_200649.png",
+          "filepath": "/",
+          "filesize": 61615,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/742184/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_200649.png",
+          "timemodified": 1644426412,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 63643,
+          "fullname": "Киселёв Владимир Павлович"
+        },
+        {
+          "id": 15041,
+          "fullname": "Никитин Петр Васильевич"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13308,
+      "fullname": "Термогазодинамика и РД",
+      "displayname": "Термогазодинамика и РД",
+      "shortname": "ТиРД_204_весна_7фак",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_201507.png",
+          "filepath": "/",
+          "filesize": 44742,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/742191/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_201507.png",
+          "timemodified": 1644426910,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13309,
+      "fullname": "Современные программные средства инженерного моделирования двигателей летательных аппаратов",
+      "displayname": "Современные программные средства инженерного моделирования двигателей летательных аппаратов",
+      "shortname": "СПСИМДЛА_204_весна_107мки",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_203118.png",
+          "filepath": "/",
+          "filesize": 62435,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/742195/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_203118.png",
+          "timemodified": 1644427882,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 12770,
+          "fullname": "Андросович Ирина Вячеславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13312,
+      "fullname": "Термодинамика",
+      "displayname": "Термодинамика",
+      "shortname": "Т_204_весна_219бки",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_210959.png",
+          "filepath": "/",
+          "filesize": 43385,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/742213/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_210959.png",
+          "timemodified": 1644430204,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13313,
+      "fullname": "Термодинамика",
+      "displayname": "Термодинамика",
+      "shortname": "Т_204_весна_214Бки",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_211602.png",
+          "filepath": "/",
+          "filesize": 43741,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/742214/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_211602.png",
+          "timemodified": 1644430564,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13314,
+      "fullname": "Тепловая защита ЛА и двигательных установок",
+      "displayname": "Тепловая защита ЛА и двигательных установок",
+      "shortname": "ТЗЛАи ДУ_204_весна_404Б",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_213759.png",
+          "filepath": "/",
+          "filesize": 53949,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/742220/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_213759.png",
+          "timemodified": 1644431881,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 63643,
+          "fullname": "Киселёв Владимир Павлович"
+        },
+        {
+          "id": 15041,
+          "fullname": "Никитин Петр Васильевич"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13315,
+      "fullname": "Информационные технологии в экспериментальных теплофизических исследованиях",
+      "displayname": "Информационные технологии в экспериментальных теплофизических исследованиях",
+      "shortname": "ИТЭТИ_204_весна_506С",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_220237.png",
+          "filepath": "/",
+          "filesize": 67202,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/742232/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_220237.png",
+          "timemodified": 1644433359,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13316,
+      "fullname": "Компьютерные технологии для расчета теплообменных процессов",
+      "displayname": "Компьютерные технологии для расчета теплообменных процессов",
+      "shortname": "КТРТП_204_весна_404Б",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_220832.png",
+          "filepath": "/",
+          "filesize": 57976,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/742235/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_220832.png",
+          "timemodified": 1644433715,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 15038,
+          "fullname": "Молчанов Александр Михайлович"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13317,
+      "fullname": "Информационно-цифровая практика 2025-2026",
+      "displayname": "Информационно-цифровая практика 2025-2026",
+      "shortname": "ВАРКТ_204_весна_106С",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310009,
+      "summary": "<p>Информационно-цифровая практика  (вычислительная)</p><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Буран.jpg",
+          "filepath": "/",
+          "filesize": 46406,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/742238/course/overviewfiles/%D0%91%D1%83%D1%80%D0%B0%D0%BD.jpg",
+          "timemodified": 1687967838,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 58687,
+          "fullname": "Антюхов Илья Владимирович"
+        },
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13318,
+      "fullname": "Термодинамика и теплопередача",
+      "displayname": "Термодинамика и теплопередача",
+      "shortname": "ТТ_204_весна_6фак,215бки",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_221729.png",
+          "filepath": "/",
+          "filesize": 51998,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/742241/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_221729.png",
+          "timemodified": 1676531034,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 29428,
+          "fullname": "Маслова Дарья Владимировна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13319,
+      "fullname": "Термодинамика и теплопередача",
+      "displayname": "Термодинамика и теплопередача",
+      "shortname": "ТТ_204_весна_М1В-201Бк",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение_2022-02-09_222329.png",
+          "filepath": "/",
+          "filesize": 46723,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/742244/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_2022-02-09_222329.png",
+          "timemodified": 1644434610,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 29428,
+          "fullname": "Маслова Дарья Владимировна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 15049,
+          "fullname": "Янышев Дмитрий Сергеевич"
+        },
+        {
+          "id": 63643,
+          "fullname": "Киселёв Владимир Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13547,
+      "fullname": "Учебная практика",
+      "displayname": "Учебная практика",
+      "shortname": "УП_204_22 лето",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14490,
+      "fullname": "Научный семинар по авиационной  ракетной технике",
+      "displayname": "Научный семинар по авиационной  ракетной технике",
+      "shortname": "НС_АРТ_весна",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14491,
+      "fullname": "Методы интенсификации теплообменна",
+      "displayname": "Методы интенсификации теплообменна",
+      "shortname": "МИТ_13.04.01",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 15040,
+          "fullname": "Неверов Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14492,
+      "fullname": "Основы теории и расчета теплотехнических систем",
+      "displayname": "Основы теории и расчета теплотехнических систем",
+      "shortname": "ОТиРТС",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14493,
+      "fullname": "Современные программные средства инженерного моделирования летательных аппаратов  ",
+      "displayname": "Современные программные средства инженерного моделирования летательных аппаратов  ",
+      "shortname": "СПСИМ",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 29493,
+          "fullname": "Зубко Анна Александровна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 15049,
+          "fullname": "Янышев Дмитрий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15083,
+      "fullname": "Методы проектирования теплообменных поверхностей ",
+      "displayname": "Методы проектирования теплообменных поверхностей ",
+      "shortname": "МПТП",
+      "categoryid": 509,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1310001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15040,
+          "fullname": "Неверов Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

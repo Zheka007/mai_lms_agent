@@ -1,0 +1,544 @@
+{
+  "courses": [
+    {
+      "id": 443,
+      "fullname": "Электромагнитные поля и волны (8)",
+      "displayname": "Электромагнитные поля и волны (8)",
+      "shortname": "ЭПиВ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550018,
+      "summary": "Дисциплина \"Электромагнитные поля и волны\" (8 з.е.): <span style=\"line-height:110%;text-align:justify;text-indent:35.45pt;\">обучение студентов базовым понятиям и фундаментальным<br />\nосновам теории электромагнитного поля, углубление фундаментальных знаний о<br />\nзаконах, описывающих электромагнитное поле, как вида материи, освоение<br />\nматематического аппарата и методов электродинамического описания явлений и<br />\nпроцессов в радиоэлектронных устройствах различного назначения, изучение<br />\nраспространения электромагнитных волн в свободном пространстве и направляющих<br />\nсистемах.</span><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:42.55pt;line-height:110%;\">Основу дисциплины составляют уравнения Максвелла в материальных<br />\nсредах и свойства электромагнитных полей и волн; задачи моделирования<br />\nраспространения волн,  оценка параметров<br />\nэлектродинамических систем.</p><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:42.55pt;line-height:110%;\">Основные понятия дисциплины: электромагнитное поле,<br />\nэлектромагнитная волна, уравнения Максвелла, электродинамические потенциалы,<br />\nэнергия поля, излучение электромагнитных волн, дифракция, направляющие системы,<br />\nрезонаторы.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 444,
+      "fullname": "Физические основы электроники (4)",
+      "displayname": "Физические основы электроники (4)",
+      "shortname": "ФОЭ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550017,
+      "summary": "Дисциплина \"Физические основы электроники\" (4 з.е.): <span style=\"font-size:12pt;font-family:'times new roman', serif;\">углубленное изучение студентами физических явлений<br />\nи эффектов, положенных в основу функционирования  элементной базы современной радиоэлектронной<br />\nаппаратуры (РЭА).</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1350334800,
+      "enddate": 0,
+      "maxbytes": 5242880,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 0,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 445,
+      "fullname": "Базы данных (5)",
+      "displayname": "Базы данных (5)",
+      "shortname": "БД 5 Б КТ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550001,
+      "summary": "Дисциплина \"Базы данных\" (5 з.е.): <span style=\"text-align:justify;text-indent:1cm;\">Целью освоения дисциплины «Базы данных» является<br />\nформирование у студентов теоретических знаний в области управления, хранения и<br />\nобработки данных, а также практических навыков по проектированию и реализации<br />\nэффективных систем хранения и обработки данных на основе реляционного подхода.</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 447,
+      "fullname": "Объектно-ориентированное программирование (5)",
+      "displayname": "Объектно-ориентированное программирование (5)",
+      "shortname": "ООП 5 Б КТ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550006,
+      "summary": "Дисциплина \"Объектно-ориентированное программирование\" (5 з.е.): <span style=\"text-align:justify;text-indent:42.55pt;\">Целью<br />\nпреподавания дисциплины является обучение студентов базовым понятиям объектно-ориентированного<br />\nпрограммирования, используя основные структуры данных и логические основы<br />\nпрограммирования, формирование абстрактного представления данных для создания<br />\nчетко определенного интерфейса всех объектов, развитие профессиональных навыков<br />\nразработки программного обеспечения на языке Java.</span><p class=\"Default\" style=\"text-align:justify;text-indent:42.55pt;\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 448,
+      "fullname": "Введение в специальность (6)",
+      "displayname": "Введение в специальность (6)",
+      "shortname": "ВС КТ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550003,
+      "summary": "Дисциплина \"Введение в специальность\" (6 з.е.): <span style=\"text-align:justify;text-indent:1cm;\">Целью освоения дисциплины «Введение в<br />\nспециальность космические телекоммуникации» является </span><span style=\"text-align:justify;text-indent:1cm;\">обучение студентов базовым понятиям в области применения спутниковых систем<br />\nдля решения различных прикладных задач, а также </span><span style=\"text-align:justify;text-indent:1cm;\"> </span><span style=\"text-align:justify;text-indent:1cm;\">вопросам и проблемам их построения и<br />\nэксплуатации и основных направлений</span><span style=\"text-align:justify;text-indent:1cm;\"> </span><span style=\"text-align:justify;text-indent:1cm;\">развития. </span><span style=\"text-align:justify;text-indent:1cm;\"> </span><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\"></p><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\">Целью<br />\nпреподавания курса является обучение студентов базовым понятиям систем<br />\nспутниковой связи (ССС), вопросам баллистического обеспечения в ССС, основным<br />\nметодам расчета энергетических параметров спутниковых радиолини</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 449,
+      "fullname": "Основы радиотехники и связи (8)",
+      "displayname": "Основы радиотехники и связи (8)",
+      "shortname": "ОРиС 8 Б КТ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550009,
+      "summary": "Дисциплина \"Основы радиотехники и связи\" (8 з.е.):  <br />\n<br />\n <p class=\"MsoNormal\">цели, задачи и условия функционирования РТС; модели каналов<br />\nпередачи информации; радиотехнические цепи и методы их анализа; математическое<br />\nпредставление систем автоматического управления и регулирования; колебательные<br />\nконтуры</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1306,
+      "fullname": "Практика",
+      "displayname": "Практика",
+      "shortname": "Практика Б КТ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550010,
+      "summary": "Дисциплина \"Практика\"",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1308,
+      "fullname": "Баллистическое обеспечение спутниковых систем связи  (4)",
+      "displayname": "Баллистическое обеспечение спутниковых систем связи  (4)",
+      "shortname": "БОССС 4 Б КТ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550002,
+      "summary": "<p class=\"MsoBodyTextIndent\" style=\"margin-right:-0.1pt;text-align:justify;text-indent:42.55pt;line-height:120%;\">Дисциплина \"Баллистическое обеспечение спутниковых систем связи\" (4 з.е.): Целью освоения дисциплины «<span style=\"line-height:120%;\">Баллистическое обеспечение<br />\nсистем спутниковой связи</span>» является обучение студентов базовым понятиям и<br />\nосновам теории баллистического обеспечения полетов космических аппаратов  спутниковых телекоммуникационных систем, а<br />\nтакже основным методам управления движением космических аппаратов.  </p> <br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1310,
+      "fullname": "Основы конструирования РЭА (5) 1 семестр",
+      "displayname": "Основы конструирования РЭА (5) 1 семестр",
+      "shortname": "ОКРЭА1С 5 Б КТ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550008,
+      "summary": "Дисциплина \"Основы конструирования РЭА\" (5 з.е.) 1 семестр: <span style=\"line-height:120%;text-align:justify;text-indent:35.45pt;\">Целью преподавания дисциплины «Основы конструирования РЭА» </span><span style=\"line-height:120%;text-align:justify;text-indent:35.45pt;\"> </span><span style=\"line-height:120%;text-align:justify;text-indent:35.45pt;\">является</span><span style=\"line-height:120%;text-align:justify;text-indent:35.45pt;\"> </span><span style=\"line-height:120%;text-align:justify;text-indent:35.45pt;\">углубленное изучение студентами современных методов и принципов<br />\nконструирования радиоэлектронной аппаратуры (РЭА), основанных на использовании<br />\nпрогрессивной элементной базы с привлечением современных методов и средств<br />\nавтоматизации проектирования. Дисциплина предполагает теоретическую и<br />\nпрактическую подготовку студентов по вопросам изучения современной элементной<br />\nбазы РЭА – программируемых логических интегральных схем (ПЛИС). С этой целью<br />\nпредусматриваются лабораторные работы и курсовая работа по использованию языка<br />\nописания аппаратуры </span><span lang=\"en-us\" style=\"line-height:120%;text-align:justify;text-indent:35.45pt;\" xml:lang=\"en-us\">AHDL</span><span style=\"line-height:120%;text-align:justify;text-indent:35.45pt;\">при конструировании РЭА.</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1311,
+      "fullname": "Стандартизация и сертификация программных продуктов  (4)",
+      "displayname": "Стандартизация и сертификация программных продуктов  (4)",
+      "shortname": "СиСПП 4 Б КТ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550014,
+      "summary": "Дисциплина \"Стандартизация и сертификация программных продуктов\" (4 з.е.): <span style=\"text-align:justify;text-indent:1cm;\">Содержание<br />\nдисциплины охватывает круг вопросов, связанных с изучением </span><span style=\"text-align:justify;text-indent:1cm;\">основополагающих принципов, методов и<br />\nсредств обеспечения качества в жизненном цикле средств информационных<br />\nтехнологий, подтверждения соответствия программного обеспечения с учетом<br />\nдействующей в Российской Федерации законодательной базы и требований<br />\nнациональных и международных стандартов.</span><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:1cm;\"><span></span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2283,
+      "fullname": "Итоговая государственная аттестация (12) ",
+      "displayname": "Итоговая государственная аттестация (12) ",
+      "shortname": "ИГА 12 Б КТ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550004,
+      "summary": "Дисциплина \"Итоговая государственная аттестация\" (12 з.е.)",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2284,
+      "fullname": "Моделирование систем (4)",
+      "displayname": "Моделирование систем (4)",
+      "shortname": "МС 4 Б КТ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550005,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(238,244,251);\">Моделирование систем</span>\" (4 з.е.): <i><span style=\"font-size:13pt;font-family:'times new roman', serif;\">формирование у студентов знаний, умений и навыков системного анализа и<br />\nсинтеза сложных технических систем.</span></i>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2285,
+      "fullname": "Распространение радиоволн и АФУ (8)",
+      "displayname": "Распространение радиоволн и АФУ (8)",
+      "shortname": "РРиАФУ 8 Б КТ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550011,
+      "summary": "Дисциплина \"<font face=\"arial, helvetica, sans-serif\" size=\"2\">Распространение радиоволн и АФУ</font>\" (8 з.е.): <span style=\"font-size:12pt;font-family:'times new roman', serif;\">углубленное изучение  теории и практических аспектов<br />\nфункционирования антенно-фидерных устройств в наземных комплексах систем<br />\nкосмической связи с учетом особенностей распространения радиоволн различных<br />\nдиапазонов.</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2286,
+      "fullname": "Сверхвысокочастотная техника (5)",
+      "displayname": "Сверхвысокочастотная техника (5)",
+      "shortname": "СТ 5 Б КТ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550012,
+      "summary": "Дисциплина \"<font face=\"arial, helvetica, sans-serif\" size=\"2\">Сверхвысокочастотная техника </font>\" (5 з.е.): <b><span style=\"font-size:12pt;font-family:'times new roman', serif;font-variant:small-caps;\">изучение физических основ, принципов действия,<br />\nхарактеристик и параметров устройств СВЧ, используемых в современных<br />\nрадиотехнических системах.</span></b>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2287,
+      "fullname": "Системы и устройства приема и передачи информации (3)",
+      "displayname": "Системы и устройства приема и передачи информации (3)",
+      "shortname": "СиУПиПИ 3 Б КТ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550013,
+      "summary": "Дисциплина \"<font face=\"arial, helvetica, sans-serif\" size=\"2\">Системы и устройства приема и передачи информации  </font>\" (3 з.е.): <b><span style=\"font-size:12pt;font-family:'times new roman', serif;font-variant:small-caps;\">углубленное изучение студентами современных систем передачи<br />\nинформации и систем цифровой обработки сигналов, основанных на применении<br />\nмикропроцессорной техники.</span></b>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2288,
+      "fullname": "Теория передачи дискретной информации (5)",
+      "displayname": "Теория передачи дискретной информации (5)",
+      "shortname": "ТПДИ 5 Б КТ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550015,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(238,244,251);\">Теория передачи дискретной информации</span>\" (5 з.е.): <span style=\"text-align:justify;text-indent:35.45pt;\">углубленное изучение студентами современных методов<br />\nпередачи информации по каналам связи. При этом рассматриваются вопросы<br />\nпреобразования сигналов при прохождении по каналу передачи информации (КПИ),<br />\nматематическое моделирование КПИ, математическое представление сигналов,<br />\nсовременные методы помехоустойчивого кодирования.</span><p class=\"MsoBodyText\" style=\"margin-right:-0.1pt;text-align:justify;text-indent:35.45pt;\"></p><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:35.45pt;line-height:120%;\">В рамках дисциплины  рассматриваются системы передачи<br />\nинформации, вопросы теории передачи<br />\nинформации по каналам связи, вопросы теории помехоустойчивого кодирования<br />\nсообщений, многоканальные системы передачи информации.</p><span style=\"font-size:12pt;font-family:'times new roman', serif;\">Дисциплина ориентирована не только на теоретическую, но также и на<br />\nпрактическую подготовку студентов в вопросах спектрального анализа сигналов и<br />\nпомехоустойчивого кодирования, поэтому предусматриваются лабораторные работы по<br />\nуказанным темам и курсовая работа по помехоустойчивому кодированию.<br />\nПрактическое обучение студентов проводится с исследованием учебных вопросов на<br />\nкомпьютеризированных моделях.</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2289,
+      "fullname": "Техника СВЧ (5)",
+      "displayname": "Техника СВЧ (5)",
+      "shortname": "ТСВЧ 5 Б КТ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550016,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(238,244,251);\">Техника СВЧ</span>\" (5 з.е.)<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2300,
+      "fullname": "Основы конструирования РЭА (4) 2 семестр",
+      "displayname": "Основы конструирования РЭА (4) 2 семестр",
+      "shortname": "ОКРЭА2С 4 Б КТ",
+      "categoryid": 80,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4550007,
+      "summary": "Дисциплина \"Основы конструирования РЭА\" (4 з.е.) 2 семестр: <span style=\"line-height:120%;text-align:justify;text-indent:35.45pt;\">Целью преподавания дисциплины «Основы конструирования РЭА» </span><span style=\"line-height:120%;text-align:justify;text-indent:35.45pt;\"> </span><span style=\"line-height:120%;text-align:justify;text-indent:35.45pt;\">является</span><span style=\"line-height:120%;text-align:justify;text-indent:35.45pt;\"> </span><span style=\"line-height:120%;text-align:justify;text-indent:35.45pt;\">углубленное изучение студентами современных методов и принципов<br />\nконструирования радиоэлектронной аппаратуры (РЭА), основанных на использовании<br />\nпрогрессивной элементной базы с привлечением современных методов и средств<br />\nавтоматизации проектирования. Дисциплина предполагает теоретическую и<br />\nпрактическую подготовку студентов по вопросам изучения современной элементной<br />\nбазы РЭА – программируемых логических интегральных схем (ПЛИС). С этой целью<br />\nпредусматриваются лабораторные работы и курсовая работа по использованию языка<br />\nописания аппаратуры </span><span lang=\"en-us\" style=\"line-height:120%;text-align:justify;text-indent:35.45pt;\" xml:lang=\"en-us\">AHDL</span><span style=\"line-height:120%;text-align:justify;text-indent:35.45pt;\">при конструировании РЭА.</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    }
+  ],
+  "warnings": []
+}

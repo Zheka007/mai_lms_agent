@@ -1,0 +1,2066 @@
+{
+  "courses": [
+    {
+      "id": 3956,
+      "fullname": "Проектирование испытательных стендов ЛА",
+      "displayname": "Проектирование испытательных стендов ЛА",
+      "shortname": "ПЛСЛА Б11",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140039,
+      "summary": "<p>Дисциплина \"Проектирование испытательных стендов ЛА\":</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56435,
+          "fullname": "Калистратов Вячеслав Николаевич"
+        },
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3957,
+      "fullname": "Газодинамические испытания",
+      "displayname": "Газодинамические испытания",
+      "shortname": "ГИ Б11",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50772,
+          "fullname": "Абильдаева Кенжегуль Жалгасбаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6883,
+      "fullname": "Введение в специальность (часть 2)",
+      "displayname": "Введение в специальность (часть 2)",
+      "shortname": "Введение в специальность (часть 2)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16488,
+          "fullname": "Колодяжная Ирина Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6884,
+      "fullname": "Инженерная графика (часть 2)",
+      "displayname": "Инженерная графика (часть 2)",
+      "shortname": "Инженерная графика (часть 2)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56439,
+          "fullname": "Сгибнева Ирина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6885,
+      "fullname": "Основы строительной механики",
+      "displayname": "Основы строительной механики",
+      "shortname": "Основы строительной механики",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6886,
+      "fullname": "Безопасность жизнедеятельности",
+      "displayname": "Безопасность жизнедеятельности",
+      "shortname": "Безопасность жизнедеятельности",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16488,
+          "fullname": "Колодяжная Ирина Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6887,
+      "fullname": "Теория механизмов и машин (ТММ) 4 семестр",
+      "displayname": "Теория механизмов и машин (ТММ) 4 семестр",
+      "shortname": "Теория механизмов и машин ",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140055,
+      "summary": "<p></p><p></p><p><span style=\"font-size:0.9375rem;\">Содержание дисциплины охватывает круг вопросов,\nсвязанных со </span><a style=\"background-color:rgb(255,255,255);color:rgb(73,80,87);font-size:0.9375rem;\"></a><u style=\"font-size:0.9375rem;\">структурой и классификацией\nмеханизмов, кинематическим анализом плоских рычажных механизмов, динамическим\nанализом механизмов и машин, синтезом механизмов.</u></p><p></p>\n\n<p></p><br clear=\"all\" /><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56439,
+          "fullname": "Сгибнева Ирина Викторовна"
+        },
+        {
+          "id": 10763,
+          "fullname": "Квашнин Владимир Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6888,
+      "fullname": "Детали машин (часть 2)",
+      "displayname": "Детали машин (часть 2)",
+      "shortname": "Детали машин (часть 2)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56439,
+          "fullname": "Сгибнева Ирина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6890,
+      "fullname": "Химия ",
+      "displayname": "Химия ",
+      "shortname": "Химия ",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56434,
+          "fullname": "Гугина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6891,
+      "fullname": "УИРС (часть 4)",
+      "displayname": "УИРС (часть 4)",
+      "shortname": "УИРС (часть 4)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6892,
+      "fullname": "Теоретическая механика (часть 1)",
+      "displayname": "Теоретическая механика (часть 1)",
+      "shortname": "Теоретическая механика (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56439,
+          "fullname": "Сгибнева Ирина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6893,
+      "fullname": "Теоретическая механика",
+      "displayname": "Теоретическая механика",
+      "shortname": "ТМВ",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56439,
+          "fullname": "Сгибнева Ирина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 6894,
+      "fullname": "Термодинамика и теплопередача",
+      "displayname": "Термодинамика и теплопередача",
+      "shortname": "Термодинамика и теплопередача",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6895,
+      "fullname": "Двигательные установки и энергосистемы летательных аппаратов",
+      "displayname": "Двигательные установки и энергосистемы летательных аппаратов",
+      "shortname": "Двигательные установки и энергосистемы летательных аппаратов",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6896,
+      "fullname": "Надёжность и техническая диагностика (часть 2)",
+      "displayname": "Надёжность и техническая диагностика (часть 2)",
+      "shortname": "Надёжность и техническая диагностика (часть 2)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16488,
+          "fullname": "Колодяжная Ирина Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6897,
+      "fullname": "Надёжность и техническая диагностика (часть 1)",
+      "displayname": "Надёжность и техническая диагностика (часть 1)",
+      "shortname": "Надёжность и техническая диагностика (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16488,
+          "fullname": "Колодяжная Ирина Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6898,
+      "fullname": "Экспериментальная отработка сложных технических систем (часть 3)",
+      "displayname": "Экспериментальная отработка сложных технических систем (часть 3)",
+      "shortname": "Экспериментальная отработка сложных технических систем (часть 3)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56435,
+          "fullname": "Калистратов Вячеслав Николаевич"
+        },
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6899,
+      "fullname": "Экспериментальная отработка сложных технических систем (часть 5)",
+      "displayname": "Экспериментальная отработка сложных технических систем (часть 5)",
+      "shortname": "Экспериментальная отработка сложных технических систем (часть 5)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6900,
+      "fullname": "Экспериментальная отработка сложных технических систем (часть 1)",
+      "displayname": "Экспериментальная отработка сложных технических систем (часть 1)",
+      "shortname": "Экспериментальная отработка сложных технических систем (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56435,
+          "fullname": "Калистратов Вячеслав Николаевич"
+        },
+        {
+          "id": 16488,
+          "fullname": "Колодяжная Ирина Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6901,
+      "fullname": "Основы устройства комплексов летательных аппаратов и систем (часть 2)",
+      "displayname": "Основы устройства комплексов летательных аппаратов и систем (часть 2)",
+      "shortname": "Основы устройства комплексов летательных аппаратов и систем (часть 2)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50772,
+          "fullname": "Абильдаева Кенжегуль Жалгасбаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6902,
+      "fullname": "Основы устройства комплексов летательных аппаратов и систем",
+      "displayname": "Основы устройства комплексов летательных аппаратов и систем",
+      "shortname": "Основы устройства комплексов летательных аппаратов и систем",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50772,
+          "fullname": "Абильдаева Кенжегуль Жалгасбаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6903,
+      "fullname": "Основы проектирования, конструирования и производства элементов наземной инфраструктуры летательных аппаратов (часть 2)",
+      "displayname": "Основы проектирования, конструирования и производства элементов наземной инфраструктуры летательных аппаратов (часть 2)",
+      "shortname": "Основы проектирования, конструирования и производства элементов наземной инфраструктуры летательных ",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50772,
+          "fullname": "Абильдаева Кенжегуль Жалгасбаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6904,
+      "fullname": "Комплексы систем наземного обеспечения (часть 2)",
+      "displayname": "Комплексы систем наземного обеспечения (часть 2)",
+      "shortname": "Комплексы систем наземного обеспечения (часть 2)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50772,
+          "fullname": "Абильдаева Кенжегуль Жалгасбаевна"
+        },
+        {
+          "id": 56435,
+          "fullname": "Калистратов Вячеслав Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6905,
+      "fullname": "Объекты и условия эксплуатации",
+      "displayname": "Объекты и условия эксплуатации",
+      "shortname": "Объекты и условия эксплуатации",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6907,
+      "fullname": "Эксплуатация комплексов летательных аппаратов и систем (часть 1)",
+      "displayname": "Эксплуатация комплексов летательных аппаратов и систем (часть 1)",
+      "shortname": "Эксплуатация комплексов летательных аппаратов и систем (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56438,
+          "fullname": "Свяжин Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6908,
+      "fullname": "Основы проектирования комплексных систем наземного оборудования (часть 2)",
+      "displayname": "Основы проектирования комплексных систем наземного оборудования (часть 2)",
+      "shortname": "Основы проектирования комплексных систем наземного оборудования (часть 2)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56435,
+          "fullname": "Калистратов Вячеслав Николаевич"
+        },
+        {
+          "id": 56438,
+          "fullname": "Свяжин Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6909,
+      "fullname": "Технология конструкционных материалов",
+      "displayname": "Технология конструкционных материалов",
+      "shortname": "Технология конструкционных материалов",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56432,
+          "fullname": "Авдошина Наталья Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6910,
+      "fullname": "Сопротивление материалов (часть 2)",
+      "displayname": "Сопротивление материалов (часть 2)",
+      "shortname": "Сопротивление материалов (часть 2)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56439,
+          "fullname": "Сгибнева Ирина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6911,
+      "fullname": "Инженерная графика и начертательная геометрия (часть 2)",
+      "displayname": "Инженерная графика и начертательная геометрия (часть 2)",
+      "shortname": "Инженерная графика и начертательная геометрия (часть 2)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56439,
+          "fullname": "Сгибнева Ирина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6912,
+      "fullname": "Гидрогазоаэродинамика",
+      "displayname": "Гидрогазоаэродинамика",
+      "shortname": "Гидрогазоаэродинамика",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6913,
+      "fullname": "Тепломеханические испытания ",
+      "displayname": "Тепломеханические испытания ",
+      "shortname": "Тепломеханические испытания ",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16488,
+          "fullname": "Колодяжная Ирина Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6914,
+      "fullname": "Радиационные и электромагнитные испытания (часть 1)",
+      "displayname": "Радиационные и электромагнитные испытания (часть 1)",
+      "shortname": "Радиационные и электромагнитные испытания (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56434,
+          "fullname": "Гугина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6915,
+      "fullname": "Прочность летательных аппаратов",
+      "displayname": "Прочность летательных аппаратов",
+      "shortname": "Прочность летательных аппаратов",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 50772,
+          "fullname": "Абильдаева Кенжегуль Жалгасбаевна"
+        },
+        {
+          "id": 56434,
+          "fullname": "Гугина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6916,
+      "fullname": "Вакуумная техника",
+      "displayname": "Вакуумная техника",
+      "shortname": "Вакуумная техника",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56438,
+          "fullname": "Свяжин Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6917,
+      "fullname": "Материаловедение",
+      "displayname": "Материаловедение",
+      "shortname": "Материаловедение Восход",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56432,
+          "fullname": "Авдошина Наталья Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7012,
+      "fullname": "Физика ОФО (часть 2)",
+      "displayname": "Физика ОФО (часть 2)",
+      "shortname": "Физика ОФО (часть 2)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140072,
+      "summary": "<h5></h5><p>Физика. Содержание дисциплины охватывает круг\nвопросов, связанных с осознанием закономерностей, которым подчиняются\nмеханические, электромагнитные и квантовые явления природы. Программой\nдисциплины предусмотрено:</p>\n\n<p>- ЛК - 24 часа</p>\n\n<p>- ПЗ - 14 часов (7 занятий)</p>\n\n<p>- ЛР - 12 часов (3 работы)</p>\n\n<p>- СРС - 58 часов.</p>\n\n<p> Предусмотрены  следующие виды контроля:\n\"Рубежный контроль\" в форме решения определённого количества задач и\nпромежуточная аттестация в форме \"Зачёт с оценкой\". Общая\nтрудоёмкость освоения 2-ой части дисциплины составляет 3 зачётных единиц, 108\nчасов.</p>\n\n<p> </p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56432,
+          "fullname": "Авдошина Наталья Николаевна"
+        },
+        {
+          "id": 56434,
+          "fullname": "Гугина Светлана Юрьевна"
+        },
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        },
+        {
+          "id": 16508,
+          "fullname": "Панасенко Мария Ивановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7013,
+      "fullname": "Физика  38.03.02 (часть 2)",
+      "displayname": "Физика  38.03.02 (часть 2)",
+      "shortname": "Физика  38.03.02 (часть 2)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140073,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56432,
+          "fullname": "Авдошина Наталья Николаевна"
+        },
+        {
+          "id": 56434,
+          "fullname": "Гугина Светлана Юрьевна"
+        },
+        {
+          "id": 16503,
+          "fullname": "Дронов Алексей Александрович"
+        },
+        {
+          "id": 16508,
+          "fullname": "Панасенко Мария Ивановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8134,
+      "fullname": "Производственная практика (эксплуатационная)  24.05.03 ОФО раздел 4",
+      "displayname": "Производственная практика (эксплуатационная)  24.05.03 ОФО раздел 4",
+      "shortname": "Производственная практика (эксплуатационная)  24.05.03 ОФО раздел 4",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56434,
+          "fullname": "Гугина Светлана Юрьевна"
+        },
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8135,
+      "fullname": "Производственная практика (эксплуатационная)  24.05.03 ОФО раздел 3",
+      "displayname": "Производственная практика (эксплуатационная)  24.05.03 ОФО раздел 3",
+      "shortname": "Производственная практика (эксплуатационная)  24.05.03 ОФО раздел 3",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8136,
+      "fullname": "Производственная практика (эксплуатационная)  24.05.03 ОФО раздел 2",
+      "displayname": "Производственная практика (эксплуатационная)  24.05.03 ОФО раздел 2",
+      "shortname": "Производственная практика (эксплуатационная)  24.05.03 ОФО раздел 2",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50772,
+          "fullname": "Абильдаева Кенжегуль Жалгасбаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8137,
+      "fullname": "Производственная практика (эксплуатационная)  24.05.03 ОФО раздел 1",
+      "displayname": "Производственная практика (эксплуатационная)  24.05.03 ОФО раздел 1",
+      "shortname": "Производственная практика (эксплуатационная)  24.05.03 ОФО раздел 1",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8894,
+      "fullname": "Экология 24.05.03",
+      "displayname": "Экология 24.05.03",
+      "shortname": "Экология 24.05.03",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56434,
+          "fullname": "Гугина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8895,
+      "fullname": "Испытания на воздействие сверхвысокого вакуума",
+      "displayname": "Испытания на воздействие сверхвысокого вакуума",
+      "shortname": "Испытания на воздействие сверхвысокого вакуума",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56438,
+          "fullname": "Свяжин Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8896,
+      "fullname": "Предстартовая подготовка",
+      "displayname": "Предстартовая подготовка",
+      "shortname": "Предстартовая подготовка",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8897,
+      "fullname": "Сопротивление материалов 24.05.03",
+      "displayname": "Сопротивление материалов 24.05.03",
+      "shortname": "Сопротивление материалов 24.05.03",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56434,
+          "fullname": "Гугина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8898,
+      "fullname": "Начертательная геометрия",
+      "displayname": "Начертательная геометрия",
+      "shortname": "Начертательная геометрия",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56439,
+          "fullname": "Сгибнева Ирина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8899,
+      "fullname": "Радиационные и электромагнитные испытания  (часть 2)",
+      "displayname": "Радиационные и электромагнитные испытания  (часть 2)",
+      "shortname": "Радиационные и электромагнитные испытания  (часть 2)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56434,
+          "fullname": "Гугина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8900,
+      "fullname": "Детали машин (часть 1)",
+      "displayname": "Детали машин (часть 1)",
+      "shortname": "Детали машин (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56439,
+          "fullname": "Сгибнева Ирина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8901,
+      "fullname": "Комплексы систем наземного обеспечения (часть 1)",
+      "displayname": "Комплексы систем наземного обеспечения (часть 1)",
+      "shortname": "Комплексы систем наземного обеспечения (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50772,
+          "fullname": "Абильдаева Кенжегуль Жалгасбаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8902,
+      "fullname": "Экспериментальная отработка сложных технических систем  (часть 2)",
+      "displayname": "Экспериментальная отработка сложных технических систем  (часть 2)",
+      "shortname": "Экспериментальная отработка сложных технических систем  (часть 2)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50772,
+          "fullname": "Абильдаева Кенжегуль Жалгасбаевна"
+        },
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8903,
+      "fullname": "Основы проектирования, конструирования и производства  элементов наземной инфраструктуры летательных аппаратов (часть 1)",
+      "displayname": "Основы проектирования, конструирования и производства  элементов наземной инфраструктуры летательных аппаратов (часть 1)",
+      "shortname": "Основы проектирования, конструирования и производства  элементов наземной инфраструктуры летательных",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50772,
+          "fullname": "Абильдаева Кенжегуль Жалгасбаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8905,
+      "fullname": "Основы устройства комплексов летательных аппаратов и систем (часть 1)",
+      "displayname": "Основы устройства комплексов летательных аппаратов и систем (часть 1)",
+      "shortname": "Основы устройства комплексов летательных аппаратов и систем (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50772,
+          "fullname": "Абильдаева Кенжегуль Жалгасбаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8906,
+      "fullname": "Экспериментальная отработка сложных технических систем  (часть 4)",
+      "displayname": "Экспериментальная отработка сложных технических систем  (часть 4)",
+      "shortname": "Экспериментальная отработка сложных технических систем  (часть 4)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50772,
+          "fullname": "Абильдаева Кенжегуль Жалгасбаевна"
+        },
+        {
+          "id": 56435,
+          "fullname": "Калистратов Вячеслав Николаевич"
+        },
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8907,
+      "fullname": "Эксплуатация комплексов летательных аппаратов и систем (часть 2)",
+      "displayname": "Эксплуатация комплексов летательных аппаратов и систем (часть 2)",
+      "shortname": "Эксплуатация комплексов летательных аппаратов и систем (часть 2)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56438,
+          "fullname": "Свяжин Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8908,
+      "fullname": "Инженерная графика (часть 1)",
+      "displayname": "Инженерная графика (часть 1)",
+      "shortname": "Инженерная графика (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56439,
+          "fullname": "Сгибнева Ирина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8909,
+      "fullname": "Инженерная графика (часть 3)",
+      "displayname": "Инженерная графика (часть 3)",
+      "shortname": "Инженерная графика (часть 3)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56439,
+          "fullname": "Сгибнева Ирина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9406,
+      "fullname": "Теоретическая механика (часть 2)",
+      "displayname": "Теоретическая механика (часть 2)",
+      "shortname": "Теоретическая механика (часть 2)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56439,
+          "fullname": "Сгибнева Ирина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9585,
+      "fullname": "Физика ОЗФО (часть 1)",
+      "displayname": "Физика ОЗФО (часть 1)",
+      "shortname": "Физика ОЗФО (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56432,
+          "fullname": "Авдошина Наталья Николаевна"
+        },
+        {
+          "id": 56434,
+          "fullname": "Гугина Светлана Юрьевна"
+        },
+        {
+          "id": 16508,
+          "fullname": "Панасенко Мария Ивановна"
+        },
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9588,
+      "fullname": "Физика ОФО (часть 1)",
+      "displayname": "Физика ОФО (часть 1)",
+      "shortname": "Физика ОФО (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56432,
+          "fullname": "Авдошина Наталья Николаевна"
+        },
+        {
+          "id": 56434,
+          "fullname": "Гугина Светлана Юрьевна"
+        },
+        {
+          "id": 16508,
+          "fullname": "Панасенко Мария Ивановна"
+        },
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9589,
+      "fullname": "Физика ОФО (часть 3)",
+      "displayname": "Физика ОФО (часть 3)",
+      "shortname": "Физика ОФО (часть 3)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140076,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56432,
+          "fullname": "Авдошина Наталья Николаевна"
+        },
+        {
+          "id": 56434,
+          "fullname": "Гугина Светлана Юрьевна"
+        },
+        {
+          "id": 16508,
+          "fullname": "Панасенко Мария Ивановна"
+        },
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9616,
+      "fullname": "Основы проектирования комплексных систем наземного оборудования (часть 1)",
+      "displayname": "Основы проектирования комплексных систем наземного оборудования (часть 1)",
+      "shortname": "Основы проектирования комплексных систем наземного оборудования (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9619,
+      "fullname": "Введение в авиационную и ракетно-космическую технику (часть 1)",
+      "displayname": "Введение в авиационную и ракетно-космическую технику (часть 1)",
+      "shortname": "Введение в авиационную и ракетно-космическую технику (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9621,
+      "fullname": "Экспериментальная отработка сложных технических систем 24.05.03 (часть 1)",
+      "displayname": "Экспериментальная отработка сложных технических систем 24.05.03 (часть 1)",
+      "shortname": "Экспериментальная отработка сложных технических систем 24.05.03 (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56435,
+          "fullname": "Калистратов Вячеслав Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9623,
+      "fullname": "Экспериментальная отработка сложных технических систем 24.05.03 (часть 3)",
+      "displayname": "Экспериментальная отработка сложных технических систем 24.05.03 (часть 3)",
+      "shortname": "Экспериментальная отработка сложных технических систем 24.05.03 (часть 3)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16488,
+          "fullname": "Колодяжная Ирина Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9624,
+      "fullname": "Экспериментальная отработка сложных технических систем 24.05.03 (часть 5)",
+      "displayname": "Экспериментальная отработка сложных технических систем 24.05.03 (часть 5)",
+      "shortname": "Экспериментальная отработка сложных технических систем 24.05.03 (часть 5)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16488,
+          "fullname": "Колодяжная Ирина Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9625,
+      "fullname": "Двигательные установки и энергосистемы летательных аппаратов 24.05.03",
+      "displayname": "Двигательные установки и энергосистемы летательных аппаратов 24.05.03",
+      "shortname": "Двигательные установки и энергосистемы летательных аппаратов 24.05.03",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50772,
+          "fullname": "Абильдаева Кенжегуль Жалгасбаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9628,
+      "fullname": "Основы проектирования, конструирования и производства элементов наземной инфраструктуры ЛА 24.05.03",
+      "displayname": "Основы проектирования, конструирования и производства элементов наземной инфраструктуры ЛА 24.05.03",
+      "shortname": "Основы проектирования, конструирования и производства элементов наземной инфраструктуры ЛА 24.05.03",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56435,
+          "fullname": "Калистратов Вячеслав Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9629,
+      "fullname": "Проектирование испытательных стендов летательных аппаратов 24.05.03",
+      "displayname": "Проектирование испытательных стендов летательных аппаратов 24.05.03",
+      "shortname": "Проектирование испытательных стендов летательных аппаратов 24.05.03",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50772,
+          "fullname": "Абильдаева Кенжегуль Жалгасбаевна"
+        },
+        {
+          "id": 56435,
+          "fullname": "Калистратов Вячеслав Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9630,
+      "fullname": "Основы проектирования комплексных систем наземного оборудования 24.05.03 (часть 1)",
+      "displayname": "Основы проектирования комплексных систем наземного оборудования 24.05.03 (часть 1)",
+      "shortname": "Основы проектирования комплексных систем наземного оборудования 24.05.03 (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56435,
+          "fullname": "Калистратов Вячеслав Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9632,
+      "fullname": "Прочность летательных аппаратов 24.05.03",
+      "displayname": "Прочность летательных аппаратов 24.05.03",
+      "shortname": "Прочность летательных аппаратов 24.05.03",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9633,
+      "fullname": "Радиационные и электромагнитные испытания 24.05.03",
+      "displayname": "Радиационные и электромагнитные испытания 24.05.03",
+      "shortname": "Радиационные и электромагнитные испытания 24.05.03",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9750,
+      "fullname": "Преддипломная практика 24.05.03",
+      "displayname": "Преддипломная практика 24.05.03",
+      "shortname": "Преддипломная практика 24.05.03",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50772,
+          "fullname": "Абильдаева Кенжегуль Жалгасбаевна"
+        },
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11033,
+      "fullname": "Учебная практика (Вычислительная) 24.05.03",
+      "displayname": "Учебная практика (Вычислительная) 24.05.03",
+      "shortname": "Учебная практика (Вычислительная) 24.05.03",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11034,
+      "fullname": "Итоговая гос. аттестация 24.05.03",
+      "displayname": "Итоговая гос. аттестация 24.05.03",
+      "shortname": "Итоговая гос. аттестация 24.05.03",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50772,
+          "fullname": "Абильдаева Кенжегуль Жалгасбаевна"
+        },
+        {
+          "id": 56434,
+          "fullname": "Гугина Светлана Юрьевна"
+        },
+        {
+          "id": 16488,
+          "fullname": "Колодяжная Ирина Николаевна"
+        },
+        {
+          "id": 56438,
+          "fullname": "Свяжин Александр Владимирович"
+        },
+        {
+          "id": 56439,
+          "fullname": "Сгибнева Ирина Викторовна"
+        },
+        {
+          "id": 16491,
+          "fullname": "Сизов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12368,
+      "fullname": "Физика 38.03.02 (часть 1)",
+      "displayname": "Физика 38.03.02 (часть 1)",
+      "shortname": "Физика 38.03.02 (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56432,
+          "fullname": "Авдошина Наталья Николаевна"
+        },
+        {
+          "id": 56434,
+          "fullname": "Гугина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12485,
+      "fullname": "Инженерная графика и начертательная геометрия (часть 1)",
+      "displayname": "Инженерная графика и начертательная геометрия (часть 1)",
+      "shortname": "Инженерная графика и начертательная геометрия (часть 1)",
+      "categoryid": 363,
+      "categoryname": "Кафедра Б11 «Конструкция и испытания летательных аппаратов»",
+      "sortorder": 5140001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56439,
+          "fullname": "Сгибнева Ирина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

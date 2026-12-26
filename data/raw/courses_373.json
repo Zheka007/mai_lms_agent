@@ -1,0 +1,442 @@
+{
+  "courses": [
+    {
+      "id": 4062,
+      "fullname": "Физика",
+      "displayname": "Физика",
+      "shortname": "ПКиП Физика",
+      "categoryid": 373,
+      "categoryname": "Технологии производства летательных аппаратов и их систем",
+      "sortorder": 120001,
+      "summary": "<p>В курсе рассматривается: классическая\nи релятивистская механика; электричество и магнетизм; к<span style=\"font-size:0.9375rem;\">олебания\nи волны, оптика; м</span><span style=\"font-size:0.9375rem;\">олекулярная\n(статистическая) физика и термодинамика; о</span><span style=\"font-size:0.9375rem;\">сновы\nквантовой физики, физики атома и ядра электрические свойства вещества\n(диэлектрики); м</span><span style=\"font-size:0.9375rem;\">агнитные\nсвойства вещества (магнетики); ф</span><span style=\"font-size:0.9375rem;\">изика\nтвёрдого тела, металлы; физика твёрдого тела, полупроводники.</span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "geometry-1044090_960_720.jpg",
+          "filepath": "/",
+          "filesize": 159527,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/128934/course/overviewfiles/geometry-1044090_960_720.jpg",
+          "timemodified": 1567492154,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50788,
+          "fullname": "Шагов Сергей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4063,
+      "fullname": "Сопротивление материалов",
+      "displayname": "Сопротивление материалов",
+      "shortname": "ПкСМ",
+      "categoryid": 373,
+      "categoryname": "Технологии производства летательных аппаратов и их систем",
+      "sortorder": 120002,
+      "summary": "<p>В курсе приводятся методы приведения сил, м<span style=\"font-size:0.9375rem;\">оменты\nсил, к</span><span style=\"font-size:0.9375rem;\">инематика\nточки, к</span><span style=\"font-size:0.9375rem;\">инематика\nтвердого тела, р</span><span style=\"font-size:0.9375rem;\">асчеты\nна прочность и жесткость при простейших деформациях, р</span><span style=\"font-size:0.9375rem;\">асчеты\nна прочность и жесткость при сложном сопротивлении.</span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "gears-1236578_960_720.jpg",
+          "filepath": "/",
+          "filesize": 182911,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/128935/course/overviewfiles/gears-1236578_960_720.jpg",
+          "timemodified": 1567492364,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15,
+          "fullname": "Зинин Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4064,
+      "fullname": "Материаловедение_(ДПО-раздел в ПП)",
+      "displayname": "Материаловедение_(ДПО-раздел в ПП)",
+      "shortname": "МЕТ",
+      "categoryid": 373,
+      "categoryname": "Технологии производства летательных аппаратов и их систем",
+      "sortorder": 120003,
+      "summary": "<p></p><p>Раздел\n<b>«Матеориаловедение»</b>\nпрограммы профессиональной переподготовки «Технологии производства летательных аппаратов и систем» содержит круг\nвопросов, связанных с<a></a> знаниями о структуре и\nсвойствах металлических и неметаллических материалов и задачи, направленные на умения\nориентироваться в многообразии конструкционных материалов. Приобретённые навыки\nпозволят грамотно и рационально подходить к выбору материала, обеспечивая\nнадежную и долговечную работу изделия в условиях его эксплуатации.</p><span style=\"font-size:0.9375rem;\"></span><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "metallurgy-2932943_960_720.jpg",
+          "filepath": "/",
+          "filesize": 212551,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/128936/course/overviewfiles/metallurgy-2932943_960_720.jpg",
+          "timemodified": 1567511347,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11615,
+          "fullname": "Гвоздева Ольга Николаевна"
+        },
+        {
+          "id": 9,
+          "fullname": "Федорова Лариса Владимировна"
+        },
+        {
+          "id": 13528,
+          "fullname": "Ручина Наталья Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4065,
+      "fullname": "Аэродинамика самолета",
+      "displayname": "Аэродинамика самолета",
+      "shortname": "ПкАС",
+      "categoryid": 373,
+      "categoryname": "Технологии производства летательных аппаратов и их систем",
+      "sortorder": 120004,
+      "summary": "<p>В курсе изучается распределенные\nнагрузки по поверхности самолета, м<span style=\"font-size:0.9375rem;\">етоды\nэкспериментального определения аэродинамических сил и моментов, у</span><span style=\"font-size:0.9375rem;\">равнение\nэнергии для установившегося движения идеальной сжимаемой среды, а</span><span style=\"font-size:0.9375rem;\">эродинамика\nкрыльев дозвуковых магистральных самолетов, а</span><span style=\"font-size:0.9375rem;\">эродинамика\nдвигательных установок магистральных самолетов.</span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "glider-1480294_960_720.jpg",
+          "filepath": "/",
+          "filesize": 122498,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/128937/course/overviewfiles/glider-1480294_960_720.jpg",
+          "timemodified": 1567511408,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17263,
+          "fullname": "Бокша Людмила Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4066,
+      "fullname": "Основы технологии машиностроения",
+      "displayname": "Основы технологии машиностроения",
+      "shortname": "ПкОТМ",
+      "categoryid": 373,
+      "categoryname": "Технологии производства летательных аппаратов и их систем",
+      "sortorder": 120005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4067,
+      "fullname": "Технология изготовления, обработка, соединение и ремонт деталей из композитных материалов",
+      "displayname": "Технология изготовления, обработка, соединение и ремонт деталей из композитных материалов",
+      "shortname": "ПкТИОС",
+      "categoryid": 373,
+      "categoryname": "Технологии производства летательных аппаратов и их систем",
+      "sortorder": 120006,
+      "summary": "<p>В курсе изучаются методы формования деталей из изотропных и анизотропных полуфабрикатов полимерных материалов (ПМ), методы без <span style=\"font-size:0.9375rem;\">полуфабриката (инфузионные,\nRTM-технологии), </span><span style=\"font-size:0.9375rem;\">формирования пакетов (заготовок) деталей из препрегов и премиксов, п</span><span style=\"font-size:0.9375rem;\">роцессы\nи методы сборки изделий и агрегатов из ПМ и композитных материалов (КМ), в</span><span style=\"font-size:0.9375rem;\">иды\nдефектов и повреждений, т</span><span style=\"font-size:0.9375rem;\">ехнологии\nремонта ПМ и КМ.</span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "carbon-fiber-composite-material-background-615713714-84d54e4d04854bfb993c4861def5c251.jpg",
+          "filepath": "/",
+          "filesize": 44314,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/128939/course/overviewfiles/carbon-fiber-composite-material-background-615713714-84d54e4d04854bfb993c4861def5c251.jpg",
+          "timemodified": 1567511602,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56301,
+          "fullname": "Насонов Федор Андреевич"
+        },
+        {
+          "id": 50382,
+          "fullname": "Червяков Александр Анатольевич"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4068,
+      "fullname": "Характеристики и прочность летательных аппаратов",
+      "displayname": "Характеристики и прочность летательных аппаратов",
+      "shortname": "ПкХиПЛА",
+      "categoryid": 373,
+      "categoryname": "Технологии производства летательных аппаратов и их систем",
+      "sortorder": 120007,
+      "summary": "<p>В курсе изучаются принципы\nполета и классификация летательных аппаратов (ЛА), с<span style=\"font-size:0.9375rem;\">истемы\nкоординат и аэродинамические характеристики самолета, а</span><span style=\"font-size:0.9375rem;\">эродинамическая\nкомпоновка ЛА (геометрические параметры несущей поверхности, фюзеляжа, полетная\nконфигурация самолета), о</span><span style=\"font-size:0.9375rem;\">сновы\nдинамики полета самолета, о</span><span style=\"font-size:0.9375rem;\">сновы\nпрочности и жесткости ЛА (нагружение частей самолета, нормы прочности,\nнадежность), э</span><span style=\"font-size:0.9375rem;\">лементы\nконструкции планера самолета (примеры конструктивно-технологических решений, реализация требований аэродинамики, прочности, надежности и живучести, постановка задач в процессе разработки\nконструкции.</span></p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "plane-841441_960_720.jpg",
+          "filepath": "/",
+          "filesize": 92416,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/128940/course/overviewfiles/plane-841441_960_720.jpg",
+          "timemodified": 1567511822,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14662,
+          "fullname": "Волхонский Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4069,
+      "fullname": "Конструкция и системы самолета",
+      "displayname": "Конструкция и системы самолета",
+      "shortname": "ПкКиСС",
+      "categoryid": 373,
+      "categoryname": "Технологии производства летательных аппаратов и их систем",
+      "sortorder": 120008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14662,
+          "fullname": "Волхонский Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4070,
+      "fullname": "Радиотехнические телекоммуникационные системы",
+      "displayname": "Радиотехнические телекоммуникационные системы",
+      "shortname": "ПкРТС",
+      "categoryid": 373,
+      "categoryname": "Технологии производства летательных аппаратов и их систем",
+      "sortorder": 120011,
+      "summary": "<p><span style=\"font-size:medium;\">В курсе изучаются сложные сигналы., Частотный, энергетический спектр и ширина полосы частот, ограничение полосы сигнала, дискретное и быстрое преобразование Фурье, линейное сложение и нелинейное смешивание сигналов, Импульсно-кодовая модуляция. Квантование и дискретизация. Динамический диапазон. Шумы квантования. Линейная и нелинейная ИКМ. Дельта-модуляция. Адаптивная дельта-модуляция. Дифференциальная ИКМ. Межсимвольная интерференция. Мощность цифровых сигналов. Методы мультиплексирования в системах цифровой передачи, вопросы скорости передачи информации и кодирования, вероятность ошибки и коэффициент ошибок, распространение радиоволн в атмосфере. Параметры спутниковых систем связи. Передаваемая мощность и энергия на бит. Эффективная изотропно излучаемая мощность. Плотность шума. Уравнения радиолиний. Энергетический баланс (бюджет) радиолиний. Организация многостанционного спутникового доступа. Рекомендации международных стандартов <span lang=\"en-us\" xml:lang=\"en-us\">CCSDS.</span></span></p>\n<p></p>\n<p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "radio-telescope-3670442_960_720.jpg",
+          "filepath": "/",
+          "filesize": 173323,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/128942/course/overviewfiles/radio-telescope-3670442_960_720.jpg",
+          "timemodified": 1567532994,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 55382,
+          "fullname": "Бондаренко Алексей Михайлович"
+        },
+        {
+          "id": 16805,
+          "fullname": "Савилкин Сергей Борисович"
+        },
+        {
+          "id": 61408,
+          "fullname": "Чалкин Дмитрий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4071,
+      "fullname": "Приемо-передающие устройства СВЧ",
+      "displayname": "Приемо-передающие устройства СВЧ",
+      "shortname": "ПкППУСВЧ",
+      "categoryid": 373,
+      "categoryname": "Технологии производства летательных аппаратов и их систем",
+      "sortorder": 120010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 55382,
+          "fullname": "Бондаренко Алексей Михайлович"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 16805,
+          "fullname": "Савилкин Сергей Борисович"
+        },
+        {
+          "id": 61408,
+          "fullname": "Чалкин Дмитрий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4072,
+      "fullname": "Распространение радиоволн и антенно-фидерные устройства",
+      "displayname": "Распространение радиоволн и антенно-фидерные устройства",
+      "shortname": "ПКРРиАФУ",
+      "categoryid": 373,
+      "categoryname": "Технологии производства летательных аппаратов и их систем",
+      "sortorder": 120009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16805,
+          "fullname": "Савилкин Сергей Борисович"
+        },
+        {
+          "id": 61408,
+          "fullname": "Чалкин Дмитрий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4073,
+      "fullname": "Подготовка и защита итоговой аттестационной работы",
+      "displayname": "Подготовка и защита итоговой аттестационной работы",
+      "shortname": "ПкПиЗИАР",
+      "categoryid": 373,
+      "categoryname": "Технологии производства летательных аппаратов и их систем",
+      "sortorder": 120012,
+      "summary": "<p>Раздел предназначен для рецензирования и защиты выпускных работ по программе переподготовки.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "graduation-1449488_960_720.jpg",
+          "filepath": "/",
+          "filesize": 194621,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/128945/course/overviewfiles/graduation-1449488_960_720.jpg",
+          "timemodified": 1567512068,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 17263,
+          "fullname": "Бокша Людмила Васильевна"
+        },
+        {
+          "id": 55382,
+          "fullname": "Бондаренко Алексей Михайлович"
+        },
+        {
+          "id": 14662,
+          "fullname": "Волхонский Александр Евгеньевич"
+        },
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        },
+        {
+          "id": 16805,
+          "fullname": "Савилкин Сергей Борисович"
+        },
+        {
+          "id": 61408,
+          "fullname": "Чалкин Дмитрий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

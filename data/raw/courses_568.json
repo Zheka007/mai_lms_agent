@@ -1,0 +1,145 @@
+{
+  "courses": [
+    {
+      "id": 11212,
+      "fullname": "Тактика Военно-воздушных сил",
+      "displayname": "Тактика Военно-воздушных сил",
+      "shortname": "ТВВС",
+      "categoryid": 568,
+      "categoryname": "Кафедра «Управления военных представительств Министерства обороны Российской Федерации»",
+      "sortorder": 5970004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70235,
+          "fullname": "Андрецов Андрей Николаевич"
+        },
+        {
+          "id": 61667,
+          "fullname": "Гончаров Евгений Владимирович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11213,
+      "fullname": "Конструкция и техническая эксплуатация авиационной техники",
+      "displayname": "Конструкция и техническая эксплуатация авиационной техники",
+      "shortname": "КиТЭАТ",
+      "categoryid": 568,
+      "categoryname": "Кафедра «Управления военных представительств Министерства обороны Российской Федерации»",
+      "sortorder": 5970003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 61667,
+          "fullname": "Гончаров Евгений Владимирович"
+        },
+        {
+          "id": 61669,
+          "fullname": "Мигненко Игорь Владимирович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11214,
+      "fullname": "Экономическая и производственная деятельность ВП (8 семестр)",
+      "displayname": "Экономическая и производственная деятельность ВП (8 семестр)",
+      "shortname": "ЭиПД ВП",
+      "categoryid": 568,
+      "categoryname": "Кафедра «Управления военных представительств Министерства обороны Российской Федерации»",
+      "sortorder": 5970002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 61667,
+          "fullname": "Гончаров Евгений Владимирович"
+        },
+        {
+          "id": 69412,
+          "fullname": "Карнута Дмитрий Сергеевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 70236,
+          "fullname": "Уланов Дмитрий Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14051,
+      "fullname": "Экономическая и производственная деятельность ВП (10 семестр)",
+      "displayname": "Экономическая и производственная деятельность ВП (10 семестр)",
+      "shortname": "ЭиПДВП 10 сем",
+      "categoryid": 568,
+      "categoryname": "Кафедра «Управления военных представительств Министерства обороны Российской Федерации»",
+      "sortorder": 5970001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 61667,
+          "fullname": "Гончаров Евгений Владимирович"
+        },
+        {
+          "id": 69412,
+          "fullname": "Карнута Дмитрий Сергеевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 70236,
+          "fullname": "Уланов Дмитрий Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

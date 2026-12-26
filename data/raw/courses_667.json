@@ -1,0 +1,129 @@
+{
+  "courses": [
+    {
+      "id": 13387,
+      "fullname": "Современное состояние и перспективы развития энергетических установок космических летательных аппаратов",
+      "displayname": "Современное состояние и перспективы развития энергетических установок космических летательных аппаратов",
+      "shortname": "ЭУ_КА",
+      "categoryid": 667,
+      "categoryname": "Кафедра 208 «Электроракетные двигатели, энергетические и энергофизические установки»",
+      "sortorder": 1180004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57493,
+          "fullname": "Кожевников Владимир Владимирович"
+        },
+        {
+          "id": 15082,
+          "fullname": "Назаренко Игорь Петрович"
+        },
+        {
+          "id": 15087,
+          "fullname": "Хартов Сергей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13388,
+      "fullname": "Электроракетные двигатели - современное состояние и развитие",
+      "displayname": "Электроракетные двигатели - современное состояние и развитие",
+      "shortname": "ЭРД",
+      "categoryid": 667,
+      "categoryname": "Кафедра 208 «Электроракетные двигатели, энергетические и энергофизические установки»",
+      "sortorder": 1180003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57493,
+          "fullname": "Кожевников Владимир Владимирович"
+        },
+        {
+          "id": 15082,
+          "fullname": "Назаренко Игорь Петрович"
+        },
+        {
+          "id": 15087,
+          "fullname": "Хартов Сергей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14023,
+      "fullname": "Основы искусственного интеллекта",
+      "displayname": "Основы искусственного интеллекта",
+      "shortname": "ОИИ",
+      "categoryid": 667,
+      "categoryname": "Кафедра 208 «Электроракетные двигатели, энергетические и энергофизические установки»",
+      "sortorder": 1180002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15074,
+          "fullname": "Канев Степан Васильевич"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15574,
+      "fullname": "Большие языковые модели в студенческой практике",
+      "displayname": "Большие языковые модели в студенческой практике",
+      "shortname": "БЯМ",
+      "categoryid": 667,
+      "categoryname": "Кафедра 208 «Электроракетные двигатели, энергетические и энергофизические установки»",
+      "sortorder": 1180001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57493,
+          "fullname": "Кожевников Владимир Владимирович"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

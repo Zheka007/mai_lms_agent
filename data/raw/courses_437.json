@@ -1,0 +1,197 @@
+{
+  "courses": [
+    {
+      "id": 7489,
+      "fullname": "Научно-исследовательская практика",
+      "displayname": "Научно-исследовательская практика",
+      "shortname": "НИП 512",
+      "categoryid": 437,
+      "categoryname": "Аспирантура",
+      "sortorder": 2910006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7490,
+      "fullname": "Педагогическая практика",
+      "displayname": "Педагогическая практика",
+      "shortname": "ПП 512",
+      "categoryid": 437,
+      "categoryname": "Аспирантура",
+      "sortorder": 2910005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 9584,
+      "fullname": "Экономика и управление народным хозяйством",
+      "displayname": "Экономика и управление народным хозяйством",
+      "shortname": "ЭиУНХ",
+      "categoryid": 437,
+      "categoryname": "Аспирантура",
+      "sortorder": 2910004,
+      "summary": "<p><span style=\"font-size:11.55px;\">Содержание дисциплины охватывает круг вопросов, связанных с: функционированием и развитием экономических систем, и дает понимание аспирантам об общих законах экономического развития рассматриваемых субъектов на разных уровнях. </span><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10471,
+      "fullname": "Государственный экзамен",
+      "displayname": "Государственный экзамен",
+      "shortname": "ГЭа",
+      "categoryid": 437,
+      "categoryname": "Аспирантура",
+      "sortorder": 2910003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10510,
+      "fullname": "Научно-исследовательская деятельность и подготовка научно-квалификационной работы (диссертации)",
+      "displayname": "Научно-исследовательская деятельность и подготовка научно-квалификационной работы (диссертации)",
+      "shortname": "НИДиПД",
+      "categoryid": 437,
+      "categoryname": "Аспирантура",
+      "sortorder": 2910002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10522,
+      "fullname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы ",
+      "displayname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы ",
+      "shortname": "ПНДоОРПНКР",
+      "categoryid": 437,
+      "categoryname": "Аспирантура",
+      "sortorder": 2910001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

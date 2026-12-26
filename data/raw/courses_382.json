@@ -1,0 +1,1620 @@
+{
+  "courses": [
+    {
+      "id": 4226,
+      "fullname": "Нейронные сети",
+      "displayname": "Нейронные сети",
+      "shortname": "Нейронные сети",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20047,
+      "summary": "<p>Нейронные сети<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "nerves-2926087_960_720.jpg",
+          "filepath": "/",
+          "filesize": 270901,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/162827/course/overviewfiles/nerves-2926087_960_720.jpg",
+          "timemodified": 1584391659,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50752,
+          "fullname": "Алексейчук Андрей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4230,
+      "fullname": "Теория машинного обучения",
+      "displayname": "Теория машинного обучения",
+      "shortname": "Теория машинного обучения",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20046,
+      "summary": "<p>Теория машинного обучения<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4233,
+      "fullname": "Системный анализ",
+      "displayname": "Системный анализ",
+      "shortname": "Системный анализ",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20045,
+      "summary": "<h1>Цели и задачи изучения дисциплины <span lang=\"ru\" xml:lang=\"ru\"></span></h1>\n\n<p>Целью курса является обучение основным методам и\nприемам проектирования сложных программных систем. В курсе излагаются основы\nдисциплин проектного управления, системного анализа и проектирования\nпрограммных систем. В ходе прохождения курса студенты изучают различные приемы\nработы с требованиями, способы управления задачами на проектах, техники и стили\nпроектирования архитектуры. </p>\n\n<h1>Структура и содержание дисциплины<b></b></h1>\n\n<p><b>Тема 1.\nОбщие понятия архитектуры программного обеспечения</b></p>\n\n<p>1.1       Необходимость в\nпроектировании программных систем</p>\n\n<p>1.2       Архитектура и ее\nважность</p>\n\n<p>1.3       Требования к\nархитекторам</p>\n\n<p>1.4       Виды\nархитекторов</p>\n\n<p>1.4.1       <span lang=\"en-us\" xml:lang=\"en-us\">Enterprise-</span>архитекторы</p>\n\n<p>1.4.2       <span lang=\"en-us\" xml:lang=\"en-us\">Solution-</span>архитекторы</p>\n\n<p>1.4.3       <span lang=\"en-us\" xml:lang=\"en-us\">Application-</span>архитекторы</p>\n\n<p>1.4.4       <span lang=\"en-us\" xml:lang=\"en-us\">Data/Information-</span>архитекторы</p>\n\n<p>1.4.5       Архитектор\nинфраструктуры</p>\n\n<p>1.4.6       Архитектор\nбезопасности</p>\n\n<p>1.4.7       Архитектор\nоблачных решений</p>\n\n<p>1.5       Экономические\nаспекты разработки программного обеспечения</p>\n\n<p>1.6       Различные виды\nмоделей в разработки программных систем</p>\n\n<p>1.7       Бизнес-модель\nпредприятия</p>\n\n<p>1.8       Бизнес-индикаторы\nархитектуры</p>\n\n<p>1.9       Архитектура как\nкомпромисс</p>\n\n<p>1.10    Риски при\nразработке архитектуры</p>\n\n<p><b> </b></p>\n\n<p><b>Тема\n2. Методологии разработки программного обеспечения </b></p>\n\n<p>2.1  <span lang=\"en-us\" xml:lang=\"en-us\">Agile-</span>манифест</p>\n\n<p>2.2  Методология <span lang=\"en-us\" xml:lang=\"en-us\">XP</span></p>\n\n<p>2.2.1       Ценности </p>\n\n<p>2.2.2       Принципы </p>\n\n<p>2.2.3       Практики</p>\n\n<p>2.2.3.1  Анализ и\nпланирование</p>\n\n<p>2.2.3.2  Команда и\nчеловеческий фактор</p>\n\n<p>2.2.3.3  Проектирование</p>\n\n<p>2.2.3.4  Программирование</p>\n\n<p>2.3  Водопадная\nметодология</p>\n\n<p>2.3.1       Этапы</p>\n\n<p>2.3.2       Когда применять\nводопадную модель</p>\n\n<p>2.3.3       Критика\nводопадной модели</p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">2.4  </span>Спиральная методология <span lang=\"en-us\" xml:lang=\"en-us\">Microsoft Solution Framework</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">2.4.1      \n</span>Этапы<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">2.4.2      \n</span>Роли в команде<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">2.4.3      \n</span>Управление компромиссами<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p>2.4.4       Порядок\nприменения итераций в проектах</p>\n\n<p>2.4.5       Управление\nрисками</p>\n\n<p>2.4.6       Создание общей\nкартины решения</p>\n\n<p>2.4.7       Сбор и анализ\nтребований</p>\n\n<p>2.4.8       Планирование</p>\n\n<p>2.4.9       Разработка\nспецификации</p>\n\n<p>2.4.9.1  Концептуальный\nдизайн</p>\n\n<p>2.4.9.2  Логический\nдизайн</p>\n\n<p>2.4.9.3  Физический\nдизайн</p>\n\n<p>2.5  <span lang=\"en-us\" xml:lang=\"en-us\">SEMAT</span></p>\n\n<p>2.5.1       Общее описание</p>\n\n<p>2.5.2       Карта <span lang=\"en-us\" xml:lang=\"en-us\">SEMAT</span></p>\n\n<p>2.5.3       Альфы <span lang=\"en-us\" xml:lang=\"en-us\">SEMAT</span></p>\n\n<p>2.5.3.1  Заинтересованные\nстороны</p>\n\n<p>2.5.3.2  Требования</p>\n\n<p>2.5.3.3  Программное\nобеспечение</p>\n\n<p>2.5.3.4  Команда</p>\n\n<p>2.5.3.5  Работа</p>\n\n<p>2.5.3.6  Способ работы</p>\n\n<p><b> </b></p>\n\n<p><b>Тема\n3. Основы управления проектами </b><b><span lang=\"en-us\" xml:lang=\"en-us\"></span></b></p>\n\n<p>3.1  Этапы проектов\nпо разработке программного обеспечения</p>\n\n<p>3.2  Разработка\nустава проекта</p>\n\n<p>2.2.1       Бизнес-план\nпроекта</p>\n\n<p>2.2.2       Факторы среды\nпредприятия</p>\n\n<p>2.2.3       Активы процессов\nорганизации</p>\n\n<p>2.2.4       Устав проекта</p>\n\n<p>3.3  Разработка плана\nпроекта</p>\n\n<p>3.4  Руководство и управление\nработами проекта</p>\n\n<p>2.4.1       Документы\nпроекта</p>\n\n<p>2.4.2       Управление\nзапросами на изменения</p>\n\n<p>3.5  Управление\nзнаниями проекта</p>\n\n<p>2.5.1       Знания</p>\n\n<p>2.5.2       Инструменты\nуправления знаниями</p>\n\n<p>3.6  Мониторинг и\nконтроль проекта</p>\n\n<p>3.7  Интегрированный\nконтроль изменениями</p>\n\n<p>3.8  Закрытие проекта</p>\n\n<p>3.9  Руководитель\nпроекта</p>\n\n<p>2.9.1       Навыки\nтехнического управления проектами</p>\n\n<p>2.9.2       Навыки\nстратегического управления и управления бизнесом</p>\n\n<p>2.9.3       Лидерство</p>\n\n<p><b> </b></p>\n\n<p><b>Тема\n4. Требования к программному обеспечению</b></p>\n\n<p>4.1         \nТипы требований.</p>\n\n<p>4.1.1      Бизнес-требования</p>\n\n<p>4.1.2      Функциональные\nтребования</p>\n\n<p>4.1.3      Нефункциональные\nтребования</p>\n\n<p>4.1.3.1  Надежность</p>\n\n<p>4.1.3.2  Безопасность</p>\n\n<p>4.1.3.3  Эргономика</p>\n\n<p>4.1.3.4  Модифицируемость</p>\n\n<p>4.1.3.5  Наблюдаемость</p>\n\n<p>4.1.4      Ограничения</p>\n\n<p>4.2         \nПравила хороших требований</p>\n\n<p>4.3         \nЭтапы работы с требованиями проекта</p>\n\n<p>4.4         \nКлассы пользователей</p>\n\n<p>4.5         \nВыявление требований</p>\n\n<p>4.5.1      Интервью</p>\n\n<p>4.5.2      Семинар по\nвыявлению требований</p>\n\n<p>4.5.3      Мозговой штурм</p>\n\n<p>4.5.4      Наблюдение</p>\n\n<p>4.5.5      Фокус-группы</p>\n\n<p>4.5.6      Опросы</p>\n\n<p>4.5.7      Анализ\nдокументов</p>\n\n<p>4.5.8      Прототипирование</p>\n\n<p>4.5.9      Обратная\nсемантическая трассировка</p>\n\n<p>4.5.10   Обучение,\nпроводимое пользователем</p>\n\n<p>4.6       Выбор стратегии\nвыявления требований</p>\n\n<p>4.7       Управление\nжизненным циклом требований</p>\n\n<p>4.8       Разработка\nтребований</p>\n\n<p>4.8.1      Требования в <span lang=\"en-us\" xml:lang=\"en-us\">Agile </span>проектах</p>\n\n<p>4.8.2      Требования в\nклассических проектах</p>\n\n<p> </p>\n\n<p> </p>\n\n<p><b>5     \n</b><b>Тема\n5. Работа с требованиями в языке </b><b><span lang=\"en-us\" xml:lang=\"en-us\">UML</span></b><b></b></p>\n\n<p>5.1         \nОбщие сведения о <span lang=\"en-us\" xml:lang=\"en-us\">UML</span></p>\n\n<p>5.2         \nОбщие сведения о среде моделирования <span lang=\"en-us\" xml:lang=\"en-us\">Sparx</span><span lang=\"en-us\" xml:lang=\"en-us\"> </span><span lang=\"en-us\" xml:lang=\"en-us\">Enterprise</span><span lang=\"en-us\" xml:lang=\"en-us\"> </span><span lang=\"en-us\" xml:lang=\"en-us\">Architect</span></p>\n\n<p>5.3         \nВарианты использования и диаграммы <span lang=\"en-us\" xml:lang=\"en-us\">Use</span>-<span lang=\"en-us\" xml:lang=\"en-us\">case</span></p>\n\n<p>5.3.1      Синтаксис</p>\n\n<p>5.3.2      Техника\nмоделирования</p>\n\n<p>5.4         \nКлассы и диаграммы классов</p>\n\n<p>5.4.1      Синтаксис</p>\n\n<p>5.4.2      Техника\nмоделирования</p>\n\n<p>5.5         \n<span lang=\"en-us\" xml:lang=\"en-us\">Sequence </span>диаграммы</p>\n\n<p>5.5.1      Синтаксис</p>\n\n<p>5.5.2      Техника\nмоделирования</p>\n\n<p>5.6         \n<span lang=\"en-us\" xml:lang=\"en-us\">State </span>диаграммы</p>\n\n<p>5.6.1      Синтаксис</p>\n\n<p>5.6.2      Техника\nмоделирования</p>\n\n<p>5.7         \n<span lang=\"en-us\" xml:lang=\"en-us\">Activity </span>диаграммы</p>\n\n<p>5.7.1      Синтаксис</p>\n\n<p>5.7.2      Техника\nмоделирования</p>\n\n<p>5.7.3      Синтаксис</p>\n\n<p>5.7.4      Техника\nмоделирования</p>\n\n<p>5.8         \nДиаграммы компонент</p>\n\n<p>5.8.1      Синтаксис</p>\n\n<p>5.8.2      Техника\nмоделирования</p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n<p>6        <b>Тема 6. Документирование требований с\nиспользованием </b><b><span lang=\"en-us\" xml:lang=\"en-us\">UML</span></b></p>\n\n<p>6.1         \nОбщие атрибуты документов с требованиями</p>\n\n<p>6.2         \nДокументирование бизнес-правил</p>\n\n<p>6.3         \nДокументирование ограничений и зависимостей</p>\n\n<p>6.4         \nДокументирование ролей пользователей</p>\n\n<p>6.5         \nДокументирование функциональных требований</p>\n\n<p>6.6         \nДокументирование нефункциональных требований</p>\n\n<p>6.7         \nДокументирование интеграционных требований</p>\n\n<p>6.8         \nСоздание документации по модели в <span lang=\"en-us\" xml:lang=\"en-us\">Sparx</span><span lang=\"en-us\" xml:lang=\"en-us\"> </span><span lang=\"en-us\" xml:lang=\"en-us\">Enterprise</span><span lang=\"en-us\" xml:lang=\"en-us\"> </span><span lang=\"en-us\" xml:lang=\"en-us\">Architect</span></p>\n\n<p>6.8.1      Создание модели\nдокументов</p>\n\n<p>6.8.2      Создание простых\nшаблонов документов</p>\n\n<p>6.8.3      Создание\nшаблонов документов, зависящих от типов элементов</p>\n\n<p> </p>\n\n<p> </p>\n\n<p><b>7     \n</b><b>Тема\n7. Программная архитектура</b></p>\n\n<p>7.1         \nПроцесс проектирования архитектуры</p>\n\n<p>7.2         \nБазовые понятия архитектуры: структура, элемент,\nсистема, подсистема, компонент</p>\n\n<p>7.3         \nСпособы построения архитектуры</p>\n\n<p>7.3.1                                  \nСверху вниз</p>\n\n<p>7.3.2                                  \nСнизу вверх</p>\n\n<p>7.4         \nИтерационный процесс создания архитектуры</p>\n\n<p>7.4.1      Определение\nархитектурных целей</p>\n\n<p>7.4.2      Определение\nрассматриваемых вариантов использования</p>\n\n<p>7.4.3      Создание\nописание приложения</p>\n\n<p>7.4.4      Создание\nпроверочных вопросов</p>\n\n<p>7.4.5      Выбор решения\nкандидата</p>\n\n<p>7.4.6      Основные\nаспекты: данные, время, способ управления, структуры</p>\n\n<p>7.4.7      Архитектурные\nстили</p>\n\n<p>7.4.7.1  Иерархические\nпрограммы</p>\n\n<p>7.4.7.2  Объектно-ориентированные\nпрограммы</p>\n\n<p>7.4.7.3  <span lang=\"en-us\" xml:lang=\"en-us\">DSL-engine</span></p>\n\n<p>7.4.7.4  Сервисы, с\nразделением на слои абстракции</p>\n\n<p>7.4.7.5  Событийно-ориентированная\nархитектура</p>\n\n<p>7.4.7.6  Транзакции</p>\n\n<p>7.4.7.7  Транспорт</p>\n\n<p>7.4.8      Типы\nвзаимодействия модуля</p>\n\n<p>7.4.8.1  Точка-точка</p>\n\n<p>7.4.8.2  Звезда</p>\n\n<p>7.4.9      Классификация по\nтипу обмена данными</p>\n\n<p>7.4.10   Классификация по\nметоду интеграции</p>\n\n<p>7.4.11   Проверочные\nправила, при создании архитектуры</p>\n\n<p> </p>\n\n<p><b>8     \n</b><b>Тема\n8 Атрибуты качества архитектуры</b></p>\n\n<p>8.1   Внутренние и\nвнешние атрибуты качества</p>\n\n<p><b>8.2  \n</b><b>Доступность</b></p>\n\n<p>8.2.1      Расчет\nдоступности программных систем</p>\n\n<p>8.2.2      Тактики\nобнаружения сбоя</p>\n\n<p>8.2.2.1  <span lang=\"en-us\" xml:lang=\"en-us\">Ping-echo</span></p>\n\n<p>8.2.2.2  Пульс</p>\n\n<p>8.2.2.3  <span lang=\"en-us\" xml:lang=\"en-us\">Timestamp</span></p>\n\n<p>8.2.2.4  Исключения</p>\n\n<p>8.2.3      Тактики\nдублирования модулей</p>\n\n<p>8.2.3.1  Голосование</p>\n\n<p>8.2.3.2  Активная\nизбыточность</p>\n\n<p>8.2.3.3  Пассивная\nизбыточность</p>\n\n<p>8.2.3.4  <span lang=\"en-us\" xml:lang=\"en-us\">Stand-by</span></p>\n\n<p>8.2.4      Тактики\nвосстановления</p>\n\n<p>8.2.4.1  Повторения</p>\n\n<p>8.2.4.2  <span lang=\"en-us\" xml:lang=\"en-us\">Rollback</span></p>\n\n<p>8.2.4.3  <span lang=\"en-us\" xml:lang=\"en-us\">Graceful degradation</span></p>\n\n<p>8.2.4.4  Игнорирование\nошибки</p>\n\n<p>8.2.4.5  Прекращение\nобслуживания</p>\n\n<p>8.2.4.6  Транзакции</p>\n\n<p><b>8.3  \n</b><b>Производительность</b></p>\n\n<p>8.3.1      Единицы\nизмерения производительности</p>\n\n<p>8.3.1.1  Время отклика</p>\n\n<p>8.3.1.2  Время реагирования</p>\n\n<p>8.3.1.3  Время задержки</p>\n\n<p>8.3.1.4  Пропускная\nспособность</p>\n\n<p>8.3.1.5  Рабочая нагрузка</p>\n\n<p>8.3.1.6  Чувствительность\nк нагрузке</p>\n\n<p>8.3.1.7  Эффективность</p>\n\n<p>8.3.1.8  Мощность</p>\n\n<p>8.3.1.9  Способность к\nмасштабированию</p>\n\n<p>8.3.2      Тактики\nуправления производительностью</p>\n\n<p>8.3.2.1  Управление\nпотреблением ресурсов</p>\n\n<p>8.3.2.1.1               \nСерверное кеширование</p>\n\n<p>8.3.2.1.2               \nЧастный и общий кэши</p>\n\n<p>8.3.2.1.3               \nПредзагрузка кэша</p>\n\n<p>8.3.2.1.4               \nОбновление данных кэша</p>\n\n<p>8.3.2.1.5               \nВытеснение данных из кэша</p>\n\n<p>8.3.2.1.6               \nШаблон сквозное чтение</p>\n\n<p>8.3.2.1.7               \nШаблон сквозная запись</p>\n\n<p>8.3.2.1.8               \nШаблон отложенная запись</p>\n\n<p>8.3.2.1.9               \nКонтроль верхней границы загруженности ресурса</p>\n\n<p>8.3.2.2  Масштабирование</p>\n\n<p>8.3.2.3  Очереди\nсообщений</p>\n\n<p>8.3.3      Паттерны построения\nраспределенных приложений</p>\n\n<p>8.3.3.1  <span lang=\"en-us\" xml:lang=\"en-us\">Load-balancer</span></p>\n\n<p>8.3.3.2  <span lang=\"en-us\" xml:lang=\"en-us\">Scatter and gatherer</span></p>\n\n<p>8.3.3.3  <span lang=\"en-us\" xml:lang=\"en-us\">Result cache</span></p>\n\n<p>8.3.3.4  <span lang=\"en-us\" xml:lang=\"en-us\">Shared space</span></p>\n\n<p>8.3.3.5  <span lang=\"en-us\" xml:lang=\"en-us\">Pipe and filter</span></p>\n\n<p>8.3.3.6  <span lang=\"en-us\" xml:lang=\"en-us\">Map reduce</span></p>\n\n<p>8.3.3.7  <span lang=\"en-us\" xml:lang=\"en-us\">Bulk synchronous parallel</span></p>\n\n<p>8.3.3.8  <span lang=\"en-us\" xml:lang=\"en-us\">Execution Orchestrator</span></p>\n\n<p>8.3.4      <span lang=\"en-us\" xml:lang=\"en-us\">CAP </span>теорема</p>\n\n<p>8.3.5      Антипатерны</p>\n\n<p>8.3.5.1  Класс-бог</p>\n\n<p>8.3.5.2  Черезмерное\nдинамическое выделение ресурсов</p>\n\n<p>8.3.5.3  Поэтапный поиск\nсокровищ</p>\n\n<p>8.3.5.4  Мост с\nодносторонним движением</p>\n\n<p>8.3.5.5  Пробка</p>\n\n<p>8.3.5.6  Ненужная\nобработка</p>\n\n<p>8.3.5.7  Наклонная</p>\n\n<p>8.3.5.8  Больше-меньше</p>\n\n<p>8.3.5.9  Эффект домино</p>\n\n<p>8.3.5.10                 \nПорожняк</p>\n\n<p>8.3.5.11                 \nВавилонская башня</p>\n\n<p><b>8.4  \n</b><b>Модифицируемость</b></p>\n\n<p>8.4.1      Разделение\nсистем на модули</p>\n\n<p>8.4.2      Изоляция\nизменений в коде</p>\n\n<p>8.4.3      Виды\nзависимостей между модулями</p>\n\n<p>8.4.4      Уменьшение\nсвязанности модулей</p>\n\n<p>8.4.5      Применение\nпосредников</p>\n\n<p>8.4.6      Отложенное\nсвязывание</p>\n\n<p>8.4.7      Уровни зрелости\nмодульной структуры</p>\n\n<p>8.4.8      <span lang=\"en-us\" xml:lang=\"en-us\">Domain Driven Design</span></p>\n\n<p>8.4.8.1  Слой</p>\n\n<p>8.4.8.2  Сущности</p>\n\n<p>8.4.8.3  Объекты-значения</p>\n\n<p>8.4.8.4  Сервисы</p>\n\n<p>8.4.8.5  Модули</p>\n\n<p>8.4.9      Правила <span lang=\"en-us\" xml:lang=\"en-us\">SOLID</span></p>\n\n<p>8.4.9.1  <span lang=\"en-us\" xml:lang=\"en-us\">Single Responsibility Principle</span></p>\n\n<p>8.4.9.2  <span lang=\"en-us\" xml:lang=\"en-us\">Open/close principle</span></p>\n\n<p>8.4.9.3  <span lang=\"en-us\" xml:lang=\"en-us\">Liskov Substitiution Principle</span></p>\n\n<p>8.4.9.4  <span lang=\"en-us\" xml:lang=\"en-us\">Interface Segregation Principle</span></p>\n\n<p>8.4.9.5  <span lang=\"en-us\" xml:lang=\"en-us\">Dependency Inversion Principle</span></p>\n\n<p>8.4.10   Модифицируемость\nи производительность</p>\n\n<p><b>8.5  \n</b><b>Безопасность</b></p>\n\n<p>8.5.1      Классификация\nвидов угроз</p>\n\n<p>8.5.2      Внутренний отказ\nинформационных систем</p>\n\n<p>8.5.3      Способы контроля\nбезопасности</p>\n\n<p>8.5.3.1  Физический\nконтроль</p>\n\n<p>8.5.3.2  Административный\nконтроль</p>\n\n<p>8.5.3.3  Технические\nсредства контроля</p>\n\n<p>8.5.4      Обнаружение\nатаки</p>\n\n<p>8.5.5      Отражение атаки</p>\n\n<p>8.5.5.1  Аутентификация</p>\n\n<p>8.5.5.1.1               \nАутентификация по паролю</p>\n\n<p>8.5.5.1.2               \n<span lang=\"en-us\" xml:lang=\"en-us\">HTTP-</span>аутентификация</p>\n\n<p>8.5.5.1.3               \nПроблемы с аутентификацией по паролю</p>\n\n<p>8.5.5.1.4               \nМногофакторная аутентификация</p>\n\n<p>8.5.5.2  Авторизация</p>\n\n<p>8.5.5.2.1               \n<span lang=\"en-us\" xml:lang=\"en-us\">Princilpe of\nleast privilege</span></p>\n\n<p>8.5.5.2.2               \n<span lang=\"en-us\" xml:lang=\"en-us\">Capability model</span></p>\n\n<p>8.5.5.2.3               \n<span lang=\"en-us\" xml:lang=\"en-us\">Access control\nlist</span></p>\n\n<p>8.5.5.2.4               \n<span lang=\"en-us\" xml:lang=\"en-us\">Role-based\npermission</span></p>\n\n<p>8.5.5.2.5               \n<span lang=\"en-us\" xml:lang=\"en-us\">Parameterized\npermission</span></p>\n\n<p>8.5.5.3  Поддержка\nконфиденциальности данных</p>\n\n<p>8.5.5.3.1               \nШифрование</p>\n\n<p>8.5.5.3.2               \nСимметрическое шифрование</p>\n\n<p>8.5.5.3.3               \nШифрование с открытым ключом</p>\n\n<p>8.5.5.4  Поддержка\nцелостности данных</p>\n\n<p>8.5.5.5  Ограничение\nвидимости сервисов</p>\n\n<p>8.5.5.5.1               \n<span lang=\"en-us\" xml:lang=\"en-us\">Reference\nmonitor</span></p>\n\n<p>8.5.5.5.2               \n<span lang=\"en-us\" xml:lang=\"en-us\">Resource proxy\ngateway</span></p>\n\n<p>8.5.6      Возможные виды\nатак</p>\n\n<p>8.5.6.1  <span lang=\"en-us\" xml:lang=\"en-us\">Interception </span></p>\n\n<p>8.5.6.2  <span lang=\"en-us\" xml:lang=\"en-us\">Modification in place of transit</span></p>\n\n<p>8.5.6.3  <span lang=\"en-us\" xml:lang=\"en-us\">Man in the middle</span></p>\n\n<p>8.5.6.4  <span lang=\"en-us\" xml:lang=\"en-us\">Interruption</span></p>\n\n<p>8.5.6.5  <span lang=\"en-us\" xml:lang=\"en-us\">Saturation of delay</span></p>\n\n<p>8.5.6.6  <span lang=\"en-us\" xml:lang=\"en-us\">Exploitation of non atomicity</span></p>\n\n<p>8.5.6.7  <span lang=\"en-us\" xml:lang=\"en-us\">Coordination interface</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.5.6.8 \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Forced crash and\nretrieval of crash artifacts</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.5.6.9 \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Forced\nrestart/reinstall</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.5.6.10                \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Environmental\ninterference</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.5.6.11                \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Spoofing/hijacking</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.5.6.12                \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Trap door</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.5.6.13                \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Exploit of\nincomplete traceability</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.5.6.14                \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Exploit of\nincomplete validation</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.5.6.15                \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Exploit of\nincomplete authentication and authorization</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.5.6.16                \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Pattern matching\nand brute force guessing</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.5.6.17                \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Namespace attack</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.5.6.18                \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Weak ling as\ngateway</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.5.7     \n</span>Восстановление после атаки<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><b><span lang=\"en-us\" xml:lang=\"en-us\">8.6   </span></b><b>Удобство тестирования</b><b><span lang=\"en-us\" xml:lang=\"en-us\"></span></b></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.6.1     \n</span>Факторы тестируемости<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.6.1.1 \n</span>Управляемость<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.6.1.2 \n</span>Обслуживаемость<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.6.1.3 \n</span>Изолированность<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.6.1.4 \n</span>Автоматизируемость<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.6.1.5 \n</span>Сложность программного обеспечения<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.6.2     \n</span>Тактики упрощения тестирования<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.6.2.1 \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Record/playback</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.6.2.2 \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Separate\ninterface from realization</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.6.2.3 \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Specialize\naccess interface</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.6.2.4 \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Build-in monitor</span></p>\n\n<p><b><span lang=\"en-us\" xml:lang=\"en-us\">8.7   </span></b><b><span lang=\"en-us\" xml:lang=\"en-us\">Usability</span></b></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.1     \n</span>Обучаемость<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.2     \n</span>Обратная связь<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.3     \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Accessibility</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.4     \n</span>Модели поведения пользователя<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.4.1 \n</span>Модель задания<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.4.2 \n</span>Модель пользователя<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.4.3 \n</span>Модель системы<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.5     \n</span>Паттерн <span lang=\"en-us\" xml:lang=\"en-us\">Model-View-Controller</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.6     \n</span>Паттерн <span lang=\"en-us\" xml:lang=\"en-us\">Model-View-Presenter</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.7     \n</span>Базовые правила построения интерфейсов<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.7.1 \n</span>Общие принципы<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.7.2 \n</span>Создание элементов интерфейсов<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.7.3 \n</span>Предсказуемость<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.7.4 \n</span>Расположение элементов на экране<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.7.5 \n</span>Поведение элементов<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.8     \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Usability-</span>тестирование<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">8.7.9     \n</span>Проблемы в <span lang=\"en-us\" xml:lang=\"en-us\">usability\n</span>тестировании<span lang=\"en-us\" xml:lang=\"en-us\"></span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\"> </span></p>\n\n<p><b>9     \n</b><b>Тема\n9 Документирование архитектуры</b></p>\n\n<p>9.1         \nБазовые правила документирования</p>\n\n<p>9.2         \nДокументирование интерфейсов</p>\n\n<p>9.2.1      Последовательная\nдетализация информации</p>\n\n<p>9.2.2      Состав\nдокументации интерфейсов</p>\n\n<p>9.2.3      Ресурсы</p>\n\n<p>9.2.4      Границы систем</p>\n\n<p> </p>\n\n<p><b>10  \n</b><b>Тема\n10</b><b> </b><b>Сравнение архитектурных\nрешений</b></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">10.1       \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Lightweight\narchitecture alternative assessment method</span></p>\n\n<p><span lang=\"en-us\" xml:lang=\"en-us\">10.2       \n</span><span lang=\"en-us\" xml:lang=\"en-us\">Active Design\nreview</span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "banner.jpg",
+          "filepath": "/",
+          "filesize": 53533,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/167348/course/overviewfiles/banner.jpg",
+          "timemodified": 1584520285,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16047,
+          "fullname": "Дзюба Дмитрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4234,
+      "fullname": "Экономика IT-продуктов и решений",
+      "displayname": "Экономика IT-продуктов и решений",
+      "shortname": "Экономика IT-продуктов и решений",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20044,
+      "summary": "<p>Экономика IT-продуктов и решений</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4237,
+      "fullname": "Управление разработкой и аналитика IT-продуктов",
+      "displayname": "Управление разработкой и аналитика IT-продуктов",
+      "shortname": "Управление разработкой и аналитика IT-продуктов",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56321,
+          "fullname": "Сологуб Глеб Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4477,
+      "fullname": "Анализ данных",
+      "displayname": "Анализ данных",
+      "shortname": "Анализ данных",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "analytics-3088958_960_720.jpg",
+          "filepath": "/",
+          "filesize": 206386,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/176244/course/overviewfiles/analytics-3088958_960_720.jpg",
+          "timemodified": 1584505395,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56369,
+          "fullname": "Джумурат Александр Степанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4501,
+      "fullname": "Лучшие практики ИТ-решений",
+      "displayname": "Лучшие практики ИТ-решений",
+      "shortname": "Лучшие практики ИТ-решений",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Best-Practices.jpg",
+          "filepath": "/",
+          "filesize": 72836,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/176724/course/overviewfiles/Best-Practices.jpg",
+          "timemodified": 1584717326,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 56373,
+          "fullname": "Ковалева Вера"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4951,
+      "fullname": "UX/UI-дизайн и прототипирование",
+      "displayname": "UX/UI-дизайн и прототипирование",
+      "shortname": "UX/UI-дизайн и прототипирование",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "abstract-2468874_960_720.jpg",
+          "filepath": "/",
+          "filesize": 364790,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/188078/course/overviewfiles/abstract-2468874_960_720.jpg",
+          "timemodified": 1584557083,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56386,
+          "fullname": "Петрова Евгения Алексеевна"
+        },
+        {
+          "id": 56387,
+          "fullname": "Суворова Марина Александровна"
+        },
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5128,
+      "fullname": "Организация производства (ИТ-центр)",
+      "displayname": "Организация производства (ИТ-центр)",
+      "shortname": "Организация производства (ИТ-центр)",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "berejliv-proizvodstvo.png",
+          "filepath": "/",
+          "filesize": 187461,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/192320/course/overviewfiles/berejliv-proizvodstvo.png",
+          "timemodified": 1584645981,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56413,
+          "fullname": "Сизикова Валентина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5244,
+      "fullname": "Мониторинг проектной деятельности. 2 курс",
+      "displayname": "Мониторинг проектной деятельности. 2 курс",
+      "shortname": "Мониторинг ПД. 2 курс УЦП",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "syndicate-1207270_960_720.jpg",
+          "filepath": "/",
+          "filesize": 88654,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/196672/course/overviewfiles/syndicate-1207270_960_720.jpg",
+          "timemodified": 1584644048,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        },
+        {
+          "id": 15203,
+          "fullname": "Медведев Аркадий Максимович"
+        },
+        {
+          "id": 64292,
+          "fullname": "Чванова Марина Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5381,
+      "fullname": "Технология дополненной реальности",
+      "displayname": "Технология дополненной реальности",
+      "shortname": "Технология дополненной реальности",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "pexels-photo-1261829.png",
+          "filepath": "/",
+          "filesize": 3118095,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/199567/course/overviewfiles/pexels-photo-1261829.png",
+          "timemodified": 1584649532,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5382,
+      "fullname": "Теория массового обслуживания",
+      "displayname": "Теория массового обслуживания",
+      "shortname": "Теория массового обслуживания",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Pipeline,_4_stage.svg.png",
+          "filepath": "/",
+          "filesize": 69333,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/199608/course/overviewfiles/Pipeline%2C_4_stage.svg.png",
+          "timemodified": 1584649327,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5384,
+      "fullname": "Реализация искусственного интеллекта на языках программирования высокого уровния",
+      "displayname": "Реализация искусственного интеллекта на языках программирования высокого уровния",
+      "shortname": "Реализация ИИ",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5508,
+      "fullname": "Технологии искусственного интеллекта и машинной графики",
+      "displayname": "Технологии искусственного интеллекта и машинной графики",
+      "shortname": "Технологии искусственного интеллекта и машинной графики",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56429,
+          "fullname": "Постников Павел Игоревич"
+        },
+        {
+          "id": 56430,
+          "fullname": "Чумак Роман Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5536,
+      "fullname": "Параллельная обработка данных",
+      "displayname": "Параллельная обработка данных",
+      "shortname": "Параллельная обработка данных",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56428,
+          "fullname": "Родин Владислав Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5539,
+      "fullname": "Технологии смешанной и дополненной виртуальной реальности",
+      "displayname": "Технологии смешанной и дополненной виртуальной реальности",
+      "shortname": "Технологии смешанной и дополненной виртуальной реальности",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56427,
+          "fullname": "Дядиченко Григорий Александрович"
+        },
+        {
+          "id": 56610,
+          "fullname": "Лушников Алексей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5545,
+      "fullname": "Программирование на Python",
+      "displayname": "Программирование на Python",
+      "shortname": "Программирование на Python",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "getlargeimage.png",
+          "filepath": "/",
+          "filesize": 15966,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/205763/course/overviewfiles/getlargeimage.png",
+          "timemodified": 1585380111,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56431,
+          "fullname": "Иванов Андрей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5554,
+      "fullname": "Менеджмент в ИТ",
+      "displayname": "Менеджмент в ИТ",
+      "shortname": "Менеджмент в ИТ",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13495,
+          "fullname": "Семенов Григорий Евгеньевич"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 47119,
+          "fullname": "Черняева Вера Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 6121,
+      "fullname": "Программирование на Python_1",
+      "displayname": "Программирование на Python_1",
+      "shortname": "Программирование на Python IT_1",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56564,
+          "fullname": "Афанаскин Роман Алексеевич"
+        },
+        {
+          "id": 56566,
+          "fullname": "Бяшимов Мурад Курбанбаевич"
+        },
+        {
+          "id": 56474,
+          "fullname": "Мулева Ирина Валентиновна"
+        },
+        {
+          "id": 56565,
+          "fullname": "Шуляк Дмитрий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6669,
+      "fullname": "Мониторинг проектной деятельности (ИВ)",
+      "displayname": "Мониторинг проектной деятельности (ИВ)",
+      "shortname": "Мониторинг проектной деятельности (ИВ)",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 13495,
+          "fullname": "Семенов Григорий Евгеньевич"
+        },
+        {
+          "id": 15651,
+          "fullname": "Калягин Максим Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6672,
+      "fullname": "Мониторинг проектной деятельности (VR)",
+      "displayname": "Мониторинг проектной деятельности (VR)",
+      "shortname": "Мониторинг проектной деятельности (VR)",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7092,
+      "fullname": "Продуктовая аналитика",
+      "displayname": "Продуктовая аналитика",
+      "shortname": "Продуктовая аналитика",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20026,
+      "summary": "<p>Курс \"Продуктовая аналитика\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "PA_1.png",
+          "filepath": "/",
+          "filesize": 45454,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/267529/course/overviewfiles/PA_1.png",
+          "timemodified": 1586344366,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56607,
+          "fullname": "Макарова Ольга Егоровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7305,
+      "fullname": "Цифровая модель производства",
+      "displayname": "Цифровая модель производства",
+      "shortname": "Цифровая модель производства",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57153,
+          "fullname": "Архипов Константин Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7310,
+      "fullname": "Английский язык для ИТ-специалистов",
+      "displayname": "Английский язык для ИТ-специалистов",
+      "shortname": "Английский язык для ИТ-специалистов",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "английский-для-IT.jpg",
+          "filepath": "/",
+          "filesize": 50302,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/298803/course/overviewfiles/%D0%B0%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9-%D0%B4%D0%BB%D1%8F-IT.jpg",
+          "timemodified": 1587132723,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16639,
+          "fullname": "Мец Максим Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7455,
+      "fullname": "Глубокое обучение и нейросети",
+      "displayname": "Глубокое обучение и нейросети",
+      "shortname": "Глубокое обучение и нейросети",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Без имени.png",
+          "filepath": "/",
+          "filesize": 567400,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/309864/course/overviewfiles/%D0%91%D0%B5%D0%B7%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8.png",
+          "timemodified": 1587556235,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16070,
+          "fullname": "Сошников Дмитрий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7981,
+      "fullname": "Мониторинг ВКР. Программа «Прикладные задачи машинного обучения»",
+      "displayname": "Мониторинг ВКР. Программа «Прикладные задачи машинного обучения»",
+      "shortname": "МВКРПЗМО",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20022,
+      "summary": "<p>Мониторинг ВКР. Программа «Прикладные задачи машинного обучения»<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 15136,
+          "fullname": "Судаков Владимир Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 9283,
+      "fullname": "Технологии разработки ПО (HighLoad)",
+      "displayname": "Технологии разработки ПО (HighLoad)",
+      "shortname": "ТРП",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20021,
+      "summary": "<p>Администрирование Linux<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "unnamed.jpg",
+          "filepath": "/",
+          "filesize": 11802,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/472282/course/overviewfiles/unnamed.jpg",
+          "timemodified": 1599225248,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9983,
+      "fullname": "Высокопроизводительные вычислительные системы и приложения",
+      "displayname": "Высокопроизводительные вычислительные системы и приложения",
+      "shortname": "ВВСиП",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20020,
+      "summary": "<p>Программа «Высокопроизводительные вычислительные системы и\nприложения» в объеме 72 часа:</p><p></p><ol><li>Основные понятия и принципы построения суперкомпьютерных систем</li><li>Архитектура и функциональные возможности системного программного обеспечения суперкомпьютеров</li><li>Технологии параллельного программирования MPI и OpenMP</li><li>Методы отладки и настройки эффективности параллельных программ для суперкомпьютеров</li><li>Особенности использования современных компиляторов для языков программирования C, C++, Fortran</li><li>Использование параллельных математических библиотек</li><li>Использование инструментальных систем для отладки и настройки эффективности параллельных программ</li><li>Методы организации параллельной работы с файлами</li></ol>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "4_oktyabrya_2019-rostec.ru_.jpg",
+          "filepath": "/",
+          "filesize": 310194,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/526886/course/overviewfiles/4_oktyabrya_2019-rostec.ru_.jpg",
+          "timemodified": 1602619185,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 43652,
+          "fullname": "Морозов Александр Юрьевич"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 62614,
+          "fullname": "Маркин Алексей Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9984,
+      "fullname": "Суперкомпьютерные системы и приложения. Администрирование суперкомпьютерных систем",
+      "displayname": "Суперкомпьютерные системы и приложения. Администрирование суперкомпьютерных систем",
+      "shortname": "ССиПАСС",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20019,
+      "summary": "<p>Повышение квалификации «Суперкомпьютерные системы и приложения.\nАдминистрирование суперкомпьютерных систем» в объеме 72 часа:</p><p></p><ol><li>Основные понятия и принципы построения суперкомпьютерных систем</li><li>Архитектура и функциональные возможности системного программного обеспечения суперкомпьютеров</li><li>Методы конфигурирования системного программного обеспечения</li><li>Взаимодействие основных компонент и их влияние на работу суперкомпьютера</li></ol><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "superkomp1.jpg",
+          "filepath": "/",
+          "filesize": 236293,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/526890/course/overviewfiles/superkomp1.jpg",
+          "timemodified": 1602619093,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 62606,
+          "fullname": "Жуматий Сергей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10323,
+      "fullname": "Математическое моделирование. Общие принципы и прикладные задачи",
+      "displayname": "Математическое моделирование. Общие принципы и прикладные задачи",
+      "shortname": "МатМод",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20018,
+      "summary": "<p>Данная программа представляет собой модуль в рамках концепции \"Цифровой двойник наукоемкой продукции\", предназначенный для инженерных кадров и закрывающий блок вопросов математического моделирования и практических навыков моделирования в прикладных системах предприятий аэрокосмической отрасли.</p><p>Целью является развитие способностей слушателей выполнять мультифизическое математическое моделирование узлов и агрегатов авиационной техники на примере практических задач и моделей авиационной техники.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.png",
+          "filepath": "/",
+          "filesize": 2304454,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/570535/course/overviewfiles/1.png",
+          "timemodified": 1606113311,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11177,
+      "fullname": "Параллельные и распределенные вычисления",
+      "displayname": "Параллельные и распределенные вычисления",
+      "shortname": "ПиРВ",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20017,
+      "summary": "<p>Курс \"<span>Параллельные и распределенные вычисления</span>\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11178,
+      "fullname": "Математические методы механики деф.тв. тела и МКЭ",
+      "displayname": "Математические методы механики деф.тв. тела и МКЭ",
+      "shortname": "ММ мех дтт",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20016,
+      "summary": "Курс \"<span>Математические методы механики деф.тв. тела и МКЭ</span>\"",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11179,
+      "fullname": "Специальные главы математики",
+      "displayname": "Специальные главы математики",
+      "shortname": "Спец ГМ",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20015,
+      "summary": "<p>Курс \"<span>Специальные главы математики</span>\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11180,
+      "fullname": "English Upper Intermediate",
+      "displayname": "English Upper Intermediate",
+      "shortname": "English Up Int",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20014,
+      "summary": "Курс \"<span>English Upper Intermediate</span>\"",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11181,
+      "fullname": "CUDA",
+      "displayname": "CUDA",
+      "shortname": "CUDA",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20013,
+      "summary": "Курс \"CUDA\"",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11182,
+      "fullname": "Матричные и тензорные вычисления",
+      "displayname": "Матричные и тензорные вычисления",
+      "shortname": "МиТВ",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20012,
+      "summary": "<p>Курс \"<span>Матричные и тензорные вычисления\"<br /></span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 15952,
+          "fullname": "Пивоваров Дмитрий Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12053,
+      "fullname": "Введение в искусственный интеллект и нейросети для авиационных приложений",
+      "displayname": "Введение в искусственный интеллект и нейросети для авиационных приложений",
+      "shortname": "AI&amp;MLforAviation",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20011,
+      "summary": "<p>Программа \"Введение в искусственный интеллект и нейросети для авиационных приложений\":  Машинное обучение (ML), Компьютерное зрение (CV), Высокопроизводительные вычисления (HPC), Алгоритмы на нечеткой логике, Имитационное  моделирование с использованием VR, Решение практических кейсов для задач авиации</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "is_ai_the_game_changer_of_the_aerospace_industry.jpg",
+          "filepath": "/",
+          "filesize": 124741,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/651310/course/overviewfiles/is_ai_the_game_changer_of_the_aerospace_industry.jpg",
+          "timemodified": 1622806550,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 15136,
+          "fullname": "Судаков Владимир Анатольевич"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 64355,
+          "fullname": "Евдокимова Татьяна Павловна"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12059,
+      "fullname": "Цифровые технологии современного производства",
+      "displayname": "Цифровые технологии современного производства",
+      "shortname": "БДиПА",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20010,
+      "summary": "<p>Программа \"Цифровые технологии современного производства\":  <span style=\"font-size:0.9375rem;\">Технологии проектирования, развертывания и сопровождения информационных </span><span style=\"font-size:0.9375rem;\">систем. </span><span style=\"font-size:0.9375rem;\">Анализ информационных процессов и технологий. </span><span style=\"font-size:0.9375rem;\">Управление разработкой ML-продуктов и аналитика больших данных. </span><span style=\"font-size:0.9375rem;\">Системы обработки аналитической информации. </span><span style=\"font-size:0.9375rem;\">Технологии искусственного интеллекта. </span><span style=\"font-size:0.9375rem;\">Основы Python, научные вычисления и визуализация данных в Python. </span><span style=\"font-size:0.9375rem;\">Принципы построения математических моделей. </span><span style=\"font-size:0.9375rem;\">Виртуальные динамические модели и цифровые двойники. </span><span style=\"font-size:0.9375rem;\">Языки и технологии информационного обмена. </span><span style=\"font-size:0.9375rem;\">Методы глобальной оптимизации в задачах управления и машинного обучения. </span><span style=\"font-size:0.9375rem;\">Компьютерные технологии принятия решений. </span><span style=\"font-size:0.9375rem;\">Паттерны и библиотеки для моделирования и оптимизации сложных технических </span><span style=\"font-size:0.9375rem;\">систем. </span><span style=\"font-size:0.9375rem;\">Методы и технологии машинного обучения. </span><span style=\"font-size:0.9375rem;\">Обучение с подкреплением. </span><span style=\"font-size:0.9375rem;\">Прикладные задачи анализа и машинного обучения на больших данных. </span><span style=\"font-size:0.9375rem;\">CALS-технологии в управлении жизненным циклом технических систем. </span><span style=\"font-size:0.9375rem;\">Гибкие методологии разработки цифровых продуктов. </span><span style=\"font-size:0.9375rem;\">Процедурная визуализация. </span><span style=\"font-size:0.9375rem;\">Технологии смешанной и дополненной виртуальной реальности. </span><span style=\"font-size:0.9375rem;\">Виртуализация и облачные технологии. </span><span style=\"font-size:0.9375rem;\">Методы и инструменты безопасности информационных систем и технологий. </span><span style=\"font-size:0.9375rem;\">Управление проектами, мониторинг проектной деятельности</span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "big-data-aviation (1).jpg",
+          "filepath": "/",
+          "filesize": 117172,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/652564/course/overviewfiles/big-data-aviation%20%281%29.jpg",
+          "timemodified": 1623426905,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 35020,
+          "fullname": "Плитина Наталия Андреевна"
+        },
+        {
+          "id": 16070,
+          "fullname": "Сошников Дмитрий Валерьевич"
+        },
+        {
+          "id": 15136,
+          "fullname": "Судаков Владимир Анатольевич"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 16043,
+          "fullname": "Гаврилов Евгений Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 63475,
+          "fullname": "Стрижак Сергей Владимирович"
+        },
+        {
+          "id": 63555,
+          "fullname": "Февральских Андрей Владимирович"
+        },
+        {
+          "id": 47119,
+          "fullname": "Черняева Вера Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12884,
+      "fullname": "Микросервисная архитектура",
+      "displayname": "Микросервисная архитектура",
+      "shortname": "Микросервисная архитектура",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20009,
+      "summary": "<p>Курс повышения квалификации \"Микросервисная архитектура\" (16 а.ч.): Основы библиотек по работе с данными, микросервисная архитектура, docker и многое другое.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 19782,
+          "fullname": "Мазаев Артемий Сергеевич"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 13554,
+      "fullname": "Тестирование по ГОСТ",
+      "displayname": "Тестирование по ГОСТ",
+      "shortname": "Тестирование по ГОСТ",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 67213,
+          "fullname": "Крылов Иван Дмитриевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 67114,
+          "fullname": "Сабурова Серафима Павловна"
+        },
+        {
+          "id": 51940,
+          "fullname": "Шекунов Михаил Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 13841,
+      "fullname": "Искусственный интеллект и технологии виртуальной реальности (VR)",
+      "displayname": "Искусственный интеллект и технологии виртуальной реальности (VR)",
+      "shortname": "VR",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20007,
+      "summary": "<p>Основы, виды представления знаний, механизмы ввода и вывода</p><p><span style=\"font-size:0.9375rem;\">Введение в глубокие нейронные сети</span></p><p>Современные архитектуры в области компьютерного зрения, анализа текстов и обработки сигналов</p><p>Библиотеки и инструменты конструирования и обучения глубоких моделей</p><p>Способы оптимизации гиперпараметров и методы валидации обучения</p><p>Разбор успешных кейсов применения методов глубокого обучения</p><p>Анализ данных и машинное обучение. Высокопроизводительные вычисления</p><p>Практические технологии для применения в программных комплексах</p><p>Введение в машинное обучение и анализ больших данных</p><p>Параллельные вычисления и многопоточность, облачные вычисления, логирование и мониторинг данных, вычисления на видеокартах, контроль версий и данных</p><p>Применение облачных и параллельных вычислений</p><p>Технологии виртуальной реальности</p><p>Практические примеры реализации на основе методов глубокого обучения</p><p>Аппаратное и программное обеспечение виртуальной реальности</p><p>Применение технологий и программного обеспечения виртуальной реальности</p><p>Анализ больших данных, машинное обучение</p><p>Основные Python библиотеки для визуализации</p><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "WORK-AR-for-Enterprise.jpg",
+          "filepath": "/",
+          "filesize": 369459,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/834972/course/overviewfiles/WORK-AR-for-Enterprise.jpg",
+          "timemodified": 1671191652,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13892,
+      "fullname": "Дополненная реальность",
+      "displayname": "Дополненная реальность",
+      "shortname": "XR",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20006,
+      "summary": "<p>Курсы повышения квалификации \"Дополненная реальность\".</p><p>Теоретическая основа виртуальной и дополненной реальности: Проективная геометрия, Алгоритмы компьютерного зрения, Алгоритмы фильтрации и стабилизации сигналов. Сегментация изображений, Технологии мэппинга изображений.</p><p>Программирование на Unity3D с применением сторонних библиотек: Программирование на Unity3D, Программирование шейдеров в Unity3D, Программирование с использованием библиотек для видеопроцессоров.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "visokoskorostnaia-besprovodnai-svaz-i-iiot.jpg",
+          "filepath": "/",
+          "filesize": 66835,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/859193/course/overviewfiles/visokoskorostnaia-besprovodnai-svaz-i-iiot.jpg",
+          "timemodified": 1675073661,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 15280,
+          "fullname": "Гаврилов Константин Юрьевич"
+        },
+        {
+          "id": 43652,
+          "fullname": "Морозов Александр Юрьевич"
+        },
+        {
+          "id": 77865,
+          "fullname": "Орлова Полина Геннадьевна"
+        },
+        {
+          "id": 63627,
+          "fullname": "Рожков Илья Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14148,
+      "fullname": "Технологии мультимедиа",
+      "displayname": "Технологии мультимедиа",
+      "shortname": "ТМ-IT",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20005,
+      "summary": "<p>Курс \"Технологии мультимедиа\" для студентов магистратуры VR/AR и искусственный интеллект.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14149,
+      "fullname": "NoSQL DB",
+      "displayname": "NoSQL DB",
+      "shortname": "NoSQL DB",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20004,
+      "summary": "<p>NoSQL DB для студентов ИТ-магистратуры<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16043,
+          "fullname": "Гаврилов Евгений Сергеевич"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14334,
+      "fullname": "Программирование бортовых контроллеров БАС",
+      "displayname": "Программирование бортовых контроллеров БАС",
+      "shortname": "БАС",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20003,
+      "summary": "<p>Курс \"Программирование бортовых контроллеров БАС\": Курс предназначен для подготовки магистров в области программирования бортовых вычислителей беспилотных авиационных систем (БАС), на примере БПЛА коптерного типа.</p><p>Содержание курса:<br />Модуль 1: Проектирование\nмиссии: ROS (Robot Operating System), автопилоты Ardupilot, PX4 и др., Среда моделирования Gazebo.<br />Модуль 2: Подключаем периферию: работа с периферией (камеры, навигация, различные устройства и стандартные протоколы обмена), навигация и измерения.<br />Модуль\n3: А теперь добавим к нему искусственный интеллект: прикладные задачи компьютерного зрения, модели ML для компьютерного зрения (детекция, идентификация, сегментация).<br />Модуль 4: А теперь полетаем: сборка решения на базе бортового вычислителя «ФИНИШ»\nи типового комплекта коптера, отработка БПЛА в реальных условиях на аэродроме в Алферьево.</p><p>По вопросам доступа к материалам обращаться в телеграмм @peter_ukhov</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "photo_2023-12-01_13-19-52.jpg",
+          "filepath": "/",
+          "filesize": 95546,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/961602/course/overviewfiles/photo_2023-12-01_13-19-52.jpg",
+          "timemodified": 1701426011,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14363,
+      "fullname": "Мониторинг проектной деятельности 1 курс магистры 23/24",
+      "displayname": "Мониторинг проектной деятельности 1 курс магистры 23/24",
+      "shortname": "Мониторинг",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15015,
+      "fullname": "Архитектура суперкомпьютеров и  вычислительных кластеров 2025",
+      "displayname": "Архитектура суперкомпьютеров и  вычислительных кластеров 2025",
+      "shortname": "АСВК",
+      "categoryid": 382,
+      "categoryname": "ИТ-Центр МАИ",
+      "sortorder": 20001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63475,
+          "fullname": "Стрижак Сергей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

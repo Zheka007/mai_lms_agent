@@ -1,0 +1,89 @@
+{
+  "courses": [
+    {
+      "id": 6133,
+      "fullname": "Электроника",
+      "displayname": "Электроника",
+      "shortname": "Электроника 306",
+      "categoryid": 469,
+      "categoryname": "Специалитет",
+      "sortorder": 2100003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15198,
+          "fullname": "Ульященко Галина Михайловна"
+        },
+        {
+          "id": 15191,
+          "fullname": "Анисимова Татьяна Викторовна"
+        },
+        {
+          "id": 15192,
+          "fullname": "Данилина Анастасия Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8358,
+      "fullname": "Электротехника и электроника",
+      "displayname": "Электротехника и электроника",
+      "shortname": "Электротехника и электроника Модестов",
+      "categoryid": 469,
+      "categoryname": "Специалитет",
+      "sortorder": 2100002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15252,
+          "fullname": "Модестов Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12881,
+      "fullname": "Электрооборудование летательных аппаратов",
+      "displayname": "Электрооборудование летательных аппаратов",
+      "shortname": "Электрооборудование летательных аппаратов 310",
+      "categoryid": 469,
+      "categoryname": "Специалитет",
+      "sortorder": 2100001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15196,
+          "fullname": "Следков Юрий Германович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

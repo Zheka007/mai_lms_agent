@@ -1,0 +1,293 @@
+{
+  "courses": [
+    {
+      "id": 4163,
+      "fullname": "Spacecraft thermal design",
+      "displayname": "Spacecraft thermal design",
+      "shortname": "Spacecraft thermal design (601b)",
+      "categoryid": 427,
+      "categoryname": "Spacecraft Engineering",
+      "sortorder": 390011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15625,
+          "fullname": "Ненарокомов Алексей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4164,
+      "fullname": "Basics of spacecraft",
+      "displayname": "Basics of spacecraft",
+      "shortname": "Basics of spacecraft (601bm)",
+      "categoryid": 427,
+      "categoryname": "Spacecraft Engineering",
+      "sortorder": 390010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4168,
+      "fullname": "Fundamentals of space systems engineering",
+      "displayname": "Fundamentals of space systems engineering",
+      "shortname": "Fundamentals of space systems engineering (601b0",
+      "categoryid": 427,
+      "categoryname": "Spacecraft Engineering",
+      "sortorder": 390009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15629,
+          "fullname": "Панасенков Валерий Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4171,
+      "fullname": "Basics of spacecraft",
+      "displayname": "Basics of spacecraft",
+      "shortname": "Basics of spacecraft (601b)",
+      "categoryid": 427,
+      "categoryname": "Spacecraft Engineering",
+      "sortorder": 390008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "astronaut-11080_1920.gif",
+          "filepath": "/",
+          "filesize": 6372045,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/143787/course/overviewfiles/astronaut-11080_1920.gif",
+          "timemodified": 1683870803,
+          "mimetype": "image/gif"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15624,
+          "fullname": "Моржухина Алена Вячеславовна"
+        },
+        {
+          "id": 43294,
+          "fullname": "Рудой Иван Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 7173,
+      "fullname": "Space Engineering Science Seminar 1",
+      "displayname": "Space Engineering Science Seminar 1",
+      "shortname": "Space Engineering Science Seminar",
+      "categoryid": 427,
+      "categoryname": "Spacecraft Engineering",
+      "sortorder": 390007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "moon-landing-4924131_1920.jpg",
+          "filepath": "/",
+          "filesize": 490487,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/277190/course/overviewfiles/moon-landing-4924131_1920.jpg",
+          "timemodified": 1588094894,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15624,
+          "fullname": "Моржухина Алена Вячеславовна"
+        },
+        {
+          "id": 43294,
+          "fullname": "Рудой Иван Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7174,
+      "fullname": "Space Systems Engineering",
+      "displayname": "Space Systems Engineering",
+      "shortname": "Engineering Development of Space Systems",
+      "categoryid": 427,
+      "categoryname": "Spacecraft Engineering",
+      "sortorder": 390006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15629,
+          "fullname": "Панасенков Валерий Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7181,
+      "fullname": "Aircrafts Reliability and Efficiency",
+      "displayname": "Aircrafts Reliability and Efficiency",
+      "shortname": "Aircrafts Reliability and Efficiency 311",
+      "categoryid": 427,
+      "categoryname": "Spacecraft Engineering",
+      "sortorder": 390005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7185,
+      "fullname": "Spacecraft Technology of Production",
+      "displayname": "Spacecraft Technology of Production",
+      "shortname": "Spacecraft Technology of Production 413",
+      "categoryid": 427,
+      "categoryname": "Spacecraft Engineering",
+      "sortorder": 390004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15604,
+          "fullname": "Бронфман Владимир Юльевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7186,
+      "fullname": "Spacecrafts and Complexes Designing",
+      "displayname": "Spacecrafts and Complexes Designing",
+      "shortname": "Spacecrafts and Complexes Designing 413",
+      "categoryid": 427,
+      "categoryname": "Spacecraft Engineering",
+      "sortorder": 390003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7188,
+      "fullname": "Spacecrafts Designing",
+      "displayname": "Spacecrafts Designing",
+      "shortname": "Spacecrafts Designing 413",
+      "categoryid": 427,
+      "categoryname": "Spacecraft Engineering",
+      "sortorder": 390002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7189,
+      "fullname": "Flight Management",
+      "displayname": "Flight Management",
+      "shortname": "Flight Management 413",
+      "categoryid": 427,
+      "categoryname": "Spacecraft Engineering",
+      "sortorder": 390001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15774,
+          "fullname": "Катков Всеволод Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,882 @@
+{
+  "courses": [
+    {
+      "id": 4685,
+      "fullname": "Системы управления беспилотных летательных аппаратов",
+      "displayname": "Системы управления беспилотных летательных аппаратов",
+      "shortname": "СУ БЛА",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4689,
+      "fullname": "Методы повышения надежности систем управления беспилотных ЛА",
+      "displayname": "Методы повышения надежности систем управления беспилотных ЛА",
+      "shortname": "Методы повышения ",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4690,
+      "fullname": "Бортовое системное ПО",
+      "displayname": "Бортовое системное ПО",
+      "shortname": "Бортовое системное ПО",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4693,
+      "fullname": "Микропроцессорная техника в приборах, системах и комплексах",
+      "displayname": "Микропроцессорная техника в приборах, системах и комплексах",
+      "shortname": "Микропроцессорная техника",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56525,
+          "fullname": "Дорский Ростислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4703,
+      "fullname": "Приборы силовой автоматики беспилотных летательных аппаратов",
+      "displayname": "Приборы силовой автоматики беспилотных летательных аппаратов",
+      "shortname": "Приборы силовой автоматики",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56525,
+          "fullname": "Дорский Ростислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4705,
+      "fullname": "Цифровая микроэлектроника",
+      "displayname": "Цифровая микроэлектроника",
+      "shortname": "Цифровая микроэлектроника",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56525,
+          "fullname": "Дорский Ростислав Юрьевич"
+        },
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4707,
+      "fullname": "Микропроцессорная техника в приборах, системах и комплексах (Каравай)",
+      "displayname": "Микропроцессорная техника в приборах, системах и комплексах (Каравай)",
+      "shortname": "Микропроцессорная техника (Каравай)",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4709,
+      "fullname": "Методы интеллектуального управления БПЛА",
+      "displayname": "Методы интеллектуального управления БПЛА",
+      "shortname": "Методы интеллектуального управления",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4710,
+      "fullname": "Основы теории пилотажно-навигационных систем",
+      "displayname": "Основы теории пилотажно-навигационных систем",
+      "shortname": "Навигационные системы",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15857,
+          "fullname": "Красильщиков Михаил Наумович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4713,
+      "fullname": "Программно-алгоритмическое обеспечение встроенных систем",
+      "displayname": "Программно-алгоритмическое обеспечение встроенных систем",
+      "shortname": "ПО встроенных систем",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4717,
+      "fullname": "Приборы астронавигации",
+      "displayname": "Приборы астронавигации",
+      "shortname": "Астронавигация",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4720,
+      "fullname": "УИРС (Никитин)",
+      "displayname": "УИРС (Никитин)",
+      "shortname": "УИРС (Никитин)",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4722,
+      "fullname": "Компьютерные технологии бортовых систем реального времени",
+      "displayname": "Компьютерные технологии бортовых систем реального времени",
+      "shortname": "Компьютерные технологии",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4726,
+      "fullname": "Дискретная математика (Порешин)",
+      "displayname": "Дискретная математика (Порешин)",
+      "shortname": "Дискретная математика (Порешин)",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4728,
+      "fullname": "УИРС (Порешин)",
+      "displayname": "УИРС (Порешин)",
+      "shortname": "УИРС (Порешин)",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4730,
+      "fullname": "Дискретная математика",
+      "displayname": "Дискретная математика",
+      "shortname": "ДМ-705Б",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250020,
+      "summary": "<p>Свойство непрерывности и дискретности в теории и практике. Свойства дискретных объектов. Дуализм природы. Проблемы дискретной математики. Проблема размерности. Перебор - как основной метод решения задач в дискретной математики. Ключевые разделы дискретной математики. Множества, их свойства, алгебра множеств. Отношения, свойства отношений, операции над отношениями. Отношение эквивалентности и отношения порядка и их свойства. Логические высказывания, логические функции, алгебра Буля, высказывательные функции. Интерпретация логических операций в естественном языке. Логика предикатов. Кванторные операции и их интерпретация в естественном языке. Эквивалентные преобразования предикатов. Проблема разрешимости в логике. <br /></p><p>Либо перечисление, либо перечисление ключевых слов либо еще что-то, что может повлиять на результаты поиска<br /></p><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4731,
+      "fullname": "УИРС (Прокопов)",
+      "displayname": "УИРС (Прокопов)",
+      "shortname": "УИРС (Прокопов)",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4732,
+      "fullname": "Системы менеджмента качества и технологии информационной поддержки изделия",
+      "displayname": "Системы менеджмента качества и технологии информационной поддержки изделия",
+      "shortname": "Системы менеджмента",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4733,
+      "fullname": "УИРС (Саурский)",
+      "displayname": "УИРС (Саурский)",
+      "shortname": "УИРС (Саурский)",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56526,
+          "fullname": "Саурский Илья Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4735,
+      "fullname": "УИРС (Саурский 4 курс)",
+      "displayname": "УИРС (Саурский 4 курс)",
+      "shortname": "УИРС (Саурский 4 курс)",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56526,
+          "fullname": "Саурский Илья Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4736,
+      "fullname": "Информатика (Синицин)",
+      "displayname": "Информатика (Синицин)",
+      "shortname": "Информатика (Синицин)",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        },
+        {
+          "id": 56526,
+          "fullname": "Саурский Илья Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4737,
+      "fullname": "УИРС (Синицин)",
+      "displayname": "УИРС (Синицин)",
+      "shortname": "УИРС (Синицин)",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4738,
+      "fullname": "Программные системы реального времени",
+      "displayname": "Программные системы реального времени",
+      "shortname": "Программные системы ",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4740,
+      "fullname": "Введение в специальность (Соколов)",
+      "displayname": "Введение в специальность (Соколов)",
+      "shortname": "Введение в специальность (Соколов)",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16379,
+          "fullname": "Соколов Владимир Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4743,
+      "fullname": "Проектирование комплексов управления беспилотных летательных аппаратов (4 курс)",
+      "displayname": "Проектирование комплексов управления беспилотных летательных аппаратов (4 курс)",
+      "shortname": "Проектирование комплексов управления (4 курс)",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16379,
+          "fullname": "Соколов Владимир Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4747,
+      "fullname": "Проектирование комплексов управления беспилотных летательных аппаратов (5 курс)",
+      "displayname": "Проектирование комплексов управления беспилотных летательных аппаратов (5 курс)",
+      "shortname": "Проектирование комплексов управления 5 курс",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16379,
+          "fullname": "Соколов Владимир Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4749,
+      "fullname": "Модели и алгоритмы цифровых систем управления беспилотных ЛА",
+      "displayname": "Модели и алгоритмы цифровых систем управления беспилотных ЛА",
+      "shortname": "Модели и алгоритмы ",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4751,
+      "fullname": "Элементы технологии разработки систем управления ЛА",
+      "displayname": "Элементы технологии разработки систем управления ЛА",
+      "shortname": "Элементы технологии разработки ",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        },
+        {
+          "id": 16380,
+          "fullname": "Сыров Анатолий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4754,
+      "fullname": "Динамика полета воздушных и космических летательных аппаратов",
+      "displayname": "Динамика полета воздушных и космических летательных аппаратов",
+      "shortname": "Динамика полета ",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15831,
+          "fullname": "Федотов Борис Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4756,
+      "fullname": "Теория случайных процессов",
+      "displayname": "Теория случайных процессов",
+      "shortname": "Теория случайных процессов",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4760,
+      "fullname": "Системы автоматического управления космическими летательными аппаратами",
+      "displayname": "Системы автоматического управления космическими летательными аппаратами",
+      "shortname": "САУК ЛА",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4761,
+      "fullname": "Микропроцессорная техника в приборах, системах и комплексах ( Шахов 4 курс)",
+      "displayname": "Микропроцессорная техника в приборах, системах и комплексах ( Шахов 4 курс)",
+      "shortname": "Микропроцессорная техника (Шахов 4к)",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4762,
+      "fullname": "Гироскопические приборы (Шевцова 3 курс) ",
+      "displayname": "Гироскопические приборы (Шевцова 3 курс) ",
+      "shortname": "Гироскопические приборы (Шевцова 3к) ",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16382,
+          "fullname": "Шевцова Екатерина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4763,
+      "fullname": "Основы автоматизированного проектирования ( 5 курс)",
+      "displayname": "Основы автоматизированного проектирования ( 5 курс)",
+      "shortname": "САП 5к",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16377,
+          "fullname": "Порешин Петр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4764,
+      "fullname": "Основы теории пилотажно-навигационных систем",
+      "displayname": "Основы теории пилотажно-навигационных систем",
+      "shortname": "Пилотажно-навигационные системы",
+      "categoryid": 255,
+      "categoryname": "Кафедра 705Б «Бортовая автоматика беспилотных космических и атмосферных летательных аппаратов (на базе ФГУП МОКБ «МАРС»)»",
+      "sortorder": 3250001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16383,
+          "fullname": "Щербинин Виктор Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,168 @@
+{
+  "courses": [
+    {
+      "id": 11157,
+      "fullname": "Общевоенная подготовка (офицеры кадра)",
+      "displayname": "Общевоенная подготовка (офицеры кадра)",
+      "shortname": "Общевоенная подготовка (офицеры кадра)",
+      "categoryid": 561,
+      "categoryname": "Кафедра «Общевоенной подготовки»",
+      "sortorder": 5360005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14810,
+          "fullname": "Нурулин Ренат Нарыманович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11158,
+      "fullname": "Общевоенная подготовка (запас)",
+      "displayname": "Общевоенная подготовка (запас)",
+      "shortname": "Общевоенная подготовка (запас)",
+      "categoryid": 561,
+      "categoryname": "Кафедра «Общевоенной подготовки»",
+      "sortorder": 5360004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14810,
+          "fullname": "Нурулин Ренат Нарыманович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11159,
+      "fullname": "Общая тактика (офицеры кадра)",
+      "displayname": "Общая тактика (офицеры кадра)",
+      "shortname": "ОТ - КАДРОВЫЕ",
+      "categoryid": 561,
+      "categoryname": "Кафедра «Общевоенной подготовки»",
+      "sortorder": 5360003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "%D0%9F-21%20-%202020_edited.jpg",
+          "filepath": "/",
+          "filesize": 963839,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/591120/course/overviewfiles/%25D0%259F-21%2520-%25202020_edited.jpg",
+          "timemodified": 1608285942,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14810,
+          "fullname": "Нурулин Ренат Нарыманович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11160,
+      "fullname": "Общая тактика",
+      "displayname": "Общая тактика",
+      "shortname": "Общая тактика",
+      "categoryid": 561,
+      "categoryname": "Кафедра «Общевоенной подготовки»",
+      "sortorder": 5360002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14810,
+          "fullname": "Нурулин Ренат Нарыманович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11161,
+      "fullname": "Военная история",
+      "displayname": "Военная история",
+      "shortname": "Военная история",
+      "categoryid": 561,
+      "categoryname": "Кафедра «Общевоенной подготовки»",
+      "sortorder": 5360001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "stalingrad-1608791620426-1954.jpg",
+          "filepath": "/",
+          "filesize": 1551107,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/591126/course/overviewfiles/stalingrad-1608791620426-1954.jpg",
+          "timemodified": 1608791683,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14810,
+          "fullname": "Нурулин Ренат Нарыманович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

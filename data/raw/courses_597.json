@@ -1,0 +1,237 @@
+{
+  "courses": [
+    {
+      "id": 12048,
+      "fullname": "Вступительные испытания (БВО)",
+      "displayname": "Вступительные испытания (БВО)",
+      "shortname": "ПК_ВИ_БВО",
+      "categoryid": 597,
+      "categoryname": "Приемная комиссия",
+      "sortorder": 5980007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "smiap-head (2).png",
+          "filepath": "/",
+          "filesize": 69376,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/650029/course/overviewfiles/smiap-head%20%282%29.png",
+          "timemodified": 1625155263,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        },
+        {
+          "id": 7655,
+          "fullname": "Новиков Александр Юрьевич"
+        },
+        {
+          "id": 17339,
+          "fullname": "Новиков Алексей Игоревич"
+        },
+        {
+          "id": 52343,
+          "fullname": "Прунова Есения Александровна"
+        },
+        {
+          "id": 9539,
+          "fullname": "Шевченко Михаил Игоревич"
+        },
+        {
+          "id": 77277,
+          "fullname": "Яцына Алексей Николаевич"
+        },
+        {
+          "id": 95162,
+          "fullname": "Приёмная комиссия 7"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12103,
+      "fullname": "Апелляция (бакалавриат, специалитет)",
+      "displayname": "Апелляция (бакалавриат, специалитет)",
+      "shortname": "ПК_ВИ_А",
+      "categoryid": 597,
+      "categoryname": "Приемная комиссия",
+      "sortorder": 5980006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "smiap-head (2).png",
+          "filepath": "/",
+          "filesize": 69376,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/660023/course/overviewfiles/smiap-head%20%282%29.png",
+          "timemodified": 1626686291,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12391,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "Информатика ЗО",
+      "categoryid": 597,
+      "categoryname": "Приемная комиссия",
+      "sortorder": 5980005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "smiap-head.png",
+          "filepath": "/",
+          "filesize": 69376,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/675030/course/overviewfiles/smiap-head.png",
+          "timemodified": 1631103562,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12392,
+      "fullname": "Русский язык",
+      "displayname": "Русский язык",
+      "shortname": "Русский язык ЗО",
+      "categoryid": 597,
+      "categoryname": "Приемная комиссия",
+      "sortorder": 5980004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "smiap-head.png",
+          "filepath": "/",
+          "filesize": 69376,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/675032/course/overviewfiles/smiap-head.png",
+          "timemodified": 1631103553,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12393,
+      "fullname": "Математика",
+      "displayname": "Математика",
+      "shortname": "Математика ЗО",
+      "categoryid": 597,
+      "categoryname": "Приемная комиссия",
+      "sortorder": 5980003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "smiap-head.png",
+          "filepath": "/",
+          "filesize": 69376,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/675033/course/overviewfiles/smiap-head.png",
+          "timemodified": 1631103543,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12394,
+      "fullname": "Физика",
+      "displayname": "Физика",
+      "shortname": "Физика ЗО",
+      "categoryid": 597,
+      "categoryname": "Приемная комиссия",
+      "sortorder": 5980002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "smiap-head.png",
+          "filepath": "/",
+          "filesize": 69376,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/675034/course/overviewfiles/smiap-head.png",
+          "timemodified": 1631103529,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14041,
+      "fullname": "Тестирование по общеобразовательным предметам для отбора кандидатов на целевой приём в интересах предприятий оборонно-промышленного комплекса",
+      "displayname": "Тестирование по общеобразовательным предметам для отбора кандидатов на целевой приём в интересах предприятий оборонно-промышленного комплекса",
+      "shortname": "ПК_ТЦП",
+      "categoryid": 597,
+      "categoryname": "Приемная комиссия",
+      "sortorder": 5980001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "smiap-head (2) (1).png",
+          "filepath": "/",
+          "filesize": 69376,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/883434/course/overviewfiles/smiap-head%20%282%29%20%281%29.png",
+          "timemodified": 1680861009,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

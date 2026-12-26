@@ -1,0 +1,877 @@
+{
+  "courses": [
+    {
+      "id": 14190,
+      "fullname": "Материаловедение и методы исследования материалов АПМ",
+      "displayname": "Материаловедение и методы исследования материалов АПМ",
+      "shortname": "Материаловедение АПМ-23-1",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710027,
+      "summary": "<p></p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33100,
+          "fullname": "Радыгина Дарья Петровна"
+        },
+        {
+          "id": 11615,
+          "fullname": "Гвоздева Ольга Николаевна"
+        },
+        {
+          "id": 11501,
+          "fullname": "Гуртовая Галина Валериевна"
+        },
+        {
+          "id": 9525,
+          "fullname": "Серов Михаил Михайлович"
+        },
+        {
+          "id": 50382,
+          "fullname": "Червяков Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14191,
+      "fullname": "Корреляционные методы в конструировании АПМ-23",
+      "displayname": "Корреляционные методы в конструировании АПМ-23",
+      "shortname": "Корреляционные методы АПМ-23-1",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710026,
+      "summary": "<p>Дисциплина направлена на овладение систематическими подходами к установлению  соотношения между экспериментальными наблюдениями и теоретическими расчетами. Поведение инженерных систем и их компонентов при сложных тепловых, механических и прочих нагружениях изучается с помощью разнообразных современных методов фиксации распределения температур, деформаций, смещений, образования и развития повреждений, и условий разрушения. К таким методам относится видео регистрации, с последующим использованием Цифровой Корреляции Изображений (ЦКИ); фотограмметрии, лазерной спекл интерферометрии (в т.ч. шерографии); ИК термографии и т.п. Эти методы особенно эффективны и полезны на этапе проектирования, а также при регламентном обслуживании в процессе эксплуатации. С другой стороны, эти же аспекты поведения материалов и систем могут быть промоделированы численно, и соотнесены с экспериментом.<br /></p><p><span style=\"font-size:0.9375rem;\">Расчетные предсказания могут считаться достоверными только при условии их соответствия экспериментальным наблюдениям. В ходе курса слушатели изучат и овладеют подходами к достижению такого соответствия, а также оценки качества корреляции, в том числе: </span></p><p></p><ul><li><span style=\"font-size:0.9375rem;\">приобрести теоретические знания об основах методов минимизации (оптимизации) и решения обратных задач </span></li><li><span style=\"font-size:0.9375rem;\">приобрести теоретические и практические навыки использования среды Питон для анализа корреляции между экспериментальными и расчетными данными </span></li><li><span style=\"font-size:0.9375rem;\">приобрести навыки систематического применения корреляционных методов при проектировании и конструировании авиационных систем, в т.ч. с использованием Аддитивного Производства Металлов (АПМ)</span></li></ul>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 33100,
+          "fullname": "Радыгина Дарья Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14303,
+      "fullname": "Научный семинар по авиастроению (М1О-205М-22)",
+      "displayname": "Научный семинар по авиастроению (М1О-205М-22)",
+      "shortname": "Научный семинар по авиастроению (ПКМ ПИШ)",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "2023-10-27_11-25-42.png",
+          "filepath": "/",
+          "filesize": 835050,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/939217/course/overviewfiles/2023-10-27_11-25-42.png",
+          "timemodified": 1698395215,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43211,
+          "fullname": "Карпович Елена Анатольевна"
+        },
+        {
+          "id": 18218,
+          "fullname": "Константинов Илья Алексеевич"
+        },
+        {
+          "id": 85987,
+          "fullname": "Птицына Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14323,
+      "fullname": "Прочность агрегатов ЛА из ПКМ",
+      "displayname": "Прочность агрегатов ЛА из ПКМ",
+      "shortname": "Прочность агрегатов ЛА из ПКМ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18218,
+          "fullname": "Константинов Илья Алексеевич"
+        },
+        {
+          "id": 43342,
+          "fullname": "Шрамко Константин Константинович"
+        },
+        {
+          "id": 85987,
+          "fullname": "Птицына Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14324,
+      "fullname": "Прочность летательных аппаратов",
+      "displayname": "Прочность летательных аппаратов",
+      "shortname": "Прочность летательных аппаратов  ПКМ ПИШ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18218,
+          "fullname": "Константинов Илья Алексеевич"
+        },
+        {
+          "id": 77795,
+          "fullname": "Селюгин Сергей Васильевич"
+        },
+        {
+          "id": 85987,
+          "fullname": "Птицына Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14325,
+      "fullname": "Проектирование агрегатов ЛА из металлов",
+      "displayname": "Проектирование агрегатов ЛА из металлов",
+      "shortname": "Проектирование агрегатов ЛА из металлов ПКМ ПИШ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17956,
+          "fullname": "Духновский Денис Аскольдович"
+        },
+        {
+          "id": 18218,
+          "fullname": "Константинов Илья Алексеевич"
+        },
+        {
+          "id": 85987,
+          "fullname": "Птицына Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14326,
+      "fullname": "Эксплуатация агрегатов ЛА из ПКМ",
+      "displayname": "Эксплуатация агрегатов ЛА из ПКМ",
+      "shortname": "Эксплуатация агрегатов ЛА из ПКМ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18218,
+          "fullname": "Константинов Илья Алексеевич"
+        },
+        {
+          "id": 85987,
+          "fullname": "Птицына Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14327,
+      "fullname": "Сертификация агрегатов и конструкции ЛА из ПКМ",
+      "displayname": "Сертификация агрегатов и конструкции ЛА из ПКМ",
+      "shortname": "Сертификация агрегатов и конструкции ЛА из ПКМ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57140,
+          "fullname": "Калуцкий Никита Сергеевич"
+        },
+        {
+          "id": 18218,
+          "fullname": "Константинов Илья Алексеевич"
+        },
+        {
+          "id": 85987,
+          "fullname": "Птицына Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14328,
+      "fullname": "Прочность агрегатов ЛА из ПКМ",
+      "displayname": "Прочность агрегатов ЛА из ПКМ",
+      "shortname": "Прочность агрегатов ЛА из ПКМ ПИШ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18218,
+          "fullname": "Константинов Илья Алексеевич"
+        },
+        {
+          "id": 43342,
+          "fullname": "Шрамко Константин Константинович"
+        },
+        {
+          "id": 85987,
+          "fullname": "Птицына Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14633,
+      "fullname": "АЯП ПИШ",
+      "displayname": "АЯП ПИШ",
+      "shortname": "АЯП ПИШ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13741,
+          "fullname": "Павлов Олег Владимирович"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15134,
+      "fullname": "Философия науки и техники (ПИШ)",
+      "displayname": "Философия науки и техники (ПИШ)",
+      "shortname": "Философия науки и техники (ПИШ)",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 93995,
+          "fullname": "Бирюков Даниил Алексеевич"
+        },
+        {
+          "id": 93888,
+          "fullname": "Мавринский Илья Игоревич"
+        },
+        {
+          "id": 33100,
+          "fullname": "Радыгина Дарья Петровна"
+        },
+        {
+          "id": 93883,
+          "fullname": "Тимерханова Елена Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15181,
+      "fullname": "Искусственный интеллект и большие данные ПИШ МАИ",
+      "displayname": "Искусственный интеллект и большие данные ПИШ МАИ",
+      "shortname": "ИИБД ПИШ МАИ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 39007,
+          "fullname": "Кулагина София Алексеевна"
+        },
+        {
+          "id": 13741,
+          "fullname": "Павлов Олег Владимирович"
+        },
+        {
+          "id": 85987,
+          "fullname": "Птицына Анастасия Дмитриевна"
+        },
+        {
+          "id": 33100,
+          "fullname": "Радыгина Дарья Петровна"
+        },
+        {
+          "id": 38546,
+          "fullname": "Зайцев Максим Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15182,
+      "fullname": "Системная инженерия ПИШ МАИ 2 курс",
+      "displayname": "Системная инженерия ПИШ МАИ 2 курс",
+      "shortname": "СИ ПИШ МАИ ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 39007,
+          "fullname": "Кулагина София Алексеевна"
+        },
+        {
+          "id": 85987,
+          "fullname": "Птицына Анастасия Дмитриевна"
+        },
+        {
+          "id": 33100,
+          "fullname": "Радыгина Дарья Петровна"
+        },
+        {
+          "id": 34388,
+          "fullname": "Вруцкий Дамир Ильдарович"
+        },
+        {
+          "id": 33186,
+          "fullname": "Клыков Павел Петрович"
+        },
+        {
+          "id": 57310,
+          "fullname": "Леготин Денис Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15183,
+      "fullname": "Философия и критическое мышление",
+      "displayname": "Философия и критическое мышление",
+      "shortname": "ФиКМ ПИШ МАИ ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 39007,
+          "fullname": "Кулагина София Алексеевна"
+        },
+        {
+          "id": 85987,
+          "fullname": "Птицына Анастасия Дмитриевна"
+        },
+        {
+          "id": 33100,
+          "fullname": "Радыгина Дарья Петровна"
+        },
+        {
+          "id": 93887,
+          "fullname": "Добряков Никита Александрович"
+        },
+        {
+          "id": 111090,
+          "fullname": "Чёткина Анастасия Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15200,
+      "fullname": "Анализ цифровых экспериментальных данных АТ (ПИШ)",
+      "displayname": "Анализ цифровых экспериментальных данных АТ (ПИШ)",
+      "shortname": "АЦЭДАТ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33100,
+          "fullname": "Радыгина Дарья Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15219,
+      "fullname": "Научный практикум по передовым производственным технологиям: фронтирные инженерные задачи",
+      "displayname": "Научный практикум по передовым производственным технологиям: фронтирные инженерные задачи",
+      "shortname": "НП. МВО",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33100,
+          "fullname": "Радыгина Дарья Петровна"
+        },
+        {
+          "id": 103465,
+          "fullname": "Орлова Наталия Вячеславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15277,
+      "fullname": "Креативные практики и ТРИЗ",
+      "displayname": "Креативные практики и ТРИЗ",
+      "shortname": "Креативные практики и ТРИЗ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33100,
+          "fullname": "Радыгина Дарья Петровна"
+        },
+        {
+          "id": 93884,
+          "fullname": "Гафитулин Тимур Маратович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15347,
+      "fullname": "Современные программные средства инженерного моделирования СУ",
+      "displayname": "Современные программные средства инженерного моделирования СУ",
+      "shortname": "Современные программные средства инженерного моделирования СУ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20369,
+          "fullname": "Кадеров Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15348,
+      "fullname": "Креативные методы и практики (БВО ПИШ)",
+      "displayname": "Креативные методы и практики (БВО ПИШ)",
+      "shortname": "Креативные методы и практики (БВО ПИШ)",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 93884,
+          "fullname": "Гафитулин Тимур Маратович"
+        },
+        {
+          "id": 33100,
+          "fullname": "Радыгина Дарья Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15494,
+      "fullname": "Профессиональное развитие и лидерство в индустрии",
+      "displayname": "Профессиональное развитие и лидерство в индустрии",
+      "shortname": "Профессиональное развитие и лидерство в индустрии",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33100,
+          "fullname": "Радыгина Дарья Петровна"
+        },
+        {
+          "id": 86542,
+          "fullname": "Пантюх Дарья Витальевна"
+        },
+        {
+          "id": 93885,
+          "fullname": "Романова Екатерина Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15573,
+      "fullname": "Методы исследования разрушений АПМ",
+      "displayname": "Методы исследования разрушений АПМ",
+      "shortname": "Методы исследования разрушений АПМ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33100,
+          "fullname": "Радыгина Дарья Петровна"
+        },
+        {
+          "id": 11615,
+          "fullname": "Гвоздева Ольга Николаевна"
+        },
+        {
+          "id": 11618,
+          "fullname": "Гусев Дмитрий Евгеньевич"
+        },
+        {
+          "id": 4739,
+          "fullname": "Устинов Андрей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15577,
+      "fullname": "Системная инженерия 1 курс (ПИШ)",
+      "displayname": "Системная инженерия 1 курс (ПИШ)",
+      "shortname": "Системная инженерия 1 курс (ПИШ)",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 85987,
+          "fullname": "Птицына Анастасия Дмитриевна"
+        },
+        {
+          "id": 33100,
+          "fullname": "Радыгина Дарья Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15633,
+      "fullname": "Пересдача ПИШ",
+      "displayname": "Пересдача ПИШ",
+      "shortname": "Пересдача ПИШ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33100,
+          "fullname": "Радыгина Дарья Петровна"
+        },
+        {
+          "id": 89224,
+          "fullname": "Старикова Дарья Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15819,
+      "fullname": "Стратегический менеджмент",
+      "displayname": "Стратегический менеджмент",
+      "shortname": "Стратегический менеджмент ПИШ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 103465,
+          "fullname": "Орлова Наталия Вячеславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15855,
+      "fullname": "Технологическая подготовка производства",
+      "displayname": "Технологическая подготовка производства",
+      "shortname": "Технологическая подготовка производства",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56301,
+          "fullname": "Насонов Федор Андреевич"
+        },
+        {
+          "id": 85987,
+          "fullname": "Птицына Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15857,
+      "fullname": "Системная инженерия",
+      "displayname": "Системная инженерия",
+      "shortname": "Системная инженерия БВО ПИШ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710002,
+      "summary": "<p dir=\"ltr\" style=\"text-align:left;\"></p><p><strong>Название дисциплины:</strong> Системная инженерия<br /><strong>Семестр:</strong> 7 семестр </p><p><strong>Аннотация курса:</strong><br />Курс посвящен основам системной инженерии, охватывая полный жизненный цикл технических систем: от системного мышления и формулирования требований до архитектурного проектирования, верификации, валидации и управления конфигурацией. Особое внимание уделяется применению методологии MBSE  с использованием инструмента Capella, а также специфике системной инженерии в авиационной отрасли и вопросам отказобезопасности.</p><p><strong>Преподаватели курса:</strong></p><ul><li><p><em>Леготин Денис Евгеньевич (лектор)</em></p></li><li><p><em>Клыков Павел Петрович (преподаватель по практическим занятиям)<br /></em></p></li><li><p><em>Вруцкий Дамир Ильдарович <em>(преподаватель по практическим занятиям)</em><br /></em></p></li></ul><p><strong>Результаты обучения:</strong></p><ol start=\"1\"><li><p>Идентифицировать стадии жизненного цикла изделия и определять их ключевые результаты.</p></li><li><p>Формулировать требования к системе в соответствии со стандартами INCOSE GfWR.</p></li><li><p>Разрабатывать архитектуру системы с использованием инструментария Capella (MBSE).</p></li><li><p>Различать процессы верификации и валидации, а также обеспечивать отказобезопасность систем.</p></li><li><p>Применять принципы управления конфигурацией и оценивать зрелость внедрения MBSE в организациях.</p></li></ol><p></p><p><strong>Контакты и каналы коммуникации в LMS:</strong></p><ul><li>Ответственный за курс в LMS: <i>Терешонков Владимир Андреевич (tereshonkovva@mai.ru)</i></li></ul><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 34388,
+          "fullname": "Вруцкий Дамир Ильдарович"
+        },
+        {
+          "id": 33186,
+          "fullname": "Клыков Павел Петрович"
+        },
+        {
+          "id": 57310,
+          "fullname": "Леготин Денис Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15858,
+      "fullname": "Жизненный цикл авиационной техники",
+      "displayname": "Жизненный цикл авиационной техники",
+      "shortname": "Жизненный цикл авиационной техники БВО ПИШ",
+      "categoryid": 689,
+      "categoryname": "Институт №14 «Передовая инженерная школа»",
+      "sortorder": 4710001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 38793,
+          "fullname": "Коваль Станислав Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

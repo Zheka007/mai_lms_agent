@@ -1,0 +1,100 @@
+{
+  "courses": [
+    {
+      "id": 7373,
+      "fullname": "Военно-техническая подготовка (военно-специальная) подготовка 5с ВУС-042600",
+      "displayname": "Военно-техническая подготовка (военно-специальная) подготовка 5с ВУС-042600",
+      "shortname": "ВТП (ВСП) 5с ВУС-042600",
+      "categoryid": 532,
+      "categoryname": "ВУС-042600(офицеры запаса)",
+      "sortorder": 5440003,
+      "summary": "<p>5 семестр (офицеры запаса)</p>\r\n<p>Основы радиолокации и устройство и эксплуатация ЗРС ТОР</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56613,
+          "fullname": "Андреев Василий Терентьевич"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 13142,
+      "fullname": "6 семестр (ВУС-042600 ОЗ)",
+      "displayname": "6 семестр (ВУС-042600 ОЗ)",
+      "shortname": "6 семестр (ВУС-042600 О)",
+      "categoryid": 532,
+      "categoryname": "ВУС-042600(офицеры запаса)",
+      "sortorder": 5440002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14773,
+      "fullname": "Устройство и эксплуатация комплекса 9А331",
+      "displayname": "Устройство и эксплуатация комплекса 9А331",
+      "shortname": "УиЭК 9А331",
+      "categoryid": 532,
+      "categoryname": "ВУС-042600(офицеры запаса)",
+      "sortorder": 5440001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56611,
+          "fullname": "Кабешов Андрей Владимирович"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,117 @@
+{
+  "courses": [
+    {
+      "id": 12329,
+      "fullname": "Heat and mass transfer. Fundamentals of the theory and calculation of thermal engineering systems",
+      "displayname": "Heat and mass transfer. Fundamentals of the theory and calculation of thermal engineering systems",
+      "shortname": "HaMT",
+      "categoryid": 604,
+      "categoryname": "Courses for international students",
+      "sortorder": 1320004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12330,
+      "fullname": "Working processes in the GTD chamber",
+      "displayname": "Working processes in the GTD chamber",
+      "shortname": "WP",
+      "categoryid": 604,
+      "categoryname": "Courses for international students",
+      "sortorder": 1320003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12331,
+      "fullname": "Numerical methods for solving the Navier-Stokes equations",
+      "displayname": "Numerical methods for solving the Navier-Stokes equations",
+      "shortname": "NM",
+      "categoryid": 604,
+      "categoryname": "Courses for international students",
+      "sortorder": 1320002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15038,
+          "fullname": "Молчанов Александр Михайлович"
+        },
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13528,
+      "fullname": "Special chapters of thermophisics and gas dynamics",
+      "displayname": "Special chapters of thermophisics and gas dynamics",
+      "shortname": "SC_TaGD",
+      "categoryid": 604,
+      "categoryname": "Courses for international students",
+      "sortorder": 1320001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63643,
+          "fullname": "Киселёв Владимир Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

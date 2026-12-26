@@ -1,0 +1,649 @@
+{
+  "courses": [
+    {
+      "id": 5506,
+      "fullname": "\tПрограммная инженерия наукоемких приложений",
+      "displayname": "\tПрограммная инженерия наукоемких приложений",
+      "shortname": "\tПрограммная инженерия наукоемких приложений",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16038,
+          "fullname": "Абгарян Каринэ Карленовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5512,
+      "fullname": "Корпоративные информационные системы II",
+      "displayname": "Корпоративные информационные системы II",
+      "shortname": "Корпоративные информационные системы II",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5516,
+      "fullname": "Криптография и защита информации",
+      "displayname": "Криптография и защита информации",
+      "shortname": "Криптография и защита информации",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5517,
+      "fullname": "Поиск, обработка и распознавание аудио, видео и графической информации",
+      "displayname": "Поиск, обработка и распознавание аудио, видео и графической информации",
+      "shortname": "Поиск, обработка и распознавание аудио, видео и графической информации",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5518,
+      "fullname": "Компонентное проектирование интерфейсов",
+      "displayname": "Компонентное проектирование интерфейсов",
+      "shortname": "\tКомпонентное проектирование интерфейсов",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5519,
+      "fullname": "Технологии искусственного интеллекта в задачах интеграции знаний",
+      "displayname": "Технологии искусственного интеллекта в задачах интеграции знаний",
+      "shortname": "Технологии искусственного интеллекта в задачах интеграции знаний",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5522,
+      "fullname": "Практикум по машинному обучению",
+      "displayname": "Практикум по машинному обучению",
+      "shortname": "Практикум по машинному обучению",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5523,
+      "fullname": "Интеллектуальный анализ данных в задачах диагностического типа",
+      "displayname": "Интеллектуальный анализ данных в задачах диагностического типа",
+      "shortname": "Интеллектуальный анализ данных в задачах диагностического типа",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5533,
+      "fullname": "Обработка естественноязыковых текстов",
+      "displayname": "Обработка естественноязыковых текстов",
+      "shortname": "Обработка естественноязыковых текстов",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5535,
+      "fullname": "Многомасштабное моделирование физических явлений и систем",
+      "displayname": "Многомасштабное моделирование физических явлений и систем",
+      "shortname": "Многомасштабное моделирование физических явлений и систем",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5537,
+      "fullname": "Информационные технологии оптимизации и управления",
+      "displayname": "Информационные технологии оптимизации и управления",
+      "shortname": "Информационные технологии оптимизации и управления",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16038,
+          "fullname": "Абгарян Каринэ Карленовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5538,
+      "fullname": "Теория обучения машин",
+      "displayname": "Теория обучения машин",
+      "shortname": "Теория обучения машин",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16038,
+          "fullname": "Абгарян Каринэ Карленовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5584,
+      "fullname": "Основы Java и баз данных для анализа данных",
+      "displayname": "Основы Java и баз данных для анализа данных",
+      "shortname": "Основы Java и баз данных для анализа данных",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16038,
+          "fullname": "Абгарян Каринэ Карленовна"
+        },
+        {
+          "id": 16043,
+          "fullname": "Гаврилов Евгений Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6056,
+      "fullname": "Хранение и обработка больших данных",
+      "displayname": "Хранение и обработка больших данных",
+      "shortname": "Хранение и обработка больших данных",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10081,
+      "fullname": "Параллельная обработка данных твердотельных расчетов",
+      "displayname": "Параллельная обработка данных твердотельных расчетов",
+      "shortname": "Параллельная обработка данных твердотельных расчетов",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10082,
+      "fullname": "Технологии теории принятия решений",
+      "displayname": "Технологии теории принятия решений",
+      "shortname": "Технологии теории принятия решений (810Б)",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10083,
+      "fullname": "Основы методов обработки и анализа данных",
+      "displayname": "Основы методов обработки и анализа данных",
+      "shortname": "Основы методов обработки и анализа данных (810Б)",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10084,
+      "fullname": "Теория и практика компьютерного моделирования",
+      "displayname": "Теория и практика компьютерного моделирования",
+      "shortname": "Теория и практика компьютерного моделирования (810Б)",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10085,
+      "fullname": "Информационные технологии в проектировании программных систем",
+      "displayname": "Информационные технологии в проектировании программных систем",
+      "shortname": "Информационные технологии в проектировании программных систем (810Б)",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10986,
+      "fullname": "Современные компьютерные сети",
+      "displayname": "Современные компьютерные сети",
+      "shortname": "Современные компьютерные сети",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10987,
+      "fullname": "Научно-методические и математические основы информационных технологий",
+      "displayname": "Научно-методические и математические основы информационных технологий",
+      "shortname": "Научно-методические и математические основы информационных технологий",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10988,
+      "fullname": "Реляционные базы данных и хранилища данных",
+      "displayname": "Реляционные базы данных и хранилища данных",
+      "shortname": "Реляционные базы данных и хранилища данных",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10989,
+      "fullname": "Новые технологии разработки прикладных программных систем",
+      "displayname": "Новые технологии разработки прикладных программных систем",
+      "shortname": "Новые технологии разработки прикладных программных систем",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12160,
+      "fullname": "Теория принятия решений и пакетные приложения",
+      "displayname": "Теория принятия решений и пакетные приложения",
+      "shortname": "ТПР и ПП",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16018,
+          "fullname": "Осипова Виктория Аркадьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 12287,
+      "fullname": "Алгоритмы и алгоритмические языки высокого уровня",
+      "displayname": "Алгоритмы и алгоритмические языки высокого уровня",
+      "shortname": "Основы Java и Scala",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12288,
+      "fullname": "Мониторинг проектной деятельности (810Б)",
+      "displayname": "Мониторинг проектной деятельности (810Б)",
+      "shortname": "Мониторинг проектной деятельности (810Б)",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12289,
+      "fullname": "Виртуализация и облачные технологии (810Б)",
+      "displayname": "Виртуализация и облачные технологии (810Б)",
+      "shortname": "Виртуализация и облачные технологии (810Б)",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12290,
+      "fullname": "Машинное обучение на больших данных",
+      "displayname": "Машинное обучение на больших данных",
+      "shortname": "Машинное обучение на больших данных",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12291,
+      "fullname": "Технологии сетевого взаимодействия (810Б)",
+      "displayname": "Технологии сетевого взаимодействия (810Б)",
+      "shortname": "Технологии сетевого взаимодействия (810Б)",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12443,
+      "fullname": "Программная инженерия (810Б)",
+      "displayname": "Программная инженерия (810Б)",
+      "shortname": "Программная инженерия (810Б)",
+      "categoryid": 353,
+      "categoryname": "Кафедра 810Б «Информационные технологии в моделировании и управлении» (на базе ФИЦ ИУ РАН)",
+      "sortorder": 3420001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

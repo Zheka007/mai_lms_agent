@@ -1,0 +1,77 @@
+{
+  "courses": [
+    {
+      "id": 10389,
+      "fullname": "Устройство и эксплуатация ЗРС 6 семестр 042600 (офицеры запаса)",
+      "displayname": "Устройство и эксплуатация ЗРС 6 семестр 042600 (офицеры запаса)",
+      "shortname": "Устройство и эксплуатация ЗРС 6 семестр 042600 (офицеры запаса)",
+      "categoryid": 570,
+      "categoryname": "6 семестр",
+      "sortorder": 5460002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 61408,
+          "fullname": "Чалкин Дмитрий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 10390,
+      "fullname": "Тактика подразделений ПВО 042600 6 семестр(офицеры запаса)",
+      "displayname": "Тактика подразделений ПВО 042600 6 семестр(офицеры запаса)",
+      "shortname": "Тактика подразделений ПВО 042600 6 семестр(офицеры запаса)",
+      "categoryid": 570,
+      "categoryname": "6 семестр",
+      "sortorder": 5460001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 55382,
+          "fullname": "Бондаренко Алексей Михайлович"
+        },
+        {
+          "id": 56611,
+          "fullname": "Кабешов Андрей Владимирович"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,2090 @@
+{
+  "courses": [
+    {
+      "id": 335,
+      "fullname": "Алгебра и геометрия (9)",
+      "displayname": "Алгебра и геометрия (9)",
+      "shortname": "АиГ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460025,
+      "summary": "Дисциплина \"Алгебра и геометрия\" (9 з.е.): <span style=\"text-align:justify;\">Матрицы и определители.</span><span style=\"text-align:justify;\"> </span><span style=\"text-align:justify;\">Системы<br />\nлинейных алгебраических уравнений.</span><span style=\"text-align:justify;\"> </span><span style=\"text-align:justify;\">Векторная алгебра.</span><span style=\"text-align:justify;\"> </span><span style=\"text-align:justify;\">Системы координат. </span><span style=\"text-align:justify;\">Алгебраические<br />\nлинии и поверхности первого порядка. </span><span style=\"text-align:justify;\">Основные<br />\nсведения об алгебраических линиях и поверхностях второго порядка. </span><span style=\"text-align:justify;\">Собственные числа и<br />\nсобственные векторы матрицы. </span><span style=\"text-align:justify;text-indent:29.5pt;\">Комплексные числа. </span><span style=\"text-align:justify;text-indent:1.15pt;\">Полиномы. </span><span style=\"text-align:justify;text-indent:1.15pt;\">Алгебраические линии и<br />\nповерхности второго порядка. </span><span style=\"text-indent:1.15pt;text-align:center;\">Линейные пространства. </span><span style=\"text-indent:1.15pt;text-align:center;\">Вещественные евклидовые<br />\nпространства. </span><span style=\"text-indent:1.15pt;text-align:center;\">Унитарные пространства. </span><span style=\"text-indent:1.15pt;text-align:center;\">Линейные операторы. </span><span style=\"text-indent:1.15pt;text-align:center;\">Квадратичные формы.</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 336,
+      "fullname": "Алгоритмы и анализ сложности (3)",
+      "displayname": "Алгоритмы и анализ сложности (3)",
+      "shortname": "АиАС 3 Б ЭиИ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460026,
+      "summary": "Дисциплина \"Алгоритмы и анализ сложности\" (3 з.е.): Содержание дисциплины охватывает круг вопросов связанных с методами построения алгоритмов для решения различных задач для конкретных предметных<div>областей</div>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 337,
+      "fullname": "Архитектура компьютеров (3)",
+      "displayname": "Архитектура компьютеров (3)",
+      "shortname": "Арх_ком",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460027,
+      "summary": "Дисциплина \"Архитектура компьютеров\" (3 з.е.): Цифровая логика и цифровые системы. Представление данных на машинном уровне. <span style=\"text-align:justify;text-indent:35.45pt;\">Машинная организация на ассемблерном уровне. </span>Архитектура  и организация систем<br />\nпамяти. <span style=\"text-align:justify;text-indent:35.45pt;\">Интерфейсы и связь. </span><span style=\"text-align:justify;text-indent:35.45pt;\">Функциональная организация. </span>Параллельные и нетрадиционные архитектуры.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 338,
+      "fullname": "Вычислительные технологии (4)",
+      "displayname": "Вычислительные технологии (4)",
+      "shortname": "Выч_тех",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460028,
+      "summary": "Дисциплина \"Вычислительные технологии\" (4 з.е.): Элементы теории погрешностей. <span style=\"text-indent:-49.65pt;\">Методы решения нелинейных уравнений и систем</span><span style=\"text-indent:-49.65pt;\"> </span><span style=\"text-indent:-49.65pt;\">нелинейных уравнений. </span>Нахождение минимума функции многих переменных. Взаимосвязь  решения систем уравнений и нахождения минимума функции многих переменных. Методы решения систем линейных уравнений. Интерполирование функций. Методы численного интегрирования и дифференцирования. Численные методы решения обыкновенных дифференциальных уравнений (ОДУ). ",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 339,
+      "fullname": "Дискретная математика (6)",
+      "displayname": "Дискретная математика (6)",
+      "shortname": "Диск_мат",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460030,
+      "summary": "Дисциплина \"Дискретная математика\" (6 з.е.):",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 340,
+      "fullname": "Дифференциальные уравнения (8)",
+      "displayname": "Дифференциальные уравнения (8)",
+      "shortname": "Диф_ур",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460031,
+      "summary": "Дисциплина \"Дифференциальные уравнения\" (8 з.е.):Обыкновенные дифференциальные уравнения. Основные<br />\nопределения. Дифференциальные уравнения I порядка: общее и частное<br />\nрешение,  геометрический смысл, начальные<br />\nусловия, задача Коши. Метод изоклин. <span style=\"text-align:justify;\">Интегрирование<br />\nпростейших дифференциальных уравнений:</span><span style=\"text-align:justify;\"> </span><span style=\"text-align:justify;\">уравнения с разделяющимися переменными, однородные дифференциальные<br />\nуравнения. Уравнения в полных дифференциалах. Интегрирующий множитель. Линейные<br />\nдифференциальные уравнения I порядка и приводящиеся к ним. Уравнение Бернулли,<br />\nуравнение Риккати. Урав­нения, не разрешенные относительно первой производной,<br />\nуравнения Лагранжа и Клеро. Теорема существования и единственности решения<br />\nзадачи Коши для дифференци­ального уравнения первого порядка.</span><span style=\"text-align:justify;\">Дифференциальные<br />\nуравнения высших порядков. Основные определения.</span><span style=\"text-align:justify;\"> </span><span style=\"text-align:justify;\">Уравнения, допускающие понижение порядка.</span><span style=\"text-align:justify;\">Линейные<br />\nдифференциальные уравнения n-го порядка. Понятие линейной зависимости и<br />\nнезависимости системы функций.</span><span style=\"text-align:justify;\"> </span><span style=\"text-align:justify;\">Решение<br />\nоднородных и неоднородных линейных дифференциальных уравнений n-го порядка.<br />\nСтруктура общего решения. Определитель Вронского, теорема<br />\nЛиувилля-Остроградского. Линейные уравнения с переменными коэффициентами.</span><span style=\"text-align:justify;\">Решение<br />\nлинейных обыкновенных дифференциальных уравнений</span><span style=\"text-align:justify;\"> </span><span style=\"text-align:justify;\">n-го порядка с постоянными коэффициентами и<br />\nправой частью специального вида. </span><span style=\"text-align:justify;\">Решение<br />\nлинейных обыкновенных дифференциальных уравнений</span><span style=\"text-align:justify;\">  n-го порядка с постоянными коэффициентами и<br />\nпроизвольной правой частью. Метод вариации произвольных постоянных.Решение краевых задач для обыкновенных<br />\n     дифференциальных</span><span style=\"text-align:justify;\">  уравнений. Функция<br />\n     Грина. Задача Штурма - Лиувилля. Свойства собственных<br />\n     значений и собственных функций. </span><span style=\"text-align:justify;\">Системы дифференциальных уравнений. Теорема<br />\n     существования и единственности решения задачи Коши для систем и уравнений<br />\n     высших порядков. </span><span style=\"text-align:justify;\">Нормальные системы,</span><span style=\"text-align:justify;\"> </span><span style=\"text-align:justify;\">сведение дифференциальных уравнений</span><span style=\"text-align:justify;\"> </span><span style=\"text-align:justify;\">к</span><span style=\"text-align:justify;\"> </span><span style=\"text-align:justify;\">нормальным</span><span style=\"text-align:justify;\"> </span><span style=\"text-align:justify;\">системам.  Решение общих линейных систем<br />\n     дифференциальных уравнений (оп­ределитель Вронского, фундаментальная<br />\n     система решений, общее решение однородной системы, общее решение<br />\n     неоднородной системы, метод вариации произвольных постоянных). Линейные<br />\n     системы диф­ференциальных уравнений с постоянными коэффициентами и их<br />\n     решение. Экспонента матрицы.Автономные системы дифференциальных уравнений.<br />\n     Фазовая плоскость, фазовые траектории. Классификация особых точек для<br />\n     линейной системы II порядка с постоянными коэффициентами. Понятие об устойчивости и асимптотической<br />\n     устойчивости. Метод Ляпунова. Устойчивость линейных систем. Устойчивость<br />\n     по первому приближению.</span><span style=\"text-align:justify;\"> </span><span style=\"text-align:justify;\">Функция<br />\n     Ляпунова. Теоремы Ляпунова и Четаева.</span><span style=\"text-align:justify;\"> </span><p class=\"MsoNormal\" style=\"text-align:justify;\"> </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 341,
+      "fullname": "Интеллектуальные системы (3)",
+      "displayname": "Интеллектуальные системы (3)",
+      "shortname": "Ин_сис",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16763,
+          "fullname": "Лисов Александр Андреевич"
+        },
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 50488,
+          "fullname": "Филимонов Александр Борисович"
+        },
+        {
+          "id": 13481,
+          "fullname": "Чернова Татьяна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 347,
+      "fullname": "Комплексный анализ (3)",
+      "displayname": "Комплексный анализ (3)",
+      "shortname": "К_ан",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460037,
+      "summary": "Дисциплина \"Комплексный анализ\" (3 з.е.):Комплексные<br />\n     числа и действия с ними.Геометрическое<br />\n     представление комплексных чисел. Стерео­графическая<br />\n     проекция. Метрики<br />\n     в пространствах С и С'. Топология<br />\n     комплексной плоскости. Понятие<br />\n     пути, кривой, области, границы области. Формулировка<br />\n     теоремы Жордана. <span style=\"text-indent:-27.5pt;\">Однозначные<br />\nи многозначные функции.</span><span style=\"text-indent:-27.5pt;\"> </span><span style=\"text-indent:-27.5pt;\">Предел<br />\nфункции комплексного переменного. Основные теоремы о пределах. </span><span style=\"text-indent:-27.5pt;\">Непрерыв­ность<br />\nфункции комплексного переменного.</span><span style=\"text-indent:-27.5pt;\"> </span><span style=\"text-indent:-27.5pt;\">Основные<br />\nэлементарные функции комплексного пе­ременного и связь между ними. </span><span style=\"text-align:center;text-indent:-54pt;\">Правила<br />\nдифференцирования функции комплексного переменного.</span><span style=\"text-align:center;text-indent:-54pt;\">Производная сложной функ­ции. </span><span style=\"text-align:center;text-indent:-54pt;\">Производная<br />\nобратной функции.</span><span style=\"text-align:center;text-indent:-18pt;\"> </span><span style=\"text-align:center;text-indent:-18pt;\">Необходимые<br />\nи до­статочные условия дифференцируемости функции во внут­ренней точке области. </span><span style=\"text-align:center;text-indent:-54pt;\">Аналитическая<br />\nфункция.</span><span style=\"text-align:center;text-indent:-54pt;\"> </span><span style=\"text-align:center;text-indent:-54pt;\">Условия<br />\nКоши - Римана в полярных координатах. </span><span style=\"text-align:center;text-indent:-54pt;\"> </span><span style=\"text-align:center;text-indent:-54pt;\">Геометрический<br />\nсмысл модуля и аргумента производной. </span><span style=\"text-align:center;text-indent:-54pt;\">Понятие<br />\nо кон­формном отображении.</span><span style=\"text-align:center;text-indent:-54pt;\">Угол<br />\nс вершиной в бесконечно уда­ленной точке. </span><span style=\"text-align:center;text-indent:-54pt;\">Гармонические<br />\nи сопряженные гармонические функции.</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 348,
+      "fullname": "Компьютерная графика",
+      "displayname": "Компьютерная графика",
+      "shortname": "К_граф 813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11521,
+          "fullname": "Романенков Александр Михайлович"
+        },
+        {
+          "id": 4983,
+          "fullname": "Суворова Антонина Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 349,
+      "fullname": "Компьютерные сети (5)",
+      "displayname": "Компьютерные сети (5)",
+      "shortname": "К_сет",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460040,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(238,244,251);\">Компьютерные сети</span>\" (5 з.е.)",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 350,
+      "fullname": "Математический практикум на ЭВМ (12)",
+      "displayname": "Математический практикум на ЭВМ (12)",
+      "shortname": "МПнЭВМ 12 Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460046,
+      "summary": "Дисциплина \"Математический практикум на ЭВМ\" (12 з.е.): Основы работы с персональным компьютером; основы разработки<br />\nпрограмм в средах Microsoft Visual Studio и Turbo Pascal (Free Pascal). Языки<br />\nPascal и Си; применение стандартных алгоритмов программирования для решения<br />\nпрактических задач; навыки работы с Microsoft Office; основы работы с<br />\nсовременными операционными системами, в том числе работа с интерпретаторами<br />\nкомандной строки в CNU/Linux и Windows; основы системного программирования.<br />\nПрактика разработки программ с использованием Windows API и системных вызовов<br />\nUNIX; практика программирования в среде разработки Delphi; работа с языками<br />\nразметки (LaTeX, HTML); написание программ на языках C и C++; Программирование<br />\nпод Windows; практика системного программирования под Linux (System V, POSIX); визуальное<br />\nпрограммирование на Qt; практика программирования на языках PHP и JavaScript; программирование<br />\nна COM; практика программирования баз данных; практика сетевого<br />\nпрограммирования; Web-дизайн и программирование под WWW; работа с графическими<br />\nредакторами; практика системного администрирования; практика программирования<br />\nкриптографических алгоритмов; практика построения операционных систем.<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 351,
+      "fullname": "Математический анализ (20)",
+      "displayname": "Математический анализ (20)",
+      "shortname": "М_ан",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460044,
+      "summary": "Дисциплина \" Математический анализ \" (20 з.е.): алгебра и геометрия.Математический анализ; математический анализ; дифференциальные уравнения. Вычислительная математика.Теория вероятностей и математическая статистика; дополнительные главы математики.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 352,
+      "fullname": "Математическое моделирование",
+      "displayname": "Математическое моделирование",
+      "shortname": "ММ 813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16986,
+          "fullname": "Кулагин Николай Евгеньевич"
+        },
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 353,
+      "fullname": "Операционные системы (3)",
+      "displayname": "Операционные системы (3)",
+      "shortname": "Оп_с",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460052,
+      "summary": "Дисциплина \"Операционные системы\"(3 з.е.):<span style=\"text-indent:36pt;\">Введение в операционные системы</span><b style=\"text-indent:36pt;\">. </b><span style=\"text-indent:36pt;\">Принципы создания</span><span lang=\"en-us\" style=\"text-indent:36pt;\" xml:lang=\"en-us\"> </span><span style=\"text-indent:36pt;\">ОС. </span><span style=\"text-indent:36pt;\"> </span><span style=\"text-indent:36pt;\">Параллелизм</span><span style=\"text-indent:36pt;\"> . </span><span style=\"text-indent:47.999996185302734px;\">П</span><span style=\"text-indent:36pt;\">ланирование и диспетчеризация. </span><span style=\"text-indent:36pt;\">Управление памятью.</span><p class=\"MsoNormal\" style=\"margin-left:0cm;text-indent:36pt;vertical-align:baseline;\"><b></b></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 354,
+      "fullname": "Основы информатики (5)",
+      "displayname": "Основы информатики (5)",
+      "shortname": "О_инф",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460054,
+      "summary": "Дисциплина \"Основы информатики\"(5 з.е.):  Введение.Арифметические основы ЭВМ. Логические основы ЭВМ. Центральный процессор, общие принципы системы<br />\nкоманд, регистры.Устройства хранения информации. Дисплей, его основные характеристики. Клавиатура, работа с ней. Связь с внешними устройствами, параллельные и<br />\nпоследовательные порты. Прочие внешние устройства: сканнеры, модемы, планшеты,<br />\nдигитайзе­ры, плоттеры, стриммеры, их основные характеристики. <span style=\"text-align:center;\">Язык программирования<br />\n </span><span lang=\"en-us\" style=\"text-align:center;\" xml:lang=\"en-us\">Delphi</span><span style=\"text-align:center;\">.</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 355,
+      "fullname": "Языки программирования (6)",
+      "displayname": "Языки программирования (6)",
+      "shortname": "Яз_прог",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460075,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(238,244,251);\">Языки программирования</span>\":",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1072,
+      "fullname": "Основы программирования(6)",
+      "displayname": "Основы программирования(6)",
+      "shortname": "ОП",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460056,
+      "summary": "Дисциплина \"Основы программирования\"(6 з.е.): <span style=\"text-align:justify;text-indent:36pt;\">Основы<br />\nинформатики. </span><span style=\"text-align:justify;text-indent:36pt;\">Основы алгоритмизации. </span><span style=\"text-align:justify;text-indent:36pt;\">Язык<br />\nпрограммирования Паскаль. </span><span style=\"text-align:justify;text-indent:36pt;\">Элемента<br />\nструктурного программирования. </span><span style=\"text-align:justify;text-indent:36pt;\">Среда<br />\nТурбо-Паскаль. </span>Основы технологии разработки программ.  <span style=\"text-align:justify;text-indent:36pt;\">Сложные<br />\nэлементы языка Паскаль. </span><span style=\"text-align:justify;text-indent:36pt;\">Объектно-ориентированное<br />\nпрограммирование. </span><span style=\"text-align:justify;text-indent:36pt;\">Динамические<br />\nструктуры данных. </span><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:36pt;\"> <br /></p><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:36pt;\"> <br /></p><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:36pt;\"> <br /></p><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:36pt;\"> <br /></p><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:36pt;\"> <br /></p><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:36pt;\"> <br /></p><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:36pt;\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11497,
+          "fullname": "Костиков Юрий Александрович"
+        },
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1073,
+      "fullname": "Разработка прикладных компьютерных систем(6)",
+      "displayname": "Разработка прикладных компьютерных систем(6)",
+      "shortname": "РПКС",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 963,
+          "fullname": "Ненахов Евгений Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1074,
+      "fullname": "Языки и методы программирования(6)",
+      "displayname": "Языки и методы программирования(6)",
+      "shortname": "ЯиМП",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460074,
+      "summary": "Дисциплина \"Языки и методы программирования\"(6 з.е.): Методы унификации<br />\nпрограммирования. Библиотеки объектов и компонент. MFC. Архитектура MFC.<br />\nСтандартизация структуры приложения для Windows на основе MFC.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1075,
+      "fullname": "Численные методы(4)",
+      "displayname": "Численные методы(4)",
+      "shortname": "ЧМ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460073,
+      "summary": "Дисциплина \"Численные методы\"(4 з.е.): Элементы теории погрешностей. <span style=\"text-indent:-49.65pt;\">Методы<br />\nрешения нелинейных уравнений и систем</span><span style=\"text-indent:-49.65pt;\"> </span><span style=\"text-indent:-49.65pt;\">нелинейных уравнений. </span>Нахождение минимума функции многих переменных. Взаимосвязь  решения систем<br />\nуравнений и нахождения минимума функции многих переменных. Методы решения систем линейных уравнений. Интерполирование функций. Методы численного интегрирования и дифференцирования. Численные методы решения обыкновенных дифференциальных уравнений (ОДУ). <p class=\"MsoNormal\"> </p><p class=\"MsoNormal\"> <br /></p><p class=\"MsoNormal\"> <br /></p><p class=\"MsoNormal\" style=\"margin-left:49.65pt;text-indent:-49.65pt;\"> <br /></p><p class=\"MsoNormal\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1076,
+      "fullname": "Теория вероятности и математическая статистика(8)",
+      "displayname": "Теория вероятности и математическая статистика(8)",
+      "shortname": "ТВиМС",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460065,
+      "summary": "Дисциплина \"Теория вероятности и математическая статистика\"(8 з.е.): Элементы комбинаторики. Теоремы сложения и умножения вероятностей. <span style=\"text-indent:-18pt;line-height:115%;\">Формула полной вероятности и формула Байеса. Схема<br />\nБернулли.</span>Локальная и интегральная теорема Лапласа.Понятие дискретной случайной величины. Биномиальный закон распределения. <span style=\"text-indent:-18pt;line-height:115%;\"><span style=\"line-height:normal;\"> </span></span><span style=\"text-indent:-18pt;line-height:115%;\">Арифметические операции над случайными величинами.</span>Понятие зависимой и независимой случайной величины. <span style=\"text-indent:-18pt;line-height:115%;\"><span style=\"line-height:normal;\"> </span></span><span style=\"text-indent:-18pt;line-height:115%;\">Математическое ожидание случайной величины и его<br />\nсвойства. </span>Дисперсия случайной величины.<span style=\"text-indent:-18pt;line-height:115%;\">Начальные и центральные моменты. </span><span style=\"text-indent:-18pt;line-height:115%;\">Функция распределения, плотности вероятности для непрерывной<br />\nслучайной величины. </span><span style=\"text-indent:-18pt;line-height:115%;\">Нормальное<br />\nраспределение. Экспоненциальное распределение. Распределение Коши.</span><span style=\"text-indent:-18pt;line-height:115%;\"><span style=\"line-height:normal;\"> </span></span><span style=\"text-indent:-18pt;line-height:115%;\">Задачи о<br />\nслучайном блуждании на прямой и плоскости.</span><span style=\"text-indent:-18pt;line-height:115%;\">Аксиоматика теории вероятностей.</span><span style=\"text-indent:-18pt;line-height:115%;\">Неравенство<br />\nЧебышева. Теорема Чебышева. Теорема Бернулли, теорема Пуассона.</span>Основные понятия статистики. Проверка гипотез.Виды статистического анализа. Планирование эксперимента. <span style=\"text-align:justify;text-indent:-18pt;\">Выборочные случайные функции. Понятие, основные задачи<br />\nи применение.</span><p class=\"MsoNormal\" style=\"margin-left:36pt;text-align:justify;text-indent:-18pt;vertical-align:baseline;\"> <br /></p><p class=\"MsoNormalCxSpFirst\" style=\"margin:0cm 0cm 10pt 36pt;text-indent:-18pt;line-height:115%;\"><span style=\"font-size:13pt;line-height:115%;\"></span></p><p class=\"MsoNormalCxSpFirst\" style=\"margin:0cm 0cm 10pt 36pt;text-indent:-18pt;line-height:115%;\"><span style=\"font-size:13pt;line-height:115%;\"></span></p><p class=\"MsoNormalCxSpFirst\" style=\"margin:0cm 0cm 10pt 36pt;text-indent:-18pt;line-height:115%;\"><span style=\"font-size:13pt;line-height:115%;\"></span></p><p class=\"MsoNormalCxSpFirst\" style=\"margin:0cm 0cm 10pt 36pt;text-indent:-18pt;line-height:115%;\"><span style=\"font-size:13pt;line-height:115%;\"></span></p><p class=\"MsoNormalCxSpFirst\" style=\"margin:0cm 0cm 10pt 36pt;text-indent:-18pt;line-height:115%;\"><span style=\"font-size:13pt;line-height:115%;\"> <br /></span></p><p class=\"MsoNormalCxSpFirst\" style=\"margin:0cm 0cm 10pt 36pt;text-indent:-18pt;line-height:115%;\"><span style=\"font-size:13pt;line-height:115%;\"></span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1147,
+      "fullname": "Теоретические основы экологической безопасности",
+      "displayname": "Теоретические основы экологической безопасности",
+      "shortname": "ТОЭБ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1445,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "Информатика 813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460034,
+      "summary": "Дисциплина \"Информатика\": <span style=\"font-size:11pt;line-height:115%;font-family:calibri, sans-serif;\">Введение.<br />\nMicrosoft Office. Растровая графика. Adobe Photoshop. Векторная графика.<br />\nCorelDrawAutodesk. AutoCAD. Autodesk 3DS MAX. Организация компьютерных сетей.</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9395,
+          "fullname": "Каленова Наталья Валерьевна"
+        },
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 43,
+          "fullname": "Селиванов Юрий Васильевич"
+        },
+        {
+          "id": 50489,
+          "fullname": "Черкай Александр Даниилович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1446,
+      "fullname": "Практика",
+      "displayname": "Практика",
+      "shortname": "Практика Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460059,
+      "summary": "Дисциплина \"Практика\": Производственная практика проводится на базе лаборатории кафедры и посвящена освоению профессиональных навыков работы с современными прикладными математическими пакетами (MathCAD, MatLab, Mathematica, Maple) и пакетами математической статистики (Statictica, SPSS)",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1447,
+      "fullname": "Теория принятия решений",
+      "displayname": "Теория принятия решений",
+      "shortname": "ТПР 3 813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 17001,
+          "fullname": "Эйниев Эльчин Теюб Оглы"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1448,
+      "fullname": "Финансовая математика (5)",
+      "displayname": "Финансовая математика (5)",
+      "shortname": "ФМ 5 Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460069,
+      "summary": "Дисциплина \"Финансовая математика\" (5 з.е.): Методология финансовых инвестиционных решений; механизмы<br />\nкорректировки инвестиционной и финансовой активности; простые проценты; сложные<br />\nпроценты; уравнение эквивалентности; простые ренты; общие ренты<p class=\"MsoNormal\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1450,
+      "fullname": "Функциональный анализ(2)",
+      "displayname": "Функциональный анализ(2)",
+      "shortname": "ФА",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460071,
+      "summary": "Дисциплина \"Функциональный анализ\" (2 з.е.): Элементы наивной теории множеств. Основные понятия топологии. Метрические пространства. Векторные пространства. Пространства Банаха и линейные ограниченные<br />\nоператоры в них.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1741,
+      "fullname": "Информационные технологии (4)",
+      "displayname": "Информационные технологии (4)",
+      "shortname": "ИТ 4 Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460035,
+      "summary": "Дисциплина \"Информационные технологии\" (4 з.е.): арифметические основы ЭВМ; <br />\nарифметические основы ЭВМ;  представление<br />\nданных в компьютере;  представление данных<br />\nв компьютере;  строки и символы в ЯПВУ;  логические основы ЭВМ;  основные операторы управления в ЯПВУ;  массивы в ЯПВУ;  файлы и файловые системы;  прикладные пакеты <p class=\"MsoNormal\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 2407,
+      "fullname": "Делопроизводство (3) ",
+      "displayname": "Делопроизводство (3) ",
+      "shortname": "Д 3 Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2408,
+      "fullname": "Дополнительные главы математики (2)",
+      "displayname": "Дополнительные главы математики (2)",
+      "shortname": "ДГМ 2 Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2409,
+      "fullname": "Итоговая государственная аттестация (12) ",
+      "displayname": "Итоговая государственная аттестация (12) ",
+      "shortname": "ИГА 12 Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2410,
+      "fullname": "Компьютерные технологии (2) ",
+      "displayname": "Компьютерные технологии (2) ",
+      "shortname": "КТ 2 Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2411,
+      "fullname": "Математическая логика и теория алгоритмов (4)",
+      "displayname": "Математическая логика и теория алгоритмов (4)",
+      "shortname": "МЛиТА 4 Б 813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9138,
+          "fullname": "Гавриш Олег Николаевич"
+        },
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2412,
+      "fullname": "Методы оптимизации",
+      "displayname": "Методы оптимизации",
+      "shortname": "МО Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2413,
+      "fullname": "Методы оптимизации и исследования операций",
+      "displayname": "Методы оптимизации и исследования операций",
+      "shortname": "МОиИО Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2414,
+      "fullname": "Механика жидкости и газа, аэродинамика",
+      "displayname": "Механика жидкости и газа, аэродинамика",
+      "shortname": "МЖиГА Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16978,
+          "fullname": "Гурченков Анатолий Андреевич"
+        },
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2415,
+      "fullname": "Неклассические логики (3) ",
+      "displayname": "Неклассические логики (3) ",
+      "shortname": "НЛ 3 Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2416,
+      "fullname": "Основы компьютерной алгебры (2)",
+      "displayname": "Основы компьютерной алгебры (2)",
+      "shortname": "ОКА 2 Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2417,
+      "fullname": "Основы функционального анализа (2)",
+      "displayname": "Основы функционального анализа (2)",
+      "shortname": "ОФА 2 Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2418,
+      "fullname": "Параллельные вычисления (3)",
+      "displayname": "Параллельные вычисления (3)",
+      "shortname": "ПВ 3 Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2419,
+      "fullname": "Прикладная математика",
+      "displayname": "Прикладная математика",
+      "shortname": "ПМ Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2420,
+      "fullname": "Программная инженерия (3) ",
+      "displayname": "Программная инженерия (3) ",
+      "shortname": "ПИ 3 Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2421,
+      "fullname": "Социально-этические вопросы ИТ",
+      "displayname": "Социально-этические вопросы ИТ",
+      "shortname": "СЭВИТ Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50532,
+          "fullname": "Лемтюжникова Дарья Владимировна"
+        },
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2422,
+      "fullname": "Уравнения математической физики",
+      "displayname": "Уравнения математической физики",
+      "shortname": "УМФ Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 16990,
+          "fullname": "Муравей Леонид Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2423,
+      "fullname": "Численные и аналитические методы (5)",
+      "displayname": "Численные и аналитические методы (5)",
+      "shortname": "ЧиАМ 5 Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2525,
+      "fullname": "Математическая статистика",
+      "displayname": "Математическая статистика",
+      "shortname": "МС 3С 4 О Б ПМиИТ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460043,
+      "summary": "<p class=\"1\" style=\"text-align:justify;\">Содержание дисциплины «Статистика»<br />\nохватывает круг вопросов, связанных с изучением следующих разделов: Элементы<br />\nтеории вероятностей, Элементы математической статистики.</p><p class=\"1\" style=\"text-align:justify;\">Программа дисциплины «Статистика»<br />\nпредназначена для подготовки бакалавров. Это накладывает на нее определенные<br />\nтребования, заключающиеся в том, что выпускник должен получить базовое, общее,<br />\nширокое высшее образование, способствующее дальнейшему развитию личности.</p><p class=\"1\" style=\"text-align:justify;\">Статистика является не только мощным<br />\nсредством решения прикладных задач, но также и элементом общей культуры.<br />\nПоэтому эту дисциплину надо рассматривать как важнейшую составляющую<br />\nфундаментальной подготовки бакалавра.</p> <br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 6482,
+      "fullname": "Фундаментальные алгоритмы",
+      "displayname": "Фундаментальные алгоритмы",
+      "shortname": "Фундаментальные алгоритмы 813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16972,
+          "fullname": "Беляков Дмитрий Валерьевич"
+        },
+        {
+          "id": 9138,
+          "fullname": "Гавриш Олег Николаевич"
+        },
+        {
+          "id": 11521,
+          "fullname": "Романенков Александр Михайлович"
+        },
+        {
+          "id": 17001,
+          "fullname": "Эйниев Эльчин Теюб Оглы"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6488,
+      "fullname": "Теория функций комплексного переменного",
+      "displayname": "Теория функций комплексного переменного",
+      "shortname": "Теория функций комплексного переменного 813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50486,
+          "fullname": "Кечкин Олег Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6508,
+      "fullname": "Операционные системы и архитектура компьютеров",
+      "displayname": "Операционные системы и архитектура компьютеров",
+      "shortname": "ОСиАК 813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13214,
+          "fullname": "Егорова Евгения Кирилловна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6510,
+      "fullname": "Математический практикум",
+      "displayname": "Математический практикум",
+      "shortname": "МП 813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460045,
+      "summary": "<p>Решение математических задач посредством математических пакетов.</p><p>В курсе рассматриваются:</p><p></p><ol><li>Пакеты для работы с графиками: MatPlotLib, PyQtGraph. </li><li>Математический пакет SageMath. <br /></li><li>Символьные вычисления - пакет SymPy, SageMath. </li><li>Численные методы - пакет SciPy, SageMath. </li><li>Работа с массивами данных, матрицы - пакет numpy. </li><li>Интерактивные элементы - SageMath, PyQt5, PyQtGraph. </li><li>Основы 3D графики - PyQtGraph, PyOpenGL. </li></ol><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9138,
+          "fullname": "Гавриш Олег Николаевич"
+        },
+        {
+          "id": 7,
+          "fullname": "Денисова Ирина Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6585,
+      "fullname": "Компьютерная математика",
+      "displayname": "Компьютерная математика",
+      "shortname": "Компьютерная математика Б 813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13214,
+          "fullname": "Егорова Евгения Кирилловна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10812,
+      "fullname": "Базы данных",
+      "displayname": "Базы данных",
+      "shortname": "Базы данных Б813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11521,
+          "fullname": "Романенков Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10813,
+      "fullname": "Введение в аэрокосмическую технику",
+      "displayname": "Введение в аэрокосмическую технику",
+      "shortname": "Введение в аэрокосмическую технику Б813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16972,
+          "fullname": "Беляков Дмитрий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10814,
+      "fullname": "Вычислительные системы",
+      "displayname": "Вычислительные системы",
+      "shortname": "Вычислительные системы Б813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10815,
+      "fullname": "Дифференциальные уравнения",
+      "displayname": "Дифференциальные уравнения",
+      "shortname": "Дифференциальные уравнения Б813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7,
+          "fullname": "Денисова Ирина Павловна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10896,
+      "fullname": "Научно-технический перевод",
+      "displayname": "Научно-технический перевод",
+      "shortname": "Научно-технический перевод",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10897,
+      "fullname": "Основы криптографии",
+      "displayname": "Основы криптографии",
+      "shortname": "Основы криптографии",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11521,
+          "fullname": "Романенков Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10898,
+      "fullname": "Практикум на ЭВМ",
+      "displayname": "Практикум на ЭВМ",
+      "shortname": "Практикум на ЭВМ Б813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9138,
+          "fullname": "Гавриш Олег Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10899,
+      "fullname": "Прикладное программное обеспечение",
+      "displayname": "Прикладное программное обеспечение",
+      "shortname": "Прикладное программное обеспечение",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10900,
+      "fullname": "Уравнения в частных производных",
+      "displayname": "Уравнения в частных производных",
+      "shortname": "Уравнения в частных производных Б813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16990,
+          "fullname": "Муравей Леонид Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10901,
+      "fullname": "Фундаментальная информатика",
+      "displayname": "Фундаментальная информатика",
+      "shortname": "Фундаментальная информатика",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13214,
+          "fullname": "Егорова Евгения Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11514,
+      "fullname": "Методы проектирования открытых систем",
+      "displayname": "Методы проектирования открытых систем",
+      "shortname": "Методы проектирования открытых систем",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460014,
+      "summary": "<p>В курсе рассматриваются вопросы проектирования ПО. Особое внимание уделяется языку UML и его диаграммам.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11515,
+      "fullname": "Алгоритмы и анализ сложности",
+      "displayname": "Алгоритмы и анализ сложности",
+      "shortname": "Алгоритмы и анализ сложности",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11521,
+          "fullname": "Романенков Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11519,
+      "fullname": "Компьютерное моделирование",
+      "displayname": "Компьютерное моделирование",
+      "shortname": "Компьютерное моделирование",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16990,
+          "fullname": "Муравей Леонид Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11521,
+      "fullname": "Языки и методы программирования",
+      "displayname": "Языки и методы программирования",
+      "shortname": "Языки и методы программирования",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13214,
+          "fullname": "Егорова Евгения Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11522,
+      "fullname": "Высшая алгебра",
+      "displayname": "Высшая алгебра",
+      "shortname": "Высшая алгебра",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7,
+          "fullname": "Денисова Ирина Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11524,
+      "fullname": "Системы аналитических вычислений",
+      "displayname": "Системы аналитических вычислений",
+      "shortname": "Системы аналитических вычислений 813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9138,
+          "fullname": "Гавриш Олег Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11525,
+      "fullname": "Итоговая гос. аттестация",
+      "displayname": "Итоговая гос. аттестация",
+      "shortname": "Итоговая гос. аттестация бакалавриат",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7,
+          "fullname": "Денисова Ирина Павловна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11527,
+      "fullname": "Вычислительная практика",
+      "displayname": "Вычислительная практика",
+      "shortname": "Вычислительная практика бакалавриат",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7,
+          "fullname": "Денисова Ирина Павловна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11528,
+      "fullname": "Учебная практика",
+      "displayname": "Учебная практика",
+      "shortname": "Учебная практика бакалавриат",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7,
+          "fullname": "Денисова Ирина Павловна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11529,
+      "fullname": "Исследовательская практика",
+      "displayname": "Исследовательская практика",
+      "shortname": "Исследовательская практика",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7,
+          "fullname": "Денисова Ирина Павловна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11530,
+      "fullname": "Преддипломная практика",
+      "displayname": "Преддипломная практика",
+      "shortname": "Преддипломная практика бакалавриат",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7,
+          "fullname": "Денисова Ирина Павловна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12447,
+      "fullname": "Дифференциальные уравнения (3 институт)",
+      "displayname": "Дифференциальные уравнения (3 институт)",
+      "shortname": "Дифференциальные уравнения (3 институт) 813 ",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9395,
+          "fullname": "Каленова Наталья Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12448,
+      "fullname": "Дифференциальные уравнения (12 институт, очное отделение)",
+      "displayname": "Дифференциальные уравнения (12 институт, очное отделение)",
+      "shortname": "Дифференциальные уравнения (12 институт, очное отделение) 813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9395,
+          "fullname": "Каленова Наталья Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12449,
+      "fullname": "Дифференциальные уравнения (12 институт, вечернее отделение)",
+      "displayname": "Дифференциальные уравнения (12 институт, вечернее отделение)",
+      "shortname": "Дифференциальные уравнения (12 институт, вечернее отделение) 813",
+      "categoryid": 101,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3460001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9395,
+          "fullname": "Каленова Наталья Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

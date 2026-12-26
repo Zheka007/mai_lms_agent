@@ -1,0 +1,150 @@
+{
+  "courses": [
+    {
+      "id": 7347,
+      "fullname": "Fundamentals of Modeling Electronic Devices",
+      "displayname": "Fundamentals of Modeling Electronic Devices",
+      "shortname": "Fundamentals of Modeling Electronic Devices",
+      "categoryid": 377,
+      "categoryname": "English courses",
+      "sortorder": 350005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8031,
+      "fullname": "Testing ",
+      "displayname": "Testing ",
+      "shortname": "Testing ",
+      "categoryid": 377,
+      "categoryname": "English courses",
+      "sortorder": 350004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 9328,
+      "fullname": "Integration of onboard equipment",
+      "displayname": "Integration of onboard equipment",
+      "shortname": "Integration of onboard equipment",
+      "categoryid": 377,
+      "categoryname": "English courses",
+      "sortorder": 350003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15116,
+          "fullname": "Неретин Евгений Сергеевич"
+        },
+        {
+          "id": 47757,
+          "fullname": "Дяченко Сергей Александрович"
+        },
+        {
+          "id": 25741,
+          "fullname": "Иванов Андрей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9447,
+      "fullname": "Verification of avionics systems",
+      "displayname": "Verification of avionics systems",
+      "shortname": "Verification of avionics systems",
+      "categoryid": 377,
+      "categoryname": "English courses",
+      "sortorder": 350006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15116,
+          "fullname": "Неретин Евгений Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9861,
+      "fullname": "Information Support or Product Life Cycle (М1О-313Бки-18)",
+      "displayname": "Information Support or Product Life Cycle (М1О-313Бки-18)",
+      "shortname": "Information Support or Product Life Cycle",
+      "categoryid": 377,
+      "categoryname": "English courses",
+      "sortorder": 350002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48720,
+          "fullname": "Гуров Виктор Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12507,
+      "fullname": "Проверка связи",
+      "displayname": "Проверка связи",
+      "shortname": "ААаааа",
+      "categoryid": 377,
+      "categoryname": "English courses",
+      "sortorder": 350001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

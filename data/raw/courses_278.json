@@ -1,0 +1,292 @@
+{
+  "courses": [
+    {
+      "id": 3443,
+      "fullname": "История России",
+      "displayname": "История России",
+      "shortname": "История России",
+      "categoryid": 278,
+      "categoryname": "Кафедра 918 «История»",
+      "sortorder": 3680005,
+      "summary": "<p>В курсе изучаются вопросы истории России</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16862,
+          "fullname": "Хартова Елена Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest"
+      ]
+    },
+    {
+      "id": 4534,
+      "fullname": "Культурология",
+      "displayname": "Культурология",
+      "shortname": "Культурология",
+      "categoryid": 278,
+      "categoryname": "Кафедра 918 «История»",
+      "sortorder": 3680004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16858,
+          "fullname": "Вельможко Ирина Николаевна"
+        },
+        {
+          "id": 13506,
+          "fullname": "Косых Оксана Ивановна"
+        },
+        {
+          "id": 16857,
+          "fullname": "Балыш Андрей Николаевич"
+        },
+        {
+          "id": 13548,
+          "fullname": "Васягина Татьяна Николаевна"
+        },
+        {
+          "id": 56345,
+          "fullname": "Иванова Анна Николаевна"
+        },
+        {
+          "id": 56346,
+          "fullname": "Комаров Алексей Валерьевич"
+        },
+        {
+          "id": 62904,
+          "fullname": "Орлов Андрей Владимирович"
+        },
+        {
+          "id": 56347,
+          "fullname": "Савельева Евгения Вадимовна"
+        },
+        {
+          "id": 16876,
+          "fullname": "Студников Павел Евгеньевич"
+        },
+        {
+          "id": 50773,
+          "fullname": "Шкарубо Сергей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4540,
+      "fullname": "История России",
+      "displayname": "История России",
+      "shortname": "История России 918",
+      "categoryid": 278,
+      "categoryname": "Кафедра 918 «История»",
+      "sortorder": 3680003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 16858,
+          "fullname": "Вельможко Ирина Николаевна"
+        },
+        {
+          "id": 13506,
+          "fullname": "Косых Оксана Ивановна"
+        },
+        {
+          "id": 16857,
+          "fullname": "Балыш Андрей Николаевич"
+        },
+        {
+          "id": 13548,
+          "fullname": "Васягина Татьяна Николаевна"
+        },
+        {
+          "id": 56345,
+          "fullname": "Иванова Анна Николаевна"
+        },
+        {
+          "id": 56346,
+          "fullname": "Комаров Алексей Валерьевич"
+        },
+        {
+          "id": 14810,
+          "fullname": "Нурулин Ренат Нарыманович"
+        },
+        {
+          "id": 62904,
+          "fullname": "Орлов Андрей Владимирович"
+        },
+        {
+          "id": 56347,
+          "fullname": "Савельева Евгения Вадимовна"
+        },
+        {
+          "id": 16876,
+          "fullname": "Студников Павел Евгеньевич"
+        },
+        {
+          "id": 16863,
+          "fullname": "Чирикова Ольга Борисовна"
+        },
+        {
+          "id": 50773,
+          "fullname": "Шкарубо Сергей Николаевич"
+        },
+        {
+          "id": 16587,
+          "fullname": "Шляхтунов Михаил Андреевич"
+        },
+        {
+          "id": 56424,
+          "fullname": "Ювченко Максим Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "itk",
+        "self"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1598907600,
+      "enddate": 0,
+      "maxbytes": 0,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 5276,
+      "fullname": "Межкультурные коммуникации",
+      "displayname": "Межкультурные коммуникации",
+      "shortname": "Межкультурные коммуникации 518",
+      "categoryid": 278,
+      "categoryname": "Кафедра 918 «История»",
+      "sortorder": 3680002,
+      "summary": "<br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16858,
+          "fullname": "Вельможко Ирина Николаевна"
+        },
+        {
+          "id": 13548,
+          "fullname": "Васягина Татьяна Николаевна"
+        },
+        {
+          "id": 16875,
+          "fullname": "Рыбаков Андрей Вячеславович"
+        },
+        {
+          "id": 50773,
+          "fullname": "Шкарубо Сергей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 15870,
+      "fullname": "Внутренние коммуникации",
+      "displayname": "Внутренние коммуникации",
+      "shortname": "ВК 918",
+      "categoryid": 278,
+      "categoryname": "Кафедра 918 «История»",
+      "sortorder": 3680001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16858,
+          "fullname": "Вельможко Ирина Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

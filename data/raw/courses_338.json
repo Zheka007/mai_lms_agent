@@ -1,0 +1,863 @@
+{
+  "courses": [
+    {
+      "id": 4899,
+      "fullname": "Уравнения математической физики (ОЗ-Б)",
+      "displayname": "Уравнения математической физики (ОЗ-Б)",
+      "shortname": "УрМатФиз (ОЗ-Б)",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430026,
+      "summary": "<p>Курс \"Уравнения математической физики\" предназначен для студентов (бакалавры) второго курса факультета № 2, очно-заочной формы обучения.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        },
+        {
+          "id": 15945,
+          "fullname": "Кузнецов Евгений Борисович"
+        },
+        {
+          "id": 15951,
+          "fullname": "Панькина Наталья Михеевна"
+        },
+        {
+          "id": 15948,
+          "fullname": "Леонов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5540,
+      "fullname": "Моделирование покрытий авиационной техники",
+      "displayname": "Моделирование покрытий авиационной техники",
+      "shortname": "Моделирование покрытий авиационной техники",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        },
+        {
+          "id": 15951,
+          "fullname": "Панькина Наталья Михеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5542,
+      "fullname": "Методы идентификации математических моделей физических процессов в технике",
+      "displayname": "Методы идентификации математических моделей физических процессов в технике",
+      "shortname": "\tМетоды идентификации математических моделей физических процессов в технике",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        },
+        {
+          "id": 15951,
+          "fullname": "Панькина Наталья Михеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6057,
+      "fullname": "Современные достижения математической физики с применением алгебраических и теоретико-функциональных методов",
+      "displayname": "Современные достижения математической физики с применением алгебраических и теоретико-функциональных методов",
+      "shortname": "Современные достижения математической физики с применением алгебраических и теоретико-функциональных",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6058,
+      "fullname": "Уравнения математической физики",
+      "displayname": "Уравнения математической физики",
+      "shortname": "Уравнения в частных производных",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430022,
+      "summary": "<p>Курс \"Уравнения в частных производных\" для студентов очной формы обучения четвёртого курса восьмого института (бакалавры).<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Night.jpg",
+          "filepath": "/",
+          "filesize": 2809685,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/217738/course/overviewfiles/Night.jpg",
+          "timemodified": 1613158334,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6163,
+      "fullname": "  Дифференциальные уравнения",
+      "displayname": "  Дифференциальные уравнения",
+      "shortname": "ДУ",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        },
+        {
+          "id": 15951,
+          "fullname": "Панькина Наталья Михеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7495,
+      "fullname": "Уравнения математической физики",
+      "displayname": "Уравнения математической физики",
+      "shortname": "УрМатФиз (О - С)",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430020,
+      "summary": "<p>Курс \"Уравнения математической физики\" для студентов очной формы обучения второго курса второго факультета (специалисты)</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        },
+        {
+          "id": 49290,
+          "fullname": "Доброславский Александр Владимирович"
+        },
+        {
+          "id": 15948,
+          "fullname": "Леонов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7498,
+      "fullname": "Уравнения математической физики (О-Б)",
+      "displayname": "Уравнения математической физики (О-Б)",
+      "shortname": "УрМатФиз (О -Б)",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430019,
+      "summary": "<p>Курс \"Уравнения математической физики\" для студентов очной формы обучения (бакалавры) факультета № 2 второго курса.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        },
+        {
+          "id": 15945,
+          "fullname": "Кузнецов Евгений Борисович"
+        },
+        {
+          "id": 15948,
+          "fullname": "Леонов Сергей Сергеевич"
+        },
+        {
+          "id": 15951,
+          "fullname": "Панькина Наталья Михеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7502,
+      "fullname": "Уравнение математической физики",
+      "displayname": "Уравнение математической физики",
+      "shortname": "Уравнение математической физики (О-З С)",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430018,
+      "summary": "<p>Курс \"Уравнения математической физики\" предназначен для студентов (магистратура)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7504,
+      "fullname": "Уравнение математической физики (ОЗ-С)",
+      "displayname": "Уравнение математической физики (ОЗ-С)",
+      "shortname": "УрМатФиз (ОЗ-С)",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430017,
+      "summary": "<p>Курс \"Уравнения математической физики\" предназначен для студентов (бакалавры) второго курса факультета № 2, очно-заочной формы обучения.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        },
+        {
+          "id": 15945,
+          "fullname": "Кузнецов Евгений Борисович"
+        },
+        {
+          "id": 15951,
+          "fullname": "Панькина Наталья Михеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9640,
+      "fullname": "Математическое моделирование",
+      "displayname": "Математическое моделирование",
+      "shortname": "Математическое моделирование ( кафедра 811 )",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        },
+        {
+          "id": 15943,
+          "fullname": "Красильников Павел Сергеевич"
+        },
+        {
+          "id": 15945,
+          "fullname": "Кузнецов Евгений Борисович"
+        },
+        {
+          "id": 15951,
+          "fullname": "Панькина Наталья Михеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9830,
+      "fullname": "Нейросетевое моделирование",
+      "displayname": "Нейросетевое моделирование",
+      "shortname": "Нейросетевое моделирование, магистратура, 8 факультет, лекции и лабораторные работы",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        },
+        {
+          "id": 15943,
+          "fullname": "Красильников Павел Сергеевич"
+        },
+        {
+          "id": 15945,
+          "fullname": "Кузнецов Евгений Борисович"
+        },
+        {
+          "id": 15948,
+          "fullname": "Леонов Сергей Сергеевич"
+        },
+        {
+          "id": 15951,
+          "fullname": "Панькина Наталья Михеевна"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9831,
+      "fullname": "Дифференциальные уравнения, специалитет, 2 и 9 институты, лекции и семинары.",
+      "displayname": "Дифференциальные уравнения, специалитет, 2 и 9 институты, лекции и семинары.",
+      "shortname": "Дифференциальные уравнения, специалитет, 2 институт, лекции и семинары",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        },
+        {
+          "id": 15943,
+          "fullname": "Красильников Павел Сергеевич"
+        },
+        {
+          "id": 15948,
+          "fullname": "Леонов Сергей Сергеевич"
+        },
+        {
+          "id": 15951,
+          "fullname": "Панькина Наталья Михеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9832,
+      "fullname": "Дифференциальные уравнения, специалитет, 2 и 9 институты, лекции и семинары (лектор - Леонов Сергей Сергеевич)",
+      "displayname": "Дифференциальные уравнения, специалитет, 2 и 9 институты, лекции и семинары (лектор - Леонов Сергей Сергеевич)",
+      "shortname": "Диф.У-я, сп, 2 и 9 , семинары (лектор - Леонов С.С.)",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        },
+        {
+          "id": 15943,
+          "fullname": "Красильников Павел Сергеевич"
+        },
+        {
+          "id": 15945,
+          "fullname": "Кузнецов Евгений Борисович"
+        },
+        {
+          "id": 15948,
+          "fullname": "Леонов Сергей Сергеевич"
+        },
+        {
+          "id": 15951,
+          "fullname": "Панькина Наталья Михеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 11878,
+      "fullname": "Полуэмпирические методы построения математических моделей",
+      "displayname": "Полуэмпирические методы построения математических моделей",
+      "shortname": "Полуэмпирические методы построения математических моделей 811",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        },
+        {
+          "id": 15951,
+          "fullname": "Панькина Наталья Михеевна"
+        },
+        {
+          "id": 15948,
+          "fullname": "Леонов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12204,
+      "fullname": "Теория функций комплексной переменной",
+      "displayname": "Теория функций комплексной переменной",
+      "shortname": "ТФКПой",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430011,
+      "summary": "<p>Курс \"Теория функций комплексной переменной\" для студентов очной формы обучения третьего курса восьмого института (бакалавры).<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "CollatzFractal.png",
+          "filepath": "/",
+          "filesize": 400368,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/668259/course/overviewfiles/CollatzFractal.png",
+          "timemodified": 1638455901,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12429,
+      "fullname": "Введение в нейросетевое моделирование",
+      "displayname": "Введение в нейросетевое моделирование",
+      "shortname": "ВвНМ",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 12430,
+      "fullname": "Математическое моделирование и наилучшая параметризация инженерных задач",
+      "displayname": "Математическое моделирование и наилучшая параметризация инженерных задач",
+      "shortname": "ММиНПИЗ",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 12433,
+      "fullname": "Математический анализ",
+      "displayname": "Математический анализ",
+      "shortname": "МАн",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 12434,
+      "fullname": "Научно-исследовательская деятельность и подготовка научно-квалификационной работы",
+      "displayname": "Научно-исследовательская деятельность и подготовка научно-квалификационной работы",
+      "shortname": "НИДиПНКР",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 12435,
+      "fullname": "Нейросетевые технологии искусственного интеллекта",
+      "displayname": "Нейросетевые технологии искусственного интеллекта",
+      "shortname": "НТИИ",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        },
+        {
+          "id": 15948,
+          "fullname": "Леонов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 12436,
+      "fullname": "Педагогическая практика",
+      "displayname": "Педагогическая практика",
+      "shortname": "ПедПрак",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 13326,
+      "fullname": "Уравнения в частных производных I",
+      "displayname": "Уравнения в частных производных I",
+      "shortname": "УЧП I",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430004,
+      "summary": "<p>Курс \"Уравнения в частных производных\" (первая часть) для студентов очной формы обучения третьего курса восьмого института (бакалавры).<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ms1.jpg",
+          "filepath": "/",
+          "filesize": 1164840,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/742768/course/overviewfiles/ms1.jpg",
+          "timemodified": 1644583046,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 13480,
+      "fullname": "Нейросетевые методы распознавания образов и анализ сложных систем",
+      "displayname": "Нейросетевые методы распознавания образов и анализ сложных систем",
+      "shortname": "Нейросетевые методы распознавания образов и анализ сложных систем",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        },
+        {
+          "id": 15948,
+          "fullname": "Леонов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 13760,
+      "fullname": "Уравнения математической физики",
+      "displayname": "Уравнения математической физики",
+      "shortname": "УЧП-1",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430002,
+      "summary": "<p>Курс \"Уравнения в частных производных\" (первая часть) для студентов очной формы обучения третьего курса восьмого института (бакалавры).<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "telvanni_tower.jpg",
+          "filepath": "/",
+          "filesize": 5012344,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/782964/course/overviewfiles/telvanni_tower.jpg",
+          "timemodified": 1663266643,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 13893,
+      "fullname": "Уравнения в частных производных II",
+      "displayname": "Уравнения в частных производных II",
+      "shortname": "УЧП-2",
+      "categoryid": 338,
+      "categoryname": "Кафедра 811 «Моделирование динамических систем»",
+      "sortorder": 3430001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Night.jpg",
+          "filepath": "/",
+          "filesize": 2809685,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/859212/course/overviewfiles/Night.jpg",
+          "timemodified": 1675076712,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

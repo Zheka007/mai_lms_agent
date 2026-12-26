@@ -1,0 +1,55 @@
+{
+  "courses": [
+    {
+      "id": 14298,
+      "fullname": "Информационно-измерительные и управляющие системы",
+      "displayname": "Информационно-измерительные и управляющие системы",
+      "shortname": "ИИиУС",
+      "categoryid": 697,
+      "categoryname": "Измерительные комплексы технических систем",
+      "sortorder": 230002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14299,
+      "fullname": "Оптоэлектронные устройства и преобразователи систем управления",
+      "displayname": "Оптоэлектронные устройства и преобразователи систем управления",
+      "shortname": "Оптоэлектронные устройства и преобразователи систем управления",
+      "categoryid": 697,
+      "categoryname": "Измерительные комплексы технических систем",
+      "sortorder": 230001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

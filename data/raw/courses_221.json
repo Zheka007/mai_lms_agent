@@ -1,0 +1,1748 @@
+{
+  "courses": [
+    {
+      "id": 5095,
+      "fullname": "Электротехника и электроника",
+      "displayname": "Электротехника и электроника",
+      "shortname": "Электротехника и электроника 309",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15228,
+          "fullname": "Савенко Елена Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5096,
+      "fullname": "Общая электротехника и электроника",
+      "displayname": "Общая электротехника и электроника",
+      "shortname": "Общая электротехника и электроника 309",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15228,
+          "fullname": "Савенко Елена Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5097,
+      "fullname": "Практикум Электротехника и электроника",
+      "displayname": "Практикум Электротехника и электроника",
+      "shortname": "Электротехника и электроника практика 309",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15228,
+          "fullname": "Савенко Елена Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5098,
+      "fullname": "Общая электротехника и электроника",
+      "displayname": "Общая электротехника и электроника",
+      "shortname": "Общая электротехника и электроника Климова",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570022,
+      "summary": "<h3><i><b>Группы: 10 - 401, 402, 403, 411С; 1в-402с<br /></b></i></h3><h3><i><b><br /></b></i></h3><h3><i><b>Лектор Климова С.Р.</b></i></h3>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15224,
+          "fullname": "Климова Светлана Ростиславовна"
+        },
+        {
+          "id": 15228,
+          "fullname": "Савенко Елена Юрьевна"
+        },
+        {
+          "id": 15236,
+          "fullname": "Харченко Игорь Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5099,
+      "fullname": "Практикум Общая электротехника и электроника",
+      "displayname": "Практикум Общая электротехника и электроника",
+      "shortname": "Общая электротехника и электроника практика",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15224,
+          "fullname": "Климова Светлана Ростиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5104,
+      "fullname": "Практикум Электротехника и электроника",
+      "displayname": "Практикум Электротехника и электроника",
+      "shortname": "Электротехника и электроника 309 лукомский",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5106,
+      "fullname": "Общая электротехника и электроника_М7В-401С-18 (Лукомский К. М.)",
+      "displayname": "Общая электротехника и электроника_М7В-401С-18 (Лукомский К. М.)",
+      "shortname": "Общая электротехника и электроника практикум 309 лукомский",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15234,
+          "fullname": "Томилин Максим Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5108,
+      "fullname": "Практикум Электротехника и электроника",
+      "displayname": "Практикум Электротехника и электроника",
+      "shortname": "Электротехника и электроника практикум 309 лукомский",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5110,
+      "fullname": "Общая электротехника и электроника",
+      "displayname": "Общая электротехника и электроника",
+      "shortname": "Общая электротехника и электроника фаворский",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15235,
+          "fullname": "Фаворский Кирилл Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5112,
+      "fullname": "Конструкционные и схемотехнические методы защиты информации",
+      "displayname": "Конструкционные и схемотехнические методы защиты информации",
+      "shortname": "Конструкционные и схемотехнические методы защиты информации",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15235,
+          "fullname": "Фаворский Кирилл Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5114,
+      "fullname": "Электротехника и электроника",
+      "displayname": "Электротехника и электроника",
+      "shortname": "Электротехника и электроника фаворский 309",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15224,
+          "fullname": "Климова Светлана Ростиславовна"
+        },
+        {
+          "id": 15228,
+          "fullname": "Савенко Елена Юрьевна"
+        },
+        {
+          "id": 15235,
+          "fullname": "Фаворский Кирилл Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5116,
+      "fullname": "Специальные главы электроники",
+      "displayname": "Специальные главы электроники",
+      "shortname": "Специальные главы электроники ",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15235,
+          "fullname": "Фаворский Кирилл Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5118,
+      "fullname": "Общая электротехника и электроника",
+      "displayname": "Общая электротехника и электроника",
+      "shortname": "Общая электротехника и электроника Харченко",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570024,
+      "summary": "<h3>1 факультет  </h3><h4>4 курс, 8 семестр (весна 2024 года)</h4><h5>группы 1О-404С, 1О-405С, 1О-407С </h5><h5><b style=\"color:rgb(73,80,87);font-size:0.9375rem;\"><i>лектор доцент Харченко И.А.</i></b></h5>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Институт 1 весна 2024 г.JPG",
+          "filepath": "/",
+          "filesize": 102389,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/191972/course/overviewfiles/%D0%98%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82%201%20%D0%B2%D0%B5%D1%81%D0%BD%D0%B0%202024%20%D0%B3.JPG",
+          "timemodified": 1716583690,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15228,
+          "fullname": "Савенко Елена Юрьевна"
+        },
+        {
+          "id": 15236,
+          "fullname": "Харченко Игорь Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5124,
+      "fullname": "Электротехника и электрооборудование",
+      "displayname": "Электротехника и электрооборудование",
+      "shortname": "Электротехника и электрооборудование ",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15228,
+          "fullname": "Савенко Елена Юрьевна"
+        },
+        {
+          "id": 15232,
+          "fullname": "Тер-Захарянц Вазген Гевондович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6233,
+      "fullname": "Теоретическая электротехника",
+      "displayname": "Теоретическая электротехника",
+      "shortname": "Теоретическая электротехника",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15222,
+          "fullname": "Вышков Юрий Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6234,
+      "fullname": "Электродинамика",
+      "displayname": "Электродинамика",
+      "shortname": "Электродинамика",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14848,
+          "fullname": "Кириллов Владимир Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6235,
+      "fullname": "Методы и технические средства испытаний ЭМС",
+      "displayname": "Методы и технические средства испытаний ЭМС",
+      "shortname": "Методы и технические средства испытаний ЭМС",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14848,
+          "fullname": "Кириллов Владимир Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "self",
+        "manual",
+        "itk",
+        "guest",
+        "self"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1585083600,
+      "enddate": 1616619600,
+      "maxbytes": 134217728,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 6236,
+      "fullname": "Электромагнитная совместимость комплексов ЛА",
+      "displayname": "Электромагнитная совместимость комплексов ЛА",
+      "shortname": "Электромагнитная совместимость комплексов ЛА",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14848,
+          "fullname": "Кириллов Владимир Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6237,
+      "fullname": "Основы научных исследований защиты бортовых комплексов",
+      "displayname": "Основы научных исследований защиты бортовых комплексов",
+      "shortname": "Основы научных исследований защиты бортовых комплексов",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14848,
+          "fullname": "Кириллов Владимир Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6238,
+      "fullname": "Электромагнитная совместимость бортовых комплексов",
+      "displayname": "Электромагнитная совместимость бортовых комплексов",
+      "shortname": "Электромагнитная совместимость бортовых комплексов",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14848,
+          "fullname": "Кириллов Владимир Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6239,
+      "fullname": "Основы автоматизированного проектирования ЭМС",
+      "displayname": "Основы автоматизированного проектирования ЭМС",
+      "shortname": "Основы автоматизированного проектирования ЭМС",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15225,
+          "fullname": "Корнилов Александр Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6240,
+      "fullname": "Автоматизированное проектирование электротехнических сетей бортовых комплексов",
+      "displayname": "Автоматизированное проектирование электротехнических сетей бортовых комплексов",
+      "shortname": "Автоматизированное проектирование электротехнических сетей бортовых комплексов",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15225,
+          "fullname": "Корнилов Александр Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6242,
+      "fullname": "Физические основы электротехники",
+      "displayname": "Физические основы электротехники",
+      "shortname": "Физические основы электротехники",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15225,
+          "fullname": "Корнилов Александр Борисович"
+        },
+        {
+          "id": 15229,
+          "fullname": "Савостьянов Валерий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6246,
+      "fullname": "Теоретическая электротехника",
+      "displayname": "Теоретическая электротехника",
+      "shortname": "Теоретическая электротехника 309",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15229,
+          "fullname": "Савостьянов Валерий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6247,
+      "fullname": "Спецглавы электротехники",
+      "displayname": "Спецглавы электротехники",
+      "shortname": "Спецглавы электротехники",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15231,
+          "fullname": "Сулаков Андрей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6248,
+      "fullname": "Теоретические основы электротехники",
+      "displayname": "Теоретические основы электротехники",
+      "shortname": "ТОЭ",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "img-28180108-001.png",
+          "filepath": "/",
+          "filesize": 384654,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/227449/course/overviewfiles/img-28180108-001.png",
+          "timemodified": 1586711694,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15222,
+          "fullname": "Вышков Юрий Дмитриевич"
+        },
+        {
+          "id": 15225,
+          "fullname": "Корнилов Александр Борисович"
+        },
+        {
+          "id": 15234,
+          "fullname": "Томилин Максим Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6249,
+      "fullname": "Электротехника и электроника",
+      "displayname": "Электротехника и электроника",
+      "shortname": "Электротехника и электроника Сулаков",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15225,
+          "fullname": "Корнилов Александр Борисович"
+        },
+        {
+          "id": 48486,
+          "fullname": "Орешина Марина Николаевна"
+        },
+        {
+          "id": 15231,
+          "fullname": "Сулаков Андрей Сергеевич"
+        },
+        {
+          "id": 15234,
+          "fullname": "Томилин Максим Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6250,
+      "fullname": "Физические основы электричества и магнетизма",
+      "displayname": "Физические основы электричества и магнетизма",
+      "shortname": "Физические основы электричества и магнетизма",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "img-28180108-001.png",
+          "filepath": "/",
+          "filesize": 384654,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/227476/course/overviewfiles/img-28180108-001.png",
+          "timemodified": 1587410768,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15234,
+          "fullname": "Томилин Максим Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6251,
+      "fullname": "ЭМС оборудования электроэнергетических комплексов",
+      "displayname": "ЭМС оборудования электроэнергетических комплексов",
+      "shortname": "ЭМС оборудования электроэнергетических комплексов",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15234,
+          "fullname": "Томилин Максим Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6252,
+      "fullname": "Электротехника",
+      "displayname": "Электротехника",
+      "shortname": "Электротехника Шапошников",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15225,
+          "fullname": "Корнилов Александр Борисович"
+        },
+        {
+          "id": 48486,
+          "fullname": "Орешина Марина Николаевна"
+        },
+        {
+          "id": 15237,
+          "fullname": "Шапошников Андрей Степанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6253,
+      "fullname": "Специальные главы электротехники",
+      "displayname": "Специальные главы электротехники",
+      "shortname": "Специальные главы электротехники Шапошников",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15237,
+          "fullname": "Шапошников Андрей Степанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6254,
+      "fullname": "Компьютерные технологии расчёта электрических цепей и электромагнитных полей",
+      "displayname": "Компьютерные технологии расчёта электрических цепей и электромагнитных полей",
+      "shortname": "Компьютерные технологии расчёта электрических цепей и электромагнитных полей Шапошников",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15237,
+          "fullname": "Шапошников Андрей Степанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6256,
+      "fullname": "ТОЭ и электроизмерений",
+      "displayname": "ТОЭ и электроизмерений",
+      "shortname": "ТОЭ и электроизмерений Шапошников",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15225,
+          "fullname": "Корнилов Александр Борисович"
+        },
+        {
+          "id": 48486,
+          "fullname": "Орешина Марина Николаевна"
+        },
+        {
+          "id": 15231,
+          "fullname": "Сулаков Андрей Сергеевич"
+        },
+        {
+          "id": 15234,
+          "fullname": "Томилин Максим Михайлович"
+        },
+        {
+          "id": 15237,
+          "fullname": "Шапошников Андрей Степанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6487,
+      "fullname": "Приборы и методы измерений (на английском языке)",
+      "displayname": "Приборы и методы измерений (на английском языке)",
+      "shortname": "ПиМИ ИЯ 309",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 15222,
+          "fullname": "Вышков Юрий Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7162,
+      "fullname": "Электротехника и электроника",
+      "displayname": "Электротехника и электроника",
+      "shortname": "Электротехника и электроника Лукомский",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8205,
+      "fullname": "Производственная практика",
+      "displayname": "Производственная практика",
+      "shortname": "Практика-3",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15225,
+          "fullname": "Корнилов Александр Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8206,
+      "fullname": "Учебная практика-I",
+      "displayname": "Учебная практика-I",
+      "shortname": "Практика-1",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15234,
+          "fullname": "Томилин Максим Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8207,
+      "fullname": "Учебная практика-II",
+      "displayname": "Учебная практика-II",
+      "shortname": "Практика-2",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15234,
+          "fullname": "Томилин Максим Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8710,
+      "fullname": "Защита информации бортовых комплексов",
+      "displayname": "Защита информации бортовых комплексов",
+      "shortname": "Защита информации бортовых комплексов",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15222,
+          "fullname": "Вышков Юрий Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8711,
+      "fullname": "Основы научных исследований проблем ЭМС     ",
+      "displayname": "Основы научных исследований проблем ЭМС     ",
+      "shortname": "Основы научных исследований проблем ЭМС     ",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14848,
+          "fullname": "Кириллов Владимир Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8712,
+      "fullname": "Электротехника и электроника (Савостьянов)",
+      "displayname": "Электротехника и электроника (Савостьянов)",
+      "shortname": "Электротехника и электроника (Савостьянов)",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15229,
+          "fullname": "Савостьянов Валерий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8714,
+      "fullname": "Общая электротехника и электроника (Савостьянов)",
+      "displayname": "Общая электротехника и электроника (Савостьянов)",
+      "shortname": "Общая электротехника и электроника (Савостьянов)",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15229,
+          "fullname": "Савостьянов Валерий Владимирович"
+        },
+        {
+          "id": 15234,
+          "fullname": "Томилин Максим Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9073,
+      "fullname": "Основы конструирования приборов с учетом электромагнитной  совместимости",
+      "displayname": "Основы конструирования приборов с учетом электромагнитной  совместимости",
+      "shortname": "Основы конструирования приборов с учетом ЭМС",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570016,
+      "summary": "<h3>Институт 3 курс 4</h3><h4>Группа М3О-403Б-17</h4><h5><span style=\"font-size:1.40625rem;\">семестр 7 (осень 2020 года)</span></h5><h5>лектор Харченко И.А.</h5>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Заставка.jpg",
+          "filepath": "/",
+          "filesize": 219795,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/470483/course/overviewfiles/%D0%97%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0.jpg",
+          "timemodified": 1602708995,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15236,
+          "fullname": "Харченко Игорь Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9986,
+      "fullname": "Электромагнитная совместимость и защита бортовой кабельной сети ",
+      "displayname": "Электромагнитная совместимость и защита бортовой кабельной сети ",
+      "shortname": "ЭМС и защита бортовой кабельной сети",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15234,
+          "fullname": "Томилин Максим Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10816,
+      "fullname": "Системы аналитических вычислений",
+      "displayname": "Системы аналитических вычислений",
+      "shortname": "САВ",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15225,
+          "fullname": "Корнилов Александр Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10817,
+      "fullname": "Общая электротехника и электроника (Корнилов А. Б.)",
+      "displayname": "Общая электротехника и электроника (Корнилов А. Б.)",
+      "shortname": "Общая электротехника и электроника",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15225,
+          "fullname": "Корнилов Александр Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12161,
+      "fullname": "Электротехника и электрооборудование",
+      "displayname": "Электротехника и электрооборудование",
+      "shortname": "ЭТиЭО",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570012,
+      "summary": "<p></p><h3>6 факультет, 3 курс</h3><h4>5 семестр (осень 2021)</h4><h5>группы М6О-304С-19, М6О-305С-19, М6О-308С-19, М6О-309С-19, М6О-310С-19, М6О-311С-19</h5><p><i><b>лектор доцент Харченко И.А.</b></i></p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Институт 6 осень 2021 г.GIF",
+          "filepath": "/",
+          "filesize": 59502,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/666509/course/overviewfiles/%D0%98%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82%206%20%D0%BE%D1%81%D0%B5%D0%BD%D1%8C%202021%20%D0%B3.GIF",
+          "timemodified": 1630521768,
+          "mimetype": "image/gif"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15224,
+          "fullname": "Климова Светлана Ростиславовна"
+        },
+        {
+          "id": 15236,
+          "fullname": "Харченко Игорь Александрович"
+        },
+        {
+          "id": 70292,
+          "fullname": "Зверев Алексей Петрович"
+        },
+        {
+          "id": 15228,
+          "fullname": "Савенко Елена Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12162,
+      "fullname": "Электротехника и электроника",
+      "displayname": "Электротехника и электроника",
+      "shortname": "ЭТиЭ",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570011,
+      "summary": "<p></p><h3>Институт 2, 5 курс, </h3><h4>9 семестр (осень 2021)</h4><h5>группы М2О-501С-17, М2О-504С-17, М2О-506С-17, М2О-507С-17, М2О-509С-17</h5><p><b><i>лектор доцент Харченко И.А.</i></b></p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Институт 2 осень 2021 г.GIF",
+          "filepath": "/",
+          "filesize": 59389,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/666510/course/overviewfiles/%D0%98%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82%202%20%D0%BE%D1%81%D0%B5%D0%BD%D1%8C%202021%20%D0%B3.GIF",
+          "timemodified": 1630572666,
+          "mimetype": "image/gif"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15235,
+          "fullname": "Фаворский Кирилл Георгиевич"
+        },
+        {
+          "id": 15236,
+          "fullname": "Харченко Игорь Александрович"
+        },
+        {
+          "id": 15228,
+          "fullname": "Савенко Елена Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12262,
+      "fullname": "Электротехника и электроника",
+      "displayname": "Электротехника и электроника",
+      "shortname": "ЭТиЭ_Климова С.Р.",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15224,
+          "fullname": "Климова Светлана Ростиславовна"
+        },
+        {
+          "id": 15236,
+          "fullname": "Харченко Игорь Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12263,
+      "fullname": "Общая электротехника и электроника",
+      "displayname": "Общая электротехника и электроника",
+      "shortname": "ОЭТиЭ_Климова С.Р.",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15224,
+          "fullname": "Климова Светлана Ростиславовна"
+        },
+        {
+          "id": 15236,
+          "fullname": "Харченко Игорь Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12264,
+      "fullname": "Электротехника и электроника",
+      "displayname": "Электротехника и электроника",
+      "shortname": "ЭТиЭ_Климова С. Р_6 факультет",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15224,
+          "fullname": "Климова Светлана Ростиславовна"
+        },
+        {
+          "id": 15236,
+          "fullname": "Харченко Игорь Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12276,
+      "fullname": "Общая электротехника и электроника_М7О-301С, 302С, 303С, 304С (Лукомский К. М.)",
+      "displayname": "Общая электротехника и электроника_М7О-301С, 302С, 303С, 304С (Лукомский К. М.)",
+      "shortname": "ОЭиЭ (Лукомский К. М.)",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12278,
+      "fullname": "Общая электротехника и электроника_М1О-304Б, 306Б, 309Б, 311Б (Лукомский К. М.)",
+      "displayname": "Общая электротехника и электроника_М1О-304Б, 306Б, 309Б, 311Б (Лукомский К. М.)",
+      "shortname": "ОЭиЭ (Лукомский К.М.)",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12279,
+      "fullname": "Общая электротехника и электроника (Беляева Ю.А.)",
+      "displayname": "Общая электротехника и электроника (Беляева Ю.А.)",
+      "shortname": "ОЭТиЭ (Беляева Ю.А.)",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13301,
+          "fullname": "Беляева Юлия Александровна"
+        },
+        {
+          "id": 15235,
+          "fullname": "Фаворский Кирилл Георгиевич"
+        },
+        {
+          "id": 15234,
+          "fullname": "Томилин Максим Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12673,
+      "fullname": "Введение в электротехнику и электронику",
+      "displayname": "Введение в электротехнику и электронику",
+      "shortname": "Введение в ЭЛТиЭЛ",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14848,
+          "fullname": "Кириллов Владимир Юрьевич"
+        },
+        {
+          "id": 15234,
+          "fullname": "Томилин Максим Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12739,
+      "fullname": "Электротехника и электроника",
+      "displayname": "Электротехника и электроника",
+      "shortname": "ЭиЭ (каф. 309, Корнилов А.Б.)",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12746,
+      "fullname": "Элетротехника и электроника. Общая электротехника",
+      "displayname": "Элетротехника и электроника. Общая электротехника",
+      "shortname": "ЭТиЭ.ОЭ",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15231,
+          "fullname": "Сулаков Андрей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12901,
+      "fullname": "Заседание_кафедры 309",
+      "displayname": "Заседание_кафедры 309",
+      "shortname": "Кафедра_309",
+      "categoryid": 221,
+      "categoryname": "Кафедра 909 «Теоретическая электротехника»",
+      "sortorder": 3570001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13301,
+          "fullname": "Беляева Юлия Александровна"
+        },
+        {
+          "id": 70292,
+          "fullname": "Зверев Алексей Петрович"
+        },
+        {
+          "id": 15224,
+          "fullname": "Климова Светлана Ростиславовна"
+        },
+        {
+          "id": 16971,
+          "fullname": "Башилов Алексей Михайлович"
+        },
+        {
+          "id": 69584,
+          "fullname": "Белов Александр Анатольевич"
+        },
+        {
+          "id": 15222,
+          "fullname": "Вышков Юрий Дмитриевич"
+        },
+        {
+          "id": 14848,
+          "fullname": "Кириллов Владимир Юрьевич"
+        },
+        {
+          "id": 15225,
+          "fullname": "Корнилов Александр Борисович"
+        },
+        {
+          "id": 16985,
+          "fullname": "Королев Владимир Александрович"
+        },
+        {
+          "id": 48486,
+          "fullname": "Орешина Марина Николаевна"
+        },
+        {
+          "id": 15228,
+          "fullname": "Савенко Елена Юрьевна"
+        },
+        {
+          "id": 15229,
+          "fullname": "Савостьянов Валерий Владимирович"
+        },
+        {
+          "id": 15231,
+          "fullname": "Сулаков Андрей Сергеевич"
+        },
+        {
+          "id": 15234,
+          "fullname": "Томилин Максим Михайлович"
+        },
+        {
+          "id": 15235,
+          "fullname": "Фаворский Кирилл Георгиевич"
+        },
+        {
+          "id": 15236,
+          "fullname": "Харченко Игорь Александрович"
+        },
+        {
+          "id": 15237,
+          "fullname": "Шапошников Андрей Степанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

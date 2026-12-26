@@ -1,0 +1,111 @@
+{
+  "courses": [
+    {
+      "id": 4080,
+      "fullname": "УиЭК 6 семестр",
+      "displayname": "УиЭК 6 семестр",
+      "shortname": "УиЭК 6с 042600",
+      "categoryid": 547,
+      "categoryname": "6 семестр",
+      "sortorder": 5630002,
+      "summary": "<p>Курс предназначен для студентов обучающихся в ВУЦ по специальности 042600.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ТОР.png",
+          "filepath": "/",
+          "filesize": 553194,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/138969/course/overviewfiles/%D0%A2%D0%9E%D0%A0.png",
+          "timemodified": 1605373122,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 55382,
+          "fullname": "Бондаренко Алексей Михайлович"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 56613,
+          "fullname": "Андреев Василий Терентьевич"
+        },
+        {
+          "id": 56611,
+          "fullname": "Кабешов Андрей Владимирович"
+        },
+        {
+          "id": 56615,
+          "fullname": "Катюрин Андрей Юрьевич"
+        },
+        {
+          "id": 57179,
+          "fullname": "Олейников Василий Александрович"
+        },
+        {
+          "id": 56618,
+          "fullname": "Сергеенков Василий Михайлович"
+        },
+        {
+          "id": 56614,
+          "fullname": "Шевченко Тарас Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 11344,
+      "fullname": "УиЭ 6с ВУС 042600",
+      "displayname": "УиЭ 6с ВУС 042600",
+      "shortname": "УиЭ 6с ВУС 042600",
+      "categoryid": 547,
+      "categoryname": "6 семестр",
+      "sortorder": 5630001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ТОР.png",
+          "filepath": "/",
+          "filesize": 553194,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/601210/course/overviewfiles/%D0%A2%D0%9E%D0%A0.png",
+          "timemodified": 1610348801,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 55382,
+          "fullname": "Бондаренко Алексей Михайлович"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

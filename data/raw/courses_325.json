@@ -1,0 +1,358 @@
+{
+  "courses": [
+    {
+      "id": 4850,
+      "fullname": "Менеджмент высокотехнологичного предприятия",
+      "displayname": "Менеджмент высокотехнологичного предприятия",
+      "shortname": "МенВТОП_2",
+      "categoryid": 325,
+      "categoryname": "Кафедра 501 «Менеджмент и маркетинг высокотехнологичных отраслей промышленности» ",
+      "sortorder": 2670009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Мен_ВТОП.png",
+          "filepath": "/",
+          "filesize": 1172872,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/185662/course/overviewfiles/%D0%9C%D0%B5%D0%BD_%D0%92%D0%A2%D0%9E%D0%9F.png",
+          "timemodified": 1788756509,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13340,
+          "fullname": "Голов Роман Сергеевич"
+        },
+        {
+          "id": 9560,
+          "fullname": "Тарасова Наталья Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 8567,
+      "fullname": "Современный стратегический анализ",
+      "displayname": "Современный стратегический анализ",
+      "shortname": "СоврСтратАн",
+      "categoryid": 325,
+      "categoryname": "Кафедра 501 «Менеджмент и маркетинг высокотехнологичных отраслей промышленности» ",
+      "sortorder": 2670008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13340,
+          "fullname": "Голов Роман Сергеевич"
+        },
+        {
+          "id": 11610,
+          "fullname": "Колосова Валерия Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 8726,
+      "fullname": "Производственный менеджмент",
+      "displayname": "Производственный менеджмент",
+      "shortname": "ПроизвМенедж",
+      "categoryid": 325,
+      "categoryname": "Кафедра 501 «Менеджмент и маркетинг высокотехнологичных отраслей промышленности» ",
+      "sortorder": 2670007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13340,
+          "fullname": "Голов Роман Сергеевич"
+        },
+        {
+          "id": 16969,
+          "fullname": "Михайлова Любовь Викторовна"
+        },
+        {
+          "id": 9560,
+          "fullname": "Тарасова Наталья Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 8766,
+      "fullname": "Методы принятия управленческих решений",
+      "displayname": "Методы принятия управленческих решений",
+      "shortname": "МетПринУпрРеш",
+      "categoryid": 325,
+      "categoryname": "Кафедра 501 «Менеджмент и маркетинг высокотехнологичных отраслей промышленности» ",
+      "sortorder": 2670006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13340,
+          "fullname": "Голов Роман Сергеевич"
+        },
+        {
+          "id": 13348,
+          "fullname": "Сазонов Андрей Александрович"
+        },
+        {
+          "id": 9560,
+          "fullname": "Тарасова Наталья Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 9651,
+      "fullname": "Управление качеством",
+      "displayname": "Управление качеством",
+      "shortname": "Управ кач_заочн",
+      "categoryid": 325,
+      "categoryname": "Кафедра 501 «Менеджмент и маркетинг высокотехнологичных отраслей промышленности» ",
+      "sortorder": 2670005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13340,
+          "fullname": "Голов Роман Сергеевич"
+        },
+        {
+          "id": 9560,
+          "fullname": "Тарасова Наталья Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10304,
+      "fullname": "Заседания кафедры 501",
+      "displayname": "Заседания кафедры 501",
+      "shortname": "Заседания кафедры 501",
+      "categoryid": 325,
+      "categoryname": "Кафедра 501 «Менеджмент и маркетинг высокотехнологичных отраслей промышленности» ",
+      "sortorder": 2670003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Zasedanie.jpg",
+          "filepath": "/",
+          "filesize": 70429,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/565533/course/overviewfiles/Zasedanie.jpg",
+          "timemodified": 1630069211,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13340,
+          "fullname": "Голов Роман Сергеевич"
+        },
+        {
+          "id": 64,
+          "fullname": "Латыпов Эдгар Рашитович"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 9335,
+          "fullname": "Землянская Наталия Борисовна"
+        },
+        {
+          "id": 13211,
+          "fullname": "Казакова Наталья Вячеславовна"
+        },
+        {
+          "id": 11610,
+          "fullname": "Колосова Валерия Валерьевна"
+        },
+        {
+          "id": 50476,
+          "fullname": "Прокофьев Дмитрий Алексеевич"
+        },
+        {
+          "id": 13334,
+          "fullname": "Путятина Людмила Михайловна"
+        },
+        {
+          "id": 41790,
+          "fullname": "Смирнов Виталий Георгиевич"
+        },
+        {
+          "id": 9560,
+          "fullname": "Тарасова Наталья Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 12137,
+      "fullname": "Маркетинг",
+      "displayname": "Маркетинг",
+      "shortname": "МарБак219",
+      "categoryid": 325,
+      "categoryname": "Кафедра 501 «Менеджмент и маркетинг высокотехнологичных отраслей промышленности» ",
+      "sortorder": 2670004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13337,
+          "fullname": "Барсова Татьяна Николаевна"
+        },
+        {
+          "id": 13340,
+          "fullname": "Голов Роман Сергеевич"
+        },
+        {
+          "id": 9560,
+          "fullname": "Тарасова Наталья Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 12146,
+      "fullname": "Организационный менеджмент очное",
+      "displayname": "Организационный менеджмент очное",
+      "shortname": "ОргМен",
+      "categoryid": 325,
+      "categoryname": "Кафедра 501 «Менеджмент и маркетинг высокотехнологичных отраслей промышленности» ",
+      "sortorder": 2670002,
+      "summary": "<p>Уважаемые студенты,</p><p>Напоминаю, зачетную ведомость я сдаю 27 декабря. </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Орг Мен.jpg",
+          "filepath": "/",
+          "filesize": 32751,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/665956/course/overviewfiles/%D0%9E%D1%80%D0%B3%20%D0%9C%D0%B5%D0%BD.jpg",
+          "timemodified": 1630446070,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13340,
+          "fullname": "Голов Роман Сергеевич"
+        },
+        {
+          "id": 15444,
+          "fullname": "Мезина Наталья Андреевна"
+        },
+        {
+          "id": 9560,
+          "fullname": "Тарасова Наталья Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14888,
+      "fullname": "Основы менеджмента (резерв)",
+      "displayname": "Основы менеджмента (резерв)",
+      "shortname": "ОМР501",
+      "categoryid": 325,
+      "categoryname": "Кафедра 501 «Менеджмент и маркетинг высокотехнологичных отраслей промышленности» ",
+      "sortorder": 2670001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13340,
+          "fullname": "Голов Роман Сергеевич"
+        },
+        {
+          "id": 13341,
+          "fullname": "Губанова Светлана Евгеньевна"
+        },
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 9560,
+          "fullname": "Тарасова Наталья Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

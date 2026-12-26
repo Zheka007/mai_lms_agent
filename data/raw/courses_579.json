@@ -1,0 +1,367 @@
+{
+  "courses": [
+    {
+      "id": 11576,
+      "fullname": "Russian Language (Marchuk) 2",
+      "displayname": "Russian Language (Marchuk) 2",
+      "shortname": "Russian Language (Marchuk) 2",
+      "categoryid": 579,
+      "categoryname": "2nd year groups",
+      "sortorder": 420001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16637,
+          "fullname": "Марчук Софья Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11577,
+      "fullname": "Russian Language (Alexeeva)",
+      "displayname": "Russian Language (Alexeeva)",
+      "shortname": "Russian Language (Alexeeva)",
+      "categoryid": 579,
+      "categoryname": "2nd year groups",
+      "sortorder": 420002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16603,
+          "fullname": "Алексеева Инна Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11578,
+      "fullname": "Physical Education (Zhigulsky)",
+      "displayname": "Physical Education (Zhigulsky)",
+      "shortname": "Physical Education (Zhigulsky)",
+      "categoryid": 579,
+      "categoryname": "2nd year groups",
+      "sortorder": 420003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56513,
+          "fullname": "Жигульский Андрей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11580,
+      "fullname": "Philosophy (Sytnik)",
+      "displayname": "Philosophy (Sytnik)",
+      "shortname": "Philosophy (Sytnik)",
+      "categoryid": 579,
+      "categoryname": "2nd year groups",
+      "sortorder": 420004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11581,
+      "fullname": "Equations of Mathematical Physics (Rodnikov)",
+      "displayname": "Equations of Mathematical Physics (Rodnikov)",
+      "shortname": "Equations of Mathematical Physics (Rodnikov)",
+      "categoryid": 579,
+      "categoryname": "2nd year groups",
+      "sortorder": 420005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56454,
+          "fullname": "Родников Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11582,
+      "fullname": "Прикладная экология ",
+      "displayname": "Прикладная экология ",
+      "shortname": "Applied Ecology (Murmantseva)",
+      "categoryid": 579,
+      "categoryname": "2nd year groups",
+      "sortorder": 420006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "28.jpg",
+          "filepath": "/",
+          "filesize": 480795,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/610777/course/overviewfiles/28.jpg",
+          "timemodified": 1613517516,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 35036,
+          "fullname": "Мурманцева Екатерина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11603,
+      "fullname": "Thermodynamics (Ezhov)",
+      "displayname": "Thermodynamics (Ezhov)",
+      "shortname": "Thermodynamics (Ezhov)",
+      "categoryid": 579,
+      "categoryname": "2nd year groups",
+      "sortorder": 420007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11604,
+      "fullname": "Construction Materials Technology (Ahmetova)",
+      "displayname": "Construction Materials Technology (Ahmetova)",
+      "shortname": "Construction Materials Technology (Ahmetova)",
+      "categoryid": 579,
+      "categoryname": "2nd year groups",
+      "sortorder": 420008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16096,
+          "fullname": "Ахметова Елена Равильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11605,
+      "fullname": "Metrology, Standardisation and Certification (Korolev)",
+      "displayname": "Metrology, Standardisation and Certification (Korolev)",
+      "shortname": "Metrology, Standardisation and Certification (Korolev)",
+      "categoryid": 579,
+      "categoryname": "2nd year groups",
+      "sortorder": 420009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Метрология_обложка.jpg",
+          "filepath": "/",
+          "filesize": 47354,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/610851/course/overviewfiles/%D0%9C%D0%B5%D1%82%D1%80%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F_%D0%BE%D0%B1%D0%BB%D0%BE%D0%B6%D0%BA%D0%B0.jpg",
+          "timemodified": 1615536617,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11606,
+      "fullname": "Strength of Materials (Pryazhevskij)",
+      "displayname": "Strength of Materials (Pryazhevskij)",
+      "shortname": "Strength of Materials (Pryazhevskij)",
+      "categoryid": 579,
+      "categoryname": "2nd year groups",
+      "sortorder": 420010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11607,
+      "fullname": "Aerofluid Dynamics (Tihonovets)",
+      "displayname": "Aerofluid Dynamics (Tihonovets)",
+      "shortname": "Aerofluid Dynamics (Tihonovets)",
+      "categoryid": 579,
+      "categoryname": "2nd year groups",
+      "sortorder": 420011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43319,
+          "fullname": "Тихоновец Алена Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11608,
+      "fullname": "Digital Microelectronics and Fundamentals of Microprocessor Technology (Busurin)",
+      "displayname": "Digital Microelectronics and Fundamentals of Microprocessor Technology (Busurin)",
+      "shortname": "Digital Microelectronics and Fundamentals of Microprocessor Technology (Busurin)",
+      "categoryid": 579,
+      "categoryname": "2nd year groups",
+      "sortorder": 420012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11609,
+      "fullname": "Theoretical Fundamentals of Electronics (Kirillov)",
+      "displayname": "Theoretical Fundamentals of Electronics (Kirillov)",
+      "shortname": "Theoretical Fundamentals of Electronics (Kirillov)",
+      "categoryid": 579,
+      "categoryname": "2nd year groups",
+      "sortorder": 420013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14848,
+          "fullname": "Кириллов Владимир Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11610,
+      "fullname": "Construction of Electronic Assemblies (Vasilev)",
+      "displayname": "Construction of Electronic Assemblies (Vasilev)",
+      "shortname": "Construction of Electronic Assemblies (Vasilev)",
+      "categoryid": 579,
+      "categoryname": "2nd year groups",
+      "sortorder": 420014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

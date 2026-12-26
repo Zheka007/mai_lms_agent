@@ -1,0 +1,117 @@
+{
+  "courses": [
+    {
+      "id": 8108,
+      "fullname": "Аспирантура 1204 (РТН)",
+      "displayname": "Аспирантура 1204 (РТН)",
+      "shortname": "ГИА 05.27.06",
+      "categoryid": 445,
+      "categoryname": "Аспирантура",
+      "sortorder": 4570003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 4415,
+          "fullname": "Кукушкин Дмитрий Юрьевич"
+        },
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        },
+        {
+          "id": 17017,
+          "fullname": "Слепцов Владимир Владимирович"
+        },
+        {
+          "id": 17010,
+          "fullname": "Баранов Александр Михайлович"
+        },
+        {
+          "id": 10735,
+          "fullname": "Дителева Анна Олеговна"
+        },
+        {
+          "id": 17012,
+          "fullname": "Елинсон Вера Матвеевна"
+        },
+        {
+          "id": 16805,
+          "fullname": "Савилкин Сергей Борисович"
+        },
+        {
+          "id": 21,
+          "fullname": "Савкин Алексей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10006,
+      "fullname": "Беспроводные сенсорные сети",
+      "displayname": "Беспроводные сенсорные сети",
+      "shortname": "БСС",
+      "categoryid": 445,
+      "categoryname": "Аспирантура",
+      "sortorder": 4570002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17010,
+          "fullname": "Баранов Александр Михайлович"
+        },
+        {
+          "id": 4415,
+          "fullname": "Кукушкин Дмитрий Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12942,
+      "fullname": "Технология и оборудование для производства полупроводников, материалов и приборов электронной техники",
+      "displayname": "Технология и оборудование для производства полупроводников, материалов и приборов электронной техники",
+      "shortname": "ПП 5сем",
+      "categoryid": 445,
+      "categoryname": "Аспирантура",
+      "sortorder": 4570001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 4415,
+          "fullname": "Кукушкин Дмитрий Юрьевич"
+        },
+        {
+          "id": 17017,
+          "fullname": "Слепцов Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

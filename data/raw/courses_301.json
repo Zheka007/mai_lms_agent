@@ -1,0 +1,164 @@
+{
+  "courses": [
+    {
+      "id": 6553,
+      "fullname": "Иностранный язык",
+      "displayname": "Иностранный язык",
+      "shortname": "Иностранный язык С02",
+      "categoryid": 301,
+      "categoryname": "Кафедра С-02 «Гуманитарные и общественные науки»",
+      "sortorder": 4920005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "english.gif",
+          "filepath": "/",
+          "filesize": 403683,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/239253/course/overviewfiles/english.gif",
+          "timemodified": 1585575202,
+          "mimetype": "image/gif"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17034,
+          "fullname": "Вайковская Галина Александровна"
+        },
+        {
+          "id": 17041,
+          "fullname": "Син Анастасия Владимировна"
+        },
+        {
+          "id": 17043,
+          "fullname": "Сухарева Янина Ивановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6655,
+      "fullname": "Философия",
+      "displayname": "Философия",
+      "shortname": "Философия С02",
+      "categoryid": 301,
+      "categoryname": "Кафедра С-02 «Гуманитарные и общественные науки»",
+      "sortorder": 4920004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17040,
+          "fullname": "Ожигов Борис Александрович"
+        },
+        {
+          "id": 17042,
+          "fullname": "Суродейкина Лидия Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6656,
+      "fullname": "Физическая культура",
+      "displayname": "Физическая культура",
+      "shortname": "Физическая культура С02",
+      "categoryid": 301,
+      "categoryname": "Кафедра С-02 «Гуманитарные и общественные науки»",
+      "sortorder": 4920003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 17036,
+          "fullname": "Грошев Андрей Михайлович"
+        },
+        {
+          "id": 56580,
+          "fullname": "Заикин Алан Юрьевич"
+        },
+        {
+          "id": 56582,
+          "fullname": "Калустов Карен Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6661,
+      "fullname": "Правоведение",
+      "displayname": "Правоведение",
+      "shortname": "Правоведение (Стрела МАИ)",
+      "categoryid": 301,
+      "categoryname": "Кафедра С-02 «Гуманитарные и общественные науки»",
+      "sortorder": 4920002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17038,
+          "fullname": "Кочерга Светлана Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7068,
+      "fullname": "Культурология",
+      "displayname": "Культурология",
+      "shortname": "Культурология С02",
+      "categoryid": 301,
+      "categoryname": "Кафедра С-02 «Гуманитарные и общественные науки»",
+      "sortorder": 4920001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17040,
+          "fullname": "Ожигов Борис Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

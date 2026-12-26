@@ -1,0 +1,31 @@
+{
+  "courses": [
+    {
+      "id": 10729,
+      "fullname": "Общевоенная подготовка 1 семестр 042600",
+      "displayname": "Общевоенная подготовка 1 семестр 042600",
+      "shortname": "ОВП 1с 042600",
+      "categoryid": 542,
+      "categoryname": "1 семестр",
+      "sortorder": 5580001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,4220 @@
+{
+  "courses": [
+    {
+      "id": 3428,
+      "fullname": "Динамические структуры данных",
+      "displayname": "Динамические структуры данных",
+      "shortname": "Динамические структуры данных",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880049,
+      "summary": "<p><span>Динамические структуры данных.</span></p>\n<p><span>Курс посвящен систематическому изложению теоретических и практических вопросов применения динамических структур данных и может являться составной частью учебной дисциплины Алгоритмы и структуры данных, а также Технологии программирования и некоторых других.</span></p>\n<p><span>Рассматриваются как линейные динамические структуры (стеки, очереди, деки, очереди с приоритетами, линейные и циклические списки, мультисписки), так и нелинейные (ортогональные списки, древовидные и сетевые структуры).</span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15127,
+          "fullname": "Барчев Николай Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest",
+        "self"
+      ]
+    },
+    {
+      "id": 3988,
+      "fullname": "Защита информации",
+      "displayname": "Защита информации",
+      "shortname": "Защита информации 304",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880053,
+      "summary": "Рассматриваются основы защиты информации, анализируются угрозы информационной безопасности, стратегии и модели защиты информации, основы государственной политики РФ в области защиты информации, а также раскрыты основные виды обеспечения системы защиты информации в них. Основное внимание уделяется четырём основным видам обеспечения информации инфокоммуникационных системах: правовому, организационному, инженерно-техническому и программно-аппаратному. Последнее сопровождается практическими и лабораторными работами.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ЗИ.jpg",
+          "filepath": "/",
+          "filesize": 222204,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/124397/course/overviewfiles/%D0%97%D0%98.jpg",
+          "timemodified": 1584781063,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3989,
+      "fullname": "Системы реального времени",
+      "displayname": "Системы реального времени",
+      "shortname": "СРВ 304",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880106,
+      "summary": "Целью изучения дисциплины является получение теоретических и методологических знаний в области проектирования и эксплуатации систем реального времени, а также знаний и умения в организации технологии проведения проектных работ по созданию таких систем на всех стадиях и этапах их разработки и эксплуатации. \r\n              Задачами изучения курса являются: \r\nполучение знаний по архитектурным особенностям, методам и средствам построения систем реального времени; \r\nизучение современных операционных систем реального времени; \r\nполучение знаний и опыта в области разработки программ управления процессами в реальном масштабе времени; ",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "СРВ.jpg",
+          "filepath": "/",
+          "filesize": 167796,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/124403/course/overviewfiles/%D0%A1%D0%A0%D0%92.jpg",
+          "timemodified": 1584780711,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5887,
+      "fullname": "Управление проектами",
+      "displayname": "Управление проектами",
+      "shortname": "Управление проектами 304",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880115,
+      "summary": "Целью изучения дисциплины «Управление проектами» является знакомство студентов с сущностью и инструментами проектного менеджмента, позволяющего квалифицированно принимать решения по управлению командой проекта, координированию оборудования, материалов, финансовых средств и графиков для выполнения определенного проекта в заданное время в пределах бюджета и к удовлетворению заказчика (потребителя).",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "УП.jpg",
+          "filepath": "/",
+          "filesize": 249591,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212695/course/overviewfiles/%D0%A3%D0%9F.jpg",
+          "timemodified": 1584797057,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        },
+        {
+          "id": 15134,
+          "fullname": "Прокимнова Татьяна Геннадиевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5890,
+      "fullname": "Методическая и нормативная документация и стандарты научной деятельности при разработке ПО АСОИУ",
+      "displayname": "Методическая и нормативная документация и стандарты научной деятельности при разработке ПО АСОИУ",
+      "shortname": "МиНДиСНД 304",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880060,
+      "summary": "Целью дисциплины является освоение нормативных документов и стандартов научной деятельности, используемых  при разработке технической документации на программное обеспечение, подготовке к публикации  и опубликовании научных работ, а также при оформлении диссертаций.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "МНД.jpg",
+          "filepath": "/",
+          "filesize": 270445,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212718/course/overviewfiles/%D0%9C%D0%9D%D0%94.jpg",
+          "timemodified": 1584798154,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5892,
+      "fullname": "Операционные системы реального времени",
+      "displayname": "Операционные системы реального времени",
+      "shortname": "ОСРВ 304",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880068,
+      "summary": "Целью изучения дисциплины является получение теоретических и методологических знаний в области проектирования и эксплуатации систем реального времени, а также знаний и умения в организации технологии проведения проектных работ по созданию таких систем на всех стадиях и этапах их разработки и эксплуатации. Задачами изучения курса являются: изучение современных операционных систем реального времени; получение знаний и опыта в области разработки программ управления процессами в реальном масштабе времени; ",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ОСРВ.jpg",
+          "filepath": "/",
+          "filesize": 166840,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212722/course/overviewfiles/%D0%9E%D0%A1%D0%A0%D0%92.jpg",
+          "timemodified": 1584795419,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        },
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5893,
+      "fullname": "Методы и средства защиты компьютерной информации",
+      "displayname": "Методы и средства защиты компьютерной информации",
+      "shortname": "МиСЗКИ 304",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880062,
+      "summary": "Рассматриваются основы защиты информации, анализируются угрозы информационной безопасности, стратегии и модели защиты информации. Основное внимание уделяется двум основным видам обеспечения защиты компьютерной информации в инфокоммуникационных системах:  инженерно-техническому и программно-аппаратному. Последнее сопровождается практическими и лабораторными работами.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "МСЗКИ.jpg",
+          "filepath": "/",
+          "filesize": 240757,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212734/course/overviewfiles/%D0%9C%D0%A1%D0%97%D0%9A%D0%98.jpg",
+          "timemodified": 1584796067,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6258,
+      "fullname": "Системы автоматизированного проектирования",
+      "displayname": "Системы автоматизированного проектирования",
+      "shortname": "САПР304",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56404,
+          "fullname": "Ратников Максим Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6260,
+      "fullname": "Алгоритмические языки и программирование",
+      "displayname": "Алгоритмические языки и программирование",
+      "shortname": "Алгоритмические языки и программирование",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15163,
+          "fullname": "Ивашенцев Иван Владимирович"
+        },
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6262,
+      "fullname": "Анализ и обработка данных",
+      "displayname": "Анализ и обработка данных",
+      "shortname": "Анализ и обработка данных",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15131,
+          "fullname": "Игнатов Николай Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6265,
+      "fullname": "Архитектура ЭВМ",
+      "displayname": "Архитектура ЭВМ",
+      "shortname": "Архитектура ЭВМ",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15162,
+          "fullname": "Звонарева Галина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1585083600,
+      "enddate": 1616619600,
+      "maxbytes": 134217728,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 6268,
+      "fullname": "Базы данных (Ткачев О.А.)",
+      "displayname": "Базы данных (Ткачев О.А.)",
+      "shortname": "Базы данных (09.03.04 )",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15153,
+          "fullname": "Алещенко Алла Степановна"
+        },
+        {
+          "id": 15173,
+          "fullname": "Ткачев Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6271,
+      "fullname": "Введение в АСОИУ",
+      "displayname": "Введение в АСОИУ",
+      "shortname": "Введение в АСОИУ",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        },
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6272,
+      "fullname": "Верификация и валидация программных систем",
+      "displayname": "Верификация и валидация программных систем",
+      "shortname": "Верификация и валидация программных систем",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6274,
+      "fullname": "Жизненный цикл программного обеспечения",
+      "displayname": "Жизненный цикл программного обеспечения",
+      "shortname": "Жизненный цикл программного обеспечения",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6275,
+      "fullname": "Имитационное моделирование",
+      "displayname": "Имитационное моделирование",
+      "shortname": "Имитационное моделирование",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Заставка2.jpg",
+          "filepath": "/",
+          "filesize": 63911,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/227938/course/overviewfiles/%D0%97%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B02.jpg",
+          "timemodified": 1608476411,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 56572,
+          "fullname": "Грабовский Михаил Николаевич"
+        },
+        {
+          "id": 16329,
+          "fullname": "Жигалов Владимир Иванович"
+        },
+        {
+          "id": 15162,
+          "fullname": "Звонарева Галина Александровна"
+        },
+        {
+          "id": 15166,
+          "fullname": "Мурсенков Павел Александрович"
+        },
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        },
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        },
+        {
+          "id": 15131,
+          "fullname": "Игнатов Николай Анатольевич"
+        },
+        {
+          "id": 15854,
+          "fullname": "Ким Роман Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6276,
+      "fullname": "Интернет-технологии",
+      "displayname": "Интернет-технологии",
+      "shortname": "Интернет-технологии",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "заставка.png",
+          "filepath": "/",
+          "filesize": 382668,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/227971/course/overviewfiles/%D0%B7%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0.png",
+          "timemodified": 1612806745,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15134,
+          "fullname": "Прокимнова Татьяна Геннадиевна"
+        },
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        },
+        {
+          "id": 15162,
+          "fullname": "Звонарева Галина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6277,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "И304",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        },
+        {
+          "id": 56405,
+          "fullname": "Секретарев Виталий Евгеньевич"
+        },
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        },
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6279,
+      "fullname": "Исследование операций",
+      "displayname": "Исследование операций",
+      "shortname": "Исследование операций",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15130,
+          "fullname": "Ескин Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6280,
+      "fullname": "Качество программного обеспечения",
+      "displayname": "Качество программного обеспечения",
+      "shortname": "Качество программного обеспечения",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15173,
+          "fullname": "Ткачев Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6283,
+      "fullname": "Математическая логика и теория алгоритмов",
+      "displayname": "Математическая логика и теория алгоритмов",
+      "shortname": "Математическая логика и теория алгоритмов",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15158,
+          "fullname": "Волков Вадим Иосифович"
+        },
+        {
+          "id": 15130,
+          "fullname": "Ескин Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6284,
+      "fullname": "Методы и алгоритмы прогнозирования случайных процессов",
+      "displayname": "Методы и алгоритмы прогнозирования случайных процессов",
+      "shortname": "Методы и алгоритмы прогнозирования случайных процессов",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15131,
+          "fullname": "Игнатов Николай Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6286,
+      "fullname": "Методы оптимизации и принятия решений",
+      "displayname": "Методы оптимизации и принятия решений",
+      "shortname": "Методы оптимизации и принятия решений",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6293,
+      "fullname": "Моделирование",
+      "displayname": "Моделирование",
+      "shortname": "Моделирование",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "заставка.png",
+          "filepath": "/",
+          "filesize": 31252,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/228233/course/overviewfiles/%D0%B7%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0.png",
+          "timemodified": 1608357032,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6295,
+      "fullname": "Мультимедийные системы",
+      "displayname": "Мультимедийные системы",
+      "shortname": "Мультимедийные системы",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15176,
+          "fullname": "Чебатко Марина Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6299,
+      "fullname": "Низкоуровневая архитектура программного обеспечения",
+      "displayname": "Низкоуровневая архитектура программного обеспечения",
+      "shortname": "Низкоуровневая архитектура программного обеспечения",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        },
+        {
+          "id": 56572,
+          "fullname": "Грабовский Михаил Николаевич"
+        },
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6301,
+      "fullname": "Операционные системы",
+      "displayname": "Операционные системы",
+      "shortname": "ОС304",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "img_28.jpg",
+          "filepath": "/",
+          "filesize": 16865,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/228305/course/overviewfiles/img_28.jpg",
+          "timemodified": 1608198218,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15154,
+          "fullname": "Аляутдин Роман Тимурович"
+        },
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        },
+        {
+          "id": 56572,
+          "fullname": "Грабовский Михаил Николаевич"
+        },
+        {
+          "id": 14841,
+          "fullname": "Корнеенкова Анна Викторовна"
+        },
+        {
+          "id": 16331,
+          "fullname": "Охотников Денис Александрович"
+        },
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6302,
+      "fullname": "Организация ЭВМ",
+      "displayname": "Организация ЭВМ",
+      "shortname": "Организация ЭВМ",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15162,
+          "fullname": "Звонарева Галина Александровна"
+        },
+        {
+          "id": 16333,
+          "fullname": "Ходоровский Александр Зиновьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6303,
+      "fullname": "Основы инженерного творчества",
+      "displayname": "Основы инженерного творчества",
+      "shortname": "Основы инженерного творчества",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16330,
+          "fullname": "Ильин Валерий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6304,
+      "fullname": "Основы микропроцессорной техники",
+      "displayname": "Основы микропроцессорной техники",
+      "shortname": "Основы микропроцессорной техники",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16333,
+          "fullname": "Ходоровский Александр Зиновьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6305,
+      "fullname": "Основы обработки знаний",
+      "displayname": "Основы обработки знаний",
+      "shortname": "Основы обработки знаний",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16330,
+          "fullname": "Ильин Валерий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6306,
+      "fullname": "Прикладные задачи теории вероятностей",
+      "displayname": "Прикладные задачи теории вероятностей",
+      "shortname": "Прикладные задачи теории вероятностей",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880098,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6308,
+      "fullname": "Программная инженерия",
+      "displayname": "Программная инженерия",
+      "shortname": "Программная инженерия",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880099,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        },
+        {
+          "id": 56572,
+          "fullname": "Грабовский Михаил Николаевич"
+        },
+        {
+          "id": 56404,
+          "fullname": "Ратников Максим Олегович"
+        },
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6309,
+      "fullname": "Проектирование и архитектура программных систем",
+      "displayname": "Проектирование и архитектура программных систем",
+      "shortname": "Проектирование и архитектура программных систем",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880100,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69731,
+          "fullname": "Буянов Сергей Васильевич"
+        },
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        },
+        {
+          "id": 56572,
+          "fullname": "Грабовский Михаил Николаевич"
+        },
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6310,
+      "fullname": "Проектирование человеко-машинного интерфейса",
+      "displayname": "Проектирование человеко-машинного интерфейса",
+      "shortname": "Проектирование человеко-машинного интерфейса",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880101,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15166,
+          "fullname": "Мурсенков Павел Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6311,
+      "fullname": "Сети ЭВМ и средства коммуникации",
+      "displayname": "Сети ЭВМ и средства коммуникации",
+      "shortname": "Сети ЭВМ и средства коммуникации",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880102,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14841,
+          "fullname": "Корнеенкова Анна Викторовна"
+        },
+        {
+          "id": 15174,
+          "fullname": "Трембач Василий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6312,
+      "fullname": "Системная инженерия АСОИУ ЛА",
+      "displayname": "Системная инженерия АСОИУ ЛА",
+      "shortname": "Системная инженерия АСОИУ ЛА",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880103,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6313,
+      "fullname": "Системы искусственного интеллекта",
+      "displayname": "Системы искусственного интеллекта",
+      "shortname": "Системы искусственного интеллекта",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880104,
+      "summary": "<p>Даны принципы построения систем искусственного интеллекта, методы и модели представления знаний.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15131,
+          "fullname": "Игнатов Николай Анатольевич"
+        },
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6314,
+      "fullname": "Системы цифровой обработки сигналов",
+      "displayname": "Системы цифровой обработки сигналов",
+      "shortname": "Системы цифровой обработки сигналов",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880107,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15176,
+          "fullname": "Чебатко Марина Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6315,
+      "fullname": "Современные проблемы информатики и вычислительной техники",
+      "displayname": "Современные проблемы информатики и вычислительной техники",
+      "shortname": "Современные проблемы информатики и вычислительной техники",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880108,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15854,
+          "fullname": "Ким Роман Валерьевич"
+        },
+        {
+          "id": 56405,
+          "fullname": "Секретарев Виталий Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6318,
+      "fullname": "Супер-ЭВМ",
+      "displayname": "Супер-ЭВМ",
+      "shortname": "Супер-ЭВМ",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880109,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56572,
+          "fullname": "Грабовский Михаил Николаевич"
+        },
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6319,
+      "fullname": "Телекоммуникационные системы и сети",
+      "displayname": "Телекоммуникационные системы и сети",
+      "shortname": "Телекоммуникационные системы и сети",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880110,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15174,
+          "fullname": "Трембач Василий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6320,
+      "fullname": "Теория графов",
+      "displayname": "Теория графов",
+      "shortname": "Теория графов",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880111,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15158,
+          "fullname": "Волков Вадим Иосифович"
+        },
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6321,
+      "fullname": "Теория оптимального планирования и управления",
+      "displayname": "Теория оптимального планирования и управления",
+      "shortname": "Теория оптимального планирования и управления",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880112,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        },
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6326,
+      "fullname": "Теория случайных процессов (преп Кудрявцев)",
+      "displayname": "Теория случайных процессов (преп Кудрявцев)",
+      "shortname": "ТСП314",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880113,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6329,
+      "fullname": "Сетевые технологии",
+      "displayname": "Сетевые технологии",
+      "shortname": "Технологии Cisco",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880114,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14841,
+          "fullname": "Корнеенкова Анна Викторовна"
+        },
+        {
+          "id": 15166,
+          "fullname": "Мурсенков Павел Александрович"
+        },
+        {
+          "id": 20846,
+          "fullname": "Полтавский Дмитрий Сергеевич"
+        },
+        {
+          "id": 15174,
+          "fullname": "Трембач Василий Михайлович"
+        },
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6331,
+      "fullname": "Формальные методы в программной инженерии",
+      "displayname": "Формальные методы в программной инженерии",
+      "shortname": "Формальные методы в программной инженерии",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880116,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6333,
+      "fullname": "Функциональное программирование",
+      "displayname": "Функциональное программирование",
+      "shortname": "ФП314",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880117,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6334,
+      "fullname": "Элементы и узлы ЭВМ",
+      "displayname": "Элементы и узлы ЭВМ",
+      "shortname": "Элементы и узлы ЭВМ",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880118,
+      "summary": "<p>Вопросы к экзамену.   1.Основные требования к элементной базе. 2.Логическая схема И-НЕ. 3.Логическая схема ИЛИ-НЕ.4.Логическая схема И-ИЛИ-НЕ. 5.Синтез D-триггера( M-S).6. Синтез D-триггера (M-K-K). 7.Синтез синхронного R-Sтриггера. 8.Синтез R-S триггера( M-S). 9.Синтез J-K триггера. 10.Определить минимальное количества состояний для функции. 11.Провести разметку регулярного выражения. 12.Построить таблицу переходов для накапливающего сумматора. 13.Построить схему счетчика в коде 2 из5. 14. Построить преобразователь сигналов из кода Грея в двоичный. 15.Вычитающая пересчетная схема по mod10.  16.Мультиплексоры.  17. Демультиплексоры. 18 ПЛИС.Программируемые логические матрицы. 19.ПЛИСы. Программированная матричная логика. 20.ПЛИС.Табличная архитектура ( Lut). 21 Архитектуры микропроцессоров. 22.Построить минимальную схему для заданной функции. 23.Элементная база запоминающих устройств. 24.ОЗУ на базе D-триггеров. 25.Общие правила подчинения мест регулярного выражения.Примеры. 26.Элементы памяти статического ОЗУ. 27 Элементы памяти динамического ОЗУ.  28Флеш-память. 29..Основы проектирования на ПЛИС.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56404,
+          "fullname": "Ратников Максим Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6335,
+      "fullname": "Языки ассемблера",
+      "displayname": "Языки ассемблера",
+      "shortname": "Языки ассемблера",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880119,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        },
+        {
+          "id": 15134,
+          "fullname": "Прокимнова Татьяна Геннадиевна"
+        },
+        {
+          "id": 56404,
+          "fullname": "Ратников Максим Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6503,
+      "fullname": "Системы искусственного интеллекта (Трембач)",
+      "displayname": "Системы искусственного интеллекта (Трембач)",
+      "shortname": "Системы искусственного интеллекта (Трембач)",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880105,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        },
+        {
+          "id": 15174,
+          "fullname": "Трембач Василий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7091,
+      "fullname": "Базы данных (Прокимнова Т. Г.)",
+      "displayname": "Базы данных (Прокимнова Т. Г.)",
+      "shortname": "Курс: базы данных",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15134,
+          "fullname": "Прокимнова Татьяна Геннадиевна"
+        },
+        {
+          "id": 16334,
+          "fullname": "Родионов Альберт Александрович"
+        },
+        {
+          "id": 56405,
+          "fullname": "Секретарев Виталий Евгеньевич"
+        },
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        },
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7639,
+      "fullname": "ПЕРЕСДАЧИ ПО КАФ. 304",
+      "displayname": "ПЕРЕСДАЧИ ПО КАФ. 304",
+      "shortname": "Ликвидация задолженностей по каф. 304",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880073,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15153,
+          "fullname": "Алещенко Алла Степановна"
+        },
+        {
+          "id": 15154,
+          "fullname": "Аляутдин Роман Тимурович"
+        },
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        },
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15158,
+          "fullname": "Волков Вадим Иосифович"
+        },
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        },
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15130,
+          "fullname": "Ескин Владимир Иванович"
+        },
+        {
+          "id": 16329,
+          "fullname": "Жигалов Владимир Иванович"
+        },
+        {
+          "id": 15162,
+          "fullname": "Звонарева Галина Александровна"
+        },
+        {
+          "id": 14841,
+          "fullname": "Корнеенкова Анна Викторовна"
+        },
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        },
+        {
+          "id": 15165,
+          "fullname": "Мевис Алла Васильевна"
+        },
+        {
+          "id": 15166,
+          "fullname": "Мурсенков Павел Александрович"
+        },
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        },
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        },
+        {
+          "id": 15134,
+          "fullname": "Прокимнова Татьяна Геннадиевна"
+        },
+        {
+          "id": 15169,
+          "fullname": "Роговцев Алексей Аркадьевич"
+        },
+        {
+          "id": 15170,
+          "fullname": "Силаев Андрей Владимирович"
+        },
+        {
+          "id": 15171,
+          "fullname": "Силаева Татьяна Александровна"
+        },
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        },
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        },
+        {
+          "id": 15173,
+          "fullname": "Ткачев Олег Алексеевич"
+        },
+        {
+          "id": 15174,
+          "fullname": "Трембач Василий Михайлович"
+        },
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        },
+        {
+          "id": 15178,
+          "fullname": "Шаповалов Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7722,
+      "fullname": "ПРЕДДИПЛОМНАЯ ПРАКТИКА ПО КАФ. 304",
+      "displayname": "ПРЕДДИПЛОМНАЯ ПРАКТИКА ПО КАФ. 304",
+      "shortname": "ПП-304",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880097,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15153,
+          "fullname": "Алещенко Алла Степановна"
+        },
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        },
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        },
+        {
+          "id": 56572,
+          "fullname": "Грабовский Михаил Николаевич"
+        },
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        },
+        {
+          "id": 16329,
+          "fullname": "Жигалов Владимир Иванович"
+        },
+        {
+          "id": 15162,
+          "fullname": "Звонарева Галина Александровна"
+        },
+        {
+          "id": 15131,
+          "fullname": "Игнатов Николай Анатольевич"
+        },
+        {
+          "id": 16330,
+          "fullname": "Ильин Валерий Николаевич"
+        },
+        {
+          "id": 14841,
+          "fullname": "Корнеенкова Анна Викторовна"
+        },
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        },
+        {
+          "id": 15165,
+          "fullname": "Мевис Алла Васильевна"
+        },
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        },
+        {
+          "id": 16331,
+          "fullname": "Охотников Денис Александрович"
+        },
+        {
+          "id": 15134,
+          "fullname": "Прокимнова Татьяна Геннадиевна"
+        },
+        {
+          "id": 16334,
+          "fullname": "Родионов Альберт Александрович"
+        },
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        },
+        {
+          "id": 15171,
+          "fullname": "Силаева Татьяна Александровна"
+        },
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        },
+        {
+          "id": 15173,
+          "fullname": "Ткачев Олег Алексеевич"
+        },
+        {
+          "id": 15174,
+          "fullname": "Трембач Василий Михайлович"
+        },
+        {
+          "id": 16333,
+          "fullname": "Ходоровский Александр Зиновьевич"
+        },
+        {
+          "id": 15176,
+          "fullname": "Чебатко Марина Игоревна"
+        },
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        },
+        {
+          "id": 15178,
+          "fullname": "Шаповалов Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7726,
+      "fullname": "Практика М3О-311Б-19",
+      "displayname": "Практика М3О-311Б-19",
+      "shortname": "П, М3О-211Бк-18",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880085,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15158,
+          "fullname": "Волков Вадим Иосифович"
+        },
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7729,
+      "fullname": "Практика, группа М3О-324Бк-17",
+      "displayname": "Практика, группа М3О-324Бк-17",
+      "shortname": "П, М3О-324Бк-17",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880095,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15158,
+          "fullname": "Волков Вадим Иосифович"
+        },
+        {
+          "id": 15174,
+          "fullname": "Трембач Василий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7732,
+      "fullname": "Практика, группа М3О-124Бк-19",
+      "displayname": "Практика, группа М3О-124Бк-19",
+      "shortname": "П, М3О-124Бк-19",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880079,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7737,
+      "fullname": "Практика, группа М3О-111Б-19",
+      "displayname": "Практика, группа М3О-111Б-19",
+      "shortname": "П, М3О-111Б-19",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880077,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7740,
+      "fullname": "Практика, группа М3О-325Бк-17",
+      "displayname": "Практика, группа М3О-325Бк-17",
+      "shortname": "П, М3О-325Бк-17",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880096,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        },
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7741,
+      "fullname": "Практика, группа М3О-310Б-18",
+      "displayname": "Практика, группа М3О-310Б-18",
+      "shortname": "П, М3О-310Б-18",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880092,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15162,
+          "fullname": "Звонарева Галина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7742,
+      "fullname": "Практика, группа М3О-225Бк-18",
+      "displayname": "Практика, группа М3О-225Бк-18",
+      "shortname": "П, М3О-225Бк-18",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880088,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15165,
+          "fullname": "Мевис Алла Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7753,
+      "fullname": "Практика, группа М3О-311Бк-17",
+      "displayname": "Практика, группа М3О-311Бк-17",
+      "shortname": "П, М3О-311Бк-17",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880093,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15165,
+          "fullname": "Мевис Алла Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7755,
+      "fullname": "Практика, группа М3О-319Б-18",
+      "displayname": "Практика, группа М3О-319Б-18",
+      "shortname": "П, М3О-319Б-18",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880094,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        },
+        {
+          "id": 15173,
+          "fullname": "Ткачев Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7756,
+      "fullname": "Практика, группа М3О-119Бк-19",
+      "displayname": "Практика, группа М3О-119Бк-19",
+      "shortname": "П, М3О-119Бк-19",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880078,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7758,
+      "fullname": "Практика, группа М3О-208Б-18",
+      "displayname": "Практика, группа М3О-208Б-18",
+      "shortname": "П, М3О-208Б-18",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880082,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7760,
+      "fullname": "Практика, группа М3О-125Бк-19",
+      "displayname": "Практика, группа М3О-125Бк-19",
+      "shortname": "П, М3О-125Бк-19",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880080,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7765,
+      "fullname": "Практика, группа М3О-209Б-18",
+      "displayname": "Практика, группа М3О-209Б-18",
+      "shortname": "П, М3О-209Б-18",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880083,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15171,
+          "fullname": "Силаева Татьяна Александровна"
+        },
+        {
+          "id": 15178,
+          "fullname": "Шаповалов Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7768,
+      "fullname": "Практика, группа М3О-110Б-19",
+      "displayname": "Практика, группа М3О-110Б-19",
+      "shortname": "П, М3О-110Б-19",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880076,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15134,
+          "fullname": "Прокимнова Татьяна Геннадиевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7769,
+      "fullname": "Практика, группа М3О-109Б-19",
+      "displayname": "Практика, группа М3О-109Б-19",
+      "shortname": "П, М3О-109Б-19",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56405,
+          "fullname": "Секретарев Виталий Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7772,
+      "fullname": "Практика, группа М3О-309Б-17",
+      "displayname": "Практика, группа М3О-309Б-17",
+      "shortname": "П, М3О-309Б-17",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880091,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15171,
+          "fullname": "Силаева Татьяна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7774,
+      "fullname": "Практика, группа М3О-210Б-18",
+      "displayname": "Практика, группа М3О-210Б-18",
+      "shortname": "П, М3О-210Б-18",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880084,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15173,
+          "fullname": "Ткачев Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7775,
+      "fullname": "Практика, группа М3О-209Б-19",
+      "displayname": "Практика, группа М3О-209Б-19",
+      "shortname": "П, М3О-209Б-19",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880086,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15174,
+          "fullname": "Трембач Василий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7776,
+      "fullname": "Практика, группа М3О-224Бк-19",
+      "displayname": "Практика, группа М3О-224Бк-19",
+      "shortname": "П, М3О-224Бк-19",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880087,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15176,
+          "fullname": "Чебатко Марина Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7777,
+      "fullname": "Практика, группа М3О-107Б-19",
+      "displayname": "Практика, группа М3О-107Б-19",
+      "shortname": "П, М3О-107Б-19",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7778,
+      "fullname": "Практика, группа М3О-207Б-18",
+      "displayname": "Практика, группа М3О-207Б-18",
+      "shortname": "П, М3О-207Б-18",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880081,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7779,
+      "fullname": "Практика, группа М3О-308Б-17",
+      "displayname": "Практика, группа М3О-308Б-17",
+      "shortname": "П, М3О-308Б-17",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880090,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7780,
+      "fullname": "Практика, группа М3О-307Б-17",
+      "displayname": "Практика, группа М3О-307Б-17",
+      "shortname": "П, М3О-307Б-17",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880089,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8018,
+      "fullname": "старый ненужный курс",
+      "displayname": "старый ненужный курс",
+      "shortname": "старый ненужный курс",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        },
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15158,
+          "fullname": "Волков Вадим Иосифович"
+        },
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        },
+        {
+          "id": 56572,
+          "fullname": "Грабовский Михаил Николаевич"
+        },
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        },
+        {
+          "id": 15130,
+          "fullname": "Ескин Владимир Иванович"
+        },
+        {
+          "id": 16329,
+          "fullname": "Жигалов Владимир Иванович"
+        },
+        {
+          "id": 15162,
+          "fullname": "Звонарева Галина Александровна"
+        },
+        {
+          "id": 15163,
+          "fullname": "Ивашенцев Иван Владимирович"
+        },
+        {
+          "id": 15131,
+          "fullname": "Игнатов Николай Анатольевич"
+        },
+        {
+          "id": 16330,
+          "fullname": "Ильин Валерий Николаевич"
+        },
+        {
+          "id": 14841,
+          "fullname": "Корнеенкова Анна Викторовна"
+        },
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        },
+        {
+          "id": 15165,
+          "fullname": "Мевис Алла Васильевна"
+        },
+        {
+          "id": 15166,
+          "fullname": "Мурсенков Павел Александрович"
+        },
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        },
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        },
+        {
+          "id": 16331,
+          "fullname": "Охотников Денис Александрович"
+        },
+        {
+          "id": 15134,
+          "fullname": "Прокимнова Татьяна Геннадиевна"
+        },
+        {
+          "id": 16334,
+          "fullname": "Родионов Альберт Александрович"
+        },
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        },
+        {
+          "id": 15171,
+          "fullname": "Силаева Татьяна Александровна"
+        },
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        },
+        {
+          "id": 15173,
+          "fullname": "Ткачев Олег Алексеевич"
+        },
+        {
+          "id": 15174,
+          "fullname": "Трембач Василий Михайлович"
+        },
+        {
+          "id": 16333,
+          "fullname": "Ходоровский Александр Зиновьевич"
+        },
+        {
+          "id": 15176,
+          "fullname": "Чебатко Марина Игоревна"
+        },
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        },
+        {
+          "id": 15178,
+          "fullname": "Шаповалов Юрий Владимирович"
+        },
+        {
+          "id": 57494,
+          "fullname": "Новиков Сергей Александрович"
+        },
+        {
+          "id": 57488,
+          "fullname": "Посадский Алексей Игоревич"
+        },
+        {
+          "id": 57495,
+          "fullname": "Фетисов Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8461,
+      "fullname": "Заседание кафедры 304",
+      "displayname": "Заседание кафедры 304",
+      "shortname": "ЗК-304",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15153,
+          "fullname": "Алещенко Алла Степановна"
+        },
+        {
+          "id": 15154,
+          "fullname": "Аляутдин Роман Тимурович"
+        },
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        },
+        {
+          "id": 15158,
+          "fullname": "Волков Вадим Иосифович"
+        },
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        },
+        {
+          "id": 56572,
+          "fullname": "Грабовский Михаил Николаевич"
+        },
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        },
+        {
+          "id": 15130,
+          "fullname": "Ескин Владимир Иванович"
+        },
+        {
+          "id": 16329,
+          "fullname": "Жигалов Владимир Иванович"
+        },
+        {
+          "id": 15162,
+          "fullname": "Звонарева Галина Александровна"
+        },
+        {
+          "id": 15163,
+          "fullname": "Ивашенцев Иван Владимирович"
+        },
+        {
+          "id": 15854,
+          "fullname": "Ким Роман Валерьевич"
+        },
+        {
+          "id": 43213,
+          "fullname": "Клименко Александр Викторович"
+        },
+        {
+          "id": 14841,
+          "fullname": "Корнеенкова Анна Викторовна"
+        },
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        },
+        {
+          "id": 15165,
+          "fullname": "Мевис Алла Васильевна"
+        },
+        {
+          "id": 15166,
+          "fullname": "Мурсенков Павел Александрович"
+        },
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        },
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        },
+        {
+          "id": 16331,
+          "fullname": "Охотников Денис Александрович"
+        },
+        {
+          "id": 15134,
+          "fullname": "Прокимнова Татьяна Геннадиевна"
+        },
+        {
+          "id": 56404,
+          "fullname": "Ратников Максим Олегович"
+        },
+        {
+          "id": 15169,
+          "fullname": "Роговцев Алексей Аркадьевич"
+        },
+        {
+          "id": 16334,
+          "fullname": "Родионов Альберт Александрович"
+        },
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        },
+        {
+          "id": 56405,
+          "fullname": "Секретарев Виталий Евгеньевич"
+        },
+        {
+          "id": 15170,
+          "fullname": "Силаев Андрей Владимирович"
+        },
+        {
+          "id": 15171,
+          "fullname": "Силаева Татьяна Александровна"
+        },
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        },
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        },
+        {
+          "id": 15173,
+          "fullname": "Ткачев Олег Алексеевич"
+        },
+        {
+          "id": 15174,
+          "fullname": "Трембач Василий Михайлович"
+        },
+        {
+          "id": 16333,
+          "fullname": "Ходоровский Александр Зиновьевич"
+        },
+        {
+          "id": 15176,
+          "fullname": "Чебатко Марина Игоревна"
+        },
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9391,
+      "fullname": "Теория вычислительных процессов",
+      "displayname": "Теория вычислительных процессов",
+      "shortname": "Теория вычислительных процессов",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15158,
+          "fullname": "Волков Вадим Иосифович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9510,
+      "fullname": "Чек-чек",
+      "displayname": "Чек-чек",
+      "shortname": "Чек-чек",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880038,
+      "summary": "<p>Курс для проверок работы самой системы. Если оказались на него записанными, то ничего страшного: никаких последствий это за собой не повлечёт. Значит, так было нужно для тестирования той или иной опции LMS МАИ.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "scale.jpg",
+          "filepath": "/",
+          "filesize": 458773,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/477716/course/overviewfiles/scale.jpg",
+          "timemodified": 1603360315,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10057,
+      "fullname": "Повышение квалификации CISCO",
+      "displayname": "Повышение квалификации CISCO",
+      "shortname": "Повышение квалификации CISCO",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Заставка.jpg",
+          "filepath": "/",
+          "filesize": 174633,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/542467/course/overviewfiles/%D0%97%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0.jpg",
+          "timemodified": 1616046932,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10185,
+      "fullname": "Логическое программирование",
+      "displayname": "Логическое программирование",
+      "shortname": "Логическое программирование",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10762,
+      "fullname": "Экспертные системы бакалавры",
+      "displayname": "Экспертные системы бакалавры",
+      "shortname": "Экспертные системы",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880035,
+      "summary": "<p>весенний семестр 2021<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        },
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        },
+        {
+          "id": 15174,
+          "fullname": "Трембач Василий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10764,
+      "fullname": "Управление программными проектами",
+      "displayname": "Управление программными проектами",
+      "shortname": "Управление программными проектами",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880034,
+      "summary": "<p>весенний семестр 2021<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        },
+        {
+          "id": 56404,
+          "fullname": "Ратников Максим Олегович"
+        },
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11166,
+      "fullname": "Экспертные системы 20/21",
+      "displayname": "Экспертные системы 20/21",
+      "shortname": "Экспертные системы 20/21",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11264,
+      "fullname": "Системный анализ и исследование операций",
+      "displayname": "Системный анализ и исследование операций",
+      "shortname": "Системный анализ и исследование операций (25 дек)",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880032,
+      "summary": "<p>М3О-431Б-17<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15543,
+          "fullname": "Кузовкин Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11992,
+      "fullname": "Практика (3 курс, Брехов)",
+      "displayname": "Практика (3 курс, Брехов)",
+      "shortname": "Практика (3 курс, Брехов)",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12001,
+      "fullname": "Заседание методической комиссии по 09 группе",
+      "displayname": "Заседание методической комиссии по 09 группе",
+      "shortname": "Заседание методической комиссии по 09 группе",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880030,
+      "summary": "<p>Заседание методической комиссии по 09 группе.</p><p>16 апреля 2021 года, 16:00<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        },
+        {
+          "id": 9429,
+          "fullname": "Бутко Антон Олегович"
+        },
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        },
+        {
+          "id": 41,
+          "fullname": "Зеленова Марина Викторовна"
+        },
+        {
+          "id": 11421,
+          "fullname": "Кейно Павел Петрович"
+        },
+        {
+          "id": 14841,
+          "fullname": "Корнеенкова Анна Викторовна"
+        },
+        {
+          "id": 10997,
+          "fullname": "Костыкова Ольга Сергеевна"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 4415,
+          "fullname": "Кукушкин Дмитрий Юрьевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        },
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        },
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        },
+        {
+          "id": 15196,
+          "fullname": "Следков Юрий Германович"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        },
+        {
+          "id": 26,
+          "fullname": "Хорошко Леонид Леонидович"
+        },
+        {
+          "id": 15176,
+          "fullname": "Чебатко Марина Игоревна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12018,
+      "fullname": "Диплом (2022, Новиков)",
+      "displayname": "Диплом (2022, Новиков)",
+      "shortname": "Диплом (2022, Новиков)",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12045,
+      "fullname": "Защиты ВКР (кафедра 304)",
+      "displayname": "Защиты ВКР (кафедра 304)",
+      "shortname": "Защиты ВКР (кафедра 304)",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880029,
+      "summary": "<p>Защиты ВКР на кафедре 304 (бакалавриат и магистратура) 2020/2021 учебный год</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15153,
+          "fullname": "Алещенко Алла Степановна"
+        },
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        },
+        {
+          "id": 15158,
+          "fullname": "Волков Вадим Иосифович"
+        },
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        },
+        {
+          "id": 56572,
+          "fullname": "Грабовский Михаил Николаевич"
+        },
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        },
+        {
+          "id": 15130,
+          "fullname": "Ескин Владимир Иванович"
+        },
+        {
+          "id": 16329,
+          "fullname": "Жигалов Владимир Иванович"
+        },
+        {
+          "id": 15162,
+          "fullname": "Звонарева Галина Александровна"
+        },
+        {
+          "id": 15163,
+          "fullname": "Ивашенцев Иван Владимирович"
+        },
+        {
+          "id": 15854,
+          "fullname": "Ким Роман Валерьевич"
+        },
+        {
+          "id": 14841,
+          "fullname": "Корнеенкова Анна Викторовна"
+        },
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        },
+        {
+          "id": 15165,
+          "fullname": "Мевис Алла Васильевна"
+        },
+        {
+          "id": 15166,
+          "fullname": "Мурсенков Павел Александрович"
+        },
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        },
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        },
+        {
+          "id": 16331,
+          "fullname": "Охотников Денис Александрович"
+        },
+        {
+          "id": 15134,
+          "fullname": "Прокимнова Татьяна Геннадиевна"
+        },
+        {
+          "id": 56404,
+          "fullname": "Ратников Максим Олегович"
+        },
+        {
+          "id": 15169,
+          "fullname": "Роговцев Алексей Аркадьевич"
+        },
+        {
+          "id": 16334,
+          "fullname": "Родионов Альберт Александрович"
+        },
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        },
+        {
+          "id": 15170,
+          "fullname": "Силаев Андрей Владимирович"
+        },
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        },
+        {
+          "id": 15173,
+          "fullname": "Ткачев Олег Алексеевич"
+        },
+        {
+          "id": 15174,
+          "fullname": "Трембач Василий Михайлович"
+        },
+        {
+          "id": 16333,
+          "fullname": "Ходоровский Александр Зиновьевич"
+        },
+        {
+          "id": 15176,
+          "fullname": "Чебатко Марина Игоревна"
+        },
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12062,
+      "fullname": "Заседание каф. 304 (18 июня)",
+      "displayname": "Заседание каф. 304 (18 июня)",
+      "shortname": "Заседание 304 18.06",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12538,
+      "fullname": "Маршрутизация и коммутация (повышение квалификации, ФПК)",
+      "displayname": "Маршрутизация и коммутация (повышение квалификации, ФПК)",
+      "shortname": "Маршрутизация и коммутация (ФПК)",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12547,
+      "fullname": "Информационные базы данных в среде Oracle. Основы разработки и администрирования.",
+      "displayname": "Информационные базы данных в среде Oracle. Основы разработки и администрирования.",
+      "shortname": "Информационные базы данных в среде Oracle. Основы разработки и администрирования.",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15173,
+          "fullname": "Ткачев Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12753,
+      "fullname": "Информатика (4 ф-т, Чечиков Ю.Б.)",
+      "displayname": "Информатика (4 ф-т, Чечиков Ю.Б.)",
+      "shortname": "Информатика (4 ф-т, Чечиков Ю.Б.)",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56405,
+          "fullname": "Секретарев Виталий Евгеньевич"
+        },
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12965,
+      "fullname": "Диплом (Новиков П.В.)",
+      "displayname": "Диплом (Новиков П.В.)",
+      "shortname": "Диплом (Новиков П.В.)",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12980,
+      "fullname": "Диплом (Чечиков)",
+      "displayname": "Диплом (Чечиков)",
+      "shortname": "Диплом (Чечиков)",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13213,
+      "fullname": "Системы реального времени",
+      "displayname": "Системы реального времени",
+      "shortname": "Системы реального времени",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13214,
+      "fullname": "Логическое программирование 325-19",
+      "displayname": "Логическое программирование 325-19",
+      "shortname": "Логическое программирование 325-19",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13455,
+      "fullname": "Математическая логика (Малайзия) ",
+      "displayname": "Математическая логика (Малайзия) ",
+      "shortname": "Матлогика (Малайзия)",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15158,
+          "fullname": "Волков Вадим Иосифович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13462,
+      "fullname": "Программирование",
+      "displayname": "Программирование",
+      "shortname": "Прог304",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        },
+        {
+          "id": 56405,
+          "fullname": "Секретарев Виталий Евгеньевич"
+        },
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        },
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14341,
+      "fullname": "Web-технологии",
+      "displayname": "Web-технологии",
+      "shortname": "Web-технологии-23",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "447ec2d18b42006301073e985f2bb050.png",
+          "filepath": "/",
+          "filesize": 62475,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/963066/course/overviewfiles/447ec2d18b42006301073e985f2bb050.png",
+          "timemodified": 1702048703,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14342,
+      "fullname": "Проектирование драйверов",
+      "displayname": "Проектирование драйверов",
+      "shortname": "Проектирование-драйверов-23",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Безымянный.png",
+          "filepath": "/",
+          "filesize": 59103,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/963067/course/overviewfiles/%D0%91%D0%B5%D0%B7%D1%8B%D0%BC%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9.png",
+          "timemodified": 1702050141,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14343,
+      "fullname": "Web-программирование",
+      "displayname": "Web-программирование",
+      "shortname": "Web-программирование-23",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "grpc-implementation.png",
+          "filepath": "/",
+          "filesize": 82182,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/963068/course/overviewfiles/grpc-implementation.png",
+          "timemodified": 1702048999,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14597,
+      "fullname": "09.04.04-Э",
+      "displayname": "09.04.04-Э",
+      "shortname": "09.04.04-Э",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 13214,
+          "fullname": "Егорова Евгения Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14764,
+      "fullname": "Диплом 2024, Новиков",
+      "displayname": "Диплом 2024, Новиков",
+      "shortname": "Диплом 2024, Новиков",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14766,
+      "fullname": "к/р конструирование ПО",
+      "displayname": "к/р конструирование ПО",
+      "shortname": "КРКПО",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14861,
+      "fullname": "Управление данными и облачные технологии 2024",
+      "displayname": "Управление данными и облачные технологии 2024",
+      "shortname": "УДиОТ-2024",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15153,
+          "fullname": "Алещенко Алла Степановна"
+        },
+        {
+          "id": 43213,
+          "fullname": "Клименко Александр Викторович"
+        },
+        {
+          "id": 16331,
+          "fullname": "Охотников Денис Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14862,
+      "fullname": "Информационные системы 2024 – управление данными",
+      "displayname": "Информационные системы 2024 – управление данными",
+      "shortname": "ИС-2024 - УД",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15153,
+          "fullname": "Алещенко Алла Степановна"
+        },
+        {
+          "id": 43213,
+          "fullname": "Клименко Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15070,
+      "fullname": "Методическая и нормативная документация и стандарты научной деятельности при разработке ПО ",
+      "displayname": "Методическая и нормативная документация и стандарты научной деятельности при разработке ПО ",
+      "shortname": "МиНДиСНДпРПО 2025",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15082,
+      "fullname": "Тестовый курс",
+      "displayname": "Тестовый курс",
+      "shortname": "ШП",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20846,
+          "fullname": "Полтавский Дмитрий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15127,
+      "fullname": "Новиков П.В. Диплом 2025",
+      "displayname": "Новиков П.В. Диплом 2025",
+      "shortname": "Новиков П.В. Диплом 2025",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15150,
+      "fullname": "Летняя практика 2025 (Татарникова Е.М.)",
+      "displayname": "Летняя практика 2025 (Татарникова Е.М.)",
+      "shortname": "Летняя практика 2025",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15260,
+      "fullname": "Параллельное и конвеерное программирование",
+      "displayname": "Параллельное и конвеерное программирование",
+      "shortname": "Параллельное и конвеерное программирование",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "gpu-devotes-more-transistors-to-data-processing.png",
+          "filepath": "/",
+          "filesize": 24979,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1131260/course/overviewfiles/gpu-devotes-more-transistors-to-data-processing.png",
+          "timemodified": 1761677385,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15854,
+          "fullname": "Ким Роман Валерьевич"
+        },
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15521,
+      "fullname": "Методы оптимизации в САПР",
+      "displayname": "Методы оптимизации в САПР",
+      "shortname": "МО в САПР ",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56404,
+          "fullname": "Ратников Максим Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15761,
+      "fullname": "Разработка безопасных программных систем",
+      "displayname": "Разработка безопасных программных систем",
+      "shortname": "РБПС",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69731,
+          "fullname": "Буянов Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15793,
+      "fullname": "ИИ в профессиональной деятельности",
+      "displayname": "ИИ в профессиональной деятельности",
+      "shortname": "304_ИИвПД",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 110244,
+          "fullname": "Ерхова Варвара Андреевна"
+        },
+        {
+          "id": 110245,
+          "fullname": "Михайлов Николай Дмитриевич"
+        },
+        {
+          "id": 110243,
+          "fullname": "Назарова Любовь Витальевна"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15860,
+      "fullname": "Анализ защищённости, аудит и управление уязвимостями программного обеспечения",
+      "displayname": "Анализ защищённости, аудит и управление уязвимостями программного обеспечения",
+      "shortname": "АНАЗААУУУПО",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15881,
+      "fullname": "Компьютерные технологии (Филимонов И.А.)",
+      "displayname": "Компьютерные технологии (Филимонов И.А.)",
+      "shortname": "КТ (Филимонов)",
+      "categoryid": 215,
+      "categoryname": "Кафедра 304 «Вычислительные машины, системы и сети»",
+      "sortorder": 1880001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

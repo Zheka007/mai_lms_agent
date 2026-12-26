@@ -1,0 +1,59 @@
+{
+  "courses": [
+    {
+      "id": 8518,
+      "fullname": "Информационно-измерительные и управляющие системы",
+      "displayname": "Информационно-измерительные и управляющие системы",
+      "shortname": "Информационно-измерительные и управляющие системы 301",
+      "categoryid": 480,
+      "categoryname": "Аспирантура",
+      "sortorder": 1830002,
+      "summary": "<h4>Аспирантура 3 курс.</h4>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 15113,
+          "fullname": "Можаев Виктор Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8536,
+      "fullname": "Основы подготовки диссертации",
+      "displayname": "Основы подготовки диссертации",
+      "shortname": "Основы подготовки диссертации",
+      "categoryid": 480,
+      "categoryname": "Аспирантура",
+      "sortorder": 1830001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15120,
+          "fullname": "Рыбников Сергей Игорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

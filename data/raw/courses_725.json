@@ -1,0 +1,693 @@
+{
+  "courses": [
+    {
+      "id": 14940,
+      "fullname": "Иностранный язык в профессиональной деятельности",
+      "displayname": "Иностранный язык в профессиональной деятельности",
+      "shortname": "Иностранный язык в профессиональной деятельности",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14941,
+      "fullname": "Межкультурные коммуникации",
+      "displayname": "Межкультурные коммуникации",
+      "shortname": "Межкультурные коммуникации (24.05.01)",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14943,
+      "fullname": "Управление проектами",
+      "displayname": "Управление проектами",
+      "shortname": "Управление проектами (24.05.01)",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14944,
+      "fullname": "Теория подобия и планирования эксперимента",
+      "displayname": "Теория подобия и планирования эксперимента",
+      "shortname": "Теория подобия и планирования эксперимента",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14945,
+      "fullname": "Системный анализ",
+      "displayname": "Системный анализ",
+      "shortname": "Системный анализ (24.05.01)",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14946,
+      "fullname": "Научный семинар по технической эксплуатации летательных аппаратов и двигателей",
+      "displayname": "Научный семинар по технической эксплуатации летательных аппаратов и двигателей",
+      "shortname": "Научный семинар по технической эксплуатации летательных аппаратов и двигателей",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        },
+        {
+          "id": 47749,
+          "fullname": "Николаев Илья Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14947,
+      "fullname": "Управление качеством в эксплуатации и ремонте",
+      "displayname": "Управление качеством в эксплуатации и ремонте",
+      "shortname": "Управление качеством в эксплуатации и ремонте",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14948,
+      "fullname": "Научно-исследовательская работа",
+      "displayname": "Научно-исследовательская работа",
+      "shortname": "Научно-исследовательская работа (24.05.01)",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14949,
+      "fullname": "Технологическая практика",
+      "displayname": "Технологическая практика",
+      "shortname": "Технологическая практика",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14950,
+      "fullname": "Искусственный интеллект в двигательных и энергетических установках",
+      "displayname": "Искусственный интеллект в двигательных и энергетических установках",
+      "shortname": "Искусственный интеллект в двигательных и энергетических установках",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14951,
+      "fullname": "Педагогика и психология",
+      "displayname": "Педагогика и психология",
+      "shortname": "Педагогика и психология",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14952,
+      "fullname": "Математическое моделирование сложных технических систем",
+      "displayname": "Математическое моделирование сложных технических систем",
+      "shortname": "Математическое моделирование сложных технических систем",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33413,
+          "fullname": "Алпатов Иван Владимирович"
+        },
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14953,
+      "fullname": "Поддержание летной годности и обеспечение безопасности полетов",
+      "displayname": "Поддержание летной годности и обеспечение безопасности полетов",
+      "shortname": "Поддержание летной годности и обеспечение безопасности полетов",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14954,
+      "fullname": "Конструкция и надежность ГТД",
+      "displayname": "Конструкция и надежность ГТД",
+      "shortname": "Конструкция и надежность ГТД",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19540,
+          "fullname": "Селиверстов Сергей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14955,
+      "fullname": "Технологии ремонта деталей и узлов ГТД",
+      "displayname": "Технологии ремонта деталей и узлов ГТД",
+      "shortname": "Технологии ремонта деталей и узлов ГТД",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        },
+        {
+          "id": 47749,
+          "fullname": "Николаев Илья Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14957,
+      "fullname": "Эксплуатационная практика",
+      "displayname": "Эксплуатационная практика",
+      "shortname": "Эксплуатационная практика (24.05.01)",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14958,
+      "fullname": "Технологические исследования и испытания",
+      "displayname": "Технологические исследования и испытания",
+      "shortname": "Технологические исследования и испытания",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        },
+        {
+          "id": 64203,
+          "fullname": "Савушкина Светлана Вячеславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14959,
+      "fullname": "Теория и расчет ГТД",
+      "displayname": "Теория и расчет ГТД",
+      "shortname": "Теория и расчет ГТД",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        },
+        {
+          "id": 19540,
+          "fullname": "Селиверстов Сергей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14960,
+      "fullname": "Системы автоматического управления ГТД",
+      "displayname": "Системы автоматического управления ГТД",
+      "shortname": "Системы автоматического управления ГТД",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14962,
+      "fullname": "Ремонт и доводка роторов ГТД",
+      "displayname": "Ремонт и доводка роторов ГТД",
+      "shortname": "Ремонт и доводка роторов ГТД",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18981,
+          "fullname": "Дворяк Павел Анатольевич"
+        },
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14963,
+      "fullname": "Организация процессов и процедуры в эксплуатации и ремонте",
+      "displayname": "Организация процессов и процедуры в эксплуатации и ремонте",
+      "shortname": "Организация процессов и процедуры в эксплуатации и ремонте",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64305,
+          "fullname": "Асланян Ирина Рудиковна"
+        },
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14964,
+      "fullname": "Проектно-технологическая практика",
+      "displayname": "Проектно-технологическая практика",
+      "shortname": "Проектно-технологическая практика (24.05.01)",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14965,
+      "fullname": "Имитационное моделирование технологических процессов",
+      "displayname": "Имитационное моделирование технологических процессов",
+      "shortname": "Имитационное моделирование технологических процессов",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33413,
+          "fullname": "Алпатов Иван Владимирович"
+        },
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14966,
+      "fullname": "Испытания ГТД/Испытания ДЛА",
+      "displayname": "Испытания ГТД/Испытания ДЛА",
+      "shortname": "Испытания ГТД/ДЛА",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19540,
+          "fullname": "Селиверстов Сергей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14969,
+      "fullname": "Диагностика и технический контроль состояния ГТД в эксплуатации",
+      "displayname": "Диагностика и технический контроль состояния ГТД в эксплуатации",
+      "shortname": "Диагностика и технический контроль состояниямГТД в эксплуатации",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        },
+        {
+          "id": 9256,
+          "fullname": "Курицына Виктория Викторовна"
+        },
+        {
+          "id": 19540,
+          "fullname": "Селиверстов Сергей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14973,
+      "fullname": "Преддипломная практика",
+      "displayname": "Преддипломная практика",
+      "shortname": "Преддипломная практика (24.05.01)",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14996,
+      "fullname": "Перспективные технологии производства роторов",
+      "displayname": "Перспективные технологии производства роторов",
+      "shortname": "Перспективные технологии производства роторов(25.04.01)",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18981,
+          "fullname": "Дворяк Павел Анатольевич"
+        },
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14997,
+      "fullname": "Лазерные аддитивные технологии в машиностроении",
+      "displayname": "Лазерные аддитивные технологии в машиностроении",
+      "shortname": "Лазерные аддитивные технологии в машиностроении (25.04.01)",
+      "categoryid": 725,
+      "categoryname": "25.04.01",
+      "sortorder": 1370001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        },
+        {
+          "id": 19540,
+          "fullname": "Селиверстов Сергей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

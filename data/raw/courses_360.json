@@ -1,0 +1,59 @@
+{
+  "courses": [
+    {
+      "id": 7925,
+      "fullname": "Государственная итоговая аттестация",
+      "displayname": "Государственная итоговая аттестация",
+      "shortname": "ГИА(409Б)",
+      "categoryid": 360,
+      "categoryname": "Кафедра 409Б\t\"Информатика и информационные технологии\"",
+      "sortorder": 2620001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56514,
+          "fullname": "Васильев Геннадий Иннокентьевич"
+        },
+        {
+          "id": 57452,
+          "fullname": "Гордеев Геннадий Алексеевич"
+        },
+        {
+          "id": 57448,
+          "fullname": "Демочкина Оксана Ивановна"
+        },
+        {
+          "id": 16308,
+          "fullname": "Михайлов Юрий Федорович"
+        },
+        {
+          "id": 16309,
+          "fullname": "Нижниковский Владимир Степанович"
+        },
+        {
+          "id": 57449,
+          "fullname": "Саликов Андрей Геннадьевич"
+        },
+        {
+          "id": 57460,
+          "fullname": "Смуров Сергей Владимирович"
+        },
+        {
+          "id": 16315,
+          "fullname": "Стрельчук Сергей Григорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

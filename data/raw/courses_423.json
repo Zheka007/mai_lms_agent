@@ -1,0 +1,815 @@
+{
+  "courses": [
+    {
+      "id": 7083,
+      "fullname": "ВЕСНА 26 Методы планирования эксперимента",
+      "displayname": "ВЕСНА 26 Методы планирования эксперимента",
+      "shortname": "МПЭ",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360028,
+      "summary": "<p>Методы планирования эксперимента<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 9326,
+          "fullname": "Власенко Артём Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7084,
+      "fullname": "ВЕСНА 26 Моделирование конструкций и технологических процессов производства электронных средств",
+      "displayname": "ВЕСНА 26 Моделирование конструкций и технологических процессов производства электронных средств",
+      "shortname": "МКиТППЭС",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360027,
+      "summary": "<p>Моделирование конструкций и технологических процессов производства электронных средств<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 9326,
+          "fullname": "Власенко Артём Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7087,
+      "fullname": "ВЕСНА 26 Особенности разработки устройств радиолокационных систем",
+      "displayname": "ВЕСНА 26 Особенности разработки устройств радиолокационных систем",
+      "shortname": "ОРУ РЛС",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360026,
+      "summary": "<p>Особенности разработки устройств радиолокационных систем<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 17258,
+          "fullname": "Гвоздарев Роман Сергеевич"
+        },
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7088,
+      "fullname": "осень 25 пус Микро- и нанотехнологии",
+      "displayname": "осень 25 пус Микро- и нанотехнологии",
+      "shortname": "МиН(КТЭС)",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360025,
+      "summary": "<p>Микро- и нанотехнологии<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        },
+        {
+          "id": 45,
+          "fullname": "Епанешникова Ирина Кириковна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7089,
+      "fullname": "ВЕСНА 26 Техническая электродинамика",
+      "displayname": "ВЕСНА 26 Техническая электродинамика",
+      "shortname": "ТЭ",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360024,
+      "summary": "<p>Техническая электродинамика<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        },
+        {
+          "id": 17260,
+          "fullname": "Климов Константин Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7090,
+      "fullname": "ВЕСНА 26 Современные проблемы проектирования и технологии электронных средств",
+      "displayname": "ВЕСНА 26 Современные проблемы проектирования и технологии электронных средств",
+      "shortname": "СППиТЭС",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360023,
+      "summary": "<p>Современные проблемы проектирования и технологии электронных средств<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 17277,
+          "fullname": "Крючков Василий Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10022,
+      "fullname": "ВЕСНА 26 Современные технологии сборочных производств радиоэлектронных средств",
+      "displayname": "ВЕСНА 26 Современные технологии сборочных производств радиоэлектронных средств",
+      "shortname": "СТСПРЭС",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360022,
+      "summary": "<p>Дисциплина \"Современные технологии сборочных производств радиоэлектронных средств\"<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        },
+        {
+          "id": 17014,
+          "fullname": "Кубрин Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10024,
+      "fullname": "ВЕСНА 26 Технологии технологического бизнеса и стартапов",
+      "displayname": "ВЕСНА 26 Технологии технологического бизнеса и стартапов",
+      "shortname": "ТТБиС",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360021,
+      "summary": "<p>Технологии технологического бизнеса и стартапов<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        },
+        {
+          "id": 56390,
+          "fullname": "Истомина Наталья Леонидовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10025,
+      "fullname": "осень 25 пус Стратегический анализ направлений инновационного развития высокотехнологических предприятиях",
+      "displayname": "осень 25 пус Стратегический анализ направлений инновационного развития высокотехнологических предприятиях",
+      "shortname": "САНИРВПх",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360020,
+      "summary": "<p>Технологии создания интеллектуальных интегрированных производств<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        },
+        {
+          "id": 9243,
+          "fullname": "Дворецкий Виктор Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10026,
+      "fullname": "осень 25 пус Информационные технологии проектирования электронных средств",
+      "displayname": "осень 25 пус Информационные технологии проектирования электронных средств",
+      "shortname": "ИТПЭС25",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360019,
+      "summary": "<p>Моделирование бизнес процессов и основа предпринимательства<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10614,
+          "fullname": "Воронин Павел Александрович"
+        },
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10142,
+      "fullname": "ВЕСНА 26 Программирование цифровых устройств электронных средств",
+      "displayname": "ВЕСНА 26 Программирование цифровых устройств электронных средств",
+      "shortname": "ПЦУЭС КТЭС",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        },
+        {
+          "id": 17277,
+          "fullname": "Крючков Василий Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10143,
+      "fullname": "Конструирование РЭС В26",
+      "displayname": "Конструирование РЭС В26",
+      "shortname": "АТПЭС",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17258,
+          "fullname": "Гвоздарев Роман Сергеевич"
+        },
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10640,
+      "fullname": "Техническая электродинамика В26 ",
+      "displayname": "Техническая электродинамика В26 ",
+      "shortname": "СИТПЭС",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        },
+        {
+          "id": 9326,
+          "fullname": "Власенко Артём Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10641,
+      "fullname": "Программируемая элементная база В26",
+      "displayname": "Программируемая элементная база В26",
+      "shortname": "СтПРЭС",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10701,
+      "fullname": "Цифровое производство электронных модулей В26",
+      "displayname": "Цифровое производство электронных модулей В26",
+      "shortname": "ТРЭСНП",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10702,
+      "fullname": "Технологии РЭС нового поколения В26",
+      "displayname": "Технологии РЭС нового поколения В26",
+      "shortname": "КРЭС 317",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10703,
+      "fullname": "осень 25 пус Технологии создания интеллектуальных интегрированных производств",
+      "displayname": "осень 25 пус Технологии создания интеллектуальных интегрированных производств",
+      "shortname": " ТСИИПв",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10704,
+      "fullname": "Моделирование бизнес-процессов высокотехнологичного предприятия В26 ",
+      "displayname": "Моделирование бизнес-процессов высокотехнологичного предприятия В26 ",
+      "shortname": "ПРЭС 317",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10705,
+      "fullname": "Технология создания IT-приложений цифровой трансформации высокотехнологичных предприятий В26",
+      "displayname": "Технология создания IT-приложений цифровой трансформации высокотехнологичных предприятий В26",
+      "shortname": "IT VR 317",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10706,
+      "fullname": "осень 25 пус Автоматизация технологических процессов",
+      "displayname": "осень 25 пус Автоматизация технологических процессов",
+      "shortname": "АТП25",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10707,
+      "fullname": "осень 25 пус Искусственный интеллект в радиоэлектронике",
+      "displayname": "осень 25 пус Искусственный интеллект в радиоэлектронике",
+      "shortname": "ИИ в РЭ",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50766,
+          "fullname": "Белевцев Андрей Михайлович"
+        },
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        },
+        {
+          "id": 9243,
+          "fullname": "Дворецкий Виктор Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10709,
+      "fullname": "ВЕСНА 26 Итоговая гос. аттестация",
+      "displayname": "ВЕСНА 26 Итоговая гос. аттестация",
+      "shortname": "ИГА КТЭС 317",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17257,
+          "fullname": "Бендерский Геннадий Петрович"
+        },
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10710,
+      "fullname": "ВЕСНА 26 Проектно-технологическая практика",
+      "displayname": "ВЕСНА 26 Проектно-технологическая практика",
+      "shortname": "ПТП КТЭС 317",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10711,
+      "fullname": "ВЕСНА 26 Научно-исследовательская работа",
+      "displayname": "ВЕСНА 26 Научно-исследовательская работа",
+      "shortname": "НИР КТЭС 317",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        },
+        {
+          "id": 17014,
+          "fullname": "Кубрин Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10712,
+      "fullname": "ВЕСНА 26 Педагогическая практика",
+      "displayname": "ВЕСНА 26 Педагогическая практика",
+      "shortname": "ПедПр КТЭС 317",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        },
+        {
+          "id": 17014,
+          "fullname": "Кубрин Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10713,
+      "fullname": "ВЕСНА 26 Преддипломная практика",
+      "displayname": "ВЕСНА 26 Преддипломная практика",
+      "shortname": "ПрДП КТЭС 317",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50766,
+          "fullname": "Белевцев Андрей Михайлович"
+        },
+        {
+          "id": 10614,
+          "fullname": "Воронин Павел Александрович"
+        },
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13327,
+      "fullname": "осень 25 пус Материалы для создания радиоэлектронных комплексов нового поколения",
+      "displayname": "осень 25 пус Материалы для создания радиоэлектронных комплексов нового поколения",
+      "shortname": "МдСРЭКНП",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13501,
+          "fullname": "Бухаров Сергей Викторович"
+        },
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13351,
+      "fullname": "осень 25 пус Современные проблемы радиоэлектроники",
+      "displayname": "осень 25 пус Современные проблемы радиоэлектроники",
+      "shortname": "СПРЭ",
+      "categoryid": 423,
+      "categoryname": "Магистратура (КТЭС)",
+      "sortorder": 2360001,
+      "summary": "<p>Современные проблемы инноватики<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50766,
+          "fullname": "Белевцев Андрей Михайлович"
+        },
+        {
+          "id": 9243,
+          "fullname": "Дворецкий Виктор Васильевич"
+        },
+        {
+          "id": 186,
+          "fullname": "Дрягин Иван Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

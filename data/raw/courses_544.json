@@ -1,0 +1,39 @@
+{
+  "courses": [
+    {
+      "id": 10732,
+      "fullname": "Общевоенная подготовка 3 семестр 042600",
+      "displayname": "Общевоенная подготовка 3 семестр 042600",
+      "shortname": "ОВП 3с 042600",
+      "categoryid": 544,
+      "categoryname": "3 семестр",
+      "sortorder": 5600001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 85004,
+          "fullname": "Колягин Дмитрий Александрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

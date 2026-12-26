@@ -1,0 +1,55 @@
+{
+  "courses": [
+    {
+      "id": 12505,
+      "fullname": "Физическая культура (спортивные секции) 21/22",
+      "displayname": "Физическая культура (спортивные секции) 21/22",
+      "shortname": "ФК(СС)21/22",
+      "categoryid": 44,
+      "categoryname": "Кафедра «Экономика и управление»",
+      "sortorder": 4880002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13351,
+          "fullname": "Боброва Ольга Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12506,
+      "fullname": "Физическая культура (спортивные секции) Ступино 21/22",
+      "displayname": "Физическая культура (спортивные секции) Ступино 21/22",
+      "shortname": "ФК (СС)",
+      "categoryid": 44,
+      "categoryname": "Кафедра «Экономика и управление»",
+      "sortorder": 4880001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9325,
+          "fullname": "Лисовский Иван Антонович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

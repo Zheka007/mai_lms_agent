@@ -1,0 +1,2976 @@
+{
+  "courses": [
+    {
+      "id": 6278,
+      "fullname": "Информационные технологии (Малайзия)",
+      "displayname": "Информационные технологии (Малайзия)",
+      "shortname": "ИТ304 (Малайзия)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6298,
+      "fullname": "Нейрокомпьютерные системы",
+      "displayname": "Нейрокомпьютерные системы",
+      "shortname": "Нейрокомпьютерные системы",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890097,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15176,
+          "fullname": "Чебатко Марина Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6300,
+      "fullname": "Объектно-ориентированное программирование [ООП-23]",
+      "displayname": "Объектно-ориентированное программирование [ООП-23]",
+      "shortname": "Объектно-ориентированное программирование [ООП-23]",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890073,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        },
+        {
+          "id": 15163,
+          "fullname": "Ивашенцев Иван Владимирович"
+        },
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        },
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        },
+        {
+          "id": 56405,
+          "fullname": "Секретарев Виталий Евгеньевич"
+        },
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        },
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6307,
+      "fullname": "Программирование на языке высокого уровня",
+      "displayname": "Программирование на языке высокого уровня",
+      "shortname": "Программирование на языке высокого уровня",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890099,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        },
+        {
+          "id": 15163,
+          "fullname": "Ивашенцев Иван Владимирович"
+        },
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        },
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        },
+        {
+          "id": 16331,
+          "fullname": "Охотников Денис Александрович"
+        },
+        {
+          "id": 15134,
+          "fullname": "Прокимнова Татьяна Геннадиевна"
+        },
+        {
+          "id": 15169,
+          "fullname": "Роговцев Алексей Аркадьевич"
+        },
+        {
+          "id": 56405,
+          "fullname": "Секретарев Виталий Евгеньевич"
+        },
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6317,
+      "fullname": "Алгоритмы и обработка данных ",
+      "displayname": "Алгоритмы и обработка данных ",
+      "shortname": "Алгоритмы и обработка данных",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890100,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Алгоритмы.cleaned.jpg",
+          "filepath": "/",
+          "filesize": 25173,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/229158/course/overviewfiles/%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC%D1%8B.cleaned.jpg",
+          "timemodified": 1762861253,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        },
+        {
+          "id": 15163,
+          "fullname": "Ивашенцев Иван Владимирович"
+        },
+        {
+          "id": 14841,
+          "fullname": "Корнеенкова Анна Викторовна"
+        },
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        },
+        {
+          "id": 56405,
+          "fullname": "Секретарев Виталий Евгеньевич"
+        },
+        {
+          "id": 15170,
+          "fullname": "Силаев Андрей Владимирович"
+        },
+        {
+          "id": 15171,
+          "fullname": "Силаева Татьяна Александровна"
+        },
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8918,
+      "fullname": "Методы оптимизации в САПР",
+      "displayname": "Методы оптимизации в САПР",
+      "shortname": "Методы оптимизации в САПР",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890096,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69731,
+          "fullname": "Буянов Сергей Васильевич"
+        },
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9074,
+      "fullname": "Управление данными и облачные технологии",
+      "displayname": "Управление данными и облачные технологии",
+      "shortname": "Управление данными и облачные технологии (Алещенко)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890095,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15153,
+          "fullname": "Алещенко Алла Степановна"
+        },
+        {
+          "id": 16331,
+          "fullname": "Охотников Денис Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9076,
+      "fullname": "Аналитическое моделирование",
+      "displayname": "Аналитическое моделирование",
+      "shortname": "Аналитическое моделирование",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890094,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        },
+        {
+          "id": 15166,
+          "fullname": "Мурсенков Павел Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9077,
+      "fullname": "Моделирование систем",
+      "displayname": "Моделирование систем",
+      "shortname": "Моделирование систем (Брехов)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890093,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        },
+        {
+          "id": 15166,
+          "fullname": "Мурсенков Павел Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9079,
+      "fullname": "Дискретная математика (Волков)",
+      "displayname": "Дискретная математика (Волков)",
+      "shortname": "Дискретная математика (Волков)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890092,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15158,
+          "fullname": "Волков Вадим Иосифович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9082,
+      "fullname": "Дискретная математика (Ескин)",
+      "displayname": "Дискретная математика (Ескин)",
+      "shortname": "Дискретная математика (Ескин)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890091,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15130,
+          "fullname": "Ескин Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9083,
+      "fullname": "Вычислительные машины, системы и сети [старый]",
+      "displayname": "Вычислительные машины, системы и сети [старый]",
+      "shortname": "Вычислительные машины, системы и сети [старый] ",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890090,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9085,
+      "fullname": "Защита информации",
+      "displayname": "Защита информации",
+      "shortname": "Защита информации (Машкин)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890089,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9086,
+      "fullname": "Компьютерная графика",
+      "displayname": "Компьютерная графика",
+      "shortname": "Компьютерная графика (304)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890088,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15153,
+          "fullname": "Алещенко Алла Степановна"
+        },
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9088,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "Информатика (бакалавриат)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890087,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        },
+        {
+          "id": 15854,
+          "fullname": "Ким Роман Валерьевич"
+        },
+        {
+          "id": 15165,
+          "fullname": "Мевис Алла Васильевна"
+        },
+        {
+          "id": 15134,
+          "fullname": "Прокимнова Татьяна Геннадиевна"
+        },
+        {
+          "id": 56405,
+          "fullname": "Секретарев Виталий Евгеньевич"
+        },
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9089,
+      "fullname": "Технологии программирования",
+      "displayname": "Технологии программирования",
+      "shortname": "Технологии программирования",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890086,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15165,
+          "fullname": "Мевис Алла Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9090,
+      "fullname": "Технология разработки программного обеспечения",
+      "displayname": "Технология разработки программного обеспечения",
+      "shortname": "Технология разработки программного обеспечения",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890085,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56572,
+          "fullname": "Грабовский Михаил Николаевич"
+        },
+        {
+          "id": 15163,
+          "fullname": "Ивашенцев Иван Владимирович"
+        },
+        {
+          "id": 15165,
+          "fullname": "Мевис Алла Васильевна"
+        },
+        {
+          "id": 15134,
+          "fullname": "Прокимнова Татьяна Геннадиевна"
+        },
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9091,
+      "fullname": "Введение в специальность",
+      "displayname": "Введение в специальность",
+      "shortname": "Введение в специальность (Офицеров)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890084,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9093,
+      "fullname": "Проектирование АСОИУ ЛА",
+      "displayname": "Проектирование АСОИУ ЛА",
+      "shortname": "Проектирование АСОИУ ЛА",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890083,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        },
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9094,
+      "fullname": "Сети ЭВМ и телекоммуникации",
+      "displayname": "Сети ЭВМ и телекоммуникации",
+      "shortname": "Сети ЭВМ и телекоммуникации",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890082,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14841,
+          "fullname": "Корнеенкова Анна Викторовна"
+        },
+        {
+          "id": 20846,
+          "fullname": "Полтавский Дмитрий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9095,
+      "fullname": "Микропроцессорные системы",
+      "displayname": "Микропроцессорные системы",
+      "shortname": "Микропроцессорные системы",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890081,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15166,
+          "fullname": "Мурсенков Павел Александрович"
+        },
+        {
+          "id": 16333,
+          "fullname": "Ходоровский Александр Зиновьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9096,
+      "fullname": "Основы схемотехники",
+      "displayname": "Основы схемотехники",
+      "shortname": "Основы схемотехники",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890080,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15166,
+          "fullname": "Мурсенков Павел Александрович"
+        },
+        {
+          "id": 16333,
+          "fullname": "Ходоровский Александр Зиновьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9098,
+      "fullname": "Теория автоматов и формальных языков",
+      "displayname": "Теория автоматов и формальных языков",
+      "shortname": "Теория автоматов и формальных языков",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890079,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 16333,
+          "fullname": "Ходоровский Александр Зиновьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9409,
+      "fullname": "Конструирование программного обеспечения",
+      "displayname": "Конструирование программного обеспечения",
+      "shortname": "Конструирование ПО",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890078,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        },
+        {
+          "id": 56572,
+          "fullname": "Грабовский Михаил Николаевич"
+        },
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        },
+        {
+          "id": 56404,
+          "fullname": "Ратников Максим Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9411,
+      "fullname": "Верификация и валидация программных систем",
+      "displayname": "Верификация и валидация программных систем",
+      "shortname": "Верификация и валидация ПС",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890077,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 69731,
+          "fullname": "Буянов Сергей Васильевич"
+        },
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9439,
+      "fullname": "Компьютерные технологии",
+      "displayname": "Компьютерные технологии",
+      "shortname": "Компьютерные технологии (304)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890076,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        },
+        {
+          "id": 15854,
+          "fullname": "Ким Роман Валерьевич"
+        },
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        },
+        {
+          "id": 15134,
+          "fullname": "Прокимнова Татьяна Геннадиевна"
+        },
+        {
+          "id": 56405,
+          "fullname": "Секретарев Виталий Евгеньевич"
+        },
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        },
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9440,
+      "fullname": "Эргономика и интерактивные системы АСОИУ",
+      "displayname": "Эргономика и интерактивные системы АСОИУ",
+      "shortname": "Эргономика и интерактивные системы АСОИУ",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15134,
+          "fullname": "Прокимнова Татьяна Геннадиевна"
+        },
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9443,
+      "fullname": "Архитектуры вычислительных систем",
+      "displayname": "Архитектуры вычислительных систем",
+      "shortname": "Архитектуры вычислительных систем",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9444,
+      "fullname": "Архитектуры вычислительных систем",
+      "displayname": "Архитектуры вычислительных систем",
+      "shortname": "Архитектуры вычислительных систем (304)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "Конспект по ОЭВМ.docx",
+          "filepath": "/",
+          "filesize": 9374369,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/476964/course/summary/%D0%9A%D0%BE%D0%BD%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%BF%D0%BE%20%D0%9E%D0%AD%D0%92%D0%9C.docx",
+          "timemodified": 1726408054,
+          "mimetype": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 16329,
+          "fullname": "Жигалов Владимир Иванович"
+        },
+        {
+          "id": 15162,
+          "fullname": "Звонарева Галина Александровна"
+        },
+        {
+          "id": 14841,
+          "fullname": "Корнеенкова Анна Викторовна"
+        },
+        {
+          "id": 15166,
+          "fullname": "Мурсенков Павел Александрович"
+        },
+        {
+          "id": 16333,
+          "fullname": "Ходоровский Александр Зиновьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9468,
+      "fullname": "Интерфейсы периферийных устройств",
+      "displayname": "Интерфейсы периферийных устройств",
+      "shortname": "Интерфейсы периферийных устройств",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890098,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15166,
+          "fullname": "Мурсенков Павел Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9484,
+      "fullname": "Параллельное программирование",
+      "displayname": "Параллельное программирование",
+      "shortname": "Параллельное программирование",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15854,
+          "fullname": "Ким Роман Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9486,
+      "fullname": "Построение регрессионных моделей",
+      "displayname": "Построение регрессионных моделей",
+      "shortname": "Построение регрессионных моделей",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890070,
+      "summary": "<p>aka \"Планирование эксперимента\", дисциплина по выбору</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15130,
+          "fullname": "Ескин Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9490,
+      "fullname": "Проектирование драйверов",
+      "displayname": "Проектирование драйверов",
+      "shortname": "Проектирование драйверов",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15154,
+          "fullname": "Аляутдин Роман Тимурович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9494,
+      "fullname": "Системное программное обеспечение",
+      "displayname": "Системное программное обеспечение",
+      "shortname": "Системное программное обеспечение (304)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890068,
+      "summary": "<p>Данный курс является прямым продолжение курса \"\"Операционные системы\"</p><p>В рамках данного курса рассматриваются вопросы, связанные с различными алгоритмами планирования процессов (вопросы связанные с выбором процесса, который будет переходить из состояние готовности в состояние исполнения)  и управления менеджером памяти (вопросы выбора замещаемой страницы) и правила работы с устройствами. Кроме того в обзорном виде рассматриваются вопросы работы конвейера центрального процессора, большое внимание уделяется ООО-ядру и технологиям gyperthreading. И вопросы виртуализации операционных систем.</p><p>В рамках курса планируется выполнение двух лабораторных работ, связанных с конкретными алгоритмами управления ресурсами в операционной системе.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "fefcd2.jpg",
+          "filepath": "/",
+          "filesize": 69525,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/477629/course/overviewfiles/fefcd2.jpg",
+          "timemodified": 1608198778,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        },
+        {
+          "id": 15162,
+          "fullname": "Звонарева Галина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9495,
+      "fullname": "Системный анализ",
+      "displayname": "Системный анализ",
+      "shortname": "Системный анализ (304)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "заставка.png",
+          "filepath": "/",
+          "filesize": 156249,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/477633/course/overviewfiles/%D0%B7%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0.png",
+          "timemodified": 1608207742,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        },
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9497,
+      "fullname": "Теория языков программирования и трансляции",
+      "displayname": "Теория языков программирования и трансляции",
+      "shortname": "Теория языков программирования и трансляции",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16329,
+          "fullname": "Жигалов Владимир Иванович"
+        },
+        {
+          "id": 15231,
+          "fullname": "Сулаков Андрей Сергеевич"
+        },
+        {
+          "id": 15157,
+          "fullname": "Брехов Олег Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9656,
+      "fullname": "Программирование на языке высокого уровня (Чебатко)",
+      "displayname": "Программирование на языке высокого уровня (Чебатко)",
+      "shortname": "Программирование на ЯВУ (Чебатко)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15163,
+          "fullname": "Ивашенцев Иван Владимирович"
+        },
+        {
+          "id": 15176,
+          "fullname": "Чебатко Марина Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10753,
+      "fullname": "Конструирование компиляторов",
+      "displayname": "Конструирование компиляторов",
+      "shortname": "Конструирование компиляторов",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890063,
+      "summary": "<p><span style=\"font-size:0.9375rem;\">весенний семестр 2021</span><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16331,
+          "fullname": "Охотников Денис Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10755,
+      "fullname": "Программирование",
+      "displayname": "Программирование",
+      "shortname": "Программирование",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890062,
+      "summary": "<p>весенний семестр 2021<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        },
+        {
+          "id": 16331,
+          "fullname": "Охотников Денис Александрович"
+        },
+        {
+          "id": 15169,
+          "fullname": "Роговцев Алексей Аркадьевич"
+        },
+        {
+          "id": 56405,
+          "fullname": "Секретарев Виталий Евгеньевич"
+        },
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        },
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10756,
+      "fullname": "Случайные процессы и статистические технологии",
+      "displayname": "Случайные процессы и статистические технологии",
+      "shortname": "Случайные процессы и статистические технологии",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890061,
+      "summary": "<p>весенний семестр 2021<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15130,
+          "fullname": "Ескин Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10757,
+      "fullname": "Системы автоматизированного проектирования",
+      "displayname": "Системы автоматизированного проектирования",
+      "shortname": "Системы автоматизир. проектирования",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10758,
+      "fullname": "Теория принятия решений",
+      "displayname": "Теория принятия решений",
+      "shortname": "Теория прин. решений",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890059,
+      "summary": "<p><span>весенний семестр 2021</span><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        },
+        {
+          "id": 15138,
+          "fullname": "Титов Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10759,
+      "fullname": "Системы массового обслуживания",
+      "displayname": "Системы массового обслуживания",
+      "shortname": "Системы массового обслуживания",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890058,
+      "summary": "<p>весенний семестр 2021<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15130,
+          "fullname": "Ескин Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10761,
+      "fullname": "Встраиваемые вычислительные системы (бакалавриат)",
+      "displayname": "Встраиваемые вычислительные системы (бакалавриат)",
+      "shortname": "Встраиваемые вычислительные системы (бакалавриат)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890056,
+      "summary": "<p>весенний семестр 2021<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 56572,
+          "fullname": "Грабовский Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11162,
+      "fullname": "Производственная практика 20/21 3 курс",
+      "displayname": "Производственная практика 20/21 3 курс",
+      "shortname": "Производственная практика 20/21 3 курс",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11164,
+      "fullname": "Системы автоматизированного проектирования 20/21",
+      "displayname": "Системы автоматизированного проектирования 20/21",
+      "shortname": "Системы автоматизированного проектирования 20/21",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11165,
+      "fullname": "Теория принятия решений 20/21",
+      "displayname": "Теория принятия решений 20/21",
+      "shortname": "Теория принятия решений 20/21",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15135,
+          "fullname": "Романов Олег Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11927,
+      "fullname": "Технологии Cisco (лабораторные, 407, 408, 410)",
+      "displayname": "Технологии Cisco (лабораторные, 407, 408, 410)",
+      "shortname": "Технологии Cisco (лабораторные, 407, 408, 410)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12038,
+      "fullname": "Алгоритмические языки и программирование (л/р 104Б)",
+      "displayname": "Алгоритмические языки и программирование (л/р 104Б)",
+      "shortname": "Алгоритмические языки и программирование (л/р 104Б)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15163,
+          "fullname": "Ивашенцев Иван Владимирович"
+        },
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12078,
+      "fullname": "Практика 119 (Новиков П.В.)",
+      "displayname": "Практика 119 (Новиков П.В.)",
+      "shortname": "Практика 119 (Новиков П.В.)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12079,
+      "fullname": "Практика 308 (Новиков П.В.)",
+      "displayname": "Практика 308 (Новиков П.В.)",
+      "shortname": "Практика 308 (Новиков П.В.)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12080,
+      "fullname": "Практика 219 (Ткачев О.А.)",
+      "displayname": "Практика 219 (Ткачев О.А.)",
+      "shortname": "Практика 219 (Ткачев О.А.)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15173,
+          "fullname": "Ткачев Олег Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12175,
+      "fullname": "Управление данными и облачные технологии 2021/2022",
+      "displayname": "Управление данными и облачные технологии 2021/2022",
+      "shortname": "УДиОТ-21/22",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12187,
+      "fullname": "Вычислительные машины, системы и сети",
+      "displayname": "Вычислительные машины, системы и сети",
+      "shortname": "Вычислительные машины, системы и сети",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15162,
+          "fullname": "Звонарева Галина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12202,
+      "fullname": "Математическое программирование 2021/2022",
+      "displayname": "Математическое программирование 2021/2022",
+      "shortname": "Матпрог-21/22",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12205,
+      "fullname": "Технология разработки программного обеспечения 2021/2022",
+      "displayname": "Технология разработки программного обеспечения 2021/2022",
+      "shortname": "ТРПО-21/22",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        },
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12295,
+      "fullname": "Технологии программирования 2021/2022",
+      "displayname": "Технологии программирования 2021/2022",
+      "shortname": "Техпрог-21/22",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12426,
+      "fullname": "Информатика и компьютерные технологии (Малайзия) 2021/2022",
+      "displayname": "Информатика и компьютерные технологии (Малайзия) 2021/2022",
+      "shortname": "Информатика и компьютерные технологии (Малайзия) 2021/2022",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12487,
+      "fullname": "Дискретная математика (Малайзия) 2021/2022",
+      "displayname": "Дискретная математика (Малайзия) 2021/2022",
+      "shortname": "Дискретная математика (Малайзия) 2021/2022",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15158,
+          "fullname": "Волков Вадим Иосифович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12752,
+      "fullname": "Информатика (2021/2022, Чечиков Ю.Б., 3 ф-т, 1 курс)",
+      "displayname": "Информатика (2021/2022, Чечиков Ю.Б., 3 ф-т, 1 курс)",
+      "shortname": "Информатика (2021/2022, Чечиков Ю.Б.)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        },
+        {
+          "id": 56405,
+          "fullname": "Секретарев Виталий Евгеньевич"
+        },
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        },
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12759,
+      "fullname": "Программирование 2021/2022",
+      "displayname": "Программирование 2021/2022",
+      "shortname": "Программирование 2021/2022",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        },
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12804,
+      "fullname": "Вычислительные системы (л/р)",
+      "displayname": "Вычислительные системы (л/р)",
+      "shortname": "Вычислительные системы (л/р)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12835,
+      "fullname": "Информатика (3 ф-т, 2 курс)",
+      "displayname": "Информатика (3 ф-т, 2 курс)",
+      "shortname": "Информатика (3 ф-т, 2 курс)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        },
+        {
+          "id": 56405,
+          "fullname": "Секретарев Виталий Евгеньевич"
+        },
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12886,
+      "fullname": "Курсовая (М3О-225Б-20, Новиков)",
+      "displayname": "Курсовая (М3О-225Б-20, Новиков)",
+      "shortname": "Курсовая (М3О-225Б-20, Новиков)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12887,
+      "fullname": "Лабораторная 2 (М6О-210Б-20)",
+      "displayname": "Лабораторная 2 (М6О-210Б-20)",
+      "shortname": "Лабораторная 2 (М6О-210Б-20)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12967,
+      "fullname": "Системы искусственного интеллекта",
+      "displayname": "Системы искусственного интеллекта",
+      "shortname": "СИИ",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        },
+        {
+          "id": 15174,
+          "fullname": "Трембач Василий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13212,
+      "fullname": "Управление проектами",
+      "displayname": "Управление проектами",
+      "shortname": "Управление пpоектами ",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13456,
+      "fullname": "Программирование (Малайзия)",
+      "displayname": "Программирование (Малайзия)",
+      "shortname": "Программирование (Малайзия)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15161,
+          "fullname": "Дмитриева Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13463,
+      "fullname": "Алгоритмические языки и программирование 104, 105",
+      "displayname": "Алгоритмические языки и программирование 104, 105",
+      "shortname": "АЯП304",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13473,
+      "fullname": "Практика 225",
+      "displayname": "Практика 225",
+      "shortname": "Практика 225",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13503,
+      "fullname": "Тестирование по сетям (кафедра 304)",
+      "displayname": "Тестирование по сетям (кафедра 304)",
+      "shortname": "Тестирование по сетям (кафедра 304)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 14841,
+          "fullname": "Корнеенкова Анна Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13772,
+      "fullname": "Введение в профессиональную деятельность",
+      "displayname": "Введение в профессиональную деятельность",
+      "shortname": "Введение в профессиональную деятельность",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13782,
+      "fullname": "Дискретная математика и математическая логика",
+      "displayname": "Дискретная математика и математическая логика",
+      "shortname": "Дисмат и матлогика",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Hypercubeorder.svg.png",
+          "filepath": "/",
+          "filesize": 125019,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/790675/course/overviewfiles/Hypercubeorder.svg.png",
+          "timemodified": 1703273804,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13214,
+          "fullname": "Егорова Евгения Кирилловна"
+        },
+        {
+          "id": 68706,
+          "fullname": "Максимов Евгений Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13791,
+      "fullname": "Гагарин ВКРБ",
+      "displayname": "Гагарин ВКРБ",
+      "shortname": "Гагарин ВКРБ",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15160,
+          "fullname": "Гагарин Андрей Петрович"
+        },
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13816,
+      "fullname": "Компьютерная графика (л/р, Максимов)",
+      "displayname": "Компьютерная графика (л/р, Максимов)",
+      "shortname": "Компьютерная графика (л/р, Максимов)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 44585,
+          "fullname": "Максимов Алексей Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13817,
+      "fullname": "Нейрокомпьютерные системы",
+      "displayname": "Нейрокомпьютерные системы",
+      "shortname": "Нейрокомп. системы ",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56403,
+          "fullname": "Офицеров Владимир Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13836,
+      "fullname": "Курсовая работа Архитектура ЭВМ (Корнеенкова А.В.)",
+      "displayname": "Курсовая работа Архитектура ЭВМ (Корнеенкова А.В.)",
+      "shortname": "Курсовая работа Архитектура ЭВМ (Корнеенкова А.В.)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14841,
+          "fullname": "Корнеенкова Анна Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13996,
+      "fullname": "Теория графов",
+      "displayname": "Теория графов",
+      "shortname": "Теория графoв ",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890023,
+      "summary": "где-то ехидно улыбается Иммануил Кант<br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "tild3435-6239-4664-b065-646431363561__knigsbergmatthusmerian165011[1].jpg",
+          "filepath": "/",
+          "filesize": 346252,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/869551/course/overviewfiles/tild3435-6239-4664-b065-646431363561__knigsbergmatthusmerian165011%5B1%5D.jpg",
+          "timemodified": 1677589648,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        },
+        {
+          "id": 13214,
+          "fullname": "Егорова Евгения Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14077,
+      "fullname": "Диплом Новиков 2023",
+      "displayname": "Диплом Новиков 2023",
+      "shortname": "Диплом Новиков 2023",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14308,
+      "fullname": "Управление данными",
+      "displayname": "Управление данными",
+      "shortname": "УД-23/24",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890021,
+      "summary": "<p>группы М3О-208Бки-22, М3О-209Б-22, М3О-210Б-22, М3О-211Б-22, М3О-219Бк-22, М3О-225Бк-22</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15153,
+          "fullname": "Алещенко Алла Степановна"
+        },
+        {
+          "id": 20833,
+          "fullname": "Ведьманов Илья Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14494,
+      "fullname": "Технологическая практика",
+      "displayname": "Технологическая практика",
+      "shortname": "Техн. практика",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15133,
+          "fullname": "Машкин Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14646,
+      "fullname": "Низкоуровневая архитектура программного обеспечения",
+      "displayname": "Низкоуровневая архитектура программного обеспечения",
+      "shortname": "НАПО",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20847,
+          "fullname": "Самохвалов Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14750,
+      "fullname": "Мультимедиа",
+      "displayname": "Мультимедиа",
+      "shortname": "Мультимедиа",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16329,
+          "fullname": "Жигалов Владимир Иванович"
+        },
+        {
+          "id": 43213,
+          "fullname": "Клименко Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14765,
+      "fullname": "Программирование М3О-225Бк-22",
+      "displayname": "Программирование М3О-225Бк-22",
+      "shortname": "Программирование 225Бк",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890017,
+      "summary": "<p>Программирование М3О-225Бк-22<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14772,
+      "fullname": "Программирование 107",
+      "displayname": "Программирование 107",
+      "shortname": "Программирование 107",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890016,
+      "summary": "<p>Татарникова Елена Михайловна <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14811,
+      "fullname": "Летняя практика 2024",
+      "displayname": "Летняя практика 2024",
+      "shortname": "Летняя практика 2024",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890015,
+      "summary": "<p>209, 211, 308<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15099,
+      "fullname": "Языки описания аппаратного обеспечения",
+      "displayname": "Языки описания аппаратного обеспечения",
+      "shortname": "Языки описания аппаратного обеспечения",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56947,
+          "fullname": "Парфенюк Дмитрий Александрович"
+        },
+        {
+          "id": 56404,
+          "fullname": "Ратников Максим Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15100,
+      "fullname": "Верификация и валидация",
+      "displayname": "Верификация и валидация",
+      "shortname": "Верификация и валидация",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56404,
+          "fullname": "Ратников Максим Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15143,
+      "fullname": "Практика 2025 (3 курс, Звонарева Г.А., Филимонов И.А.)))0)",
+      "displayname": "Практика 2025 (3 курс, Звонарева Г.А., Филимонов И.А.)))0)",
+      "shortname": "Практика 2025 (3 курс)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15162,
+          "fullname": "Звонарева Галина Александровна"
+        },
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15144,
+      "fullname": " Практика 2025 (2 курс, Давыдкина Е.А.)",
+      "displayname": " Практика 2025 (2 курс, Давыдкина Е.А.)",
+      "shortname": " Практика 2025 (2 курс, Давыдкина Е.А.)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15344,
+      "fullname": "Проектная деятельность (Жигалов В.И., группа 247)",
+      "displayname": "Проектная деятельность (Жигалов В.И., группа 247)",
+      "shortname": "Проектная деятельность (Жигалов В.И., группа 247)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16329,
+          "fullname": "Жигалов Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15472,
+      "fullname": "Архитектура вычислительных систем (курсовая работа, Жигалов В.И.)",
+      "displayname": "Архитектура вычислительных систем (курсовая работа, Жигалов В.И.)",
+      "shortname": "АВСКР",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16329,
+          "fullname": "Жигалов Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15506,
+      "fullname": "Теория вычислительных процессов",
+      "displayname": "Теория вычислительных процессов",
+      "shortname": "ТВП",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69731,
+          "fullname": "Буянов Сергей Васильевич"
+        },
+        {
+          "id": 68706,
+          "fullname": "Максимов Евгений Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15507,
+      "fullname": "Нейрокомпьютерные системы",
+      "displayname": "Нейрокомпьютерные системы",
+      "shortname": "НКС",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69731,
+          "fullname": "Буянов Сергей Васильевич"
+        },
+        {
+          "id": 68706,
+          "fullname": "Максимов Евгений Дмитриевич"
+        },
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        },
+        {
+          "id": 15153,
+          "fullname": "Алещенко Алла Степановна"
+        },
+        {
+          "id": 73878,
+          "fullname": "Мороз Анастасия Ивановна"
+        },
+        {
+          "id": 15174,
+          "fullname": "Трембач Василий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15548,
+      "fullname": "Теоретические основы информатики (Филимонов И.А.)",
+      "displayname": "Теоретические основы информатики (Филимонов И.А.)",
+      "shortname": "Теоретические основы информатики ",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15639,
+      "fullname": "Учебная практика (Филимонов И.А.)",
+      "displayname": "Учебная практика (Филимонов И.А.)",
+      "shortname": "УПФИА",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20849,
+          "fullname": "Филимонов Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15646,
+      "fullname": "Моделирование (Клименко А.В., 325Б-23)",
+      "displayname": "Моделирование (Клименко А.В., 325Б-23)",
+      "shortname": "Мод325",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43213,
+          "fullname": "Клименко Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15647,
+      "fullname": "Схемотехника (Клименко А.В., 247БВ-24)",
+      "displayname": "Схемотехника (Клименко А.В., 247БВ-24)",
+      "shortname": "СТ-247",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43213,
+          "fullname": "Клименко Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15648,
+      "fullname": "Программирование (Клименко А.В., 107БВ-25)",
+      "displayname": "Программирование (Клименко А.В., 107БВ-25)",
+      "shortname": "Прог-107",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43213,
+          "fullname": "Клименко Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15655,
+      "fullname": "Практика 2026 (Е.М. Татарникова)",
+      "displayname": "Практика 2026 (Е.М. Татарникова)",
+      "shortname": "Практика 2026 (Е.М. Татарникова)",
+      "categoryid": 488,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1890001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15137,
+          "fullname": "Татарникова Елена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

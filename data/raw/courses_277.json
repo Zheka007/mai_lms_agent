@@ -1,0 +1,263 @@
+{
+  "courses": [
+    {
+      "id": 9,
+      "fullname": "Философия",
+      "displayname": "Философия",
+      "shortname": "Философия",
+      "categoryid": 277,
+      "categoryname": "Кафедра 917 «Философия»",
+      "sortorder": 3630001,
+      "summary": "<p>Философия представляет собой фундаментально академическую дисциплину в системе высшего образования.</p>\n<div></div>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "jpg.png",
+          "filepath": "/",
+          "filesize": 4358619,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/181/course/overviewfiles/jpg.png",
+          "timemodified": 1584607443,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9409,
+          "fullname": "Колганов Сергей Витальевич"
+        },
+        {
+          "id": 13499,
+          "fullname": "Петруня Олег Эдуардович"
+        },
+        {
+          "id": 16878,
+          "fullname": "Безклубая Светлана Александровна"
+        },
+        {
+          "id": 16844,
+          "fullname": "Волкова Нина Петровна"
+        },
+        {
+          "id": 11428,
+          "fullname": "Глухов Петр Сергеевич"
+        },
+        {
+          "id": 16845,
+          "fullname": "Горчакова Галина Евгеньевна"
+        },
+        {
+          "id": 16846,
+          "fullname": "Грановский Виктор Владимирович"
+        },
+        {
+          "id": 16847,
+          "fullname": "Иванов Михаил Алексеевич"
+        },
+        {
+          "id": 16869,
+          "fullname": "Квон Даниил Андреевич"
+        },
+        {
+          "id": 16848,
+          "fullname": "Крянев Владимир Юрьевич"
+        },
+        {
+          "id": 16873,
+          "fullname": "Матыцин Александр Анатольевич"
+        },
+        {
+          "id": 16850,
+          "fullname": "Моторина Любовь Евстафьевна"
+        },
+        {
+          "id": 56331,
+          "fullname": "Нетребская Ольга Николаевна"
+        },
+        {
+          "id": 16852,
+          "fullname": "Ожигова Людмила Иринарховна"
+        },
+        {
+          "id": 16853,
+          "fullname": "Павлова Татьяна Петровна"
+        },
+        {
+          "id": 16855,
+          "fullname": "Цвык Ирина Вячеславовна"
+        },
+        {
+          "id": 17316,
+          "fullname": "Чиндин Игорь Викторович"
+        },
+        {
+          "id": 16856,
+          "fullname": "Шевцов Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "itk",
+        "manual",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 678,
+      "fullname": "Курс в разработке",
+      "displayname": "Курс в разработке",
+      "shortname": "П 2 Б ФиСК",
+      "categoryid": 277,
+      "categoryname": "Кафедра 917 «Философия»",
+      "sortorder": 3630004,
+      "summary": "Курс в разработке<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16869,
+          "fullname": "Квон Даниил Андреевич"
+        },
+        {
+          "id": 16871,
+          "fullname": "Крутов Александр Владимирович"
+        },
+        {
+          "id": 16875,
+          "fullname": "Рыбаков Андрей Вячеславович"
+        },
+        {
+          "id": 50481,
+          "fullname": "Широков Олег Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1416,
+      "fullname": "История и философия науки",
+      "displayname": "История и философия науки",
+      "shortname": "ИиФН",
+      "categoryid": 277,
+      "categoryname": "Кафедра 917 «Философия»",
+      "sortorder": 3630005,
+      "summary": "Аспирантура.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 35048,
+          "fullname": "Гребенникова Татьяна Леонтьевна"
+        },
+        {
+          "id": 9409,
+          "fullname": "Колганов Сергей Витальевич"
+        },
+        {
+          "id": 13499,
+          "fullname": "Петруня Олег Эдуардович"
+        },
+        {
+          "id": 16848,
+          "fullname": "Крянев Владимир Юрьевич"
+        },
+        {
+          "id": 16850,
+          "fullname": "Моторина Любовь Евстафьевна"
+        },
+        {
+          "id": 16853,
+          "fullname": "Павлова Татьяна Петровна"
+        },
+        {
+          "id": 69401,
+          "fullname": "Тюменцев Андрей Юрьевич"
+        },
+        {
+          "id": 16855,
+          "fullname": "Цвык Ирина Вячеславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1470,
+      "fullname": "Геополитика",
+      "displayname": "Геополитика",
+      "shortname": "Геополитика ФиСК",
+      "categoryid": 277,
+      "categoryname": "Кафедра 917 «Философия»",
+      "sortorder": 3630003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9409,
+          "fullname": "Колганов Сергей Витальевич"
+        },
+        {
+          "id": 13499,
+          "fullname": "Петруня Олег Эдуардович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 3940,
+      "fullname": "Курс Влияние гуманитарной образовательной среды на качество инженерно-технического образования в вузе",
+      "displayname": "Курс Влияние гуманитарной образовательной среды на качество инженерно-технического образования в вузе",
+      "shortname": "Ф 517",
+      "categoryid": 277,
+      "categoryname": "Кафедра 917 «Философия»",
+      "sortorder": 3630002,
+      "summary": "<p>Курс повышения квалификации преподавателей</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16878,
+          "fullname": "Безклубая Светлана Александровна"
+        },
+        {
+          "id": 10998,
+          "fullname": "Варфоломеев Максим Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

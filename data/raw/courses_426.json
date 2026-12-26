@@ -1,0 +1,284 @@
+{
+  "courses": [
+    {
+      "id": 4150,
+      "fullname": "Analog electronics",
+      "displayname": "Analog electronics",
+      "shortname": "Analog electronics (301b)",
+      "categoryid": 426,
+      "categoryname": "Control Systems and Computer Science in Engineering",
+      "sortorder": 370011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4151,
+      "fullname": "Digital microelectronics and fundamentals of microprocessor technology",
+      "displayname": "Digital microelectronics and fundamentals of microprocessor technology",
+      "shortname": "Digital microelectronics and fundamentals of microprocessor technology (301b)",
+      "categoryid": 426,
+      "categoryname": "Control Systems and Computer Science in Engineering",
+      "sortorder": 370010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4152,
+      "fullname": "Electronics design",
+      "displayname": "Electronics design",
+      "shortname": "Designing electronic components (220bki)",
+      "categoryid": 426,
+      "categoryname": "Control Systems and Computer Science in Engineering",
+      "sortorder": 370009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4153,
+      "fullname": "Theoretical foundations of electrical engineering",
+      "displayname": "Theoretical foundations of electrical engineering",
+      "shortname": "Theoretical foundations of electrical engineering (309b)",
+      "categoryid": 426,
+      "categoryname": "Control Systems and Computer Science in Engineering",
+      "sortorder": 370008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14848,
+          "fullname": "Кириллов Владимир Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 7166,
+      "fullname": "Sensors Technology",
+      "displayname": "Sensors Technology",
+      "shortname": "Sensors Technology",
+      "categoryid": 426,
+      "categoryname": "Control Systems and Computer Science in Engineering",
+      "sortorder": 370007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7167,
+      "fullname": "Avionics Systems Design",
+      "displayname": "Avionics Systems Design",
+      "shortname": "Avionics Systems Design",
+      "categoryid": 426,
+      "categoryname": "Control Systems and Computer Science in Engineering",
+      "sortorder": 370006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15116,
+          "fullname": "Неретин Евгений Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7168,
+      "fullname": "Modeling electronic devices of control systems",
+      "displayname": "Modeling electronic devices of control systems",
+      "shortname": "Modeling electronic devices of control systems",
+      "categoryid": 426,
+      "categoryname": "Control Systems and Computer Science in Engineering",
+      "sortorder": 370005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15193,
+          "fullname": "Крючков Василий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7183,
+      "fullname": "Devices and methods of measurement",
+      "displayname": "Devices and methods of measurement",
+      "shortname": "Devices and methods of measurement 320",
+      "categoryid": 426,
+      "categoryname": "Control Systems and Computer Science in Engineering",
+      "sortorder": 370004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 15222,
+          "fullname": "Вышков Юрий Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7184,
+      "fullname": "Digital Automatic Control System Theory",
+      "displayname": "Digital Automatic Control System Theory",
+      "shortname": "Digital Automatic Control System Theory",
+      "categoryid": 426,
+      "categoryname": "Control Systems and Computer Science in Engineering",
+      "sortorder": 370003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7236,
+      "fullname": "Designing electronic components",
+      "displayname": "Designing electronic components",
+      "shortname": "Designing electronic components 311",
+      "categoryid": 426,
+      "categoryname": "Control Systems and Computer Science in Engineering",
+      "sortorder": 370002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8217,
+      "fullname": "Algorithmic Languages and Programming (Practice) ",
+      "displayname": "Algorithmic Languages and Programming (Practice) ",
+      "shortname": "AlgLP",
+      "categoryid": 426,
+      "categoryname": "Control Systems and Computer Science in Engineering",
+      "sortorder": 370001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

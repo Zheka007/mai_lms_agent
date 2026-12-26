@@ -1,0 +1,996 @@
+{
+  "courses": [
+    {
+      "id": 144,
+      "fullname": "Дискретная математика (4) 1 сем",
+      "displayname": "Дискретная математика (4) 1 сем",
+      "shortname": "ДМ1С 4 Б ЭИИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810006,
+      "summary": "Дисциплина \"Дискретная математика\" (4 з.е.): Множества и функции.Элементы комбинаторики.Бинарные отношения.Порядковые структуры.Элементы общей алгебры.Графы.Математическая логика.Ориентированные графы.Элементы сетевого планирования.<br />\n<br />\n<br />\n<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 145,
+      "fullname": "Дифференциальные уравнения (8)",
+      "displayname": "Дифференциальные уравнения (8)",
+      "shortname": "Диф.ур(8)",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810010,
+      "summary": "Дисциплина \"Дифференциальные уравнения\" (8 з.е.): <br />\n<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 147,
+      "fullname": "Основы информатики (2) 1 сем",
+      "displayname": "Основы информатики (2) 1 сем",
+      "shortname": "ОИ1С 2 Б ЭИИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810030,
+      "summary": "Дисциплина \"Основы информатики\" (5 з.е.):  основные понятия и методы теории информатики и кодирования. общая характеристика процессов сбора, передачи, обработки и накопления информации;  технические средства реализации информационных процессов;  программные средства реализации информационных процессов.<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 148,
+      "fullname": "Комплексный анализ (3)",
+      "displayname": "Комплексный анализ (3)",
+      "shortname": "Комп.ан.(3)",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810016,
+      "summary": "Дисциплина \"Комплексный анализ\" (3 з.е.): <br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 149,
+      "fullname": "Компьютерная графика (5)",
+      "displayname": "Компьютерная графика (5)",
+      "shortname": "КГ 5 Б ЭиИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810017,
+      "summary": "Дисциплина \"Компьютерная графика\" (5 з.е.): Целью освоения дисциплины (модуля) является освоение возможностей<br />\nавтоматизации процесса разработки проектной и конструкторской документации. Одной<br />\nиз главных целей преподавания курса является обучение пользователя, владеющего<br />\nосновными навыками работы на персональном компьютере, работе с графическими<br />\nпакетами. При этом возможно обучение, как основам работы, так и повышение<br />\nпрофессионального мастерства. Не менее важной целью является также создание у<br />\nбудущего специалиста базы для дальнейшего самостоятельного освоения им сложных<br />\nграфических пакетов и применения их в различных областях, связанных с компьютерной<br />\nграфикой и дизайном. ",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 150,
+      "fullname": "Компьютерные сети (5)",
+      "displayname": "Компьютерные сети (5)",
+      "shortname": "КС 5 Б ЭиИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810018,
+      "summary": "Дисциплина \"Компьютерные сети\" (5 з.е.): Целью освоения дисциплины (модуля) является получение знаний о технологических решениях,<br />\nиспользуемых для создания глобальных и локальных компьютерных сетей.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 151,
+      "fullname": "Матем. практикум на ЭВМ (12)",
+      "displayname": "Матем. практикум на ЭВМ (12)",
+      "shortname": "Мат.прак.н.ЭВМ(12)",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810019,
+      "summary": "Дисциплина \"Матем. практикум на ЭВМ\" (12 з.е.): Алгоритмизация. Базовые понятия языка С. Базовые понятия языка С, простейший ввод/вывод данных. Операторы языка С.Массивы. Указатели. Структуры и объединения. Функции. Рекурсивные функции. Поиск и сортировка данных. Динамические структуры данных. Графы. Принципы технологии разработки программ.Программирование вычислительных алгоритмов на Си.Динамическое распределение памяти. Тип указатель. Динамические структуры данных.Функции. Их назначение. Описание и вызов функций в Си.Обработка в Си символьной информации.Тип файл как средство хранения и обработки данных во внешнем и внутреннем представлении.Модули Си. Программирование диалога и графического вывода с помощью стандартных библиотек.Функциональное программирование, введение. Язык <span lang=\"en-us\" xml:lang=\"en-us\">Haskell. Ввод-вывод в <span lang=\"en-us\" xml:lang=\"en-us\">Haskell</span>.<br /></span> <br />\nПримеры программ. λ-исчисление. Функторы. Монады. Веб-программирование. Параллельное программирование.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 152,
+      "fullname": "Математическая логика и теория алгоритмов (2)",
+      "displayname": "Математическая логика и теория алгоритмов (2)",
+      "shortname": "МЛиТА 2 Б ЭИИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810020,
+      "summary": "Дисциплина \"Математическая логика и теория алгоритмов\" (2 з.е.): Введение.Исчисление высказываний.Исчисление предикатов.Формализация понятия алгоритмов.Рекурсивные функции.Машина Тьюринга. Нормальные алгоритмы Маркова. Неразрешимость алгоритмических проблем.Теория первого порядка.<br />\n<br />\n<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 153,
+      "fullname": "Математическое моделирование (2)",
+      "displayname": "Математическое моделирование (2)",
+      "shortname": "Мат.мод.(2)",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810022,
+      "summary": "Дисциплина \"Математическое моделирование\" (2 з.е.): <br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 154,
+      "fullname": "Методы оптимизации и исследования операций (5)",
+      "displayname": "Методы оптимизации и исследования операций (5)",
+      "shortname": "МОиИО 5 Б ЭиИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810023,
+      "summary": "Дисциплина \"Методы оптимизации и исследования операций\" (5 з.е.): Содержание дисциплины охватывает круг вопросов, связанных с исследованиями параметров<br />\nтехнологических процессов, оценок их стабильности и управляемости, построением систем управления<br />\nи процессами в целом.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 155,
+      "fullname": "Научно-технический перевод (4)",
+      "displayname": "Научно-технический перевод (4)",
+      "shortname": "Науч-тех.пер.(4)",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810024,
+      "summary": "Дисциплина \"Научно-технический перевод\" (4 з.е.):  <b style=\"text-align:justify;text-indent:1cm;\"><span style=\"font-size:12pt;font-family:'times new roman', serif;\">Образовательной<br />\nцелью</span></b><span style=\"text-align:justify;text-indent:1cm;font-size:12pt;font-family:'times new roman', serif;\">изучения данной дисциплины является развитие лингвистической, коммуникативной и<br />\nпрофессиональной компетенции студента в процессе овладения вторым изучаемым<br />\n(английским) языком как средством коммуникации, и его подготовка к решению<br />\nпрагматических, культурологических, национально-специфических и прочих задач, с<br />\nкоторыми сталкивается переводчик в своей профессиональной деятельности.</span><p class=\"MsoNoSpacing\" style=\"text-align:justify;text-indent:1cm;\"><span style=\"font-size:12pt;font-family:'times new roman', serif;\"> <br /></span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 156,
+      "fullname": "Неклассические логики (3)",
+      "displayname": "Неклассические логики (3)",
+      "shortname": "Некл.лог.(3)",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810025,
+      "summary": "Дисциплина \"Неклассические логики\" (3 з.е.): <br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 157,
+      "fullname": "Операционные системы (3)",
+      "displayname": "Операционные системы (3)",
+      "shortname": "Опер.сис.(3)",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810027,
+      "summary": "Дисциплина \"Операционные системы\" (3 з.е.): Введение. Классификация операционных систем (ОС). Общая структура ОС. Файловые системы (ФС). Простейшие типы ОС. ОС семейства MS-DOS . Семейство ОС Novell NetWare. Семейство ОС Windows NT. Семейство ОС UNIX. Сетевые возможности различных ОС. Заключение.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 158,
+      "fullname": "Основы программирования (6)",
+      "displayname": "Основы программирования (6)",
+      "shortname": "ОП 6 Б ЭиИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810032,
+      "summary": "Дисциплина \"Основы программирования\" (6 з.е.):  введение;  алгоритмизация;  базовые понятия языка С;  простейший ввод/вывод в языке С;  операторы языка С;  массивы;  указатели;  функции.<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 159,
+      "fullname": "Программная инженерия (3)",
+      "displayname": "Программная инженерия (3)",
+      "shortname": "Прог.инж(3)",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810034,
+      "summary": "Дисциплина \"Программная инженерия\" (3 з.е.): <span style=\"text-align:justify;text-indent:35.4pt;\">Содержание дисциплины охватывает круг вопросов, связанных с </span><span style=\"text-align:justify;text-indent:35.4pt;\">моделями и процессами жизненного цикла ПО, основными<br />\nпонятиями методов формальной спецификации, основами тестирования, развитием ПО,<br />\nа также процессы проекта, организация команды и принятие решений, распределение<br />\nролей и ответственности, отслеживание состояния процесса, решение проблем в<br />\nкоманде и средства моделирования для разработки и анализа требований ПО.</span><p class=\"MsoNormal\" style=\"margin-bottom:6pt;text-align:justify;text-indent:35.4pt;\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 160,
+      "fullname": "Профессионально ориентированный курс английского языка (8)",
+      "displayname": "Профессионально ориентированный курс английского языка (8)",
+      "shortname": "ПОКАЯ 8 Б ЭиИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810035,
+      "summary": "Дисциплина \"Профессионально ориентированный курс английского языка\" (8 з.е.): Содержание дисциплины охватывает круг вопросов, связанных с профессионально-<br />\nориентированными фонетическими, грамматическими и лексическими структурами<br />\nустной и письменной речи в определенном объеме; словообразовательной структурой<br />\nобщенаучного и терминологического слоя текста по специализации, лексикой делового<br />\nобщения и лексического наполнения профессионально-ориентированной<br />\nкорреспонденции.<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 161,
+      "fullname": "Разработка прикладных компьютерных систем (6)",
+      "displayname": "Разработка прикладных компьютерных систем (6)",
+      "shortname": "РПКС 6 Б ЭиИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810037,
+      "summary": "Дисциплина \"Разработка прикладных компьютерных систем\" (6 з.е.): Целью освоения дисциплины (модуля) является знакомство с теоретическими,<br />\nметодическими и технологическими основами современных информационных<br />\nтехнологий, освоение общих принципов работы и получение практических навыков<br />\nиспользования современных информационных технологий для решения прикладных<br />\nзадач.<br />\n<br />\n<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 162,
+      "fullname": "Социально-этические вопросы ИТ (3)",
+      "displayname": "Социально-этические вопросы ИТ (3)",
+      "shortname": "СЭВИТ 3 Б ЭиИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810038,
+      "summary": "Дисциплина \"Социально-этические вопросы ИТ\" (3 з.е.): Целью освоения дисциплины (модуля) является подготовка студента к освоению приемам методологии<br />\nрешения социально-этических вопросов, связанных с использованием современных информационных<br />\nтехнологий в учебной и производственной деятельности. Подготовка включает обучение студентов<br />\nбазовым понятиям аспектов профессиональной деятельности с позиций этики, учет возможных<br />\nпоследствий и реальных ценностей, этические кодексы и их осуществление на практике, проблемы,<br />\nсвязанные со сложностью ПО и управления рисками, а также вопросы интеллектуальной<br />\nсобственности и международного права.<br />\n<br />\n<br />\n<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 163,
+      "fullname": "Теория автоматов и формальных языков (5)",
+      "displayname": "Теория автоматов и формальных языков (5)",
+      "shortname": "Теор.авт.и форм.яз.(5)",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810039,
+      "summary": "Дисциплина \"Теория автоматов и формальных языков\" (5 з.е.): <br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 164,
+      "fullname": "Теория вероятности и математическая статистика (8)",
+      "displayname": "Теория вероятности и математическая статистика (8)",
+      "shortname": "Теор.вер.и мат.ст.(8)",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810040,
+      "summary": "Дисциплина \"Теория вероятности и математическая статистика\" (8 з.е.): <br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 165,
+      "fullname": "Теория графов (3)",
+      "displayname": "Теория графов (3)",
+      "shortname": "Теор.гр.(3)",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810041,
+      "summary": "Дисциплина \"Теория графов\" (3 з.е.): Введение. Основные понятия и определения. Маршруты, пути, циклы. Представление графов в виде матриц. Типовые классы графов. Основные алгоритмы на графах. Блоки. Пространство циклов графа. Независимые множества. Клики. Вершинные покрытия. Раскраски. Паросочетания и реберные покрытия. Оптимальные каркасы, понятие матроида. Кратчайшие пути. Потоки. Заключение.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 166,
+      "fullname": "Общая электротехника и электроника (3)",
+      "displayname": "Общая электротехника и электроника (3)",
+      "shortname": "Общ.электр.и эл.(3)",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810026,
+      "summary": "Дисциплина \"Общая электротехника и электроника\" (3 з.е.): Электрические цепи. Основы аналоговой электроники. Основы цифровой электроники.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11550,
+          "fullname": "Зеленков Сергей Александрович"
+        },
+        {
+          "id": 16985,
+          "fullname": "Королев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 167,
+      "fullname": "Языки программирования (6)",
+      "displayname": "Языки программирования (6)",
+      "shortname": "Яз.прогр.",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810044,
+      "summary": "Дисциплина \"Языки программирования\" (6 з.е.): Понятие об алгоритмизации и программировании. Понятие о языках программирования. Принципы технологии разработки программ. Программирование вычислительных алгоритмов на Си. Динамическое распределение памяти. Тип указатель как абстрактный аналог адреса. Динамические структуры данных. Функции. Их назначение. Описание и вызов функций в Си. Обработка в Си символьной информации и документов сложной структуры. Тип файл как средство хранения и обработки данных во внешнем и внутреннем представлении. Модули Си. Программирование диалога и графического вывода с помощью стандартных библиотек. Препроцессор языка Си. Введение в объектно-ориентированное программирование.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 216,
+      "fullname": "Организация производства (6)",
+      "displayname": "Организация производства (6)",
+      "shortname": "Орг.произв.(6)",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810029,
+      "summary": "Дисциплина \"Организация производства\" (6 з.е.):<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 942,
+      "fullname": "Введение в математический анализ. Дифференциальное исчисление функций одной и нескольких переменных",
+      "displayname": "Введение в математический анализ. Дифференциальное исчисление функций одной и нескольких переменных",
+      "shortname": "МатанДиффИсч",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810003,
+      "summary": " Дисциплина<br /><p>Введение в математический анализ. Дифференциальное исчисление функции одной переменной. Дифференциальное исчисление функций нескольких переменных(5 з.е.).</p><span style=\"font-size:11pt;line-height:115%;font-family:calibri, sans-serif;\"></span> ",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13455,
+          "fullname": "Гурьев Евгений Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1033,
+      "fullname": " Архитектура компьютеров(3)",
+      "displayname": " Архитектура компьютеров(3)",
+      "shortname": "Арх. комп",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810001,
+      "summary": "Дисциплина \"Архитектура компьютеров\"(3 з.е.):Архитектура ЭВМ и центральные устройства. Структура, функционирование и программирование микропроцессора (МП). Память ЭВМ. Организация обмена информацией в вычислительной системе. Типы вычислительных систем и их основные параметры. Модели вычислений. Организация многомашинных и многопроцессорных систем. Периферийные устройства вычислительных систем. ",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1036,
+      "fullname": "Информатика (для 034700,040700,080400,081100)(5)",
+      "displayname": "Информатика (для 034700,040700,080400,081100)(5)",
+      "shortname": "Инф для СУП,ГМУ,ДОУ,ОРМ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810011,
+      "summary": " Дисциплины \"Информатика\"(5 з.е.):Предмет и задачи информатики.Системы счисления.Арифметические операции над числами в ЭВМ и кодирование текстовых данных.Основы математической логики.Программное обеспечение. Программная конфигурация.Архитектура аппаратных и программных средств персональных компьютеров.Внешняя и внутренняя память персонального компьютера.Принтеры.Компьютерные сети.Поиск в Интернет. Поисковые машины. ",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11429,
+          "fullname": "Аверьянова Полина Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1037,
+      "fullname": "Информатика (для 222000)(8)",
+      "displayname": "Информатика (для 222000)(8)",
+      "shortname": "Инф УИН",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810012,
+      "summary": "Дисциплина \"Информатика\"(8 з.е.):Предмет и задачи информатики.Системы счисления.Арифметические операции над числами в ЭВМ и кодирование текстовых данных.Основы математической логики.Программное обеспечение. Программная конфигурация.Архитектура аппаратных и программных средств персональных компьютеров.Внешняя и внутренняя память персонального компьютера.Принтеры.Компьютерные сети.Поиск в Интернет. Поисковые машины.Семиуровневая модель OSI.Введение. Знакомство с интерфейсом и инструменты выделения.Цветовые модели.Трансформация выделенной области. Слои.Маски и каналы.Инструменты ретуширования и фильтры.Контуры и векторные формы.Работа с текстом.Печать изображений.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11429,
+          "fullname": "Аверьянова Полина Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1038,
+      "fullname": "Информационные технологии (для  222000)(8)",
+      "displayname": "Информационные технологии (для  222000)(8)",
+      "shortname": "Инф.тех УИН",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810014,
+      "summary": "Дисциплина \"Информационные технологии\"(8 з.е.):Основы<br />\nтеории множеств.Планирование<br />\nи постановка эксперимента.Основы<br />\nтеории метрологии и погрешностей.Поиск<br />\nаналитических закономерностей по экспериментальным данным.Наилучшее<br />\nприближение функций.  Метод наименьших<br />\nквадратов. Моделирование<br />\nи анализ установившихся режимов.Элементы<br />\nлинейной алгебры, основы векторной алгебры.Решение<br />\nсистем линейных алгебраических уравнений.Анализ<br />\nдинамических и интегральных показателей процессов.Математическое<br />\nмоделирование динамических процессов.Оптимальные<br />\nрешения-1.Оптимальные<br />\nрешения-2.<p class=\"MsoNormal\"><b><span style=\"font-size:10pt;\"></span></b></p><p class=\"MsoNormal\"><b><span style=\"font-size:10pt;\"></span></b></p><p class=\"MsoNormal\"><b><span style=\"font-size:10pt;\"></span></b></p><p class=\"MsoNormal\"><b><span style=\"font-size:10pt;\"></span></b></p><p class=\"MsoNormal\"><b><span style=\"font-size:10pt;\"></span></b></p><p class=\"MsoNormal\"><b><span style=\"font-size:10pt;\"></span></b></p><p class=\"MsoNormal\"><b><span style=\"font-size:10pt;\"></span></b></p><p class=\"MsoNormal\"><b><span style=\"font-size:10pt;\"></span></b></p><p class=\"MsoNormal\"><b><span style=\"font-size:10pt;\"></span></b></p><p class=\"MsoNormal\"><b><span style=\"font-size:10pt;\"></span></b></p><p class=\"MsoNormal\"><b><span style=\"font-size:10pt;\"></span></b></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1397,
+      "fullname": "Практика",
+      "displayname": "Практика",
+      "shortname": "Практика Б ЭиИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810033,
+      "summary": "Дисциплина \"Практика\": Целью освоения дисциплины (модуля) является закрепление полученных<br />\nтеоретических знаний и практических навыков, приобретаемых обучающимися в<br />\nрезультате освоения курсов «Основы информатики» и «Основы программирования»,<br />\n«Математический практикум на ЭВМ». Данный модуль направлен на совершенствование<br />\nпрактических навыков работы с прикладным программным обеспечением, создания<br />\nпрограмм на языках программирования высокого уровня, создания корректных программ,<br />\nвыбора наиболее эффективных алгоритмов для решения конкретных задач.<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1398,
+      "fullname": "Теория информации(3)",
+      "displayname": "Теория информации(3)",
+      "shortname": "Теор. Инф.",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810043,
+      "summary": "Дисциплина \"Теория информации\"(3 з.е.):Введение в теорию информации. Основы сжатия кодированной информации. Основы помехоустойчивого кодирования.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1579,
+      "fullname": "Вычислительные технологии(4)",
+      "displayname": "Вычислительные технологии(4)",
+      "shortname": "ВТ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810005,
+      "summary": "Дисциплина \"Вычислительные технологии\"(4 з.е.):<span class=\"MsoHyperlink\">Способы параллельной обработки данных и архитектура<br />\nвычислительных средств.</span><span class=\"MsoHyperlink\">Анализ эффективности использования многопроцессорных<br />\nвычислительных комплексов (МВК).</span><span class=\"MsoHyperlink\">Параллельные алгоритмы и программы. </span>Надёжность и предельная скорость параллельных вычислений",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1759,
+      "fullname": "Профессионально ориентированный курс английского языка (8) 2 сем",
+      "displayname": "Профессионально ориентированный курс английского языка (8) 2 сем",
+      "shortname": "ПОКАЯ2 8 Б ЭиИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810036,
+      "summary": "Дисциплина \"Профессионально ориентированный курс английского языка\" (8 з.е.)<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1776,
+      "fullname": " Архитектура компьютеров(3) копия 1",
+      "displayname": " Архитектура компьютеров(3) копия 1",
+      "shortname": "АК2С 3 Б ЭИИ_1",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810002,
+      "summary": "Дисциплина \"Архитектура компьютеров\"(3 з.е.):Архитектура ЭВМ и центральные устройства. Структура, функционирование и программирование микропроцессора (МП). Память ЭВМ. Организация обмена информацией в вычислительной системе. Типы вычислительных систем и их основные параметры. Модели вычислений. Организация многомашинных и многопроцессорных систем. Периферийные устройства вычислительных систем. ",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1777,
+      "fullname": "Вычислительные технологии (4) ВО",
+      "displayname": "Вычислительные технологии (4) ВО",
+      "shortname": "ВТ 4 БВ ЭИИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810004,
+      "summary": "Дисциплина \"Вычислительные технологии\" (4 з.е.): Элементы теории погрешностей. <span style=\"text-indent:-49.65pt;\">Методы решения нелинейных уравнений и систем</span><span style=\"text-indent:-49.65pt;\"> </span><span style=\"text-indent:-49.65pt;\">нелинейных уравнений. </span>Нахождение минимума функции многих переменных. Взаимосвязь  решения систем уравнений и нахождения минимума функции многих переменных. Методы решения систем линейных уравнений. Интерполирование функций. Методы численного интегрирования и дифференцирования. Численные методы решения обыкновенных дифференциальных уравнений (ОДУ). <br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1778,
+      "fullname": "Дискретная математика (4) 2 сем",
+      "displayname": "Дискретная математика (4) 2 сем",
+      "shortname": "ДМ2С 4 Б ЭИИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810007,
+      "summary": "Дисциплина \"Дискретная математика\" (4 з.е.): Множества и функции.Элементы комбинаторики.Бинарные отношения.Порядковые структуры.Элементы общей алгебры.Графы.Математическая логика.Ориентированные графы.Элементы сетевого планирования.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1779,
+      "fullname": "Дискретная математика (4) ВО 1 сем",
+      "displayname": "Дискретная математика (4) ВО 1 сем",
+      "shortname": "ДМ1С ВО 4 Б ЭИИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810008,
+      "summary": "Дисциплина \"Дискретная математика\" (4 з.е.): Множества и функции.Элементы комбинаторики.Бинарные отношения.Порядковые структуры.Элементы общей алгебры.Графы.Математическая логика.Ориентированные графы.Элементы сетевого планирования.<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1780,
+      "fullname": "Дискретная математика (4) ВО 2 сем ",
+      "displayname": "Дискретная математика (4) ВО 2 сем ",
+      "shortname": "ДМ2С ВО 4 Б ЭИИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810009,
+      "summary": "Дисциплина \"Дискретная математика\" (4 з.е.): Множества и функции.Элементы комбинаторики.Бинарные отношения.Порядковые структуры.Элементы общей алгебры.Графы.Математическая логика.Ориентированные графы.Элементы сетевого планирования.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1781,
+      "fullname": "Математическая логика и теория алгоритмов (2) ВО",
+      "displayname": "Математическая логика и теория алгоритмов (2) ВО",
+      "shortname": "МЛиТА 2 БВ ЭИИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810021,
+      "summary": "Дисциплина \"Математическая логика и теория алгоритмов\" (2 з.е.): Введение.Исчисление высказываний.Исчисление предикатов.Формализация понятия алгоритмов.Рекурсивные функции.Машина Тьюринга. Нормальные алгоритмы Маркова. Неразрешимость алгоритмических проблем.Теория первого порядка.<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1782,
+      "fullname": "Операционные системы (3) ВО",
+      "displayname": "Операционные системы (3) ВО",
+      "shortname": "ОС 3 Б ВО ЭИИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810028,
+      "summary": "Дисциплина \"Операционные системы\" (3 з.е.): Введение. Классификация операционных систем (ОС). Общая структура ОС. Файловые системы (ФС). Простейшие типы ОС. ОС семейства MS-DOS . Семейство ОС Novell NetWare. Семейство ОС Windows NT. Семейство ОС UNIX. Сетевые возможности различных ОС. Заключение.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1783,
+      "fullname": "Основы информатики (3) 2 сем",
+      "displayname": "Основы информатики (3) 2 сем",
+      "shortname": "ОИ2С 3 Б ЭИИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810031,
+      "summary": "Дисциплина \"Основы информатики\" (5 з.е.):  основные понятия и методы теории информатики и кодирования. общая характеристика процессов сбора, передачи, обработки и накопления информации;  технические средства реализации информационных процессов;  программные средства реализации информационных процессов.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1867,
+      "fullname": "Теория графов (3) ВО",
+      "displayname": "Теория графов (3) ВО",
+      "shortname": "ТГ 3 ВО Б ЭИИ ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810042,
+      "summary": "Дисциплина \"Теория графов\" (3 з.е.): Введение. Основные понятия и определения. Маршруты, пути, циклы. Представление графов в виде матриц. Типовые классы графов. Основные алгоритмы на графах. Блоки. Пространство циклов графа. Независимые множества. Клики. Вершинные покрытия. Раскраски. Паросочетания и реберные покрытия. Оптимальные каркасы, понятие матроида. Кратчайшие пути. Потоки. Заключение.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2430,
+      "fullname": "Информационное обеспечение государственного и муниципального управления (4)",
+      "displayname": "Информационное обеспечение государственного и муниципального управления (4)",
+      "shortname": "ИОГиМУ 4 Б ЭИИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810013,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(238,244,251);\">Информационное обеспечение государственного и муниципального управления</span>\" (5 з.е.)",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2431,
+      "fullname": "Итоговая государственная аттестация",
+      "displayname": "Итоговая государственная аттестация",
+      "shortname": "ИГА Б ЭИИ",
+      "categoryid": 93,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1810015,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(238,244,251);\">Итоговая государственная аттестация</span>\" ",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    }
+  ],
+  "warnings": []
+}

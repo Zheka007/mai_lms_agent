@@ -1,0 +1,137 @@
+{
+  "courses": [
+    {
+      "id": 9956,
+      "fullname": "Испытания,эксплуатация авиационной и ракетно-космической техники",
+      "displayname": "Испытания,эксплуатация авиационной и ракетно-космической техники",
+      "shortname": "ИЭАРКТ(Кисляков А.И.)",
+      "categoryid": 628,
+      "categoryname": "ВУЦ",
+      "sortorder": 5100005,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Кисляков Александр Ильич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10309,
+      "fullname": "Конструкция авиационной техники",
+      "displayname": "Конструкция авиационной техники",
+      "shortname": "КАТ(Бондаревский Ю.Н.)",
+      "categoryid": 628,
+      "categoryname": "ВУЦ",
+      "sortorder": 5100004,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> ВУЦ<br /><b>Преподаватель:</b> Бондаревский Юрий Николаевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 61666,
+          "fullname": "Бондаревский Юрий Николаевич"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10310,
+      "fullname": "Техническая эксплуатация авиационной техники",
+      "displayname": "Техническая эксплуатация авиационной техники",
+      "shortname": "ТЭАТ(Бондаревский Ю.Н.)",
+      "categoryid": 628,
+      "categoryname": "ВУЦ",
+      "sortorder": 5100003,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> ВУЦ<br /><b>Преподаватель:</b> Бондаревский Юрий Николаевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 61666,
+          "fullname": "Бондаревский Юрий Николаевич"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11890,
+      "fullname": "Войсковой ремонт",
+      "displayname": "Войсковой ремонт",
+      "shortname": "ВР(Бондаревский Ю.Н.)",
+      "categoryid": 628,
+      "categoryname": "ВУЦ",
+      "sortorder": 5100002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 61666,
+          "fullname": "Бондаревский Юрий Николаевич"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12805,
+      "fullname": "Техническая эксплуатация авиационного радиоэлектронного оборудования",
+      "displayname": "Техническая эксплуатация авиационного радиоэлектронного оборудования",
+      "shortname": "ТЭ АРЭО(Беляев С.В.)",
+      "categoryid": 628,
+      "categoryname": "ВУЦ",
+      "sortorder": 5100001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

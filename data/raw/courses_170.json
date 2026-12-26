@@ -1,0 +1,821 @@
+{
+  "courses": [
+    {
+      "id": 12270,
+      "fullname": "Сдача академ. задолженностей по Физике 2-3 курс 11 институт",
+      "displayname": "Сдача академ. задолженностей по Физике 2-3 курс 11 институт",
+      "shortname": "САЗ_Физика",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 6,
+          "fullname": "Браун Александр Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12431,
+      "fullname": "Физика-103б-Временная",
+      "displayname": "Физика-103б-Временная",
+      "shortname": "Физика103Б",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 6,
+          "fullname": "Браун Александр Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12561,
+      "fullname": "Сдача академ. задолженностей по ИнжГрафу и НГ 1-2 курс 11 институт",
+      "displayname": "Сдача академ. задолженностей по ИнжГрафу и НГ 1-2 курс 11 институт",
+      "shortname": "САД_ИнжГраф",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870028,
+      "summary": "<p>Сдача академ. задолженностей по ИнжГрафу 1-2 курс 11 институт<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12711,
+      "fullname": "История 1 курс 11 и 3 институт",
+      "displayname": "История 1 курс 11 и 3 институт",
+      "shortname": "История 11+3",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870027,
+      "summary": "История 1 курс",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13364,
+      "fullname": "Начертательная геометрия 2й семестр",
+      "displayname": "Начертательная геометрия 2й семестр",
+      "shortname": "НачГеом2(3 инст)",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870026,
+      "summary": "<p></p><h1>М3О-103Б-21 М3О-104Б-21<br /></h1>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "R_1a.jpg",
+          "filepath": "/",
+          "filesize": 177272,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/743581/course/overviewfiles/R_1a.jpg",
+          "timemodified": 1644774282,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 14351,
+          "fullname": "Жуков Евгений Юрьевич"
+        },
+        {
+          "id": 56325,
+          "fullname": "Медведева Елена Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13408,
+      "fullname": "Инженерная графика (107Б, 11 институт, 2 семестр)",
+      "displayname": "Инженерная графика (107Б, 11 институт, 2 семестр)",
+      "shortname": "ИнжГраф107",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "s1200.jpg",
+          "filepath": "/",
+          "filesize": 298540,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/744358/course/overviewfiles/s1200.jpg",
+          "timemodified": 1644907282,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 14351,
+          "fullname": "Жуков Евгений Юрьевич"
+        },
+        {
+          "id": 56325,
+          "fullname": "Медведева Елена Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13600,
+      "fullname": "ДПО Власенко (16 часов)",
+      "displayname": "ДПО Власенко (16 часов)",
+      "shortname": "ДПО-В",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9326,
+          "fullname": "Власенко Артём Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13646,
+      "fullname": "ДПО. Интегрированная логистическая поддержка жизненного цикла изделия предприятия",
+      "displayname": "ДПО. Интегрированная логистическая поддержка жизненного цикла изделия предприятия",
+      "shortname": "ДПО317-2",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9326,
+          "fullname": "Власенко Артём Николаевич"
+        },
+        {
+          "id": 10614,
+          "fullname": "Воронин Павел Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13968,
+      "fullname": "Оценка экологических аспектов в рамках системы экологического менеджмента",
+      "displayname": "Оценка экологических аспектов в рамках системы экологического менеджмента",
+      "shortname": "Оценка экологических аспектов",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 38,
+          "fullname": "Трусова Евгения Юрьевна"
+        },
+        {
+          "id": 23,
+          "fullname": "Фетисов Александр Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13969,
+      "fullname": "Культура безопасности в системе управление охраной труда и промышленной безопасности",
+      "displayname": "Культура безопасности в системе управление охраной труда и промышленной безопасности",
+      "shortname": "Культура безопасности в системе управления",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 38,
+          "fullname": "Трусова Евгения Юрьевна"
+        },
+        {
+          "id": 23,
+          "fullname": "Фетисов Александр Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13970,
+      "fullname": "Обеспечение безопасности при использовании химических веществ и материалов в научных и учебных лабораториях учреждений высшего образования",
+      "displayname": "Обеспечение безопасности при использовании химических веществ и материалов в научных и учебных лабораториях учреждений высшего образования",
+      "shortname": "Обеспечение безопасности при использовании химических веществ",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 38,
+          "fullname": "Трусова Евгения Юрьевна"
+        },
+        {
+          "id": 23,
+          "fullname": "Фетисов Александр Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13971,
+      "fullname": "Обеспечение экологической безопасности руководителями и специалистами общехозяйственных систем управления",
+      "displayname": "Обеспечение экологической безопасности руководителями и специалистами общехозяйственных систем управления",
+      "shortname": "Обеспечение экологической безопасности руководителями",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 38,
+          "fullname": "Трусова Евгения Юрьевна"
+        },
+        {
+          "id": 23,
+          "fullname": "Фетисов Александр Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13972,
+      "fullname": "Обучение безопасным приемам и методам работы с лазерным оборудованием",
+      "displayname": "Обучение безопасным приемам и методам работы с лазерным оборудованием",
+      "shortname": "Обучение безопасным приемам и методам работы с лазерным оборудованием",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 38,
+          "fullname": "Трусова Евгения Юрьевна"
+        },
+        {
+          "id": 23,
+          "fullname": "Фетисов Александр Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14835,
+      "fullname": "Основы технологий искусственного интеллекта",
+      "displayname": "Основы технологий искусственного интеллекта",
+      "shortname": "ОТИИ",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14840,
+      "fullname": "М1-Основы электронных таблиц: эффективная работа с базовыми инструментами",
+      "displayname": "М1-Основы электронных таблиц: эффективная работа с базовыми инструментами",
+      "shortname": "М1 ОЭТ ЭТЭРсИ",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870016,
+      "summary": "Данный курс предназначен для преподавателей.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "5.jpg",
+          "filepath": "/",
+          "filesize": 99830,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1008509/course/overviewfiles/5.jpg",
+          "timemodified": 1725658211,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14851,
+      "fullname": "М2-Методы обработки взаимосвязанных данных: формулы, сравнения и фильтрация",
+      "displayname": "М2-Методы обработки взаимосвязанных данных: формулы, сравнения и фильтрация",
+      "shortname": "МОВД ФСиФ",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "p13036.jpg",
+          "filepath": "/",
+          "filesize": 159936,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1008759/course/overviewfiles/p13036.jpg",
+          "timemodified": 1725658425,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14852,
+      "fullname": "М3-Инструменты для анализа и визуализации данных в электронных таблицах",
+      "displayname": "М3-Инструменты для анализа и визуализации данных в электронных таблицах",
+      "shortname": "ИдАиВДЭТ",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "89e5df149587573.62ea3cd830743.jpg",
+          "filepath": "/",
+          "filesize": 133079,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1008785/course/overviewfiles/89e5df149587573.62ea3cd830743.jpg",
+          "timemodified": 1725659935,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14853,
+      "fullname": "М4-Инструменты проверки данных и автоматизация рутинных задач в электронных таблицах",
+      "displayname": "М4-Инструменты проверки данных и автоматизация рутинных задач в электронных таблицах",
+      "shortname": "ИПДиРЗЭТ",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "oLgZ1RPll4M.jpg",
+          "filepath": "/",
+          "filesize": 105089,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1008826/course/overviewfiles/oLgZ1RPll4M.jpg",
+          "timemodified": 1725703614,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14854,
+      "fullname": "М5-Основы онлайн-табличных инструментов: работа в облачных электронных таблицах для управления данными",
+      "displayname": "М5-Основы онлайн-табличных инструментов: работа в облачных электронных таблицах для управления данными",
+      "shortname": "ООТИ РОЭТУД",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "19803139-1647362240.jpg",
+          "filepath": "/",
+          "filesize": 92677,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1008910/course/overviewfiles/19803139-1647362240.jpg",
+          "timemodified": 1725720821,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14908,
+      "fullname": "Основы технологий искусственного интеллекта в общественных и деловых коммуникация",
+      "displayname": "Основы технологий искусственного интеллекта в общественных и деловых коммуникация",
+      "shortname": "ОТИИвОДиДК",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870011,
+      "summary": "<p></p><ul><li>МИО-301Бк-22, МИО-302Бк-22, МИО-303Бк-22</li></ul>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "scale_1200.jpg",
+          "filepath": "/",
+          "filesize": 213925,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1015581/course/overviewfiles/scale_1200.jpg",
+          "timemodified": 1729591634,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15069,
+      "fullname": "Основы технологий искусственного интеллекта в общественных и деловых коммуникация (вечер) ",
+      "displayname": "Основы технологий искусственного интеллекта в общественных и деловых коммуникация (вечер) ",
+      "shortname": "РекИИвОДИК",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "artificial_intelligence_concept.jpg",
+          "filepath": "/",
+          "filesize": 368219,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1049822/course/overviewfiles/artificial_intelligence_concept.jpg",
+          "timemodified": 1740119203,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15261,
+      "fullname": "Проектная деятельность  студента - ДПО",
+      "displayname": "Проектная деятельность  студента - ДПО",
+      "shortname": "ДОП-ПДС",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15262,
+      "fullname": "Курс для теста - ДПО",
+      "displayname": "Курс для теста - ДПО",
+      "shortname": "ДПО-Проект",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15478,
+      "fullname": "Тестовый-Проектная деятельность бакалавра",
+      "displayname": "Тестовый-Проектная деятельность бакалавра",
+      "shortname": "ТПДБ",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15531,
+      "fullname": "Диссертационный Совет 24.2.327.04",
+      "displayname": "Диссертационный Совет 24.2.327.04",
+      "shortname": "ДС 24.2.327.04",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9388,
+          "fullname": "Скворцова Светлана Владимировна"
+        },
+        {
+          "id": 11616,
+          "fullname": "Шалин Алексей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15551,
+      "fullname": "ДПО-Основы проектной деятельности-2026",
+      "displayname": "ДПО-Основы проектной деятельности-2026",
+      "shortname": "ДПО-ОПД-25",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 15569,
+      "fullname": "Внутренний аудит СМК",
+      "displayname": "Внутренний аудит СМК",
+      "shortname": "ВА-СМК",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 4,
+          "fullname": "Борисова Екатерина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15871,
+      "fullname": "Системы качества и основы сертификации",
+      "displayname": "Системы качества и основы сертификации",
+      "shortname": "СКиОС",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 4,
+          "fullname": "Борисова Екатерина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15872,
+      "fullname": "Управление качеством",
+      "displayname": "Управление качеством",
+      "shortname": "УпрК",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 4,
+          "fullname": "Борисова Екатерина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15873,
+      "fullname": "Системы качества и основы сертификации",
+      "displayname": "Системы качества и основы сертификации",
+      "shortname": "СКиОС(б)",
+      "categoryid": 170,
+      "categoryname": "Институт №11 «Материаловедения и технологий материалов»",
+      "sortorder": 3870001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

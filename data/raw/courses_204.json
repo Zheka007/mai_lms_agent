@@ -1,0 +1,149 @@
+{
+  "courses": [
+    {
+      "id": 8148,
+      "fullname": "Заседание кафедры 203",
+      "displayname": "Заседание кафедры 203",
+      "shortname": "203",
+      "categoryid": 204,
+      "categoryname": "Кафедра 203 «Конструкция и проектирование двигателей»",
+      "sortorder": 1260004,
+      "summary": "<p>Заседания кафедры 203</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14856,
+          "fullname": "Дмитриев Сергей Александрович"
+        },
+        {
+          "id": 19215,
+          "fullname": "Иванов Илья Германович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11989,
+      "fullname": "Программа ДПО \"ПК Siemens NX для моделирования ДСЕ двигателей ЛА\"",
+      "displayname": "Программа ДПО \"ПК Siemens NX для моделирования ДСЕ двигателей ЛА\"",
+      "shortname": "ДПО_NX",
+      "categoryid": 204,
+      "categoryname": "Кафедра 203 «Конструкция и проектирование двигателей»",
+      "sortorder": 1260003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 34347,
+          "fullname": "Арапов Илья Константинович"
+        },
+        {
+          "id": 34354,
+          "fullname": "Орлов Антон Игоревич"
+        },
+        {
+          "id": 55345,
+          "fullname": "Сабитов Роман Альбертович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14333,
+      "fullname": "Дипломное проектирование (специалитет) выпуск - зима 2027 ",
+      "displayname": "Дипломное проектирование (специалитет) выпуск - зима 2027 ",
+      "shortname": "Диплом_специалитет",
+      "categoryid": 204,
+      "categoryname": "Кафедра 203 «Конструкция и проектирование двигателей»",
+      "sortorder": 1260002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15014,
+          "fullname": "Звонарев Сергей Львович"
+        },
+        {
+          "id": 43201,
+          "fullname": "Зубко Алексей Игоревич"
+        },
+        {
+          "id": 15018,
+          "fullname": "Леонтьев Михаил Константинович"
+        },
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 54299,
+          "fullname": "Николаев Илья Витальевич"
+        },
+        {
+          "id": 58689,
+          "fullname": "Попов Георгий Владимирович"
+        },
+        {
+          "id": 9338,
+          "fullname": "Хопин Петр Николаевич"
+        },
+        {
+          "id": 57763,
+          "fullname": "Шахов Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15591,
+      "fullname": "Перспективные технологии производства ГТД",
+      "displayname": "Перспективные технологии производства ГТД",
+      "shortname": "Перспективные технологии производства ГТД",
+      "categoryid": 204,
+      "categoryname": "Кафедра 203 «Конструкция и проектирование двигателей»",
+      "sortorder": 1260001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9338,
+          "fullname": "Хопин Петр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

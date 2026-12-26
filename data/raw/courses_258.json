@@ -1,0 +1,2582 @@
+{
+  "courses": [
+    {
+      "id": 4769,
+      "fullname": "Теоретическая механика. Часть 1. Статика и кинематика.",
+      "displayname": "Теоретическая механика. Часть 1. Статика и кинематика.",
+      "shortname": "Теоретическая механика. Часть 1. Статика и кинематика.",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270077,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15903,
+          "fullname": "Бардин Борис Сабирович"
+        },
+        {
+          "id": 15910,
+          "fullname": "Зародов Владимир Константинович"
+        },
+        {
+          "id": 15911,
+          "fullname": "Косенко Иван Иванович"
+        },
+        {
+          "id": 84418,
+          "fullname": "Нерядовская Дарья Владимировна"
+        },
+        {
+          "id": 15916,
+          "fullname": "Перепелкин Вадим Владимирович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15919,
+          "fullname": "Савин Александр Александрович"
+        },
+        {
+          "id": 43313,
+          "fullname": "Сухов Егор Аркадьевич"
+        },
+        {
+          "id": 15926,
+          "fullname": "Чеховская Татьяна Николаевна"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        },
+        {
+          "id": 15929,
+          "fullname": "Шапошников Владимир Павлович"
+        },
+        {
+          "id": 43147,
+          "fullname": "Беличенко Михаил Валериевич"
+        },
+        {
+          "id": 15909,
+          "fullname": "Зайцев Владимир Васильевич"
+        },
+        {
+          "id": 15940,
+          "fullname": "Иванова Елена Павловна"
+        },
+        {
+          "id": 77949,
+          "fullname": "Матухина Олеся Владимировна"
+        },
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        },
+        {
+          "id": 15923,
+          "fullname": "Холостова Ольга Владимировна"
+        },
+        {
+          "id": 15924,
+          "fullname": "Чекина Евгения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4774,
+      "fullname": "Теоретическая механика. Часть 2. Динамика.",
+      "displayname": "Теоретическая механика. Часть 2. Динамика.",
+      "shortname": "Теоретическая механика. Часть 2. Динамика.",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270076,
+      "summary": "<p>Теоретическая механика. Статика, кинематика.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15903,
+          "fullname": "Бардин Борис Сабирович"
+        },
+        {
+          "id": 15909,
+          "fullname": "Зайцев Владимир Васильевич"
+        },
+        {
+          "id": 15910,
+          "fullname": "Зародов Владимир Константинович"
+        },
+        {
+          "id": 84418,
+          "fullname": "Нерядовская Дарья Владимировна"
+        },
+        {
+          "id": 15916,
+          "fullname": "Перепелкин Вадим Владимирович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15919,
+          "fullname": "Савин Александр Александрович"
+        },
+        {
+          "id": 43313,
+          "fullname": "Сухов Егор Аркадьевич"
+        },
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        },
+        {
+          "id": 15923,
+          "fullname": "Холостова Ольга Владимировна"
+        },
+        {
+          "id": 15924,
+          "fullname": "Чекина Евгения Алексеевна"
+        },
+        {
+          "id": 15926,
+          "fullname": "Чеховская Татьяна Николаевна"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        },
+        {
+          "id": 76220,
+          "fullname": "Шамин Александр Юрьевич"
+        },
+        {
+          "id": 15929,
+          "fullname": "Шапошников Владимир Павлович"
+        },
+        {
+          "id": 47779,
+          "fullname": "Авдюшкин Андрей Николаевич"
+        },
+        {
+          "id": 43147,
+          "fullname": "Беличенко Михаил Валериевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4775,
+      "fullname": "Теоретическая механика",
+      "displayname": "Теоретическая механика",
+      "shortname": "Теоретическая механика",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15903,
+          "fullname": "Бардин Борис Сабирович"
+        },
+        {
+          "id": 15910,
+          "fullname": "Зародов Владимир Константинович"
+        },
+        {
+          "id": 15915,
+          "fullname": "Пеньков Владимир Иванович"
+        },
+        {
+          "id": 15916,
+          "fullname": "Перепелкин Вадим Владимирович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15918,
+          "fullname": "Руденко Татьяна Владимировна"
+        },
+        {
+          "id": 43313,
+          "fullname": "Сухов Егор Аркадьевич"
+        },
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        },
+        {
+          "id": 15924,
+          "fullname": "Чекина Евгения Алексеевна"
+        },
+        {
+          "id": 15926,
+          "fullname": "Чеховская Татьяна Николаевна"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        },
+        {
+          "id": 15929,
+          "fullname": "Шапошников Владимир Павлович"
+        },
+        {
+          "id": 15914,
+          "fullname": "Медведев Сергей Владленович"
+        },
+        {
+          "id": 15919,
+          "fullname": "Савин Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5066,
+      "fullname": "Методы компьютерного моделирования динамики систем тел: объектно-ориентированный подход",
+      "displayname": "Методы компьютерного моделирования динамики систем тел: объектно-ориентированный подход",
+      "shortname": "Методы компьютерного моделирования динамики систем тел: объектно-ориентированный подход",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15903,
+          "fullname": "Бардин Борис Сабирович"
+        },
+        {
+          "id": 15911,
+          "fullname": "Косенко Иван Иванович"
+        },
+        {
+          "id": 43147,
+          "fullname": "Беличенко Михаил Валериевич"
+        },
+        {
+          "id": 15924,
+          "fullname": "Чекина Евгения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5080,
+      "fullname": "Теория функций комплексного переменного",
+      "displayname": "Теория функций комплексного переменного",
+      "shortname": "Теория функций комплексного переменного",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270073,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15916,
+          "fullname": "Перепелкин Вадим Владимирович"
+        },
+        {
+          "id": 64254,
+          "fullname": "Хмуркин Георгий Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5086,
+      "fullname": "Equations of Mathematical Physics (in  English)",
+      "displayname": "Equations of Mathematical Physics (in  English)",
+      "shortname": "Equations of Mathematical Physics (in  English)",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15903,
+          "fullname": "Бардин Борис Сабирович"
+        },
+        {
+          "id": 56454,
+          "fullname": "Родников Александр Владимирович"
+        },
+        {
+          "id": 15918,
+          "fullname": "Руденко Татьяна Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6102,
+      "fullname": "Theoretical Mechanics",
+      "displayname": "Theoretical Mechanics",
+      "shortname": "Theoretical Mechanics",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15903,
+          "fullname": "Бардин Борис Сабирович"
+        },
+        {
+          "id": 15911,
+          "fullname": "Косенко Иван Иванович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15918,
+          "fullname": "Руденко Татьяна Владимировна"
+        },
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7534,
+      "fullname": "Уравнения математической физики",
+      "displayname": "Уравнения математической физики",
+      "shortname": "Уравнения математической физики 2 курс Бки",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56454,
+          "fullname": "Родников Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7549,
+      "fullname": "Практики",
+      "displayname": "Практики",
+      "shortname": "Практики",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15903,
+          "fullname": "Бардин Борис Сабирович"
+        },
+        {
+          "id": 43147,
+          "fullname": "Беличенко Михаил Валериевич"
+        },
+        {
+          "id": 15915,
+          "fullname": "Пеньков Владимир Иванович"
+        },
+        {
+          "id": 15918,
+          "fullname": "Руденко Татьяна Владимировна"
+        },
+        {
+          "id": 43313,
+          "fullname": "Сухов Егор Аркадьевич"
+        },
+        {
+          "id": 15924,
+          "fullname": "Чекина Евгения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7550,
+      "fullname": "Дипломное проектирование",
+      "displayname": "Дипломное проектирование",
+      "shortname": "Дипломное проектирование",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270068,
+      "summary": "<h3><br /></h3>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15903,
+          "fullname": "Бардин Борис Сабирович"
+        },
+        {
+          "id": 43147,
+          "fullname": "Беличенко Михаил Валериевич"
+        },
+        {
+          "id": 56454,
+          "fullname": "Родников Александр Владимирович"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        },
+        {
+          "id": 15948,
+          "fullname": "Леонов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7551,
+      "fullname": "Исследовательская работа магистров и аспирантов",
+      "displayname": "Исследовательская работа магистров и аспирантов",
+      "shortname": "Исследовательская работа магистров и аспирантов",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15903,
+          "fullname": "Бардин Борис Сабирович"
+        },
+        {
+          "id": 43147,
+          "fullname": "Беличенко Михаил Валериевич"
+        },
+        {
+          "id": 15909,
+          "fullname": "Зайцев Владимир Васильевич"
+        },
+        {
+          "id": 56454,
+          "fullname": "Родников Александр Владимирович"
+        },
+        {
+          "id": 15918,
+          "fullname": "Руденко Татьяна Владимировна"
+        },
+        {
+          "id": 15919,
+          "fullname": "Савин Александр Александрович"
+        },
+        {
+          "id": 15894,
+          "fullname": "Третьякова Ольга Николаевна"
+        },
+        {
+          "id": 15923,
+          "fullname": "Холостова Ольга Владимировна"
+        },
+        {
+          "id": 15925,
+          "fullname": "Чекин Александр Михайлович"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        },
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        },
+        {
+          "id": 15924,
+          "fullname": "Чекина Евгения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8362,
+      "fullname": "Компьютерные методы исследования динамики ЛА",
+      "displayname": "Компьютерные методы исследования динамики ЛА",
+      "shortname": "Компьютерные методы исследования динамики ЛА",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8363,
+      "fullname": "Аналитические и численные методы в динамике ЛА",
+      "displayname": "Аналитические и численные методы в динамике ЛА",
+      "shortname": "Аналитические и численные методы в динамике ЛА",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8367,
+      "fullname": "Теоретическая механика (3 институт и 7 институт 2 семестровый курс)",
+      "displayname": "Теоретическая механика (3 институт и 7 институт 2 семестровый курс)",
+      "shortname": "ТМ_6ф_2",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        },
+        {
+          "id": 49290,
+          "fullname": "Доброславский Александр Владимирович"
+        },
+        {
+          "id": 15909,
+          "fullname": "Зайцев Владимир Васильевич"
+        },
+        {
+          "id": 77949,
+          "fullname": "Матухина Олеся Владимировна"
+        },
+        {
+          "id": 15916,
+          "fullname": "Перепелкин Вадим Владимирович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8369,
+      "fullname": "Теоретическая механика (М7О-06БВ-09БВ)",
+      "displayname": "Теоретическая механика (М7О-06БВ-09БВ)",
+      "shortname": "ТМ 7ф_06_09бв",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8450,
+      "fullname": "Теоретическая механика (М1В-01Бк)",
+      "displayname": "Теоретическая механика (М1В-01Бк)",
+      "shortname": "ТМ Перепелкин 1",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15916,
+          "fullname": "Перепелкин Вадим Владимирович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8775,
+      "fullname": "Теоретическая механика М1О-204Б-21, М9О-204Б-21 (лектор Пеньков В.И.)",
+      "displayname": "Теоретическая механика М1О-204Б-21, М9О-204Б-21 (лектор Пеньков В.И.)",
+      "shortname": "ТМ Пеньков 1",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270061,
+      "summary": "<p>Группы М1О-204Б-21, М9О-204Б-21</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8776,
+      "fullname": "Теоретическая механика М3О-215Б-21, М6О-204Б-21, М9О-202Б-21",
+      "displayname": "Теоретическая механика М3О-215Б-21, М6О-204Б-21, М9О-202Б-21",
+      "shortname": "ТМ 3_6_9ф",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270060,
+      "summary": "<p>Группы М3О-215Б-21, М6О-204Б-21, М9О-202Б-21</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8910,
+      "fullname": "Теоретическая механика (М2В-101Б-21)",
+      "displayname": "Теоретическая механика (М2В-101Б-21)",
+      "shortname": "ТМ Перепелкин 2",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15916,
+          "fullname": "Перепелкин Вадим Владимирович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8911,
+      "fullname": "Теоретическая механика (М7В-Специалитет)",
+      "displayname": "Теоретическая механика (М7В-Специалитет)",
+      "shortname": "ТМ Перепелкин 3",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15916,
+          "fullname": "Перепелкин Вадим Владимирович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9782,
+      "fullname": "Дифференциальные уравнения (лектор Кучева Н.А.)",
+      "displayname": "Дифференциальные уравнения (лектор Кучева Н.А.)",
+      "shortname": "ДУ Кучева",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 15948,
+          "fullname": "Леонов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9806,
+      "fullname": "Дифференциальные уравнения (М6О-212Б-19)",
+      "displayname": "Дифференциальные уравнения (М6О-212Б-19)",
+      "shortname": "ДУ 6ф 1 поток",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9807,
+      "fullname": "Теоретическая механика (М3О-205,206Б-21)",
+      "displayname": "Теоретическая механика (М3О-205,206Б-21)",
+      "shortname": "ТМ Чуркина 4",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43147,
+          "fullname": "Беличенко Михаил Валериевич"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        },
+        {
+          "id": 49290,
+          "fullname": "Доброславский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9947,
+      "fullname": "Теоретическая механика (М6О-01Б,06Б,10-13Б-22)",
+      "displayname": "Теоретическая механика (М6О-01Б,06Б,10-13Б-22)",
+      "shortname": "ТМ Пеньков 2",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9955,
+      "fullname": "Теоретическая механика (М3О-01С-06С, М7О-10С)",
+      "displayname": "Теоретическая механика (М3О-01С-06С, М7О-10С)",
+      "shortname": "ТМ 3ф_1_4с",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9957,
+      "fullname": "Теоретическая механика (М7О-01С-04С)",
+      "displayname": "Теоретическая механика (М7О-01С-04С)",
+      "shortname": "ТМ 7ф_1_4с",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270052,
+      "summary": "<p>Группы М7О-201С-19, М7О-202С-19, М7О-203С-19, М7О-204С-19</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9959,
+      "fullname": "Теоретическая механика (лектор Руденко Т.В.) 1 факультет",
+      "displayname": "Теоретическая механика (лектор Руденко Т.В.) 1 факультет",
+      "shortname": "ТМ Руденко 2",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270051,
+      "summary": "<p>Группы М1О-204С-19, М1О-205С-19, М1О-206С-19, М1О-207С-19</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9996,
+      "fullname": "Теоретическая механика (М2О-01-05БВ,07БВ,08БВ)",
+      "displayname": "Теоретическая механика (М2О-01-05БВ,07БВ,08БВ)",
+      "shortname": "ТМ Шапошников 1",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33543,
+          "fullname": "Васькова Варвара Сергеевна"
+        },
+        {
+          "id": 15950,
+          "fullname": "Майоров Андрей Юрьевич"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        },
+        {
+          "id": 15929,
+          "fullname": "Шапошников Владимир Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10019,
+      "fullname": "Матричные и тензорные вычисления",
+      "displayname": "Матричные и тензорные вычисления",
+      "shortname": "Матричные и тензорные вычисления",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15914,
+          "fullname": "Медведев Сергей Владленович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15919,
+          "fullname": "Савин Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10192,
+      "fullname": "Теоретическая механика (лектор Зайцев В.В., бакалавриат)",
+      "displayname": "Теоретическая механика (лектор Зайцев В.В., бакалавриат)",
+      "shortname": "ТМ Зайцев 2",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270048,
+      "summary": "<p>Группы М3О-201Б-19, М3О-202БКи-19, М3О-226Б-19<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15909,
+          "fullname": "Зайцев Владимир Васильевич"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10295,
+      "fullname": "Теоретическая механика (лектор Чекина Е.А.)",
+      "displayname": "Теоретическая механика (лектор Чекина Е.А.)",
+      "shortname": "ТМ Чекина 1",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270047,
+      "summary": "<p>Группы М1О-207Б-19, М1О-209С-19, ,М6О-201С-19, М7О-201Б-19</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15924,
+          "fullname": "Чекина Евгения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10298,
+      "fullname": "Теоретическая механика (лектор Зайцев В.В., 1 институт специалисты)",
+      "displayname": "Теоретическая механика (лектор Зайцев В.В., 1 институт специалисты)",
+      "shortname": "ТМ Зайцев 3",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270046,
+      "summary": "<p>Группы М1О-201С-19, М1О-202С-19, М1О-203С-19, М1О-211С-19</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10302,
+      "fullname": "Теоретическая механика (лектор Филиппова А.С.)",
+      "displayname": "Теоретическая механика (лектор Филиппова А.С.)",
+      "shortname": "ТМ Филиппова 1",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270045,
+      "summary": "<p>Группы М3О-216Б,217Б,218Б-19</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        },
+        {
+          "id": 33543,
+          "fullname": "Васькова Варвара Сергеевна"
+        },
+        {
+          "id": 43313,
+          "fullname": "Сухов Егор Аркадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 11020,
+      "fullname": "Объектно-ориентированное моделирование динамических процессов",
+      "displayname": "Объектно-ориентированное моделирование динамических процессов",
+      "shortname": "ООМ ДП",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270044,
+      "summary": "<p>группы М8О-302Б-18, М8О-303Б-18, М8О-304Б-18, М8О-305Б-18, М8О-309Б-18</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43147,
+          "fullname": "Беличенко Михаил Валериевич"
+        },
+        {
+          "id": 15911,
+          "fullname": "Косенко Иван Иванович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11038,
+      "fullname": "Дифференциальные уравнения (лектор Будкина Е.М.)",
+      "displayname": "Дифференциальные уравнения (лектор Будкина Е.М.)",
+      "shortname": "ДУ Будкина",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15935,
+          "fullname": "Будкина Елена Михайловна"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15929,
+          "fullname": "Шапошников Владимир Павлович"
+        },
+        {
+          "id": 25989,
+          "fullname": "Антипов Александр Андреевич"
+        },
+        {
+          "id": 57795,
+          "fullname": "Максимов Бадма Александрович"
+        },
+        {
+          "id": 64254,
+          "fullname": "Хмуркин Георгий Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11039,
+      "fullname": "Теория устойчивости",
+      "displayname": "Теория устойчивости",
+      "shortname": "ТеорУст",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15903,
+          "fullname": "Бардин Борис Сабирович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11041,
+      "fullname": "Динамика твёрдого тела",
+      "displayname": "Динамика твёрдого тела",
+      "shortname": "ДТвТ",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15923,
+          "fullname": "Холостова Ольга Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11147,
+      "fullname": "Информационные технологии в проектировании ЛА",
+      "displayname": "Информационные технологии в проектировании ЛА",
+      "shortname": "ИТвПЛА",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43147,
+          "fullname": "Беличенко Михаил Валериевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11150,
+      "fullname": "Теоретическая механика (Луховицы)",
+      "displayname": "Теоретическая механика (Луховицы)",
+      "shortname": "ТМ Лух",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15916,
+          "fullname": "Перепелкин Вадим Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11151,
+      "fullname": "Теоретическая механика (Т12О-108Б-21)",
+      "displayname": "Теоретическая механика (Т12О-108Б-21)",
+      "shortname": "ТМ Красильников 1",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15943,
+          "fullname": "Красильников Павел Сергеевич"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11152,
+      "fullname": "Теоретическая механика (Т12О-101Б,102Б-21)",
+      "displayname": "Теоретическая механика (Т12О-101Б,102Б-21)",
+      "shortname": "ТМ Перепелкин МАТИ",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 43313,
+          "fullname": "Сухов Егор Аркадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11173,
+      "fullname": "Differential Equations",
+      "displayname": "Differential Equations",
+      "shortname": "ДУ англ",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15940,
+          "fullname": "Иванова Елена Павловна"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15924,
+          "fullname": "Чекина Евгения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11175,
+      "fullname": "Качественные методы дифференциальных уравнений",
+      "displayname": "Качественные методы дифференциальных уравнений",
+      "shortname": "КМДУ",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11176,
+      "fullname": "Теоретическая механика",
+      "displayname": "Теоретическая механика",
+      "shortname": "ТМ 1",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270034,
+      "summary": "<p>М6О-103БВ-24, М3О-102Бки-24</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11187,
+      "fullname": "Теоретическая механика М2О-114Бки-20 (лект. Савин)",
+      "displayname": "Теоретическая механика М2О-114Бки-20 (лект. Савин)",
+      "shortname": "ТМ 2",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11188,
+      "fullname": "Теоретическая механика (6,7 институты, 1-семестровый курс)",
+      "displayname": "Теоретическая механика (6,7 институты, 1-семестровый курс)",
+      "shortname": "ТМ ф2 б",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15919,
+          "fullname": "Савин Александр Александрович"
+        },
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11189,
+      "fullname": "Теоретическая механика (М2О-06Б, М2О-11БКи)",
+      "displayname": "Теоретическая механика (М2О-06Б, М2О-11БКи)",
+      "shortname": "ТМ 2ф б1",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15926,
+          "fullname": "Чеховская Татьяна Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11231,
+      "fullname": "Теоретическая механика (М1О-214Бки, 215Бки, М2О-211Бки)",
+      "displayname": "Теоретическая механика (М1О-214Бки, 215Бки, М2О-211Бки)",
+      "shortname": "ТМ 4",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15919,
+          "fullname": "Савин Александр Александрович"
+        },
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        },
+        {
+          "id": 33543,
+          "fullname": "Васькова Варвара Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11232,
+      "fullname": "Теоретическая механика (М2В-01С)",
+      "displayname": "Теоретическая механика (М2В-01С)",
+      "shortname": "ТМ 5",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15916,
+          "fullname": "Перепелкин Вадим Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11234,
+      "fullname": "Теоретическая механика (М3О-06БВ,15БВ, М6О-26БВ,28БВ)",
+      "displayname": "Теоретическая механика (М3О-06БВ,15БВ, М6О-26БВ,28БВ)",
+      "shortname": "ТМ 6",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33543,
+          "fullname": "Васькова Варвара Сергеевна"
+        },
+        {
+          "id": 49290,
+          "fullname": "Доброславский Александр Владимирович"
+        },
+        {
+          "id": 57795,
+          "fullname": "Максимов Бадма Александрович"
+        },
+        {
+          "id": 26310,
+          "fullname": "Молотков Андрей Андреевич"
+        },
+        {
+          "id": 15951,
+          "fullname": "Панькина Наталья Михеевна"
+        },
+        {
+          "id": 15916,
+          "fullname": "Перепелкин Вадим Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11235,
+      "fullname": "Теоретическая механика",
+      "displayname": "Теоретическая механика",
+      "shortname": "ТМ 7",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15943,
+          "fullname": "Красильников Павел Сергеевич"
+        },
+        {
+          "id": 43313,
+          "fullname": "Сухов Егор Аркадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11302,
+      "fullname": "Курс профессора Яшиной М.В.",
+      "displayname": "Курс профессора Яшиной М.В.",
+      "shortname": "Яшина 1",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 61662,
+          "fullname": "Яшина Марина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11478,
+      "fullname": "Пересдачи по кафедре 802",
+      "displayname": "Пересдачи по кафедре 802",
+      "shortname": "ТМПересдача",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 12054,
+      "fullname": "Теоретическая механика (М7О-101Б, М6О-101С, М1О-104Б,107Б,109С-21))",
+      "displayname": "Теоретическая механика (М7О-101Б, М6О-101С, М1О-104Б,107Б,109С-21))",
+      "shortname": "ТМ_6ф_1ф",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12060,
+      "fullname": "Теоретическая механика (М1О-201С,202С,203С-20)",
+      "displayname": "Теоретическая механика (М1О-201С,202С,203С-20)",
+      "shortname": "ТМ 1Ф с1_3",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13328,
+      "fullname": "Теоретическая механика (М6О-02,03,04,20БВ, 19БКи)",
+      "displayname": "Теоретическая механика (М6О-02,03,04,20БВ, 19БКи)",
+      "shortname": "ТМ_6ф_1",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13427,
+      "fullname": "Уравнения математической физики (на русском)",
+      "displayname": "Уравнения математической физики (на русском)",
+      "shortname": "Ур_мат_физ_рус",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56454,
+          "fullname": "Родников Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13937,
+      "fullname": "Теоретическая механика (М6О-15Б, Т11О-04Б)",
+      "displayname": "Теоретическая механика (М6О-15Б, Т11О-04Б)",
+      "shortname": "ТМ_6б_т11б",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13938,
+      "fullname": "Теоретическая механика (М7О-01Б,02Б, М6О-07Б,09Б,16Б))",
+      "displayname": "Теоретическая механика (М7О-01Б,02Б, М6О-07Б,09Б,16Б))",
+      "shortname": "ТМ_7ф_б",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15916,
+          "fullname": "Перепелкин Вадим Владимирович"
+        },
+        {
+          "id": 33543,
+          "fullname": "Васькова Варвара Сергеевна"
+        },
+        {
+          "id": 49290,
+          "fullname": "Доброславский Александр Владимирович"
+        },
+        {
+          "id": 84418,
+          "fullname": "Нерядовская Дарья Владимировна"
+        },
+        {
+          "id": 32823,
+          "fullname": "Шабунина Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13939,
+      "fullname": "Теоретическая механика (М7О-01С-04С-22)",
+      "displayname": "Теоретическая механика (М7О-01С-04С-22)",
+      "shortname": "ТМ_7Ф_01_04с",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13940,
+      "fullname": "Теоретическая механика (М7О-06С-09С-22)",
+      "displayname": "Теоретическая механика (М7О-06С-09С-22)",
+      "shortname": "ТМ_7ф_06_09с",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15926,
+          "fullname": "Чеховская Татьяна Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14043,
+      "fullname": "Создание интерактивных приложений в среде разработки игр Unity 2D",
+      "displayname": "Создание интерактивных приложений в среде разработки игр Unity 2D",
+      "shortname": "pk_unity2d",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15924,
+          "fullname": "Чекина Евгения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14637,
+      "fullname": "Теоретическая механика (М6О-108,109,112,113БВ+Т12-101БВ)",
+      "displayname": "Теоретическая механика (М6О-108,109,112,113БВ+Т12-101БВ)",
+      "shortname": "ТМ_6ф_бв",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33543,
+          "fullname": "Васькова Варвара Сергеевна"
+        },
+        {
+          "id": 54224,
+          "fullname": "Волков Евгений Валерьевич"
+        },
+        {
+          "id": 77949,
+          "fullname": "Матухина Олеся Владимировна"
+        },
+        {
+          "id": 15951,
+          "fullname": "Панькина Наталья Михеевна"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15919,
+          "fullname": "Савин Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14751,
+      "fullname": "Теоретическая механика (М7О-01-03БВ, М7О-06-09БВ, М7О-114БВ)",
+      "displayname": "Теоретическая механика (М7О-01-03БВ, М7О-06-09БВ, М7О-114БВ)",
+      "shortname": "ф7_101_114бв_ТМ",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 92055,
+          "fullname": "Артамонов Артур Артурович"
+        },
+        {
+          "id": 33543,
+          "fullname": "Васькова Варвара Сергеевна"
+        },
+        {
+          "id": 54224,
+          "fullname": "Волков Евгений Валерьевич"
+        },
+        {
+          "id": 15916,
+          "fullname": "Перепелкин Вадим Владимирович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15919,
+          "fullname": "Савин Александр Александрович"
+        },
+        {
+          "id": 15926,
+          "fullname": "Чеховская Татьяна Николаевна"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        },
+        {
+          "id": 76220,
+          "fullname": "Шамин Александр Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14775,
+      "fullname": "Уравнения математической физики (2 институт, бакалавры)",
+      "displayname": "Уравнения математической физики (2 институт, бакалавры)",
+      "shortname": "2ф_б_ур_мат_физ",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15945,
+          "fullname": "Кузнецов Евгений Борисович"
+        },
+        {
+          "id": 15946,
+          "fullname": "Кучева Наталья Александровна"
+        },
+        {
+          "id": 15950,
+          "fullname": "Майоров Андрей Юрьевич"
+        },
+        {
+          "id": 15894,
+          "fullname": "Третьякова Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14804,
+      "fullname": "Подготовка к магистратуре",
+      "displayname": "Подготовка к магистратуре",
+      "shortname": "Подготовка к магистратуре",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15919,
+          "fullname": "Савин Александр Александрович"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        },
+        {
+          "id": 15932,
+          "fullname": "Байков Александр Евгеньевич"
+        },
+        {
+          "id": 43147,
+          "fullname": "Беличенко Михаил Валериевич"
+        },
+        {
+          "id": 57795,
+          "fullname": "Максимов Бадма Александрович"
+        },
+        {
+          "id": 15924,
+          "fullname": "Чекина Евгения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 14892,
+      "fullname": "Теоретическая механика (М14О-01-06-БВ)",
+      "displayname": "Теоретическая механика (М14О-01-06-БВ)",
+      "shortname": "ТМ_14бв",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 54224,
+          "fullname": "Волков Евгений Валерьевич"
+        },
+        {
+          "id": 75834,
+          "fullname": "Егоров Антон Витальевич"
+        },
+        {
+          "id": 15908,
+          "fullname": "Егоров Виталий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15673,
+      "fullname": "Методы компьютерного зрения и видеоаналитики",
+      "displayname": "Методы компьютерного зрения и видеоаналитики",
+      "shortname": "М_комп_зрения_пк",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49290,
+          "fullname": "Доброславский Александр Владимирович"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15752,
+      "fullname": "Дифференциальные уравнения",
+      "displayname": "Дифференциальные уравнения",
+      "shortname": "ДУ_1_921",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16012,
+          "fullname": "Кудрявцева Ирина Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15753,
+      "fullname": "Математика для машинного обучения и анализа данных (ПИШ)",
+      "displayname": "Математика для машинного обучения и анализа данных (ПИШ)",
+      "shortname": "921_Мат_для_МашОбуч",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16012,
+          "fullname": "Кудрявцева Ирина Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15758,
+      "fullname": "Математический анализ 1 курс (Прикладная математика)",
+      "displayname": "Математический анализ 1 курс (Прикладная математика)",
+      "shortname": "Матан_1к_921",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57795,
+          "fullname": "Максимов Бадма Александрович"
+        },
+        {
+          "id": 56454,
+          "fullname": "Родников Александр Владимирович"
+        },
+        {
+          "id": 64254,
+          "fullname": "Хмуркин Георгий Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15759,
+      "fullname": "Математический анализ 2 курс (Прикладная математика)",
+      "displayname": "Математический анализ 2 курс (Прикладная математика)",
+      "shortname": "Матан_2_921",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56454,
+          "fullname": "Родников Александр Владимирович"
+        },
+        {
+          "id": 64254,
+          "fullname": "Хмуркин Георгий Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15785,
+      "fullname": "Линейная алгебра и аналитическая геометрия",
+      "displayname": "Линейная алгебра и аналитическая геометрия",
+      "shortname": "ЛинАл_921",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 26247,
+          "fullname": "Каранэ Мария Магдалина Сергеевна"
+        },
+        {
+          "id": 16012,
+          "fullname": "Кудрявцева Ирина Анатольевна"
+        },
+        {
+          "id": 57795,
+          "fullname": "Максимов Бадма Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15786,
+      "fullname": "Фундаментальная информатика",
+      "displayname": "Фундаментальная информатика",
+      "shortname": "ФундИнф_921",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43313,
+          "fullname": "Сухов Егор Аркадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15787,
+      "fullname": "Дискретная математика",
+      "displayname": "Дискретная математика",
+      "shortname": "ДискМат_921",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15802,
+      "fullname": "Теоретическая механика (Шапошников)",
+      "displayname": "Теоретическая механика (Шапошников)",
+      "shortname": "ТМ_каф921_Шап",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43147,
+          "fullname": "Беличенко Михаил Валериевич"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        },
+        {
+          "id": 15929,
+          "fullname": "Шапошников Владимир Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15830,
+      "fullname": "Основы применения нейросетевых технологий в задачах классификации данных и прогнозирования",
+      "displayname": "Основы применения нейросетевых технологий в задачах классификации данных и прогнозирования",
+      "shortname": "Нейр_Асп_каф921",
+      "categoryid": 258,
+      "categoryname": "Кафедра 802 «Мехатроника и теоретическая механика»",
+      "sortorder": 3270001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15948,
+          "fullname": "Леонов Сергей Сергеевич"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,4523 @@
+{
+  "courses": [
+    {
+      "id": 5418,
+      "fullname": "Автоматизация испытаний летательных аппаратов",
+      "displayname": "Автоматизация испытаний летательных аппаратов",
+      "shortname": "Автоматизация испытаний летательных аппаратов 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5419,
+      "fullname": "Экспериментальная отработка космических средств",
+      "displayname": "Экспериментальная отработка космических средств",
+      "shortname": "Экспериментальная отработка космических средств 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160164,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15788,
+          "fullname": "Тушавина Ольга Валериановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5420,
+      "fullname": "Основы проектирования,конструирования и производства элементов наземной инфраструктуры летательных аппаратов",
+      "displayname": "Основы проектирования,конструирования и производства элементов наземной инфраструктуры летательных аппаратов",
+      "shortname": "Основы проектирования,конструирования и производства элементов наземной инфраструктуры 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160087,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14840,
+          "fullname": "Садретдинова Эльнара Рамилевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5421,
+      "fullname": "Научный семинар по ракетным системам и космонавтике",
+      "displayname": "Научный семинар по ракетным системам и космонавтике",
+      "shortname": "Научный семинар по ракетным системам и космонавтике 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160076,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5422,
+      "fullname": "Компьютерные технологии",
+      "displayname": "Компьютерные технологии",
+      "shortname": "Компьютерные технологии 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24984,
+          "fullname": "Пронина Полина Федоровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5423,
+      "fullname": "Проектирование комплексов космических аппаратов",
+      "displayname": "Проектирование комплексов космических аппаратов",
+      "shortname": "Проектирование комплексов космических аппаратов 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160112,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15782,
+          "fullname": "Палешкин Андрей Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "self",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5424,
+      "fullname": "Экологическое картографирование",
+      "displayname": "Экологическое картографирование",
+      "shortname": "Экологическое картографирование 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160157,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15784,
+          "fullname": "Пичужкин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5425,
+      "fullname": "Основы проектирования комплексных систем наземного оборудования",
+      "displayname": "Основы проектирования комплексных систем наземного оборудования",
+      "shortname": "Основы проектирования комплексных систем наземного оборудования 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160083,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15781,
+          "fullname": "Оделевский Владимир Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5426,
+      "fullname": "Экологическая безопасность комплексов летательных аппаратов (М6О-108М-21, М6О-109М-21)",
+      "displayname": "Экологическая безопасность комплексов летательных аппаратов (М6О-108М-21, М6О-109М-21)",
+      "shortname": "Экологическая безопасность комплексов летательных аппаратов 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160150,
+      "summary": "<p>М6О-108М-21, М6О-109М-21<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15002,
+          "fullname": "Надежкина Елена Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5427,
+      "fullname": "Вычислительная техника и информационные технологии 4-й семестр",
+      "displayname": "Вычислительная техника и информационные технологии 4-й семестр",
+      "shortname": "Вычислительная техника и информационные технологии 4-й семестр 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15779,
+          "fullname": "Минин Николай Владимирович"
+        },
+        {
+          "id": 24984,
+          "fullname": "Пронина Полина Федоровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5428,
+      "fullname": "Система подготовки космонавтов",
+      "displayname": "Система подготовки космонавтов",
+      "shortname": "Система подготовки космонавтов 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160122,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56604,
+          "fullname": "Курицын Андрей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5429,
+      "fullname": "Эксплуатация космических средств",
+      "displayname": "Эксплуатация космических средств",
+      "shortname": "Эксплуатация космических средств 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160186,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15776,
+          "fullname": "Коробовский Александр Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5430,
+      "fullname": "Проектирование испытательных стендов летательных аппаратов",
+      "displayname": "Проектирование испытательных стендов летательных аппаратов",
+      "shortname": "Проектирование испытательных стендов летательных аппаратов 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160106,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15767,
+          "fullname": "Галеев Айвенго Гадыевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 5431,
+      "fullname": "Моделирование систем и процессов",
+      "displayname": "Моделирование систем и процессов",
+      "shortname": "Моделирование систем и процессов 610 Галеев А.В.",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30307,
+          "fullname": "Галеев Антон Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5432,
+      "fullname": "Экспериментальная отработка летательных аппаратов 8-й сесместр",
+      "displayname": "Экспериментальная отработка летательных аппаратов 8-й сесместр",
+      "shortname": "Экспериментальная отработка летательных аппаратов 8-й сесместр 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160169,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15769,
+          "fullname": "Гофин Михаил Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5433,
+      "fullname": "Надежность и техническая диагностика",
+      "displayname": "Надежность и техническая диагностика",
+      "shortname": "Надежность и техническая диагностика 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "632d61_0724ab9ceb2a42998d7c309622798135~mv2_d_3000_2000_s_2.jpg",
+          "filepath": "/",
+          "filesize": 2683639,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/201840/course/overviewfiles/632d61_0724ab9ceb2a42998d7c309622798135~mv2_d_3000_2000_s_2.jpg",
+          "timemodified": 1584686791,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15770,
+          "fullname": "Гусев Евгений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "self",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5434,
+      "fullname": "Пусковые установки и системы спасения ДПЛА",
+      "displayname": "Пусковые установки и системы спасения ДПЛА",
+      "shortname": "Пусковые установки и системы спасения ДПЛА 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160119,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15771,
+          "fullname": "Добровольский Сергей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 5435,
+      "fullname": "Заправочные системы",
+      "displayname": "Заправочные системы",
+      "shortname": "Заправочные системы 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5436,
+      "fullname": "Дипломники 2021",
+      "displayname": "Дипломники 2021",
+      "shortname": "Теория поиска и принятия решений 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15774,
+          "fullname": "Катков Всеволод Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5437,
+      "fullname": "Проектирование вакуумных систем",
+      "displayname": "Проектирование вакуумных систем",
+      "shortname": "Проектирование вакуумных систем 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160099,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15775,
+          "fullname": "Колесников Анатолий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "self",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5811,
+      "fullname": "Эксплуатация комплексов летательных аппаратов и систем",
+      "displayname": "Эксплуатация комплексов летательных аппаратов и систем",
+      "shortname": "Эксплуатация комплексов летательных аппаратов и систем 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160184,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15776,
+          "fullname": "Коробовский Александр Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5812,
+      "fullname": "Эксплуатация дистанционно-пилотируемых летательных аппаратов и их систем",
+      "displayname": "Эксплуатация дистанционно-пилотируемых летательных аппаратов и их систем",
+      "shortname": "Эксплуатация дистанционно-пилотируемых летательных аппаратов и их систем 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160181,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5813,
+      "fullname": "Экспериментальная отработка сложных технических систем",
+      "displayname": "Экспериментальная отработка сложных технических систем",
+      "shortname": "Экспериментальная отработка сложных технических систем 610 Гофин М.Я.",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160173,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15769,
+          "fullname": "Гофин Михаил Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5814,
+      "fullname": "Экспериментальная отработка сложных технических систем",
+      "displayname": "Экспериментальная отработка сложных технических систем",
+      "shortname": "Экспериментальная отработка сложных технических систем 610 Добровольский С.В.",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160172,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15771,
+          "fullname": "Добровольский Сергей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5815,
+      "fullname": "Экспериментальная отработка сложных технических систем (гр. 502С-17, 512С-17)",
+      "displayname": "Экспериментальная отработка сложных технических систем (гр. 502С-17, 512С-17)",
+      "shortname": "Экспериментальная отработка сложных технических систем 610 Катков А.Г.",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160177,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5816,
+      "fullname": "Экспериментальная отработка сложных технических систем",
+      "displayname": "Экспериментальная отработка сложных технических систем",
+      "shortname": "Экспериментальная отработка сложных технических систем 610 Палешкин А.В.",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160171,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15782,
+          "fullname": "Палешкин Андрей Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "self",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5817,
+      "fullname": "Экспериментальная отработка летательных аппаратов 6-й семестр",
+      "displayname": "Экспериментальная отработка летательных аппаратов 6-й семестр",
+      "shortname": "Экспериментальная отработка летательных аппаратов 6-й семестр 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160168,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15769,
+          "fullname": "Гофин Михаил Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5818,
+      "fullname": "Экология испытаний летательных аппаратов",
+      "displayname": "Экология испытаний летательных аппаратов",
+      "shortname": "Экология испытаний летательных аппаратов 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160161,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "632d61_3244ab533b5941549941c09392d5fafa~mv2_d_4592_3056_s_4_2.jpg",
+          "filepath": "/",
+          "filesize": 2627610,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212035/course/overviewfiles/632d61_3244ab533b5941549941c09392d5fafa~mv2_d_4592_3056_s_4_2.jpg",
+          "timemodified": 1584789860,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15770,
+          "fullname": "Гусев Евгений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "self",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5819,
+      "fullname": "Экология",
+      "displayname": "Экология",
+      "shortname": "Экология 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160160,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15784,
+          "fullname": "Пичужкин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5820,
+      "fullname": "Экологическая безопасность сложных технических систем",
+      "displayname": "Экологическая безопасность сложных технических систем",
+      "shortname": "Экологическая безопасность сложных технических систем 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160155,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5821,
+      "fullname": "Эксплуатация БС КА (гр. М6О-413Б-18)",
+      "displayname": "Эксплуатация БС КА (гр. М6О-413Б-18)",
+      "shortname": "Устройство комплексов систем наземного обеспечения 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160179,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15774,
+          "fullname": "Катков Всеволод Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5822,
+      "fullname": "УИРС 6-й семестр",
+      "displayname": "УИРС 6-й семестр",
+      "shortname": "УИРС 6-й семестр 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160141,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "supersonic-fighter-62829_1920.jpg",
+          "filepath": "/",
+          "filesize": 527748,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212082/course/overviewfiles/supersonic-fighter-62829_1920.jpg",
+          "timemodified": 1584791858,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15770,
+          "fullname": "Гусев Евгений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "self",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5823,
+      "fullname": "УИРС 8-й семестр",
+      "displayname": "УИРС 8-й семестр",
+      "shortname": "УИРС 8-й семестр 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160142,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15781,
+          "fullname": "Оделевский Владимир Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5824,
+      "fullname": "УИРС 10-й семестр",
+      "displayname": "УИРС 10-й семестр",
+      "shortname": "УИРС 10-й семестр",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160143,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15784,
+          "fullname": "Пичужкин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5825,
+      "fullname": "Технологии и оборудование эксплуатационного контроля и предстартовых испытаний комплексов ЛА и их систем",
+      "displayname": "Технологии и оборудование эксплуатационного контроля и предстартовых испытаний комплексов ЛА и их систем",
+      "shortname": "Технологии и оборудование эксплуатационного контроля и предстартовых испытаний комплексов ЛА 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160137,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5826,
+      "fullname": "Тепломеханические испытания",
+      "displayname": "Тепломеханические испытания",
+      "shortname": "Тепломеханические испытания 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160133,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15775,
+          "fullname": "Колесников Анатолий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5827,
+      "fullname": "Тепловое моделирование космических аппаратов",
+      "displayname": "Тепловое моделирование космических аппаратов",
+      "shortname": "Тепловое моделирование космических аппаратов 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160131,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15775,
+          "fullname": "Колесников Анатолий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5828,
+      "fullname": "Устройство КСНО (гр. 6О-314С-19)",
+      "displayname": "Устройство КСНО (гр. 6О-314С-19)",
+      "shortname": "Преддипломный курс 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160145,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15774,
+          "fullname": "Катков Всеволод Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5829,
+      "fullname": "Основы эксплуатации систем жизнеобеспечения",
+      "displayname": "Основы эксплуатации систем жизнеобеспечения",
+      "shortname": "Основы эксплуатации систем жизнеобеспечения 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160095,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14840,
+          "fullname": "Садретдинова Эльнара Рамилевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5830,
+      "fullname": "Основы устройства ракет и космических аппаратов",
+      "displayname": "Основы устройства ракет и космических аппаратов",
+      "shortname": "Основы устройства ракет и космических аппаратов 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160092,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14840,
+          "fullname": "Садретдинова Эльнара Рамилевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5831,
+      "fullname": "Основы устройства комплексов летательных аппаратов и систем",
+      "displayname": "Основы устройства комплексов летательных аппаратов и систем",
+      "shortname": "Основы устройства комплексов летательных аппаратов и систем 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160091,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5832,
+      "fullname": "Основы проектирования комплексов летательных аппаратов",
+      "displayname": "Основы проектирования комплексов летательных аппаратов",
+      "shortname": "Основы проектирования комплексов летательных аппаратов 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160086,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5833,
+      "fullname": "Организация и обеспечение полета 10-й семестр",
+      "displayname": "Организация и обеспечение полета 10-й семестр",
+      "shortname": "Организация и обеспечение полета 10-й семестр 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160082,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5834,
+      "fullname": "Организация и обеспечение полета 8-й семестр",
+      "displayname": "Организация и обеспечение полета 8-й семестр",
+      "shortname": "Организация и обеспечение полета 8-й семестр 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160081,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5835,
+      "fullname": "Надежность и техническая диагностика сложных систем",
+      "displayname": "Надежность и техническая диагностика сложных систем",
+      "shortname": "Надежность и техническая диагностика сложных систем 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160073,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "632d61_eb4ffc055be345e4bb9c16edf5582d6f~mv2_d_3264_2448_s_4_2.jpg",
+          "filepath": "/",
+          "filesize": 2388410,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212201/course/overviewfiles/632d61_eb4ffc055be345e4bb9c16edf5582d6f~mv2_d_3264_2448_s_4_2.jpg",
+          "timemodified": 1584802299,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15770,
+          "fullname": "Гусев Евгений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "self",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5836,
+      "fullname": "Моделирование систем и процессов",
+      "displayname": "Моделирование систем и процессов",
+      "shortname": "Моделирование систем и процессов 610 Гусев Е.В.",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "web-4841858_1920.jpg",
+          "filepath": "/",
+          "filesize": 694097,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212229/course/summary/web-4841858_1920.jpg",
+          "timemodified": 1584790656,
+          "mimetype": "image/jpeg",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [
+        {
+          "filename": "web-4841858_1920.jpg",
+          "filepath": "/",
+          "filesize": 694097,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212229/course/overviewfiles/web-4841858_1920.jpg",
+          "timemodified": 1584790878,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15770,
+          "fullname": "Гусев Евгений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "self",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5837,
+      "fullname": "Моделирование систем и процессов",
+      "displayname": "Моделирование систем и процессов",
+      "shortname": "Моделирование систем и процессов 610 Палешкин А.В.",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15782,
+          "fullname": "Палешкин Андрей Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "self",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5838,
+      "fullname": "Моделирование систем и процессов",
+      "displayname": "Моделирование систем и процессов",
+      "shortname": "Моделирование систем и процессов 610 Родченко В.В.",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5839,
+      "fullname": "Ландшафтоведение",
+      "displayname": "Ландшафтоведение",
+      "shortname": "Ландшафтоведение 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15784,
+          "fullname": "Пичужкин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5840,
+      "fullname": "Дипломники 2022 (Катков А.Г.)",
+      "displayname": "Дипломники 2022 (Катков А.Г.)",
+      "shortname": "Комплексы систем наземного обеспечения 8-й семестр 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5841,
+      "fullname": "Теория и практика принятия решений (гр. М6О-313Б-19)",
+      "displayname": "Теория и практика принятия решений (гр. М6О-313Б-19)",
+      "shortname": "Комплексы систем наземного обеспечения 6-й семестр 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160126,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15774,
+          "fullname": "Катков Всеволод Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5842,
+      "fullname": "Климатические испытания дистанционно-пилотируемых летательных аппаратов",
+      "displayname": "Климатические испытания дистанционно-пилотируемых летательных аппаратов",
+      "shortname": "Климатические испытания дистанционно-пилотируемых летательных аппаратов 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15782,
+          "fullname": "Палешкин Андрей Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "self",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5843,
+      "fullname": "Климатические испытания",
+      "displayname": "Климатические испытания",
+      "shortname": "Климатические испытания 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15782,
+          "fullname": "Палешкин Андрей Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "self",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5844,
+      "fullname": "Испытания объектов",
+      "displayname": "Испытания объектов",
+      "shortname": "Испытания объектов 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5845,
+      "fullname": "Испытания на стартовой позиции",
+      "displayname": "Испытания на стартовой позиции",
+      "shortname": "Испытания на стартовой позиции 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30307,
+          "fullname": "Галеев Антон Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5846,
+      "fullname": "Испытания конструкций и бортовых систем космических аппаратов",
+      "displayname": "Испытания конструкций и бортовых систем космических аппаратов",
+      "shortname": "Испытания конструкций и бортовых систем космических аппаратов 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15782,
+          "fullname": "Палешкин Андрей Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "self",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5847,
+      "fullname": "Основы проектной деятельности. 2 курс",
+      "displayname": "Основы проектной деятельности. 2 курс",
+      "shortname": "Основы проектной деятельности. 2 курс",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15772,
+          "fullname": "Заговорчев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5848,
+      "fullname": "Вычислительная техника и информационные технологии",
+      "displayname": "Вычислительная техника и информационные технологии",
+      "shortname": "Вычислительная техника и информационные технологии 2-й семестр",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15779,
+          "fullname": "Минин Николай Владимирович"
+        },
+        {
+          "id": 24984,
+          "fullname": "Пронина Полина Федоровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7877,
+      "fullname": "Государственная итоговая аттестация бакалавриат 2020",
+      "displayname": "Государственная итоговая аттестация бакалавриат 2020",
+      "shortname": "ГИА Б 2020 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24984,
+          "fullname": "Пронина Полина Федоровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7884,
+      "fullname": "Государственная итоговая аттестация магистратура 2020",
+      "displayname": "Государственная итоговая аттестация магистратура 2020",
+      "shortname": "ГИА М 2020 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24984,
+          "fullname": "Пронина Полина Федоровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8193,
+      "fullname": "Учебная практика 610",
+      "displayname": "Учебная практика 610",
+      "shortname": "Учебная практика 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160146,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24984,
+          "fullname": "Пронина Полина Федоровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8194,
+      "fullname": "Производственная 2-й курс 610",
+      "displayname": "Производственная 2-й курс 610",
+      "shortname": "Производственная 2-й курс 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160114,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8195,
+      "fullname": "Производственная практика 3-й курс 610",
+      "displayname": "Производственная практика 3-й курс 610",
+      "shortname": "Производственная 3-610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160117,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15772,
+          "fullname": "Заговорчев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8196,
+      "fullname": "Производственная 4-й курс 610",
+      "displayname": "Производственная 4-й курс 610",
+      "shortname": "Производственная 4-й курс 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160115,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15784,
+          "fullname": "Пичужкин Павел Викторович"
+        },
+        {
+          "id": 24984,
+          "fullname": "Пронина Полина Федоровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8197,
+      "fullname": "Производственная 5-й курс 610",
+      "displayname": "Производственная 5-й курс 610",
+      "shortname": "Производственная 5-й курс 610",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160116,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15784,
+          "fullname": "Пичужкин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10105,
+      "fullname": "Проектирование испытательных стендов 1-й семестр магистры",
+      "displayname": "Проектирование испытательных стендов 1-й семестр магистры",
+      "shortname": "ПИС М1",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160100,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15767,
+          "fullname": "Галеев Айвенго Гадыевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10106,
+      "fullname": "Проектирование испытательных стендов ЛА 9-й семестр, Проектирование ИС ЛА - весна 10 семесир",
+      "displayname": "Проектирование испытательных стендов ЛА 9-й семестр, Проектирование ИС ЛА - весна 10 семесир",
+      "shortname": "ПИС ЛА",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160103,
+      "summary": "<p>лекции Проектирование ИС ЛА - весна<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15767,
+          "fullname": "Галеев Айвенго Гадыевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10107,
+      "fullname": "Ракетные двигатели 7 семестр",
+      "displayname": "Ракетные двигатели 7 семестр",
+      "shortname": "РД 4 курс",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160121,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15767,
+          "fullname": "Галеев Айвенго Гадыевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10108,
+      "fullname": "Диагностика и испытания двигательных установок дистанционно-пилотируемых летательных аппаратов",
+      "displayname": "Диагностика и испытания двигательных установок дистанционно-пилотируемых летательных аппаратов",
+      "shortname": "ДиИДУДПЛА",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15769,
+          "fullname": "Гофин Михаил Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10109,
+      "fullname": "Газодинамические испытания",
+      "displayname": "Газодинамические испытания",
+      "shortname": "ГИ",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15769,
+          "fullname": "Гофин Михаил Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10110,
+      "fullname": "Экологическая безопасность ракетно-космической техники ",
+      "displayname": "Экологическая безопасность ракетно-космической техники ",
+      "shortname": "ЭБ_РКТ",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160154,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10111,
+      "fullname": "Комплексы систем наземного обеспечения (Гр. 302с, 312с)",
+      "displayname": "Комплексы систем наземного обеспечения (Гр. 302с, 312с)",
+      "shortname": "КСНО",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15774,
+          "fullname": "Катков Всеволод Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10112,
+      "fullname": "Основы проектирования комплексных систем наземного оборудования ",
+      "displayname": "Основы проектирования комплексных систем наземного оборудования ",
+      "shortname": "ОПКСНО",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160085,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10113,
+      "fullname": "Проектирование комплексных систем наземного оборудования (гр. 513, 514)",
+      "displayname": "Проектирование комплексных систем наземного оборудования (гр. 513, 514)",
+      "shortname": "ПКСНО",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160108,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10114,
+      "fullname": "Экспериментальная отработка космических средств (гр. 503С-17)",
+      "displayname": "Экспериментальная отработка космических средств (гр. 503С-17)",
+      "shortname": "ЭОКС",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160166,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10115,
+      "fullname": "Тепловакуумная обработка космических аппаратов ",
+      "displayname": "Тепловакуумная обработка космических аппаратов ",
+      "shortname": "ТВОКА",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160129,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15775,
+          "fullname": "Колесников Анатолий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10116,
+      "fullname": "Экспериментальная отработка сложных технических систем ",
+      "displayname": "Экспериментальная отработка сложных технических систем ",
+      "shortname": "ЭОСТС",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160176,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15775,
+          "fullname": "Колесников Анатолий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10117,
+      "fullname": "Вакуумная техника и оборудование ",
+      "displayname": "Вакуумная техника и оборудование ",
+      "shortname": "ВТиО",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15775,
+          "fullname": "Колесников Анатолий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10118,
+      "fullname": "Вакуумная техника ",
+      "displayname": "Вакуумная техника ",
+      "shortname": "ВТ 3курс",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15775,
+          "fullname": "Колесников Анатолий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10119,
+      "fullname": "Термовакуумные испытания космических аппаратов ",
+      "displayname": "Термовакуумные испытания космических аппаратов ",
+      "shortname": "ТВИКА",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160135,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15775,
+          "fullname": "Колесников Анатолий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10120,
+      "fullname": "Вакуумные испытания ",
+      "displayname": "Вакуумные испытания ",
+      "shortname": "ВИ 4курс",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15775,
+          "fullname": "Колесников Анатолий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10121,
+      "fullname": "Экология",
+      "displayname": "Экология",
+      "shortname": "Э 4курс ",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160159,
+      "summary": "<p>М6О-401Б-17</p><p><span style=\"font-size:0.9375rem;\">М6О-407Б-17</span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15002,
+          "fullname": "Надежкина Елена Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10122,
+      "fullname": "Экологическая безопасность комплексов летательных аппаратов",
+      "displayname": "Экологическая безопасность комплексов летательных аппаратов",
+      "shortname": "ЭБКЛА",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160147,
+      "summary": "<p>М6О-503С-17</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15002,
+          "fullname": "Надежкина Елена Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10123,
+      "fullname": "Экологическая безопасность ракетно-космической техники",
+      "displayname": "Экологическая безопасность ракетно-космической техники",
+      "shortname": "ЭБРКТ",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160152,
+      "summary": "<p>М6О-514С-16</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15002,
+          "fullname": "Надежкина Елена Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10124,
+      "fullname": "Экологическая безопасность сложных технических систем",
+      "displayname": "Экологическая безопасность сложных технических систем",
+      "shortname": "ЭБСТС",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160156,
+      "summary": "М6О-108М-20<br />М6О-109М-20<br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15002,
+          "fullname": "Надежкина Елена Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10125,
+      "fullname": "Теоретические основы инженерной и инновационной деятельности",
+      "displayname": "Теоретические основы инженерной и инновационной деятельности",
+      "shortname": "ТОИиИД",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160124,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15781,
+          "fullname": "Оделевский Владимир Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10126,
+      "fullname": "УИРС 4 курс",
+      "displayname": "УИРС 4 курс",
+      "shortname": "УИРС4с",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160140,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15781,
+          "fullname": "Оделевский Владимир Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10127,
+      "fullname": "УИРС 2 курс",
+      "displayname": "УИРС 2 курс",
+      "shortname": "УИРС2с",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160139,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15781,
+          "fullname": "Оделевский Владимир Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10128,
+      "fullname": "Проектирование испытательных стендов ДПЛА",
+      "displayname": "Проектирование испытательных стендов ДПЛА",
+      "shortname": "ПИС_ДПЛА",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160102,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15781,
+          "fullname": "Оделевский Владимир Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10129,
+      "fullname": "УИРС 403С",
+      "displayname": "УИРС 403С",
+      "shortname": "УИРС403с",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160144,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10132,
+      "fullname": "Организация и обеспечение полета",
+      "displayname": "Организация и обеспечение полета",
+      "shortname": "ОиОП",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160080,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10133,
+      "fullname": "Контроль и испытание ЛА и систем",
+      "displayname": "Контроль и испытание ЛА и систем",
+      "shortname": "КиИЛА",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10134,
+      "fullname": "Контроль и испытание ЛА и систем 2 курс",
+      "displayname": "Контроль и испытание ЛА и систем 2 курс",
+      "shortname": "КиИ_ЛА",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10135,
+      "fullname": "Научный семинар по ракетным системам и космонавтике",
+      "displayname": "Научный семинар по ракетным системам и космонавтике",
+      "shortname": "НСпРСиК",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10136,
+      "fullname": "Теория поиска и принятия решений",
+      "displayname": "Теория поиска и принятия решений",
+      "shortname": "ТПиПР",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160128,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10137,
+      "fullname": "Основы устройства комплексов  летательных аппаратов и систем",
+      "displayname": "Основы устройства комплексов  летательных аппаратов и систем",
+      "shortname": "ОУКЛАиС",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160090,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10138,
+      "fullname": "Предстартовая подготовка",
+      "displayname": "Предстартовая подготовка",
+      "shortname": "ПП 5курс",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160097,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 11156,
+      "fullname": "Проектирование комплексов дистанционно-пилотируемых летательных аппаратов",
+      "displayname": "Проектирование комплексов дистанционно-пилотируемых летательных аппаратов",
+      "shortname": "ПКДПЛА",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160110,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15782,
+          "fullname": "Палешкин Андрей Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11172,
+      "fullname": "Экспериментальная отработка летательных аппартов",
+      "displayname": "Экспериментальная отработка летательных аппартов",
+      "shortname": "ЭОЛА",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160170,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15782,
+          "fullname": "Палешкин Андрей Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12496,
+      "fullname": "Геоинформационные системы в экологии и природопользовании",
+      "displayname": "Геоинформационные системы в экологии и природопользовании",
+      "shortname": "Геоинформационные системы в экологии и природопользовании",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "gis-integration.jpg",
+          "filepath": "/",
+          "filesize": 76240,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/680692/course/overviewfiles/gis-integration.jpg",
+          "timemodified": 1632136844,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15772,
+          "fullname": "Заговорчев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12567,
+      "fullname": "Контроль и испытание летательных аппаратов и систем",
+      "displayname": "Контроль и испытание летательных аппаратов и систем",
+      "shortname": "Контроль и испытание летательных аппаратов и систем",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24984,
+          "fullname": "Пронина Полина Федоровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12568,
+      "fullname": "Тепловакуумная отработка космических аппаратов",
+      "displayname": "Тепловакуумная отработка космических аппаратов",
+      "shortname": "Тепловакуумная отработка космических аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160130,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24984,
+          "fullname": "Пронина Полина Федоровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12569,
+      "fullname": "Геоинформационные системы в экологии и природопользовании",
+      "displayname": "Геоинформационные системы в экологии и природопользовании",
+      "shortname": "Геоинформ. системы в экологии и природопользовании",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12571,
+      "fullname": "Измерительная техника",
+      "displayname": "Измерительная техника",
+      "shortname": "Измерительная техника",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12572,
+      "fullname": "Испытания космических аппатаров",
+      "displayname": "Испытания космических аппатаров",
+      "shortname": "Испытания космических аппатаров",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12573,
+      "fullname": "Комплексы систем наземного обеспечения",
+      "displayname": "Комплексы систем наземного обеспечения",
+      "shortname": "Комплексы систем наземного обеспечения",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12574,
+      "fullname": "Компьютерные технологии в инженерных разработках",
+      "displayname": "Компьютерные технологии в инженерных разработках",
+      "shortname": "Компьютерные технологии в инженерных разработках",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12575,
+      "fullname": "Надежность и техническая диагностика сложных систем",
+      "displayname": "Надежность и техническая диагностика сложных систем",
+      "shortname": "Надежность и техническая диагностика сложных систем",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12576,
+      "fullname": "Проектирование комплексов космических аппаратов",
+      "displayname": "Проектирование комплексов космических аппаратов",
+      "shortname": "Проектирование комплексов космических аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160111,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12577,
+      "fullname": "Тепловое моделирование космических аппаратов",
+      "displayname": "Тепловое моделирование космических аппаратов",
+      "shortname": "Тепловое моделирование космических аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160132,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12578,
+      "fullname": "Экологическая безопасность ракетно-космической техники",
+      "displayname": "Экологическая безопасность ракетно-космической техники",
+      "shortname": "Эколог. безопасность ракетно-космической техники",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160153,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12579,
+      "fullname": "Экология",
+      "displayname": "Экология",
+      "shortname": "Экология 401 и 407",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160158,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12580,
+      "fullname": "Экспериментальная отработка космических аппаратов",
+      "displayname": "Экспериментальная отработка космических аппаратов",
+      "shortname": "Экспериментальная отработка космических аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160163,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12581,
+      "fullname": "Эксплуатация космических средств",
+      "displayname": "Эксплуатация космических средств",
+      "shortname": "Эксплуатация космических средств",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160187,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12582,
+      "fullname": "Прикладная экология",
+      "displayname": "Прикладная экология",
+      "shortname": "Прикладная экология 1фак",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160098,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12583,
+      "fullname": "Эксплуатация комплексов летательных аппаратов и систем",
+      "displayname": "Эксплуатация комплексов летательных аппаратов и систем",
+      "shortname": "Эксплуатация комплексов летательных аппаратов и систем",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160182,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12584,
+      "fullname": "Эксплуатация дистанционно-пилотируемых летательных аппаратов и их систем",
+      "displayname": "Эксплуатация дистанционно-пилотируемых летательных аппаратов и их систем",
+      "shortname": "Эксплуатация дистанционно-пилотируемых летательных аппаратов и их систем",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160180,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12585,
+      "fullname": "Эксплуатация бортовых систем летательных аппаратов",
+      "displayname": "Эксплуатация бортовых систем летательных аппаратов",
+      "shortname": "Эксплуатация бортовых систем летательных аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160178,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12586,
+      "fullname": "Экспериментальная отработка сложных технических систем",
+      "displayname": "Экспериментальная отработка сложных технических систем",
+      "shortname": "Экспериментальная отработка сложных технических систем",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160175,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12587,
+      "fullname": "Экспериментальная отработка летательных аппаратов",
+      "displayname": "Экспериментальная отработка летательных аппаратов",
+      "shortname": "Экспериментальная отработка летательных аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160167,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12588,
+      "fullname": "Экспериментальная отработка космических средств",
+      "displayname": "Экспериментальная отработка космических средств",
+      "shortname": "Экспериментальная отработка космических средств",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160165,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12589,
+      "fullname": "Экологическая безопасность ракетно-космической техники",
+      "displayname": "Экологическая безопасность ракетно-космической техники",
+      "shortname": "Экологическая безопасность ракетно-космической техники 5 курс",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160151,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12590,
+      "fullname": "Экологическая безопасность комплексов летательных аппаратов",
+      "displayname": "Экологическая безопасность комплексов летательных аппаратов",
+      "shortname": "Экологическая безопасность комплексов летательных аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160149,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12591,
+      "fullname": "УИРС",
+      "displayname": "УИРС",
+      "shortname": "УИРС осень",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160138,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12592,
+      "fullname": "Техническая экология",
+      "displayname": "Техническая экология",
+      "shortname": "Техническая экология осень",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160136,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12593,
+      "fullname": "Основы проектирования,конструирования и производства элементов наземной инфраструктуры летательных аппаратов",
+      "displayname": "Основы проектирования,конструирования и производства элементов наземной инфраструктуры летательных аппаратов",
+      "shortname": "Основы проектирования,конструирования и производства элементов наземной инфраструктуры летательных а",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160088,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12594,
+      "fullname": "Основы устройства комплексов  летательных аппаратов и систем",
+      "displayname": "Основы устройства комплексов  летательных аппаратов и систем",
+      "shortname": "Основы устройства комплексов  летательных аппаратов и систем",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160089,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12595,
+      "fullname": "Термовакуумные испытания космических аппаратов",
+      "displayname": "Термовакуумные испытания космических аппаратов",
+      "shortname": "Термовакуумные испытания космических аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160134,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12596,
+      "fullname": "Системы управления и эффективность ДПЛА",
+      "displayname": "Системы управления и эффективность ДПЛА",
+      "shortname": "Системы управления и эффективность ДПЛА",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160123,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12597,
+      "fullname": "Радиационные и электромагнитные испытания",
+      "displayname": "Радиационные и электромагнитные испытания",
+      "shortname": "Радиационные и электромагнитные испытания",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160120,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12598,
+      "fullname": "Проектирование комплексов космических аппаратов",
+      "displayname": "Проектирование комплексов космических аппаратов",
+      "shortname": "Проект. комплексов космических аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160113,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12599,
+      "fullname": "Проектирование комплексов дистанционно-пилотируемых летательных аппаратов",
+      "displayname": "Проектирование комплексов дистанционно-пилотируемых летательных аппаратов",
+      "shortname": "Проектирование комплексов дистанционно-пилотируемых летательных аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160109,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12600,
+      "fullname": "Проектирование комплексных систем наземного оборудования",
+      "displayname": "Проектирование комплексных систем наземного оборудования",
+      "shortname": "Проектирование комплексных систем наземного оборудования",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160107,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12601,
+      "fullname": "Проектирование испытательных стендов летательных аппаратов",
+      "displayname": "Проектирование испытательных стендов летательных аппаратов",
+      "shortname": "Проектирование испытательных стендов летательных аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160105,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12602,
+      "fullname": "Проектирование испытательных стендов дистанционно-пилотируемых летательных аппаратов",
+      "displayname": "Проектирование испытательных стендов дистанционно-пилотируемых летательных аппаратов",
+      "shortname": "Проектирование испытательных стендов дистанционно-пилотируемых летательных аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160101,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12603,
+      "fullname": "Предстартовая подготовка",
+      "displayname": "Предстартовая подготовка",
+      "shortname": "Предстартовая подготовка осень",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160096,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12604,
+      "fullname": "Основы эксплуатации летательных аппартов",
+      "displayname": "Основы эксплуатации летательных аппартов",
+      "shortname": "Основы эксплуатации летательных аппартов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160094,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12605,
+      "fullname": "Основы эксплуатации космических аппаратов",
+      "displayname": "Основы эксплуатации космических аппаратов",
+      "shortname": "Основы эксплуатации космических аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160093,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12606,
+      "fullname": "Основы проектирования комплексных систем наземного оборудования",
+      "displayname": "Основы проектирования комплексных систем наземного оборудования",
+      "shortname": "Основы проектирования комплексных систем наземного оборудования",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160084,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12607,
+      "fullname": "Организация и обеспечение полета",
+      "displayname": "Организация и обеспечение полета",
+      "shortname": "Организация и обеспечение полета",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160079,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12608,
+      "fullname": "Информационные технологии в инженерной деятельности",
+      "displayname": "Информационные технологии в инженерной деятельности",
+      "shortname": "Информационные технологии в инженерной деятельности",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12609,
+      "fullname": "Объекты и условия эксплуатации",
+      "displayname": "Объекты и условия эксплуатации",
+      "shortname": "Объекты и условия эксплуатации осень",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160078,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12611,
+      "fullname": "Надежность и техническая диагностика сложных систем",
+      "displayname": "Надежность и техническая диагностика сложных систем",
+      "shortname": "Надежность и техническая диагностика сложных систем осень",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12612,
+      "fullname": "Надежность и техническая диагностика",
+      "displayname": "Надежность и техническая диагностика",
+      "shortname": "Надежность и техническая диагностика осень",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12613,
+      "fullname": "Математические модели функционирования ракетно-космических систем и комплексов",
+      "displayname": "Математические модели функционирования ракетно-космических систем и комплексов",
+      "shortname": "Математические модели функционирования ракетно-космических систем и комплексов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12614,
+      "fullname": "Контрольно-испытательные системы летательных аппаратов",
+      "displayname": "Контрольно-испытательные системы летательных аппаратов",
+      "shortname": "Контрольно-испытательные системы летательных аппаратов осень",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12615,
+      "fullname": "Контрольно-испытательные системы дистанционно-пилотируемых летательных аппаратов",
+      "displayname": "Контрольно-испытательные системы дистанционно-пилотируемых летательных аппаратов",
+      "shortname": "Контрольно-испытательные системы дистанционно-пилотируемых летательных аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12616,
+      "fullname": "Испытания на технической позиции",
+      "displayname": "Испытания на технической позиции",
+      "shortname": "Испытания на технической позиции",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12617,
+      "fullname": "Испытания конструкций и бортовых систем космических аппаратов",
+      "displayname": "Испытания конструкций и бортовых систем космических аппаратов",
+      "shortname": "Испытания конструкций и бортовых систем космических аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12618,
+      "fullname": "Испытания и системы полетного обеспечения летательных аппаратов",
+      "displayname": "Испытания и системы полетного обеспечения летательных аппаратов",
+      "shortname": "Испытания и системы полетного обеспечения летательных аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12619,
+      "fullname": "иагностика и испытания двигательных установок дистанционно-пилотируемых летательных аппаратов",
+      "displayname": "иагностика и испытания двигательных установок дистанционно-пилотируемых летательных аппаратов",
+      "shortname": "иагностика и испытания двигательных установок дистанционно-пилотируемых летательных аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12620,
+      "fullname": "Газодинамические испытания",
+      "displayname": "Газодинамические испытания",
+      "shortname": "Газодинамические испытания осень",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12621,
+      "fullname": "Вакуумные испытания",
+      "displayname": "Вакуумные испытания",
+      "shortname": "Вакуумные испытания осень",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12622,
+      "fullname": "Вакуумная техника и оборудование",
+      "displayname": "Вакуумная техника и оборудование",
+      "shortname": "Вакуумная техника и оборудование осень",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12623,
+      "fullname": "Автоматизация испытаний дистанционно-пилотируемых ",
+      "displayname": "Автоматизация испытаний дистанционно-пилотируемых ",
+      "shortname": "Автоматизация испытаний дистанционно-пилотируемых ",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15772,
+          "fullname": "Заговорчев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12624,
+      "fullname": "Автоматизация испытаний летательных аппаратов",
+      "displayname": "Автоматизация испытаний летательных аппаратов",
+      "shortname": "Автоматизация испытаний летательных аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15772,
+          "fullname": "Заговорчев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12625,
+      "fullname": "Вакуумная техника",
+      "displayname": "Вакуумная техника",
+      "shortname": "Вакуумная техника осень",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12626,
+      "fullname": "Эксплуатация комплексов летательных аппаратов и систем",
+      "displayname": "Эксплуатация комплексов летательных аппаратов и систем",
+      "shortname": "Эксплуатация комплексов летательных аппаратов и систем магистры",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160183,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12627,
+      "fullname": "Эксплуатация комплексов летательных аппаратов и систем",
+      "displayname": "Эксплуатация комплексов летательных аппаратов и систем",
+      "shortname": "Эксплуатация комплексов летательных аппаратов и систем магистры осень",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160185,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12628,
+      "fullname": "Испытания объектов",
+      "displayname": "Испытания объектов",
+      "shortname": "Испытания объектов\t\t\t\t\t\t\t",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12629,
+      "fullname": "Научный семинар по ракетным системам и космонавтике",
+      "displayname": "Научный семинар по ракетным системам и космонавтике",
+      "shortname": "Научный семинар по ракетным системам и космонавтике",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12630,
+      "fullname": "Обеспечение надежности и безопасности при разработке и эксплуатации космических аппаратов",
+      "displayname": "Обеспечение надежности и безопасности при разработке и эксплуатации космических аппаратов",
+      "shortname": "Обеспечение надежности и безопасности при разработке и эксплуатации космических аппаратов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160077,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12631,
+      "fullname": "Проектирование испытательных стендов летательных аппаратов",
+      "displayname": "Проектирование испытательных стендов летательных аппаратов",
+      "shortname": "Проектирование испытательных стендов летательных аппаратов осень магистры",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160104,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12632,
+      "fullname": "Экологическая безопасность комплексов летательных аппаратов",
+      "displayname": "Экологическая безопасность комплексов летательных аппаратов",
+      "shortname": "Экологическая безопасность комплексов летательных аппаратов осень магистры",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160148,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12633,
+      "fullname": "Экспериментальная отработка космических аппаратов",
+      "displayname": "Экспериментальная отработка космических аппаратов",
+      "shortname": "Экспериментальная отработка космических аппаратов магистры осень",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160162,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12634,
+      "fullname": "Теория поиска и принятия решений",
+      "displayname": "Теория поиска и принятия решений",
+      "shortname": "Теория поиска и принятия решений осень магистры",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160127,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12635,
+      "fullname": "Теоретические основы инженерной инновационной деятельности",
+      "displayname": "Теоретические основы инженерной инновационной деятельности",
+      "shortname": "Теоретические основы инженерной инновационной деятельности",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160125,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12636,
+      "fullname": "Экспериментальная отработка сложных технических систем",
+      "displayname": "Экспериментальная отработка сложных технических систем",
+      "shortname": "Экспериментальная отработка сложных технических систем 2к. магистры",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160174,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12699,
+      "fullname": "Исследование операций и эффективность аэрокосмических систем",
+      "displayname": "Исследование операций и эффективность аэрокосмических систем",
+      "shortname": "Исследование операций и эффективность аэрокосмических систем",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13549,
+      "fullname": "Производственная практика, 3 курс",
+      "displayname": "Производственная практика, 3 курс",
+      "shortname": "Производственная практика, 3 курс",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160118,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15772,
+          "fullname": "Заговорчев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14496,
+      "fullname": "Тепловые испытания энергосиловых установок",
+      "displayname": "Тепловые испытания энергосиловых установок",
+      "shortname": "Тепловые испытания энергосиловых установок",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24984,
+          "fullname": "Пронина Полина Федоровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14608,
+      "fullname": "Компьютерные технологии ",
+      "displayname": "Компьютерные технологии ",
+      "shortname": "Компьютерные технологии (специалисты)",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33791,
+          "fullname": "Егорова Мария Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 14639,
+      "fullname": "Межпредметная программа подготовки студентов в отряд космонавтов",
+      "displayname": "Межпредметная программа подготовки студентов в отряд космонавтов",
+      "shortname": "Межпредметная программа подготовки студентов в отряд космонавтов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 66641,
+          "fullname": "Ивашко Георгий Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14939,
+      "fullname": "Информационно-цифровая практика",
+      "displayname": "Информационно-цифровая практика",
+      "shortname": "Информационно-цифровая практика",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15772,
+          "fullname": "Заговорчев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15073,
+      "fullname": "Моделирование систем и процессов",
+      "displayname": "Моделирование систем и процессов",
+      "shortname": "Моделирование систем и процессов 2025г",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15772,
+          "fullname": "Заговорчев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15295,
+      "fullname": "Лаборатория космонавтики",
+      "displayname": "Лаборатория космонавтики",
+      "shortname": "Лаборатория космонавтики",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "3298544643.jpg",
+          "filepath": "/",
+          "filesize": 879957,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1139542/course/overviewfiles/3298544643.jpg",
+          "timemodified": 1762941080,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15772,
+          "fullname": "Заговорчев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15561,
+      "fullname": "Основы проектной деятельности",
+      "displayname": "Основы проектной деятельности",
+      "shortname": "Основы проектной деятельности Орехов ",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 26540,
+          "fullname": "Орехов Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15679,
+      "fullname": "Применение CAD-систем в проектировании ракетно-космических комплексов",
+      "displayname": "Применение CAD-систем в проектировании ракетно-космических комплексов",
+      "shortname": "Применение CAD-систем в проектировании ракетно-космических комплексов",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33791,
+          "fullname": "Егорова Мария Сергеевна"
+        },
+        {
+          "id": 15772,
+          "fullname": "Заговорчев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15687,
+      "fullname": "Внешние воздействующие факторы",
+      "displayname": "Внешние воздействующие факторы",
+      "shortname": "Внешние воздействующие факторы",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15770,
+          "fullname": "Гусев Евгений Владимирович"
+        },
+        {
+          "id": 46731,
+          "fullname": "Шелков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15688,
+      "fullname": "Проектирование жизненного цикла космической системы",
+      "displayname": "Проектирование жизненного цикла космической системы",
+      "shortname": "Проектирование жизненного цикла космической системы",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57779,
+          "fullname": "Зарубин Дмитрий Сергеевич"
+        },
+        {
+          "id": 24984,
+          "fullname": "Пронина Полина Федоровна"
+        },
+        {
+          "id": 46731,
+          "fullname": "Шелков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15694,
+      "fullname": "Экспериментальная отработка ракетно-космической техники",
+      "displayname": "Экспериментальная отработка ракетно-космической техники",
+      "shortname": "Экспериментальная отработка ракетно-космической техники",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15769,
+          "fullname": "Гофин Михаил Яковлевич"
+        },
+        {
+          "id": 15784,
+          "fullname": "Пичужкин Павел Викторович"
+        },
+        {
+          "id": 46731,
+          "fullname": "Шелков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15695,
+      "fullname": "Надежность элементов и систем ракетно-космической техники",
+      "displayname": "Надежность элементов и систем ракетно-космической техники",
+      "shortname": "Надежность элементов и систем ракетно-космической техники",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15770,
+          "fullname": "Гусев Евгений Владимирович"
+        },
+        {
+          "id": 46731,
+          "fullname": "Шелков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15696,
+      "fullname": "Основы эксплуатации ракетно-космической техники",
+      "displayname": "Основы эксплуатации ракетно-космической техники",
+      "shortname": "Основы эксплуатации ракетно-космической техники ЛК,ЛР",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14840,
+          "fullname": "Садретдинова Эльнара Рамилевна"
+        },
+        {
+          "id": 46731,
+          "fullname": "Шелков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15697,
+      "fullname": "Экологическая безопасность ракетно-космической техники",
+      "displayname": "Экологическая безопасность ракетно-космической техники",
+      "shortname": "Экологическая безопасность ракетно-космической техники ЛК,ЛР",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24984,
+          "fullname": "Пронина Полина Федоровна"
+        },
+        {
+          "id": 46731,
+          "fullname": "Шелков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15698,
+      "fullname": "Утилизация ракетно-космической техники",
+      "displayname": "Утилизация ракетно-космической техники",
+      "shortname": "Утилизация ракетно-космической техники",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15784,
+          "fullname": "Пичужкин Павел Викторович"
+        },
+        {
+          "id": 46731,
+          "fullname": "Шелков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15719,
+      "fullname": "Автономное техническое обслуживание на орбите",
+      "displayname": "Автономное техническое обслуживание на орбите",
+      "shortname": "Автономное техническое обслуживание на орбите",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15770,
+          "fullname": "Гусев Евгений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15723,
+      "fullname": "Развертываемые конструкции в космосе",
+      "displayname": "Развертываемые конструкции в космосе",
+      "shortname": "Развертываемые конструкции в космосе",
+      "categoryid": 348,
+      "categoryname": "Кафедра 610 «Управление эксплуатацией ракетно-космических систем»",
+      "sortorder": 3160001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43141,
+          "fullname": "Бабайцев Арсений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

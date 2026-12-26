@@ -1,0 +1,1747 @@
+{
+  "courses": [
+    {
+      "id": 7699,
+      "fullname": "БД.01 Русский язык",
+      "displayname": "БД.01 Русский язык",
+      "shortname": "БД.01 Русский язык для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56536,
+          "fullname": "Банаева Людмила Николаевна"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7700,
+      "fullname": "БД.02 Литература",
+      "displayname": "БД.02 Литература",
+      "shortname": "БД.02 Литература для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56536,
+          "fullname": "Банаева Людмила Николаевна"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7701,
+      "fullname": "БД.03 Иностранный язык",
+      "displayname": "БД.03 Иностранный язык",
+      "shortname": "БД.03 Иностранный язык для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56536,
+          "fullname": "Банаева Людмила Николаевна"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7702,
+      "fullname": "БД.04 История",
+      "displayname": "БД.04 История",
+      "shortname": "БД.04 История для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 56543,
+          "fullname": "Кондрашкина Ольга Ивановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7703,
+      "fullname": "БД.05 Обществознание",
+      "displayname": "БД.05 Обществознание",
+      "shortname": "БД.05 Обществознание для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 56542,
+          "fullname": "Калишенко Валентина Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7704,
+      "fullname": "БД.06 Естествознание Химия",
+      "displayname": "БД.06 Естествознание Химия",
+      "shortname": "БД.06 Химия для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 56531,
+          "fullname": "Ильченко Наталия Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7705,
+      "fullname": "БД.06 Естествознание Биология",
+      "displayname": "БД.06 Естествознание Биология",
+      "shortname": "БД.06 Биология для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7706,
+      "fullname": "БД.07 Астрономия",
+      "displayname": "БД.07 Астрономия",
+      "shortname": "БД.07 Астрономия для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7707,
+      "fullname": "БД.08 Физическая культура",
+      "displayname": "БД.08 Физическая культура",
+      "shortname": "БД.08 Физическая культура для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 16900,
+          "fullname": "Килярский Владимир Данилович"
+        },
+        {
+          "id": 56557,
+          "fullname": "Цыренов Элбэк Жундеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7708,
+      "fullname": "БД.09 Основы безопасности жизнедеятельности",
+      "displayname": "БД.09 Основы безопасности жизнедеятельности",
+      "shortname": "БД.09 ОБЖ для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7709,
+      "fullname": "ПД.01 Математика",
+      "displayname": "ПД.01 Математика",
+      "shortname": "ПД.01 Математика для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7710,
+      "fullname": "ПД.02 Информатика",
+      "displayname": "ПД.02 Информатика",
+      "shortname": "ПД.02 Информатика для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 58686,
+          "fullname": "Пантелеев Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7711,
+      "fullname": "ПД.03 Физика",
+      "displayname": "ПД.03 Физика",
+      "shortname": "ПД.03 Физика для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 56540,
+          "fullname": "Ершова Елена Гарриковна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7712,
+      "fullname": "ПОО.01 Основы проектной деятельности",
+      "displayname": "ПОО.01 Основы проектной деятельности",
+      "shortname": "ПОО.01 Основы проектной деятельности для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 56542,
+          "fullname": "Калишенко Валентина Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7713,
+      "fullname": "ПОО.01 Родной язык",
+      "displayname": "ПОО.01 Родной язык",
+      "shortname": "ПОО.01 Родной язык для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56536,
+          "fullname": "Банаева Людмила Николаевна"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7714,
+      "fullname": "ОГСЭ.01 Основы философии",
+      "displayname": "ОГСЭ.01 Основы философии",
+      "shortname": "ОГСЭ.01 Основы философии для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 56543,
+          "fullname": "Кондрашкина Ольга Ивановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7715,
+      "fullname": "ОГСЭ.02 История",
+      "displayname": "ОГСЭ.02 История",
+      "shortname": "ОГСЭ.02 История для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 56543,
+          "fullname": "Кондрашкина Ольга Ивановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7716,
+      "fullname": "ОГСЭ.03 Иностранный язык в профессиональной деятельности",
+      "displayname": "ОГСЭ.03 Иностранный язык в профессиональной деятельности",
+      "shortname": "ОГСЭ.03 Иностранный язык для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56536,
+          "fullname": "Банаева Людмила Николаевна"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7717,
+      "fullname": "ОГСЭ.04 Физическая культура",
+      "displayname": "ОГСЭ.04 Физическая культура",
+      "shortname": "ОГСЭ.04 Физическая культура для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 16900,
+          "fullname": "Килярский Владимир Данилович"
+        },
+        {
+          "id": 56557,
+          "fullname": "Цыренов Элбэк Жундеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7718,
+      "fullname": "ЕН.01 Математика",
+      "displayname": "ЕН.01 Математика",
+      "shortname": "ЕН.01 Математика для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 48491,
+          "fullname": "Малова Наталья Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7719,
+      "fullname": "ЕН.02 Информационные технологии в профессиональной деятельности",
+      "displayname": "ЕН.02 Информационные технологии в профессиональной деятельности",
+      "shortname": "ЕН.02 Информационные технологии для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7781,
+      "fullname": "ОПЦ.01 Инженерная графика",
+      "displayname": "ОПЦ.01 Инженерная графика",
+      "shortname": "ОПЦ.01 Инженерная графика для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 56544,
+          "fullname": "Кронштатова Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7782,
+      "fullname": "ОПЦ.02 Компьютерная графика",
+      "displayname": "ОПЦ.02 Компьютерная графика",
+      "shortname": "ОПЦ.02 Компьютерная графика для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 58653,
+          "fullname": "Ашмарин Дмитрий Евгеньевич"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7783,
+      "fullname": "ОПЦ.03 Техническая механика",
+      "displayname": "ОПЦ.03 Техническая механика",
+      "shortname": "ОПЦ.03 Техническая механика для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7784,
+      "fullname": "ОПЦ.04 Материаловедение",
+      "displayname": "ОПЦ.04 Материаловедение",
+      "shortname": "ОПЦ.04 Материаловедение для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 56544,
+          "fullname": "Кронштатова Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7785,
+      "fullname": "ОПЦ.05 Метрология, стандартизация и сертификация",
+      "displayname": "ОПЦ.05 Метрология, стандартизация и сертификация",
+      "shortname": "ОПЦ.05 Метрология, стандартизация и сертификация для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84976,
+          "fullname": "Блоцкая Наталья Сергеевна"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7786,
+      "fullname": "ОПЦ.06 Процессы формообразования и инструменты",
+      "displayname": "ОПЦ.06 Процессы формообразования и инструменты",
+      "shortname": "ОПЦ.06 Процессы формообразования и инструменты для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 58653,
+          "fullname": "Ашмарин Дмитрий Евгеньевич"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7787,
+      "fullname": "ОПЦ.07 Технологическое оборудование",
+      "displayname": "ОПЦ.07 Технологическое оборудование",
+      "shortname": "ОПЦ.07 Технологическое оборудование для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 58653,
+          "fullname": "Ашмарин Дмитрий Евгеньевич"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7788,
+      "fullname": "ОПЦ.08 Технология машиностроения",
+      "displayname": "ОПЦ.08 Технология машиностроения",
+      "shortname": "ОПЦ.08 Технология машиностроения для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 58653,
+          "fullname": "Ашмарин Дмитрий Евгеньевич"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7789,
+      "fullname": "ОПЦ.09 Технологическая оснастка",
+      "displayname": "ОПЦ.09 Технологическая оснастка",
+      "shortname": "ОПЦ.09 Технологическая оснастка для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 58653,
+          "fullname": "Ашмарин Дмитрий Евгеньевич"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7790,
+      "fullname": "ОПЦ.10 Программирование для автоматизированного оборудования",
+      "displayname": "ОПЦ.10 Программирование для автоматизированного оборудования",
+      "shortname": "ОПЦ.10 Программирование для автоматизированного оборудования для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 56545,
+          "fullname": "Кудрявцев Вячеслав Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7791,
+      "fullname": "ОПЦ.11 Экономика и организация производства",
+      "displayname": "ОПЦ.11 Экономика и организация производства",
+      "shortname": "ОПЦ.11 Экономика и организация производства для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7792,
+      "fullname": "ОПЦ.12 Правовые основы профессиональной деятельности",
+      "displayname": "ОПЦ.12 Правовые основы профессиональной деятельности",
+      "shortname": "ОПЦ.12 Правовые основы профессиональной деятельности для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 56559,
+          "fullname": "Шестерикова Вилена Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7793,
+      "fullname": "ОПЦ.13 Охрана труда ",
+      "displayname": "ОПЦ.13 Охрана труда ",
+      "shortname": "ОПЦ.13 Охрана труда для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 58653,
+          "fullname": "Ашмарин Дмитрий Евгеньевич"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7794,
+      "fullname": "ОПЦ.14 Безопасность жизнедеятельности ",
+      "displayname": "ОПЦ.14 Безопасность жизнедеятельности ",
+      "shortname": "ОПЦ.14 Безопасность жизнедеятельности для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7795,
+      "fullname": "ОПЦ.15 САПР технологических процессов",
+      "displayname": "ОПЦ.15 САПР технологических процессов",
+      "shortname": "ОПЦ.15 САПР технологических процессов для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 58653,
+          "fullname": "Ашмарин Дмитрий Евгеньевич"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7796,
+      "fullname": "МДК.01.01 Технологический процесс и технологическая документация по обработке заготовок с применением систем автоматизированного проектирования",
+      "displayname": "МДК.01.01 Технологический процесс и технологическая документация по обработке заготовок с применением систем автоматизированного проектирования",
+      "shortname": "МДК.01.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 58653,
+          "fullname": "Ашмарин Дмитрий Евгеньевич"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7797,
+      "fullname": "МДК.01.02 Управляющие программы для обработки заготовок на металлорежущем и аддитивном оборудовании",
+      "displayname": "МДК.01.02 Управляющие программы для обработки заготовок на металлорежущем и аддитивном оборудовании",
+      "shortname": "МДК.01.02 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 56545,
+          "fullname": "Кудрявцев Вячеслав Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7798,
+      "fullname": "УП.01.01 Учебная практика",
+      "displayname": "УП.01.01 Учебная практика",
+      "shortname": "УП.01.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 58653,
+          "fullname": "Ашмарин Дмитрий Евгеньевич"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7799,
+      "fullname": "ПП.01.01 Производственная практика",
+      "displayname": "ПП.01.01 Производственная практика",
+      "shortname": "ПП.01.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 58653,
+          "fullname": "Ашмарин Дмитрий Евгеньевич"
+        },
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7800,
+      "fullname": "МДК.02.01 Технологический процесс и технологическая документация по сборке узлов и изделий с применением систем автоматизированного проектирования",
+      "displayname": "МДК.02.01 Технологический процесс и технологическая документация по сборке узлов и изделий с применением систем автоматизированного проектирования",
+      "shortname": "МДК.02.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7801,
+      "fullname": "МДК.02.02 Управляющие программы для автоматизированной сборки узлов и изделий",
+      "displayname": "МДК.02.02 Управляющие программы для автоматизированной сборки узлов и изделий",
+      "shortname": "МДК.02.02 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7802,
+      "fullname": "УП.02.01 Учебная практика",
+      "displayname": "УП.02.01 Учебная практика",
+      "shortname": "УП.02.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7803,
+      "fullname": "ПП.02.01 Производственная практика",
+      "displayname": "ПП.02.01 Производственная практика",
+      "shortname": "ПП.02.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7804,
+      "fullname": "МДК.03.01 Диагностика, наладка, подналадка и ремонт металлообрабатывающего и аддитивного оборудования",
+      "displayname": "МДК.03.01 Диагностика, наладка, подналадка и ремонт металлообрабатывающего и аддитивного оборудования",
+      "shortname": "МДК.03.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7805,
+      "fullname": "УП.03.01 Учебная практика ",
+      "displayname": "УП.03.01 Учебная практика ",
+      "shortname": "УП.03.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7806,
+      "fullname": "ПП.03.01 Производственная практика",
+      "displayname": "ПП.03.01 Производственная практика",
+      "shortname": "ПП.03.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7807,
+      "fullname": "МДК.04.01 Контроль, наладка, подналадка и техническое обслуживание сборочного оборудования",
+      "displayname": "МДК.04.01 Контроль, наладка, подналадка и техническое обслуживание сборочного оборудования",
+      "shortname": "МДК.04.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7808,
+      "fullname": "УП.04.01 Учебная практика",
+      "displayname": "УП.04.01 Учебная практика",
+      "shortname": "УП.04.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7809,
+      "fullname": "ПП.04.01 Производственная практика",
+      "displayname": "ПП.04.01 Производственная практика",
+      "shortname": "ПП.04.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7810,
+      "fullname": "МДК.05.01 Планирование, организация и контроль деятельности подчиненного персоналаа",
+      "displayname": "МДК.05.01 Планирование, организация и контроль деятельности подчиненного персоналаа",
+      "shortname": "МДК.05.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7811,
+      "fullname": "УП.05.01 Учебная практика",
+      "displayname": "УП.05.01 Учебная практика",
+      "shortname": "УП.05.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7812,
+      "fullname": "ПП.05.01 Производственная практика",
+      "displayname": "ПП.05.01 Производственная практика",
+      "shortname": "ПП.05.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7813,
+      "fullname": "МДК.06.01 Теоретические основы рабочей профессии 19149 Токарь",
+      "displayname": "МДК.06.01 Теоретические основы рабочей профессии 19149 Токарь",
+      "shortname": "МДК.06.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 58655,
+          "fullname": "Сухобок Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7814,
+      "fullname": "МДК.06.02 Теоретические основы рабочей профессии 16045 Оператор станков с программным управлением",
+      "displayname": "МДК.06.02 Теоретические основы рабочей профессии 16045 Оператор станков с программным управлением",
+      "shortname": "МДК.06.02 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 56545,
+          "fullname": "Кудрявцев Вячеслав Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7815,
+      "fullname": "УП.06.01 Учебная практика",
+      "displayname": "УП.06.01 Учебная практика",
+      "shortname": "УП.06.01 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 58655,
+          "fullname": "Сухобок Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7816,
+      "fullname": "УП.06.02 Учебная практика",
+      "displayname": "УП.06.02 Учебная практика",
+      "shortname": "УП.06.02 для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        },
+        {
+          "id": 56545,
+          "fullname": "Кудрявцев Вячеслав Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7817,
+      "fullname": "ПДП. Преддипломная практика",
+      "displayname": "ПДП. Преддипломная практика",
+      "shortname": "ПДП для ТМП",
+      "categoryid": 402,
+      "categoryname": "15.02.15 Технология металлообрабатывающего производства",
+      "sortorder": 5320001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84973,
+          "fullname": "Вахрушина Наталия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,1586 @@
+{
+  "courses": [
+    {
+      "id": 8783,
+      "fullname": "Управление IT-проектами",
+      "displayname": "Управление IT-проектами",
+      "shortname": "Управление IT-проектами",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15550,
+          "fullname": "Рыжко Андрей Леонидович"
+        },
+        {
+          "id": 15551,
+          "fullname": "Рыжко Наталия Андреевна"
+        },
+        {
+          "id": 15528,
+          "fullname": "Бехтин Владимир Анатольевич"
+        },
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8788,
+      "fullname": "Управление безопасностью ИТ-проектов",
+      "displayname": "Управление безопасностью ИТ-проектов",
+      "shortname": "Управление безопасностью ИТ-проектов",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15497,
+          "fullname": "Ковалев Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8791,
+      "fullname": "Информационная безопасность (магистратура)",
+      "displayname": "Информационная безопасность (магистратура)",
+      "shortname": "Информационная безопасность (магистратура)",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15497,
+          "fullname": "Ковалев Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10028,
+      "fullname": "Управление ИТ проектами",
+      "displayname": "Управление ИТ проектами",
+      "shortname": "Управление ИТ проектами",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210047,
+      "summary": "<p>Группа М3З-102Мк-20<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15518,
+          "fullname": "Манаенкова Елена Тимофеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10029,
+      "fullname": "Управление IT-проектами",
+      "displayname": "Управление IT-проектами",
+      "shortname": "Управление IT-проектами (Манаенкова)",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210046,
+      "summary": "<p>Группа М3З-101Мк-20<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15518,
+          "fullname": "Манаенкова Елена Тимофеевна"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11101,
+      "fullname": "Интеллектуальные системы 09.04.01",
+      "displayname": "Интеллектуальные системы 09.04.01",
+      "shortname": "Интеллектуальные системы 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11102,
+      "fullname": "Информационная безопасность 09.04.01",
+      "displayname": "Информационная безопасность 09.04.01",
+      "shortname": "Информационная безопасность 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15497,
+          "fullname": "Ковалев Александр Михайлович"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11103,
+      "fullname": "Методы моделирования 09.04.01",
+      "displayname": "Методы моделирования 09.04.01",
+      "shortname": "Методы моделирования 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11104,
+      "fullname": "Технологии разработки программного обеспечения 09.04.01",
+      "displayname": "Технологии разработки программного обеспечения 09.04.01",
+      "shortname": "Технологии разработки программного обеспечения 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11105,
+      "fullname": "Проектирование и сопровождение баз данных 09.04.01",
+      "displayname": "Проектирование и сопровождение баз данных 09.04.01",
+      "shortname": "Проектирование и сопровождение баз данных 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11106,
+      "fullname": "Моделирование управленческих решений 09.04.01",
+      "displayname": "Моделирование управленческих решений 09.04.01",
+      "shortname": "Моделирование управленческих решений 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 64244,
+          "fullname": "Тихомирова Анастасия Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11107,
+      "fullname": "Современные технологии проектирования информационных систем 09.04.01",
+      "displayname": "Современные технологии проектирования информационных систем 09.04.01",
+      "shortname": "Современные технологии проектирования информационных систем 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11108,
+      "fullname": "Научный семинар по информатике и вычислительной технике 09.04.01",
+      "displayname": "Научный семинар по информатике и вычислительной технике 09.04.01",
+      "shortname": "Научный семинар по информатике и вычислительной технике 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15528,
+          "fullname": "Бехтин Владимир Анатольевич"
+        },
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11109,
+      "fullname": "Преддипломный курс 09.04.01",
+      "displayname": "Преддипломный курс 09.04.01",
+      "shortname": "Преддипломный курс 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15531,
+          "fullname": "Ефимова Наталья Сергеевна"
+        },
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11110,
+      "fullname": "Исследование и проектирование систем управления 09.04.01",
+      "displayname": "Исследование и проектирование систем управления 09.04.01",
+      "shortname": "Исследование и проектирование систем управления 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11111,
+      "fullname": "Исследование систем управления 09.04.01",
+      "displayname": "Исследование систем управления 09.04.01",
+      "shortname": "Исследование систем управления 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11112,
+      "fullname": "Реинжиниринг бизнес-процессов 09.04.01",
+      "displayname": "Реинжиниринг бизнес-процессов 09.04.01",
+      "shortname": "Реинжиниринг бизнес-процессов 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11113,
+      "fullname": "Автоматизация бизнес-процессов 09.04.01",
+      "displayname": "Автоматизация бизнес-процессов 09.04.01",
+      "shortname": "Автоматизация бизнес-процессов 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11114,
+      "fullname": "Обеспечение безопасности экономических ресурсов 09.04.01",
+      "displayname": "Обеспечение безопасности экономических ресурсов 09.04.01",
+      "shortname": "Обеспечение безопасности экономических ресурсов 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 29434,
+          "fullname": "Яковлев Андрей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11115,
+      "fullname": "Безопасность экономических объектов в промышленности 09.04.01",
+      "displayname": "Безопасность экономических объектов в промышленности 09.04.01",
+      "shortname": "Безопасность экономических объектов в промышленности 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 29434,
+          "fullname": "Яковлев Андрей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11116,
+      "fullname": "Информационные технологии управления финансовой безопасностью 09.04.01",
+      "displayname": "Информационные технологии управления финансовой безопасностью 09.04.01",
+      "shortname": "Информационные технологии управления финансовой безопасностью 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15548,
+          "fullname": "Новиков Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11117,
+      "fullname": "Управление финансовыми ресурсами предприятия 09.04.01",
+      "displayname": "Управление финансовыми ресурсами предприятия 09.04.01",
+      "shortname": "Управление финансовыми ресурсами предприятия 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15548,
+          "fullname": "Новиков Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11118,
+      "fullname": "Консалтинг и аудит ресурсов в экономике 09.04.01",
+      "displayname": "Консалтинг и аудит ресурсов в экономике 09.04.01",
+      "shortname": "Консалтинг и аудит ресурсов в экономике 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15548,
+          "fullname": "Новиков Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11119,
+      "fullname": "Экономика информационных систем 09.04.01",
+      "displayname": "Экономика информационных систем 09.04.01",
+      "shortname": "Экономика информационных систем 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11120,
+      "fullname": "Инновационное управление ресурсами 09.04.01",
+      "displayname": "Инновационное управление ресурсами 09.04.01",
+      "shortname": "Инновационное управление ресурсами 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 64244,
+          "fullname": "Тихомирова Анастасия Михайловна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11121,
+      "fullname": "Управление ресурсами в инновационной экономике 09.04.01",
+      "displayname": "Управление ресурсами в инновационной экономике 09.04.01",
+      "shortname": "Управление ресурсами в инновационной экономике 09.04.01",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11122,
+      "fullname": "Управление ИТ проектами 38.04.02",
+      "displayname": "Управление ИТ проектами 38.04.02",
+      "shortname": "Управление ИТ проектами 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15497,
+          "fullname": "Ковалев Александр Михайлович"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11123,
+      "fullname": "Оценка экономической эффективности внедрения информационных систем 38.04.02",
+      "displayname": "Оценка экономической эффективности внедрения информационных систем 38.04.02",
+      "shortname": "Оценка экономической эффективности внедрения информационных систем 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15497,
+          "fullname": "Ковалев Александр Михайлович"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11124,
+      "fullname": "Методы исследований в менеджменте 38.04.02",
+      "displayname": "Методы исследований в менеджменте 38.04.02",
+      "shortname": "Методы исследований в менеджменте 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11125,
+      "fullname": "Организационный механизм экономической безопасности 38.04.02",
+      "displayname": "Организационный механизм экономической безопасности 38.04.02",
+      "shortname": "Организационный механизм экономической безопасности 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 29434,
+          "fullname": "Яковлев Андрей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11126,
+      "fullname": "Безопасность экономических объектов в промышленности 38.04.02",
+      "displayname": "Безопасность экономических объектов в промышленности 38.04.02",
+      "shortname": "Безопасность экономических объектов в промышленности 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 29434,
+          "fullname": "Яковлев Андрей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11127,
+      "fullname": "Управление финансовой безопасностью предприятий 38.04.02",
+      "displayname": "Управление финансовой безопасностью предприятий 38.04.02",
+      "shortname": "Управление финансовой безопасностью предприятий 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15548,
+          "fullname": "Новиков Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11128,
+      "fullname": "Экономико-математическое моделирование управленческих решений 38.04.02",
+      "displayname": "Экономико-математическое моделирование управленческих решений 38.04.02",
+      "shortname": "Экономико-математическое моделирование управленческих решений 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11129,
+      "fullname": "Теория рисков в информационной среде 38.04.02",
+      "displayname": "Теория рисков в информационной среде 38.04.02",
+      "shortname": "Теория рисков в информационной среде 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 56419,
+          "fullname": "Ратникова Елена Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11130,
+      "fullname": "Основы экономической безопасности 38.04.02",
+      "displayname": "Основы экономической безопасности 38.04.02",
+      "shortname": "Основы экономической безопасности 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15548,
+          "fullname": "Новиков Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11131,
+      "fullname": "Нормативно-правовое обеспечение экономической безопасности 38.04.02",
+      "displayname": "Нормативно-правовое обеспечение экономической безопасности 38.04.02",
+      "shortname": "Нормативно-правовое обеспечение экономической безопасности 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 29434,
+          "fullname": "Яковлев Андрей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11132,
+      "fullname": "Информационная безопасность и защита информации 38.04.02",
+      "displayname": "Информационная безопасность и защита информации 38.04.02",
+      "shortname": "Информационная безопасность и защита информации 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11133,
+      "fullname": "Научный семинар по проблемам менеджмента 38.04.02",
+      "displayname": "Научный семинар по проблемам менеджмента 38.04.02",
+      "shortname": "Научный семинар по проблемам менеджмента 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15552,
+          "fullname": "Сергеева Ирина Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11134,
+      "fullname": "Управление безопасностью ИТ-проектов 38.04.02",
+      "displayname": "Управление безопасностью ИТ-проектов 38.04.02",
+      "shortname": "Управление безопасностью ИТ-проектов 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15497,
+          "fullname": "Ковалев Александр Михайлович"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11135,
+      "fullname": "Управление безопасностью инновационных проектов 38.04.02",
+      "displayname": "Управление безопасностью инновационных проектов 38.04.02",
+      "shortname": "Управление безопасностью инновационных проектов 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11136,
+      "fullname": "Современные технологии проектирования информационных систем 38.04.02",
+      "displayname": "Современные технологии проектирования информационных систем 38.04.02",
+      "shortname": "Современные технологии проектирования информационных систем 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11137,
+      "fullname": "Исследование и проектирование систем управления 38.04.02",
+      "displayname": "Исследование и проектирование систем управления 38.04.02",
+      "shortname": "Исследование и проектирование систем управления 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11138,
+      "fullname": "Консалтинг и аудит в области информационных систем 38.04.02",
+      "displayname": "Консалтинг и аудит в области информационных систем 38.04.02",
+      "shortname": "Консалтинг и аудит в области информационных систем 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15548,
+          "fullname": "Новиков Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11139,
+      "fullname": "Экономика информационных систем 38.04.02",
+      "displayname": "Экономика информационных систем 38.04.02",
+      "shortname": "Экономика информационных систем 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11140,
+      "fullname": "Стандарты в области информационного менеджмента 38.04.02",
+      "displayname": "Стандарты в области информационного менеджмента 38.04.02",
+      "shortname": "Стандарты в области информационного менеджмента 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15552,
+          "fullname": "Сергеева Ирина Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11141,
+      "fullname": "Качество информационных систем управления 38.04.02",
+      "displayname": "Качество информационных систем управления 38.04.02",
+      "shortname": "Качество информационных систем управления 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15552,
+          "fullname": "Сергеева Ирина Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11142,
+      "fullname": "Информационные технологии управления безопасностью 38.04.02",
+      "displayname": "Информационные технологии управления безопасностью 38.04.02",
+      "shortname": "Информационные технологии управления безопасностью 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11143,
+      "fullname": "Информационные технологии управления финансовой безопасностью 38.04.02",
+      "displayname": "Информационные технологии управления финансовой безопасностью 38.04.02",
+      "shortname": "Информационные технологии управления финансовой безопасностью 38.04.02",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12516,
+      "fullname": "Вычислительные системы",
+      "displayname": "Вычислительные системы",
+      "shortname": "Вычислительные системы 315",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12517,
+      "fullname": "Проектирование и сопровождение баз данных",
+      "displayname": "Проектирование и сопровождение баз данных",
+      "shortname": "Проектирование и сопровождение баз данных 315",
+      "categoryid": 485,
+      "categoryname": "Магистратура",
+      "sortorder": 2210001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

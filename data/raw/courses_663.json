@@ -1,0 +1,248 @@
+{
+  "courses": [
+    {
+      "id": 13515,
+      "fullname": "Основы работы в ANSYS. Прочностные расчеты",
+      "displayname": "Основы работы в ANSYS. Прочностные расчеты",
+      "shortname": "ОР_ANSYS_ПР",
+      "categoryid": 663,
+      "categoryname": "Кафедра 203 «Конструкция и проектирование двигателей»",
+      "sortorder": 1140006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1200x630 improving-aircraft-engine-thermo-mechanical-performance_tcm27-62056 (1).jpg",
+          "filepath": "/",
+          "filesize": 146696,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/758396/course/overviewfiles/1200x630%20improving-aircraft-engine-thermo-mechanical-performance_tcm27-62056%20%281%29.jpg",
+          "timemodified": 1653135045,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14022,
+      "fullname": "Конструкция и проектирование агрегатов авиационных двигателей",
+      "displayname": "Конструкция и проектирование агрегатов авиационных двигателей",
+      "shortname": "КиПААД",
+      "categoryid": 663,
+      "categoryname": "Кафедра 203 «Конструкция и проектирование двигателей»",
+      "sortorder": 1140005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69398,
+          "fullname": "Выступов Вячеслав Владимирович"
+        },
+        {
+          "id": 14856,
+          "fullname": "Дмитриев Сергей Александрович"
+        },
+        {
+          "id": 15014,
+          "fullname": "Звонарев Сергей Львович"
+        },
+        {
+          "id": 19038,
+          "fullname": "Кузьмин Евгений Витальевич"
+        },
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        },
+        {
+          "id": 16584,
+          "fullname": "Ткаченко Дмитрий Павлович"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        },
+        {
+          "id": 19215,
+          "fullname": "Иванов Илья Германович"
+        },
+        {
+          "id": 50723,
+          "fullname": "Стародумов Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14032,
+      "fullname": "Программный комплекс ANSYS для решения задач механики деформированного твердого тела",
+      "displayname": "Программный комплекс ANSYS для решения задач механики деформированного твердого тела",
+      "shortname": "ПК_ANSYS",
+      "categoryid": 663,
+      "categoryname": "Кафедра 203 «Конструкция и проектирование двигателей»",
+      "sortorder": 1140004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14446,
+      "fullname": "Динамика роторов. Моделирование и анализ",
+      "displayname": "Динамика роторов. Моделирование и анализ",
+      "shortname": "ДР_МиА",
+      "categoryid": 663,
+      "categoryname": "Кафедра 203 «Конструкция и проектирование двигателей»",
+      "sortorder": 1140003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14856,
+          "fullname": "Дмитриев Сергей Александрович"
+        },
+        {
+          "id": 15014,
+          "fullname": "Звонарев Сергей Львович"
+        },
+        {
+          "id": 43201,
+          "fullname": "Зубко Алексей Игоревич"
+        },
+        {
+          "id": 19215,
+          "fullname": "Иванов Илья Германович"
+        },
+        {
+          "id": 15018,
+          "fullname": "Леонтьев Михаил Константинович"
+        },
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14805,
+      "fullname": "Подготовка к олимпиаде ",
+      "displayname": "Подготовка к олимпиаде ",
+      "shortname": "ПкО",
+      "categoryid": 663,
+      "categoryname": "Кафедра 203 «Конструкция и проектирование двигателей»",
+      "sortorder": 1140002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14972,
+          "fullname": "Агульник Алексей Борисович"
+        },
+        {
+          "id": 64305,
+          "fullname": "Асланян Ирина Рудиковна"
+        },
+        {
+          "id": 18793,
+          "fullname": "Горбунов Артем Александрович"
+        },
+        {
+          "id": 19038,
+          "fullname": "Кузьмин Евгений Витальевич"
+        },
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 18835,
+          "fullname": "Рожкова Маргарита Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14994,
+      "fullname": "Программный комплекс ЛОГОС для решения задач механики деформированного твердого тела",
+      "displayname": "Программный комплекс ЛОГОС для решения задач механики деформированного твердого тела",
+      "shortname": "ЛОГОС. Прочность ",
+      "categoryid": 663,
+      "categoryname": "Кафедра 203 «Конструкция и проектирование двигателей»",
+      "sortorder": 1140001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 57763,
+          "fullname": "Шахов Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

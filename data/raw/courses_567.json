@@ -1,0 +1,407 @@
+{
+  "courses": [
+    {
+      "id": 11199,
+      "fullname": "Система управления летательными аппаратами",
+      "displayname": "Система управления летательными аппаратами",
+      "shortname": "СУЛА",
+      "categoryid": 567,
+      "categoryname": "Кафедра «Ракетных войск стратегического назначения»",
+      "sortorder": 5960014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56313,
+          "fullname": "Лушпа Евгений Юрьевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11200,
+      "fullname": "Основы устройства ПГРК",
+      "displayname": "Основы устройства ПГРК",
+      "shortname": "ОУ ПГРК",
+      "categoryid": 567,
+      "categoryname": "Кафедра «Ракетных войск стратегического назначения»",
+      "sortorder": 5960013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11201,
+      "fullname": "Конструкция агрегатов подвижного технологического оборудования",
+      "displayname": "Конструкция агрегатов подвижного технологического оборудования",
+      "shortname": "КАПТО",
+      "categoryid": 567,
+      "categoryname": "Кафедра «Ракетных войск стратегического назначения»",
+      "sortorder": 5960012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 56079,
+          "fullname": "Усатенко Тимур Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11202,
+      "fullname": "Общевоенная подготовка",
+      "displayname": "Общевоенная подготовка",
+      "shortname": "Общевоенная подготовка",
+      "categoryid": 567,
+      "categoryname": "Кафедра «Ракетных войск стратегического назначения»",
+      "sortorder": 5960011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56313,
+          "fullname": "Лушпа Евгений Юрьевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11203,
+      "fullname": "Основы устройства ракетных комплексов",
+      "displayname": "Основы устройства ракетных комплексов",
+      "shortname": "ОУРК",
+      "categoryid": 567,
+      "categoryname": "Кафедра «Ракетных войск стратегического назначения»",
+      "sortorder": 5960010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56313,
+          "fullname": "Лушпа Евгений Юрьевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11204,
+      "fullname": "Основы устройства и эксплуатации автоматизированных систем командных пунктов",
+      "displayname": "Основы устройства и эксплуатации автоматизированных систем командных пунктов",
+      "shortname": "ОУиЭАСКП",
+      "categoryid": 567,
+      "categoryname": "Кафедра «Ракетных войск стратегического назначения»",
+      "sortorder": 5960009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 56079,
+          "fullname": "Усатенко Тимур Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11205,
+      "fullname": "Основы эксплуатации ракетных комплексов",
+      "displayname": "Основы эксплуатации ракетных комплексов",
+      "shortname": "ОЭРК",
+      "categoryid": 567,
+      "categoryname": "Кафедра «Ракетных войск стратегического назначения»",
+      "sortorder": 5960008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50414,
+          "fullname": "Кабаков Виталий Валериевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11206,
+      "fullname": "Конструкция ракет, двигательных установок и пускового оборудования",
+      "displayname": "Конструкция ракет, двигательных установок и пускового оборудования",
+      "shortname": "КР, ДУиПО",
+      "categoryid": 567,
+      "categoryname": "Кафедра «Ракетных войск стратегического назначения»",
+      "sortorder": 5960007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 56079,
+          "fullname": "Усатенко Тимур Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11207,
+      "fullname": "Тактика подразделений и частей РВСН (411000)",
+      "displayname": "Тактика подразделений и частей РВСН (411000)",
+      "shortname": "ТПиЧ РВСН",
+      "categoryid": 567,
+      "categoryname": "Кафедра «Ракетных войск стратегического назначения»",
+      "sortorder": 5960006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11208,
+      "fullname": "Основы организации эксплуатации РВО",
+      "displayname": "Основы организации эксплуатации РВО",
+      "shortname": "ООЭ РВО",
+      "categoryid": 567,
+      "categoryname": "Кафедра «Ракетных войск стратегического назначения»",
+      "sortorder": 5960005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50414,
+          "fullname": "Кабаков Виталий Валериевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11209,
+      "fullname": "Основы устройства специальных систем БР и ПУ ракетных комплексов",
+      "displayname": "Основы устройства специальных систем БР и ПУ ракетных комплексов",
+      "shortname": "ОУСС БР и ПУ РК",
+      "categoryid": 567,
+      "categoryname": "Кафедра «Ракетных войск стратегического назначения»",
+      "sortorder": 5960004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50414,
+          "fullname": "Кабаков Виталий Валериевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11210,
+      "fullname": "Тактика подразделений и частей РВСН (411100)",
+      "displayname": "Тактика подразделений и частей РВСН (411100)",
+      "shortname": "ТП и Ч РВСН (411100)",
+      "categoryid": 567,
+      "categoryname": "Кафедра «Ракетных войск стратегического назначения»",
+      "sortorder": 5960003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50414,
+          "fullname": "Кабаков Виталий Валериевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11211,
+      "fullname": "Основы автоматизированных систем охраны ракетных комплексов",
+      "displayname": "Основы автоматизированных систем охраны ракетных комплексов",
+      "shortname": "ОАСОРК",
+      "categoryid": 567,
+      "categoryname": "Кафедра «Ракетных войск стратегического назначения»",
+      "sortorder": 5960002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56313,
+          "fullname": "Лушпа Евгений Юрьевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14052,
+      "fullname": "Общая тактика К-722",
+      "displayname": "Общая тактика К-722",
+      "shortname": "ОТ К-722",
+      "categoryid": 567,
+      "categoryname": "Кафедра «Ракетных войск стратегического назначения»",
+      "sortorder": 5960001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 63603,
+          "fullname": "Спирягин Валерий Викторович"
+        },
+        {
+          "id": 56079,
+          "fullname": "Усатенко Тимур Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

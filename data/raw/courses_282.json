@@ -1,0 +1,2525 @@
+{
+  "courses": [
+    {
+      "id": 4281,
+      "fullname": "Социология",
+      "displayname": "Социология",
+      "shortname": "Соц-ия",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "социология.jpg",
+          "filepath": "/",
+          "filesize": 64802,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/171834/course/overviewfiles/%D1%81%D0%BE%D1%86%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F.jpg",
+          "timemodified": 1584693096,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 99945,
+          "fullname": "Вербицкая Анна Кирилловна"
+        },
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 16946,
+          "fullname": "Коган Евгения Александровна"
+        },
+        {
+          "id": 16948,
+          "fullname": "Коломоец Елена Николаевна"
+        },
+        {
+          "id": 16949,
+          "fullname": "Кочнева Любовь Валентиновна"
+        },
+        {
+          "id": 16950,
+          "fullname": "Кузьмичева Алла Александровна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16954,
+          "fullname": "Матешук Анна Александровна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        },
+        {
+          "id": 86388,
+          "fullname": "Ряполов Сергей Владимирович"
+        },
+        {
+          "id": 16688,
+          "fullname": "Ткаченко Татьяна Владиславовна"
+        },
+        {
+          "id": 92938,
+          "fullname": "Шахов Александр Алексеевич"
+        },
+        {
+          "id": 16965,
+          "fullname": "Южанин Максим Александрович"
+        },
+        {
+          "id": 15210,
+          "fullname": "Горбачев Юрий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 4296,
+      "fullname": "Маркетинговые коммуникации",
+      "displayname": "Маркетинговые коммуникации",
+      "shortname": "ИМК",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "маркетинг.png",
+          "filepath": "/",
+          "filesize": 91824,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/172171/course/overviewfiles/%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%B8%D0%BD%D0%B3.png",
+          "timemodified": 1584692893,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4412,
+      "fullname": "Основы психологии",
+      "displayname": "Основы психологии",
+      "shortname": "Психология",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 11526,
+          "fullname": "Аванесян Гана Георгиевна"
+        },
+        {
+          "id": 16939,
+          "fullname": "Ахмадиева Лия Рустэмовна"
+        },
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 54190,
+          "fullname": "Ишутин Дмитрий Владимирович"
+        },
+        {
+          "id": 76314,
+          "fullname": "Ковальчук Ирина Андреевна"
+        },
+        {
+          "id": 16949,
+          "fullname": "Кочнева Любовь Валентиновна"
+        },
+        {
+          "id": 70773,
+          "fullname": "Ластовенко Дарья Викторовна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 99944,
+          "fullname": "Линьков Антон Львович"
+        },
+        {
+          "id": 16952,
+          "fullname": "Лысаков Николай Дмитриевич"
+        },
+        {
+          "id": 56342,
+          "fullname": "Лысакова Елена Николаевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        },
+        {
+          "id": 6297,
+          "fullname": "Пшеничнюк Диана Владимировна"
+        },
+        {
+          "id": 86048,
+          "fullname": "Фролова Светлана Валериевна"
+        },
+        {
+          "id": 86463,
+          "fullname": "Ширяева Виктория Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 4415,
+      "fullname": "Психология",
+      "displayname": "Психология",
+      "shortname": "Психол",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "психология.jpg",
+          "filepath": "/",
+          "filesize": 56040,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/175303/course/overviewfiles/%D0%BF%D1%81%D0%B8%D1%85%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F.jpg",
+          "timemodified": 1584693280,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 11526,
+          "fullname": "Аванесян Гана Георгиевна"
+        },
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16952,
+          "fullname": "Лысаков Николай Дмитриевич"
+        },
+        {
+          "id": 56342,
+          "fullname": "Лысакова Елена Николаевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        },
+        {
+          "id": 16961,
+          "fullname": "Стульник Татьяна Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 4420,
+      "fullname": "Организационно-управленческая психология",
+      "displayname": "Организационно-управленческая психология",
+      "shortname": "ОУП",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4423,
+      "fullname": "Психология и педагогика высшей школы. Аспирантура",
+      "displayname": "Психология и педагогика высшей школы. Аспирантура",
+      "shortname": "ПиПВШ",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ППиВШ.jpg",
+          "filepath": "/",
+          "filesize": 81004,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/175490/course/overviewfiles/%D0%9F%D0%9F%D0%B8%D0%92%D0%A8.jpg",
+          "timemodified": 1584693341,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16952,
+          "fullname": "Лысаков Николай Дмитриевич"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4443,
+      "fullname": "Введение в профессию",
+      "displayname": "Введение в профессию",
+      "shortname": "ВведВпроф",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "соц менежэмент.jpg",
+          "filepath": "/",
+          "filesize": 7050,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/175739/course/overviewfiles/%D1%81%D0%BE%D1%86%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B6%D1%8D%D0%BC%D0%B5%D0%BD%D1%82.jpg",
+          "timemodified": 1584693383,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16948,
+          "fullname": "Коломоец Елена Николаевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4448,
+      "fullname": "Основы предпринимательской деятельности",
+      "displayname": "Основы предпринимательской деятельности",
+      "shortname": "ОПД",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16950,
+          "fullname": "Кузьмичева Алла Александровна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4449,
+      "fullname": "Социальная психология",
+      "displayname": "Социальная психология",
+      "shortname": "СоцПсих",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700059,
+      "summary": "<p>Дисциплина \"Социальная психология\": Тема 1, Тема 2, Тема 3, Тема 4</p><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16952,
+          "fullname": "Лысаков Николай Дмитриевич"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4450,
+      "fullname": "Психофизиология трудовой деятельности",
+      "displayname": "Психофизиология трудовой деятельности",
+      "shortname": "ПТД",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700058,
+      "summary": "<p>Дисциплина \"Психофизиология трудовой деятельности\": Тема 1, Тема 2, Тема 3, Тема 4</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "психофизиология.jpg",
+          "filepath": "/",
+          "filesize": 6714,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/175841/course/overviewfiles/%D0%BF%D1%81%D0%B8%D1%85%D0%BE%D1%84%D0%B8%D0%B7%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F.jpg",
+          "timemodified": 1584693313,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 56342,
+          "fullname": "Лысакова Елена Николаевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4451,
+      "fullname": "Антикризисное управление",
+      "displayname": "Антикризисное управление",
+      "shortname": "АУ",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 15572,
+          "fullname": "Мелик-Асланова Нармина Октай Кызы"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16957,
+          "fullname": "Полищук Наталия Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4801,
+      "fullname": "Социальные технологии",
+      "displayname": "Социальные технологии",
+      "shortname": "СоцТехнол",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700060,
+      "summary": "<p></p><h2>В курсе рассматриваются понятие и сущность социальных технологий, их классификация и разновидности. В практических занятиях  используются методы и технологии кадровой работы, их характеристика и содержание, а также главные показатели практической эффективности.</h2><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16688,
+          "fullname": "Ткаченко Татьяна Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6224,
+      "fullname": "Коммуникативные технологии",
+      "displayname": "Коммуникативные технологии",
+      "shortname": "КомТехнол",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6541,
+      "fullname": "Социология. Преподаватель - Латышева В.В.",
+      "displayname": "Социология. Преподаватель - Латышева В.В.",
+      "shortname": "СоцЗаочникиЛатышева",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7120,
+      "fullname": "Психология и педагогика. Курс для магистров направления \"Экономика\" и \"Менеджмент\"",
+      "displayname": "Психология и педагогика. Курс для магистров направления \"Экономика\" и \"Менеджмент\"",
+      "shortname": "ППиВШМАГ",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        },
+        {
+          "id": 6297,
+          "fullname": "Пшеничнюк Диана Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7478,
+      "fullname": "Учебная практика. 2 курс. Бакалавры. Руководитель - Перкова Е.П.",
+      "displayname": "Учебная практика. 2 курс. Бакалавры. Руководитель - Перкова Е.П.",
+      "shortname": "УчПрактика2курс",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7481,
+      "fullname": "Научно-исследовательская работа. Магистратура 1 курс.",
+      "displayname": "Научно-исследовательская работа. Магистратура 1 курс.",
+      "shortname": "НИРмагистры1курс",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16945,
+          "fullname": "Кирюшкина Наталья Валерьевна"
+        },
+        {
+          "id": 16946,
+          "fullname": "Коган Евгения Александровна"
+        },
+        {
+          "id": 16948,
+          "fullname": "Коломоец Елена Николаевна"
+        },
+        {
+          "id": 16949,
+          "fullname": "Кочнева Любовь Валентиновна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16957,
+          "fullname": "Полищук Наталия Валерьевна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7607,
+      "fullname": "Приём задолженностей по дисциплинам кафедры 514",
+      "displayname": "Приём задолженностей по дисциплинам кафедры 514",
+      "shortname": "Приём задолженностейКаф514",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16946,
+          "fullname": "Коган Евгения Александровна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8017,
+      "fullname": "Вопросы психологу",
+      "displayname": "Вопросы психологу",
+      "shortname": "ВопросыПсихологу",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Головоломка рус.jpg",
+          "filepath": "/",
+          "filesize": 168846,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/405998/course/overviewfiles/%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BE%D0%BB%D0%BE%D0%BC%D0%BA%D0%B0%20%D1%80%D1%83%D1%81.jpg",
+          "timemodified": 1590748438,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 16949,
+          "fullname": "Кочнева Любовь Валентиновна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8080,
+      "fullname": "Заседания кафедры 920",
+      "displayname": "Заседания кафедры 920",
+      "shortname": "ЗаседаниеКафедры514",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11526,
+          "fullname": "Аванесян Гана Георгиевна"
+        },
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 76314,
+          "fullname": "Ковальчук Ирина Андреевна"
+        },
+        {
+          "id": 16948,
+          "fullname": "Коломоец Елена Николаевна"
+        },
+        {
+          "id": 70773,
+          "fullname": "Ластовенко Дарья Викторовна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16952,
+          "fullname": "Лысаков Николай Дмитриевич"
+        },
+        {
+          "id": 56342,
+          "fullname": "Лысакова Елена Николаевна"
+        },
+        {
+          "id": 16954,
+          "fullname": "Матешук Анна Александровна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        },
+        {
+          "id": 16688,
+          "fullname": "Ткаченко Татьяна Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8560,
+      "fullname": "Межкультурные коммуникации",
+      "displayname": "Межкультурные коммуникации",
+      "shortname": "Межкульком",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70773,
+          "fullname": "Ластовенко Дарья Викторовна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8561,
+      "fullname": "Психология и педагогика. СпецВО",
+      "displayname": "Психология и педагогика. СпецВО",
+      "shortname": "ПсиПедМаг",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11526,
+          "fullname": "Аванесян Гана Георгиевна"
+        },
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 76314,
+          "fullname": "Ковальчук Ирина Андреевна"
+        },
+        {
+          "id": 16949,
+          "fullname": "Кочнева Любовь Валентиновна"
+        },
+        {
+          "id": 70773,
+          "fullname": "Ластовенко Дарья Викторовна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 99944,
+          "fullname": "Линьков Антон Львович"
+        },
+        {
+          "id": 16952,
+          "fullname": "Лысаков Николай Дмитриевич"
+        },
+        {
+          "id": 56342,
+          "fullname": "Лысакова Елена Николаевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        },
+        {
+          "id": 6297,
+          "fullname": "Пшеничнюк Диана Владимировна"
+        },
+        {
+          "id": 16688,
+          "fullname": "Ткаченко Татьяна Владиславовна"
+        },
+        {
+          "id": 86463,
+          "fullname": "Ширяева Виктория Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8562,
+      "fullname": "Управление бизнес-процессами",
+      "displayname": "Управление бизнес-процессами",
+      "shortname": "УпрБП",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16945,
+          "fullname": "Кирюшкина Наталья Валерьевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8563,
+      "fullname": "Научно-исследовательская практика. Магистратура",
+      "displayname": "Научно-исследовательская практика. Магистратура",
+      "shortname": "НИПМаг",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8564,
+      "fullname": "Научно-исследовательская работа. Магистратура 2 курс.",
+      "displayname": "Научно-исследовательская работа. Магистратура 2 курс.",
+      "shortname": "НИРМаг",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8840,
+      "fullname": "Научный семинар по проблемам менеджмента. Магистратура 2 курс",
+      "displayname": "Научный семинар по проблемам менеджмента. Магистратура 2 курс",
+      "shortname": "НаучнСемМаг",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63642,
+          "fullname": "Арутюнов Юрий Аванесович"
+        },
+        {
+          "id": 27014,
+          "fullname": "Ламзиков Владислав Андреевич"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        },
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 16688,
+          "fullname": "Ткаченко Татьяна Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9394,
+      "fullname": "Трудовое право. Бакалавры 3 курс",
+      "displayname": "Трудовое право. Бакалавры 3 курс",
+      "shortname": "ТрудПравоБак",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16869,
+          "fullname": "Квон Даниил Андреевич"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16688,
+          "fullname": "Ткаченко Татьяна Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9686,
+      "fullname": "Планирование на предприятии",
+      "displayname": "Планирование на предприятии",
+      "shortname": "БП_3курс_514",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16950,
+          "fullname": "Кузьмичева Алла Александровна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9714,
+      "fullname": "Психология личности",
+      "displayname": "Психология личности",
+      "shortname": "ПсихологияЛичности",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16961,
+          "fullname": "Стульник Татьяна Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9715,
+      "fullname": "Инвестиционный менеджмент",
+      "displayname": "Инвестиционный менеджмент",
+      "shortname": "ИнвестМен-т",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16945,
+          "fullname": "Кирюшкина Наталья Валерьевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 15572,
+          "fullname": "Мелик-Асланова Нармина Октай Кызы"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9717,
+      "fullname": "Экономика социальной сферы",
+      "displayname": "Экономика социальной сферы",
+      "shortname": "ЭкономСоцСферы",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9718,
+      "fullname": "Методы прикладных исследований социальной сферы",
+      "displayname": "Методы прикладных исследований социальной сферы",
+      "shortname": "Методы Исслед",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700039,
+      "summary": "<p>Курс включает в себя 32 часа лекций, 18 часов семинарских занятий и 36 часов лабораторных занятий (1 лабораторная работа длится 4 часа).</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16946,
+          "fullname": "Коган Евгения Александровна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9719,
+      "fullname": "Управление изменениями",
+      "displayname": "Управление изменениями",
+      "shortname": "УпрИзмен",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16957,
+          "fullname": "Полищук Наталия Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9751,
+      "fullname": "Логистика. Заочники",
+      "displayname": "Логистика. Заочники",
+      "shortname": "ЛогистикаЗаочн",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16957,
+          "fullname": "Полищук Наталия Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9811,
+      "fullname": "Правовое регулирование управленческой деятельности. Магистратура 1 курс. Заочники",
+      "displayname": "Правовое регулирование управленческой деятельности. Магистратура 1 курс. Заочники",
+      "shortname": "ПравовРег",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10446,
+      "fullname": "Моделирование социальных процессов",
+      "displayname": "Моделирование социальных процессов",
+      "shortname": "Моделирование социальных процессов",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10447,
+      "fullname": "Психология и педагогика. Курс для базового высшего образования (БВО)",
+      "displayname": "Психология и педагогика. Курс для базового высшего образования (БВО)",
+      "shortname": "Психология и педагогика. БВО",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 76314,
+          "fullname": "Ковальчук Ирина Андреевна"
+        },
+        {
+          "id": 16949,
+          "fullname": "Кочнева Любовь Валентиновна"
+        },
+        {
+          "id": 70773,
+          "fullname": "Ластовенко Дарья Викторовна"
+        },
+        {
+          "id": 99944,
+          "fullname": "Линьков Антон Львович"
+        },
+        {
+          "id": 16952,
+          "fullname": "Лысаков Николай Дмитриевич"
+        },
+        {
+          "id": 56342,
+          "fullname": "Лысакова Елена Николаевна"
+        },
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        },
+        {
+          "id": 16688,
+          "fullname": "Ткаченко Татьяна Владиславовна"
+        },
+        {
+          "id": 86048,
+          "fullname": "Фролова Светлана Валериевна"
+        },
+        {
+          "id": 86463,
+          "fullname": "Ширяева Виктория Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10453,
+      "fullname": "Управление социальными проектами",
+      "displayname": "Управление социальными проектами",
+      "shortname": "Управление социальными проектами",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700046,
+      "summary": "<p>Дисциплина \"Управление социальными проектами\"</p><p>Ч1. Методология управления проектами. <span style=\"font-size:0.9375rem;\">Определение проекта и его\nосновные характеристики. Окружение и жизненный\nцикл проекта (фазы проекта). </span><span style=\"font-size:0.9375rem;\">Обзор методологий управления проектами. </span><span style=\"font-size:0.9375rem;\"> Стандарты управления проектами. </span><span style=\"font-size:0.9375rem;\">Области знаний в управлении\nпроектами. Стадии управления проектом,\nпроцессы управления проектами. Устав проекта и\nдокументальное обеспечение проекта. </span><span style=\"font-size:0.9375rem;\">Виды организационной интеграции участников проектной деятельности. Обзор сервисов управления\nпроектами.</span></p><p></p><p>Ч2. Управление планированием проекта. <span style=\"font-size:0.9375rem;\"> Управление содержанием\nпроекта. </span><span style=\"font-size:0.9375rem;\">Методы целеполагания.</span><span style=\"font-size:0.9375rem;\"> Структура\nдекомпозиции работ</span><span style=\"font-size:0.9375rem;\">. </span><span style=\"font-size:0.9375rem;\">Управление\nпродолжительностью проекта. М</span><span style=\"font-size:0.9375rem;\">одели календарного планирования . Основные элементы сетевой модели. Расчет критического пути.</span><span style=\"font-size:0.9375rem;\"> Управление качеством\nпроекта и контролинг.</span></p><p><span style=\"font-size:0.9375rem;\">Ч3. управление стоимостью и рисками проекта. </span><span style=\"font-size:0.9375rem;\">Определения необходимых объемов и источников приобретения ресурсов.  Управление на основе метода освоенного объема. Оценка инвестиционного проекта. </span><span style=\"font-size:0.9375rem;\">Определение рисков проекта,. Методы качественного анализа и количественной оценки рисков. Методы минимизации проектных рисков. </span></p>Ч4. Управление персоналом в проектной\nдеятельности. <span style=\"font-size:0.9375rem;\">Планирование трудовых\nресурсов и функциональный дизайн. Матрицы ответственности. Сетевые матрицы и управление\nперсоналом.  <span style=\"font-size:0.9375rem;\">Управление проектной\nкомандой.</span></span><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "project-management-2738521_1920.jpg",
+          "filepath": "/",
+          "filesize": 221790,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/574634/course/overviewfiles/project-management-2738521_1920.jpg",
+          "timemodified": 1620132057,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10454,
+      "fullname": "Кросс-культурный менеджмент",
+      "displayname": "Кросс-культурный менеджмент",
+      "shortname": "Кросс-культурный менеджмент",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10458,
+      "fullname": "Стратегический менеджмент",
+      "displayname": "Стратегический менеджмент",
+      "shortname": "Стратегический менеджмент. Курс для бакалавров",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700038,
+      "summary": "<p>Общая трудоемкость курса Стратегический менеджмент 144 ч Лекций 32 ч. ,Практических занятий 16 ч.,</p><p>Лабораторных работ - 20ч., СРС 40 ч., Экзамен. Тема 1. Методологические основы стратегического менеджмента. Тема 2. Становление стратегического менеджмента как науки. Тема 3. Стратегическая миссия организации... Разделов -2.  раздел 1. Этапы стратегического управления. Раздел 2. Стратегический анализ деятельности предприятия.Предусматривается промежуточное тестирование и итоговый контроль в виде экзамена. </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "изображение стратегического менеджмента.jpg",
+          "filepath": "/",
+          "filesize": 124639,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/574650/course/overviewfiles/%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%BC%D0%B5%D0%BD%D1%82%D0%B0.jpg",
+          "timemodified": 1617602722,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16950,
+          "fullname": "Кузьмичева Алла Александровна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10461,
+      "fullname": "Конфликтология",
+      "displayname": "Конфликтология",
+      "shortname": "Конфликтология. Курс для бакалавров",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12138,
+      "fullname": "Организация добровольческой деятельности",
+      "displayname": "Организация добровольческой деятельности",
+      "shortname": "ОДД",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16954,
+          "fullname": "Матешук Анна Александровна"
+        },
+        {
+          "id": 86463,
+          "fullname": "Ширяева Виктория Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12139,
+      "fullname": "Выставочный менеджмент",
+      "displayname": "Выставочный менеджмент",
+      "shortname": "Выставочный менеджмент",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1_View03-e1562932532400.jpg",
+          "filepath": "/",
+          "filesize": 143763,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/665869/course/overviewfiles/1_View03-e1562932532400.jpg",
+          "timemodified": 1631109941,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12141,
+      "fullname": "Связи с общественностью на предприятиях ВТОП",
+      "displayname": "Связи с общественностью на предприятиях ВТОП",
+      "shortname": "Связи с общественностью",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12510,
+      "fullname": "Преддипломная практика. Магистратура 3 курс (заочное)",
+      "displayname": "Преддипломная практика. Магистратура 3 курс (заочное)",
+      "shortname": "ДипломМагЗаочн",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13040,
+      "fullname": "Преддипломный курс",
+      "displayname": "Преддипломный курс",
+      "shortname": "ПреддипломныйКурс",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16948,
+          "fullname": "Коломоец Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14288,
+      "fullname": "Психология деловых отношений",
+      "displayname": "Психология деловых отношений",
+      "shortname": "Деловые отношения",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 16949,
+          "fullname": "Кочнева Любовь Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 14868,
+      "fullname": "Бизнес-планирование",
+      "displayname": "Бизнес-планирование",
+      "shortname": "Бизнес-план",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16950,
+          "fullname": "Кузьмичева Алла Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15072,
+      "fullname": "Инженерная психология и педагогика",
+      "displayname": "Инженерная психология и педагогика",
+      "shortname": "ИнжПсихолПед",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70773,
+          "fullname": "Ластовенко Дарья Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15193,
+      "fullname": "Социология организации",
+      "displayname": "Социология организации",
+      "shortname": "СоцОрганизации",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "IMG_9608.JPG",
+          "filepath": "/",
+          "filesize": 308683,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1117669/course/overviewfiles/IMG_9608.JPG",
+          "timemodified": 1757840713,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16948,
+          "fullname": "Коломоец Елена Николаевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        },
+        {
+          "id": 99945,
+          "fullname": "Вербицкая Анна Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 15225,
+      "fullname": "Психология профессиональной деятельности",
+      "displayname": "Психология профессиональной деятельности",
+      "shortname": "ПсихолПрофДеят",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 76314,
+          "fullname": "Ковальчук Ирина Андреевна"
+        },
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15297,
+      "fullname": "Психология творчества",
+      "displayname": "Психология творчества",
+      "shortname": "ПсихологияТворчества",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16948,
+          "fullname": "Коломоец Елена Николаевна"
+        },
+        {
+          "id": 70773,
+          "fullname": "Ластовенко Дарья Викторовна"
+        },
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15307,
+      "fullname": "Инженерная социология",
+      "displayname": "Инженерная социология",
+      "shortname": "Инженерная социология",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15499,
+      "fullname": "Международный деловой протокол и кросс-культурные коммуникации",
+      "displayname": "Международный деловой протокол и кросс-культурные коммуникации",
+      "shortname": "МПКК_ПИШ",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15500,
+      "fullname": "Международный деловой протокол и кросс-культурные коммуникации",
+      "displayname": "Международный деловой протокол и кросс-культурные коммуникации",
+      "shortname": "МПКК",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15545,
+      "fullname": "Учебно-методическая и педагогическая практика аспирантов",
+      "displayname": "Учебно-методическая и педагогическая практика аспирантов",
+      "shortname": "ПедПрактика_аспирантура",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "photo_5355005391643210234_y.jpg",
+          "filepath": "/",
+          "filesize": 90897,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1175227/course/overviewfiles/photo_5355005391643210234_y.jpg",
+          "timemodified": 1773323441,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 76314,
+          "fullname": "Ковальчук Ирина Андреевна"
+        },
+        {
+          "id": 16948,
+          "fullname": "Коломоец Елена Николаевна"
+        },
+        {
+          "id": 70773,
+          "fullname": "Ластовенко Дарья Викторовна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16952,
+          "fullname": "Лысаков Николай Дмитриевич"
+        },
+        {
+          "id": 56342,
+          "fullname": "Лысакова Елена Николаевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        },
+        {
+          "id": 16688,
+          "fullname": "Ткаченко Татьяна Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15766,
+      "fullname": "Социология. Курс для студентов БВО",
+      "displayname": "Социология. Курс для студентов БВО",
+      "shortname": "СоцБВО",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "IMG_0238.JPG",
+          "filepath": "/",
+          "filesize": 280929,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1209010/course/overviewfiles/IMG_0238.JPG",
+          "timemodified": 1791210824,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": true,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15444,
+          "fullname": "Мезина Наталья Андреевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        },
+        {
+          "id": 9560,
+          "fullname": "Тарасова Наталья Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15803,
+      "fullname": "Психология и педагогика. Курс для БВО",
+      "displayname": "Психология и педагогика. Курс для БВО",
+      "shortname": "ПсихПедБВО",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 70773,
+          "fullname": "Ластовенко Дарья Викторовна"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15822,
+      "fullname": "Математический анализ. Курс для БВО",
+      "displayname": "Математический анализ. Курс для БВО",
+      "shortname": "МатАнБВО",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 13538,
+          "fullname": "Данилина Ирина Александровна"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15823,
+      "fullname": "Линейная алгебра и аналитическая геометрия. Курс для БВО",
+      "displayname": "Линейная алгебра и аналитическая геометрия. Курс для БВО",
+      "shortname": "ЛинАлБВО",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 13538,
+          "fullname": "Данилина Ирина Александровна"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15824,
+      "fullname": "Физика. Курс для БВО",
+      "displayname": "Физика. Курс для БВО",
+      "shortname": "Физика_БВО",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15825,
+      "fullname": "Химия. Курс для БВО",
+      "displayname": "Химия. Курс для БВО",
+      "shortname": "Химия_БВО",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15826,
+      "fullname": "Теоретическая механика. Курс для БВО",
+      "displayname": "Теоретическая механика. Курс для БВО",
+      "shortname": "ТеорМехБВО",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        },
+        {
+          "id": 15929,
+          "fullname": "Шапошников Владимир Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15827,
+      "fullname": "Основы российской государственности. Курс для БВО",
+      "displayname": "Основы российской государственности. Курс для БВО",
+      "shortname": "ОРГ_БВО",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 17167,
+          "fullname": "Воронина Наталья Федоровна"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15828,
+      "fullname": "Философия. Курс для БВО",
+      "displayname": "Философия. Курс для БВО",
+      "shortname": "Филос_БВО",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 17167,
+          "fullname": "Воронина Наталья Федоровна"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15829,
+      "fullname": "История России. Курс для БВО",
+      "displayname": "История России. Курс для БВО",
+      "shortname": "ИсторияБВО",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15856,
+      "fullname": "Социология. Курс для БВО. Резервная копия",
+      "displayname": "Социология. Курс для БВО. Резервная копия",
+      "shortname": "СоцБВОрезерв",
+      "categoryid": 282,
+      "categoryname": "Кафедра 920 «Социология, психология и социальный менеджмент»",
+      "sortorder": 3700001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 99945,
+          "fullname": "Вербицкая Анна Кирилловна"
+        },
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 76314,
+          "fullname": "Ковальчук Ирина Андреевна"
+        },
+        {
+          "id": 16948,
+          "fullname": "Коломоец Елена Николаевна"
+        },
+        {
+          "id": 70773,
+          "fullname": "Ластовенко Дарья Викторовна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 99944,
+          "fullname": "Линьков Антон Львович"
+        },
+        {
+          "id": 16952,
+          "fullname": "Лысаков Николай Дмитриевич"
+        },
+        {
+          "id": 56342,
+          "fullname": "Лысакова Елена Николаевна"
+        },
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        },
+        {
+          "id": 86388,
+          "fullname": "Ряполов Сергей Владимирович"
+        },
+        {
+          "id": 16688,
+          "fullname": "Ткаченко Татьяна Владиславовна"
+        },
+        {
+          "id": 86463,
+          "fullname": "Ширяева Виктория Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

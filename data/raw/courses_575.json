@@ -1,0 +1,130 @@
+{
+  "courses": [
+    {
+      "id": 11273,
+      "fullname": "Строительная механика",
+      "displayname": "Строительная механика",
+      "shortname": "Строительная механика",
+      "categoryid": 575,
+      "categoryname": "Специалитет",
+      "sortorder": 3130005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15659,
+          "fullname": "Булычев Лев Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11279,
+      "fullname": "Прочность конструкций",
+      "displayname": "Прочность конструкций",
+      "shortname": "Прочность конструкций С602",
+      "categoryid": 575,
+      "categoryname": "Специалитет",
+      "sortorder": 3130004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15667,
+          "fullname": "Зотов Анатолий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11289,
+      "fullname": "Прочность летательных аппаратов",
+      "displayname": "Прочность летательных аппаратов",
+      "shortname": "Прочность летательных аппаратов С602",
+      "categoryid": 575,
+      "categoryname": "Специалитет",
+      "sortorder": 3130003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15674,
+          "fullname": "Нерубайло Борис Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11299,
+      "fullname": "Строительная механика конструкций вертолета",
+      "displayname": "Строительная механика конструкций вертолета",
+      "shortname": "Строительная механика конструкций вертолета",
+      "categoryid": 575,
+      "categoryname": "Специалитет",
+      "sortorder": 3130002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15675,
+          "fullname": "Русских Сергей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11300,
+      "fullname": "Теоретические основы МКЭ",
+      "displayname": "Теоретические основы МКЭ",
+      "shortname": "Теоретические основы МКЭ",
+      "categoryid": 575,
+      "categoryname": "Специалитет",
+      "sortorder": 3130001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15671,
+          "fullname": "Меньшиков Александр Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

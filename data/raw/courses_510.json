@@ -1,0 +1,1597 @@
+{
+  "courses": [
+    {
+      "id": 4016,
+      "fullname": "Линейная алгебра и аналитическая геометрия",
+      "displayname": "Линейная алгебра и аналитическая геометрия",
+      "shortname": "ЛАиАГ311",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15261,
+          "fullname": "Богданова Софья Борисовна"
+        },
+        {
+          "id": 15262,
+          "fullname": "Вестяк Анатолий Васильевич"
+        },
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        },
+        {
+          "id": 15268,
+          "fullname": "Кан Игорь Давидович"
+        },
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        },
+        {
+          "id": 93893,
+          "fullname": "Тлюстангелов Ибрагим Асланович"
+        },
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        },
+        {
+          "id": 52097,
+          "fullname": "Давиденко Екатерина Валерьевна"
+        },
+        {
+          "id": 26843,
+          "fullname": "Зверев Николай Андреевич"
+        },
+        {
+          "id": 15271,
+          "fullname": "Мусин Юрат Рашитович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        },
+        {
+          "id": 15276,
+          "fullname": "Яганов Владимир Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 4017,
+      "fullname": "Математический анализ 1 сем",
+      "displayname": "Математический анализ 1 сем",
+      "shortname": "МА1с",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15261,
+          "fullname": "Богданова Софья Борисовна"
+        },
+        {
+          "id": 15262,
+          "fullname": "Вестяк Анатолий Васильевич"
+        },
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 60086,
+          "fullname": "Дыбалева Александра Петровна"
+        },
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        },
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        },
+        {
+          "id": 93893,
+          "fullname": "Тлюстангелов Ибрагим Асланович"
+        },
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        },
+        {
+          "id": 52097,
+          "fullname": "Давиденко Екатерина Валерьевна"
+        },
+        {
+          "id": 26843,
+          "fullname": "Зверев Николай Андреевич"
+        },
+        {
+          "id": 15268,
+          "fullname": "Кан Игорь Давидович"
+        },
+        {
+          "id": 15271,
+          "fullname": "Мусин Юрат Рашитович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        },
+        {
+          "id": 15276,
+          "fullname": "Яганов Владимир Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 4018,
+      "fullname": "Дифференциальные уравнения",
+      "displayname": "Дифференциальные уравнения",
+      "shortname": "ДУ311",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15261,
+          "fullname": "Богданова Софья Борисовна"
+        },
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        },
+        {
+          "id": 60086,
+          "fullname": "Дыбалева Александра Петровна"
+        },
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        },
+        {
+          "id": 15268,
+          "fullname": "Кан Игорь Давидович"
+        },
+        {
+          "id": 15271,
+          "fullname": "Мусин Юрат Рашитович"
+        },
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        },
+        {
+          "id": 15264,
+          "fullname": "Гладков Сергей Октябринович"
+        },
+        {
+          "id": 52097,
+          "fullname": "Давиденко Екатерина Валерьевна"
+        },
+        {
+          "id": 26843,
+          "fullname": "Зверев Николай Андреевич"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        },
+        {
+          "id": 15276,
+          "fullname": "Яганов Владимир Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "self"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1598907600,
+      "enddate": 0,
+      "maxbytes": 0,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 1,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 4480,
+      "fullname": "Численные методы",
+      "displayname": "Численные методы",
+      "shortname": "Курс: численные методы",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        },
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        },
+        {
+          "id": 15276,
+          "fullname": "Яганов Владимир Михайлович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        },
+        {
+          "id": 93893,
+          "fullname": "Тлюстангелов Ибрагим Асланович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4482,
+      "fullname": "Математический анализ 2 сем",
+      "displayname": "Математический анализ 2 сем",
+      "shortname": "МА2с",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15261,
+          "fullname": "Богданова Софья Борисовна"
+        },
+        {
+          "id": 15262,
+          "fullname": "Вестяк Анатолий Васильевич"
+        },
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        },
+        {
+          "id": 52097,
+          "fullname": "Давиденко Екатерина Валерьевна"
+        },
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        },
+        {
+          "id": 15268,
+          "fullname": "Кан Игорь Давидович"
+        },
+        {
+          "id": 93893,
+          "fullname": "Тлюстангелов Ибрагим Асланович"
+        },
+        {
+          "id": 15276,
+          "fullname": "Яганов Владимир Михайлович"
+        },
+        {
+          "id": 70819,
+          "fullname": "Водина Наталья Александровна"
+        },
+        {
+          "id": 56351,
+          "fullname": "Зареченский Алексей Михайлович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 5,
+      "startdate": 1587243600,
+      "enddate": 1592514000,
+      "maxbytes": 52428800,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 1,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": 4483,
+      "fullname": "Теория функций комплексного переменного",
+      "displayname": "Теория функций комплексного переменного",
+      "shortname": "Курс: теория функций комплексного переменного",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15261,
+          "fullname": "Богданова Софья Борисовна"
+        },
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        },
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        },
+        {
+          "id": 15268,
+          "fullname": "Кан Игорь Давидович"
+        },
+        {
+          "id": 15276,
+          "fullname": "Яганов Владимир Михайлович"
+        },
+        {
+          "id": 56351,
+          "fullname": "Зареченский Алексей Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4486,
+      "fullname": "Математическое моделирование в технических системах",
+      "displayname": "Математическое моделирование в технических системах",
+      "shortname": "ММвТС",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ММТС темы КР, гр. 416.png",
+          "filepath": "/",
+          "filesize": 77070,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/176421/course/overviewfiles/%D0%9C%D0%9C%D0%A2%D0%A1%20%D1%82%D0%B5%D0%BC%D1%8B%20%D0%9A%D0%A0%2C%20%D0%B3%D1%80.%20416.png",
+          "timemodified": 1584682915,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15264,
+          "fullname": "Гладков Сергей Октябринович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4487,
+      "fullname": "Уравнения математической физики",
+      "displayname": "Уравнения математической физики",
+      "shortname": "Курс: уравнения математической физики ",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Вопросы по урмат.физ.png",
+          "filepath": "/",
+          "filesize": 69589,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/176431/course/overviewfiles/%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B%20%D0%BF%D0%BE%20%D1%83%D1%80%D0%BC%D0%B0%D1%82.%D1%84%D0%B8%D0%B7.png",
+          "timemodified": 1584682472,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15264,
+          "fullname": "Гладков Сергей Октябринович"
+        },
+        {
+          "id": 56417,
+          "fullname": "Матевосян Овик Амаякович"
+        },
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4492,
+      "fullname": "Информационные системы",
+      "displayname": "Информационные системы",
+      "shortname": "Курс: проектирование информационных систем",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 30,
+          "fullname": "Агамиров Левон Владимирович"
+        },
+        {
+          "id": 63630,
+          "fullname": "Кос Оксана Игоревна"
+        },
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        },
+        {
+          "id": 61882,
+          "fullname": "Дёмин Дмитрий Олегович"
+        },
+        {
+          "id": 15272,
+          "fullname": "Рабаданов Рамазан Газимагомедович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4515,
+      "fullname": "Математическое и компьютерное моделирование динамических систем",
+      "displayname": "Математическое и компьютерное моделирование динамических систем",
+      "shortname": "Курс: математическое и компьютерное моделирование динамических систем",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4611,
+      "fullname": "Алгоритмические языки и программирование",
+      "displayname": "Алгоритмические языки и программирование",
+      "shortname": "Курс: алгоритмические языки и программирование",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15269,
+          "fullname": "Малашкин Анатолий Владимирович"
+        },
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 61882,
+          "fullname": "Дёмин Дмитрий Олегович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4638,
+      "fullname": "Интеллектуальные системы",
+      "displayname": "Интеллектуальные системы",
+      "shortname": "Курс: интеллектуальные системы",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 63630,
+          "fullname": "Кос Оксана Игоревна"
+        },
+        {
+          "id": 15272,
+          "fullname": "Рабаданов Рамазан Газимагомедович"
+        },
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        },
+        {
+          "id": 86080,
+          "fullname": "Шананин Василий Андреевич"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 7129,
+      "fullname": "Информационные системы и технологии",
+      "displayname": "Информационные системы и технологии",
+      "shortname": "Информационные системы и технологии 311",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15269,
+          "fullname": "Малашкин Анатолий Владимирович"
+        },
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7896,
+      "fullname": "Вычислительные системы, сети и телекоммуникации",
+      "displayname": "Вычислительные системы, сети и телекоммуникации",
+      "shortname": "ВССиТ",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15275,
+          "fullname": "Шевченко Валерий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8084,
+      "fullname": "Дискретная математика",
+      "displayname": "Дискретная математика",
+      "shortname": "311-ДМ",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9059,
+      "fullname": "Архитектура ЭВМ и систем",
+      "displayname": "Архитектура ЭВМ и систем",
+      "shortname": "Архитектура ЭВМ и систем",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        },
+        {
+          "id": 61882,
+          "fullname": "Дёмин Дмитрий Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9060,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "Информатика 311",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 60086,
+          "fullname": "Дыбалева Александра Петровна"
+        },
+        {
+          "id": 15269,
+          "fullname": "Малашкин Анатолий Владимирович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9310,
+      "fullname": "Методы теории функций комплексного переменного и их применение к решению задач механики",
+      "displayname": "Методы теории функций комплексного переменного и их применение к решению задач механики",
+      "shortname": "МТФКП",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15264,
+          "fullname": "Гладков Сергей Октябринович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9666,
+      "fullname": "Автоматизированные архивные технологии",
+      "displayname": "Автоматизированные архивные технологии",
+      "shortname": "Автоматизированные архивные технологии",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15260,
+          "fullname": "Афанасьева Лада Павловна"
+        },
+        {
+          "id": 61882,
+          "fullname": "Дёмин Дмитрий Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9667,
+      "fullname": "Теория принятия решений",
+      "displayname": "Теория принятия решений",
+      "shortname": "Теория принятия решений",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9668,
+      "fullname": "2026 год. Информационные технологии. Группа 3В-128БВк-25",
+      "displayname": "2026 год. Информационные технологии. Группа 3В-128БВк-25",
+      "shortname": "Технический анализ финансовых рынков",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15493,
+          "fullname": "Афанасьева Ольга Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9669,
+      "fullname": "Технология редакционно-издательского процесса",
+      "displayname": "Технология редакционно-издательского процесса",
+      "shortname": "Технология редакционно-издательского процесса",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16608,
+          "fullname": "Грязнова Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9672,
+      "fullname": "Дополнительные главы по численным методам",
+      "displayname": "Дополнительные главы по численным методам",
+      "shortname": "Дополнительные главы по численным методам",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9673,
+      "fullname": "Информационная безопасность",
+      "displayname": "Информационная безопасность",
+      "shortname": "ИБ 311",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30,
+          "fullname": "Агамиров Левон Владимирович"
+        },
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9674,
+      "fullname": "Математическое программирование",
+      "displayname": "Математическое программирование",
+      "shortname": "Математическое программирование",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9675,
+      "fullname": "Математический анализ-2",
+      "displayname": "Математический анализ-2",
+      "shortname": "Математический анализ-2",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9676,
+      "fullname": "Теория игр и методы принятия решений",
+      "displayname": "Теория игр и методы принятия решений",
+      "shortname": "Теория игр и методы принятия решений",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9677,
+      "fullname": "Мультимедиа технологии",
+      "displayname": "Мультимедиа технологии",
+      "shortname": "Мультимедиа технологии 311",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15215,
+          "fullname": "Максимов Николай Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9678,
+      "fullname": "Теория игр и исследование операций",
+      "displayname": "Теория игр и исследование операций",
+      "shortname": "Теория игр и исследование операций",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9679,
+      "fullname": "Системный анализ  3 курс",
+      "displayname": "Системный анализ  3 курс",
+      "shortname": "Электронный бизнес",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15493,
+          "fullname": "Афанасьева Ольга Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9680,
+      "fullname": "Электронный документооборот",
+      "displayname": "Электронный документооборот",
+      "shortname": "Электронный документооборот",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15260,
+          "fullname": "Афанасьева Лада Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14918,
+      "fullname": "Объектно-ориентированное и функциональное программирование",
+      "displayname": "Объектно-ориентированное и функциональное программирование",
+      "shortname": "ООП и ФП",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30,
+          "fullname": "Агамиров Левон Владимирович"
+        },
+        {
+          "id": 60086,
+          "fullname": "Дыбалева Александра Петровна"
+        },
+        {
+          "id": 15269,
+          "fullname": "Малашкин Анатолий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15446,
+      "fullname": "Алгоритмы и обработка данных",
+      "displayname": "Алгоритмы и обработка данных",
+      "shortname": "АиОД 311 БВО",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30,
+          "fullname": "Агамиров Левон Владимирович"
+        },
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15447,
+      "fullname": "Практикум по информационным технологиям",
+      "displayname": "Практикум по информационным технологиям",
+      "shortname": "ПпоИТ",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 77954,
+          "fullname": "Агамиров Владимир Левонович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15448,
+      "fullname": "Информационная безопасность",
+      "displayname": "Информационная безопасность",
+      "shortname": "Информационная безопасность 311 БВО",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 77954,
+          "fullname": "Агамиров Владимир Левонович"
+        },
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15449,
+      "fullname": "Технологии искусственного интеллекта",
+      "displayname": "Технологии искусственного интеллекта",
+      "shortname": "ТИИ",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 93893,
+          "fullname": "Тлюстангелов Ибрагим Асланович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15450,
+      "fullname": "Введение в профессиональную деятельность",
+      "displayname": "Введение в профессиональную деятельность",
+      "shortname": "ВвПД",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 61882,
+          "fullname": "Дёмин Дмитрий Олегович"
+        },
+        {
+          "id": 15261,
+          "fullname": "Богданова Софья Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15451,
+      "fullname": "Программирование мобильных приложений",
+      "displayname": "Программирование мобильных приложений",
+      "shortname": "ПМП",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63630,
+          "fullname": "Кос Оксана Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15452,
+      "fullname": "Программирование",
+      "displayname": "Программирование",
+      "shortname": "П311",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15269,
+          "fullname": "Малашкин Анатолий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15453,
+      "fullname": "Проектная деятельность",
+      "displayname": "Проектная деятельность",
+      "shortname": "ПД311",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 60086,
+          "fullname": "Дыбалева Александра Петровна"
+        },
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15455,
+      "fullname": "Специальные методы вычислительной математики",
+      "displayname": "Специальные методы вычислительной математики",
+      "shortname": "СМВМ",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15456,
+      "fullname": "Проектный практикум",
+      "displayname": "Проектный практикум",
+      "shortname": "ПП311",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15457,
+      "fullname": "Практикум по информационным технологиям",
+      "displayname": "Практикум по информационным технологиям",
+      "shortname": "ПпИТ",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 77954,
+          "fullname": "Агамиров Владимир Левонович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15458,
+      "fullname": "Дискретная математика и математическая логика",
+      "displayname": "Дискретная математика и математическая логика",
+      "shortname": "ДМиМЛ",
+      "categoryid": 510,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2130001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 60086,
+          "fullname": "Дыбалева Александра Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

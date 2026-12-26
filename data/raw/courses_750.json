@@ -1,0 +1,193 @@
+{
+  "courses": [
+    {
+      "id": 5453,
+      "fullname": "Теория радиотехнических сигналов",
+      "displayname": "Теория радиотехнических сигналов",
+      "shortname": "Теория радиотехнических сигналов(304Ск)",
+      "categoryid": 750,
+      "categoryname": "Радиотехника",
+      "sortorder": 2520007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8276,
+      "fullname": "Радиотехника",
+      "displayname": "Радиотехника",
+      "shortname": "Радиотехника (405 А)",
+      "categoryid": 750,
+      "categoryname": "Радиотехника",
+      "sortorder": 2520004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        },
+        {
+          "id": 57707,
+          "fullname": "Некрасова Раиса Галеевна"
+        },
+        {
+          "id": 15412,
+          "fullname": "Шевцов Вячеслав Алексеевич"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 9424,
+      "fullname": "Статистическая обработка сигналов",
+      "displayname": "Статистическая обработка сигналов",
+      "shortname": "Статистическая обработка сигналов(Аспирантура)",
+      "categoryid": 750,
+      "categoryname": "Радиотехника",
+      "sortorder": 2520006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9434,
+      "fullname": "Радиотехника, в том числе системы и устройства телевидения",
+      "displayname": "Радиотехника, в том числе системы и устройства телевидения",
+      "shortname": "Радиотехника, в том числе системы и устройства телевидения(Аспирантура)",
+      "categoryid": 750,
+      "categoryname": "Радиотехника",
+      "sortorder": 2520005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9999,
+      "fullname": "Обработка сигналов и информации в радиотехнических системах",
+      "displayname": "Обработка сигналов и информации в радиотехнических системах",
+      "shortname": "Обработка сигналов и информации в радиотехнических системах(Аспирантура)",
+      "categoryid": 750,
+      "categoryname": "Радиотехника",
+      "sortorder": 2520001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11560,
+      "fullname": "Основы радиоэлектроники (весна 2025/2026)",
+      "displayname": "Основы радиоэлектроники (весна 2025/2026)",
+      "shortname": "Основы радиоэлектроники (201Б, 202Б)",
+      "categoryid": 750,
+      "categoryname": "Радиотехника",
+      "sortorder": 2520002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12192,
+      "fullname": "ОТЦ и РТЦиС (2021-2023), спец.",
+      "displayname": "ОТЦ и РТЦиС (2021-2023), спец.",
+      "shortname": "ОТЦ, спец.",
+      "categoryid": 750,
+      "categoryname": "Радиотехника",
+      "sortorder": 2520003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

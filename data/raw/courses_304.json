@@ -1,0 +1,1005 @@
+{
+  "courses": [
+    {
+      "id": 6662,
+      "fullname": "Теория автоматического управления",
+      "displayname": "Теория автоматического управления",
+      "shortname": "Теория автоматического управления С12",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17089,
+          "fullname": "Желонкин Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 7326,
+      "fullname": "Спецглавы теории автоматического управления",
+      "displayname": "Спецглавы теории автоматического управления",
+      "shortname": "Спецглавы теории автоматического управления",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17103,
+          "fullname": "Халецкий Леонид Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7327,
+      "fullname": "Элементы систем  управления ЛА ",
+      "displayname": "Элементы систем  управления ЛА ",
+      "shortname": "Элементы систем  управления ЛА ",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7328,
+      "fullname": "Теория оптимального управления",
+      "displayname": "Теория оптимального управления",
+      "shortname": "Теория оптимального управления",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7329,
+      "fullname": "Теория адаптивных и стохастических систем",
+      "displayname": "Теория адаптивных и стохастических систем",
+      "shortname": "Теория адаптивных и стохастических систем",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7330,
+      "fullname": "Применение тех. средств САУ ЛА в аэронавигационном пространстве",
+      "displayname": "Применение тех. средств САУ ЛА в аэронавигационном пространстве",
+      "shortname": "Применение тех. средств САУ ЛА в аэронавигационном пространстве",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17092,
+          "fullname": "Лебедев Борис Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7331,
+      "fullname": "Информационно-измерительные системы и устройства ЛА",
+      "displayname": "Информационно-измерительные системы и устройства ЛА",
+      "shortname": "Информационно-измерительные системы и устройства ЛА",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17092,
+          "fullname": "Лебедев Борис Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7332,
+      "fullname": "Автоматические устройства систем управления",
+      "displayname": "Автоматические устройства систем управления",
+      "shortname": "Автоматические устройства систем управления",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17089,
+          "fullname": "Желонкин Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7333,
+      "fullname": "Исполнительные устройства систем управления  ЛА",
+      "displayname": "Исполнительные устройства систем управления  ЛА",
+      "shortname": "Исполнительные устройства систем управления  ЛА",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17097,
+          "fullname": "Скрябин Алексей Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7334,
+      "fullname": "Системы автоматического управления ЛА",
+      "displayname": "Системы автоматического управления ЛА",
+      "shortname": "Системы автоматического управления ЛА",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17091,
+          "fullname": "Кривчикова Мария Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7335,
+      "fullname": "Системы обеспечения устойчивости и управляемости ЛА",
+      "displayname": "Системы обеспечения устойчивости и управляемости ЛА",
+      "shortname": "Системы обеспечения устойчивости и управляемости ЛА",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17091,
+          "fullname": "Кривчикова Мария Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7336,
+      "fullname": "Системы управления ЛА",
+      "displayname": "Системы управления ЛА",
+      "shortname": "Системы управления ЛА",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17091,
+          "fullname": "Кривчикова Мария Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7337,
+      "fullname": "Методы исследования динамических систем в среде MATLAB",
+      "displayname": "Методы исследования динамических систем в среде MATLAB",
+      "shortname": "Методы исследования динамических систем в среде MATLAB",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17087,
+          "fullname": "Ерофеев Евгений Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7338,
+      "fullname": "Проектирование систем управления ЛА",
+      "displayname": "Проектирование систем управления ЛА",
+      "shortname": "Проектирование систем управления ЛА",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17076,
+          "fullname": "Андронников Сергей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7339,
+      "fullname": "УИРС",
+      "displayname": "УИРС",
+      "shortname": "УИРС С12",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17076,
+          "fullname": "Андронников Сергей Николаевич"
+        },
+        {
+          "id": 17102,
+          "fullname": "Харитонова Яна Геннадьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7340,
+      "fullname": "Динамика полёта самолёта",
+      "displayname": "Динамика полёта самолёта",
+      "shortname": "Динамика полёта самолёта",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17080,
+          "fullname": "Балыбердина Анастасия Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7342,
+      "fullname": "Введение в специальность",
+      "displayname": "Введение в специальность",
+      "shortname": "Введение в специальность С12",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17080,
+          "fullname": "Балыбердина Анастасия Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7344,
+      "fullname": "Методы исследования траекторного движения самолета",
+      "displayname": "Методы исследования траекторного движения самолета",
+      "shortname": "Методы исследования траекторного движения самолета",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56585,
+          "fullname": "Лопаницын Дмитрий Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7451,
+      "fullname": "Аэрогидромеханика",
+      "displayname": "Аэрогидромеханика",
+      "shortname": "Аэрогидромеханика",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17085,
+          "fullname": "Губанов Анатолий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7452,
+      "fullname": "Гидрогазоаэродинамика",
+      "displayname": "Гидрогазоаэродинамика",
+      "shortname": "Гидрогазоаэродинамика С12",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17052,
+          "fullname": "Наливайко Александр Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7453,
+      "fullname": "Аэромеханика беспилотных ЛА",
+      "displayname": "Аэромеханика беспилотных ЛА",
+      "shortname": "Аэромеханика беспилотных ЛА",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17081,
+          "fullname": "Билич Леонид Айзикович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7454,
+      "fullname": "Системы снаряжения",
+      "displayname": "Системы снаряжения",
+      "shortname": "Системы снаряжения С12",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17081,
+          "fullname": "Билич Леонид Айзикович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7457,
+      "fullname": "Введение в АРКТ",
+      "displayname": "Введение в АРКТ",
+      "shortname": "Введение в АРКТ С12",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7458,
+      "fullname": "Прикладная гидроаэродинамика и термогазодинамика",
+      "displayname": "Прикладная гидроаэродинамика и термогазодинамика",
+      "shortname": "Прикладная гидроаэродинамика и термогазодинамика",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7460,
+      "fullname": "Аэродинамическое проектирование ЛА",
+      "displayname": "Аэродинамическое проектирование ЛА",
+      "shortname": "Аэродинамическое проектирование ЛА",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17096,
+          "fullname": "Скоморохов Сергей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7461,
+      "fullname": "Аэродинамика самолета",
+      "displayname": "Аэродинамика самолета",
+      "shortname": "Аэродинамика самолета",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17086,
+          "fullname": "Губский Виталий Валентинович"
+        },
+        {
+          "id": 17096,
+          "fullname": "Скоморохов Сергей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7462,
+      "fullname": "Аэродинамическое проектирование, оптимизация и расчет ЛТХ ЛА ",
+      "displayname": "Аэродинамическое проектирование, оптимизация и расчет ЛТХ ЛА ",
+      "shortname": "Аэродинамическое проектирование, оптимизация и расчет ЛТХ ЛА ",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17094,
+          "fullname": "Петров Альберт Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7463,
+      "fullname": "Аэродинамика вертолета",
+      "displayname": "Аэродинамика вертолета",
+      "shortname": "Аэродинамика вертолета",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17079,
+          "fullname": "Аникин Виктор Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7464,
+      "fullname": "Динамика вязкой жидкости и газа",
+      "displayname": "Динамика вязкой жидкости и газа",
+      "shortname": "Динамика вязкой жидкости и газа",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56594,
+          "fullname": "Федоров Дмитрий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7466,
+      "fullname": "Динамика ЛА",
+      "displayname": "Динамика ЛА",
+      "shortname": "Динамика ЛА С12",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56586,
+          "fullname": "Морозова Ирина Вячеславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7468,
+      "fullname": "Механика полета",
+      "displayname": "Механика полета",
+      "shortname": "Механика полета",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56586,
+          "fullname": "Морозова Ирина Вячеславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7469,
+      "fullname": "Термодинамика и теплопередача",
+      "displayname": "Термодинамика и теплопередача",
+      "shortname": "Термодинамика и теплопередача С12",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17084,
+          "fullname": "Василевский Эдуард Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7470,
+      "fullname": "Аэродинамика самолета на больших углах атаки",
+      "displayname": "Аэродинамика самолета на больших углах атаки",
+      "shortname": "Аэродинамика самолета на больших углах атаки",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56579,
+          "fullname": "Ефремов Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7471,
+      "fullname": "Аэродинамика ",
+      "displayname": "Аэродинамика ",
+      "shortname": "Аэродинамика С12",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56593,
+          "fullname": "Таковицкий Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7472,
+      "fullname": "Экспериментальная гидроаэродинамика",
+      "displayname": "Экспериментальная гидроаэродинамика",
+      "shortname": "Экспериментальная гидроаэродинамика",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17057,
+          "fullname": "Флаксман Яков Шмеркович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7474,
+      "fullname": "Методика и техника аэродинамического эксперимента",
+      "displayname": "Методика и техника аэродинамического эксперимента",
+      "shortname": "Методика и техника аэродинамического эксперимента",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7475,
+      "fullname": "Динамика полёта",
+      "displayname": "Динамика полёта",
+      "shortname": "Динамика полёта С12",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "БалAl=AlГП.png",
+          "filepath": "/",
+          "filesize": 48896,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/310107/course/overviewfiles/%D0%91%D0%B0%D0%BBAl%3DAl%D0%93%D0%9F.png",
+          "timemodified": 1587647080,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17093,
+          "fullname": "Левин Сергей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7479,
+      "fullname": "Измерительная техника в аэродинамическом эксперименте",
+      "displayname": "Измерительная техника в аэродинамическом эксперименте",
+      "shortname": "Измерительная техника в аэродинамическом эксперименте",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17057,
+          "fullname": "Флаксман Яков Шмеркович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7483,
+      "fullname": "Аэродинамика элементов ЛА, вопросы интерференции",
+      "displayname": "Аэродинамика элементов ЛА, вопросы интерференции",
+      "shortname": "Аэродинамика элементов ЛА, вопросы интерференции",
+      "categoryid": 304,
+      "categoryname": "Кафедра С-12 «Аэромеханика, управление и навигация ЛА»",
+      "sortorder": 4950001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17086,
+          "fullname": "Губский Виталий Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,298 @@
+{
+  "courses": [
+    {
+      "id": 9407,
+      "fullname": "Кафедра 201 \"Теория воздушно-реактивных двигателей\"",
+      "displayname": "Кафедра 201 \"Теория воздушно-реактивных двигателей\"",
+      "shortname": "Кафедра 201",
+      "categoryid": 202,
+      "categoryname": "Кафедра 201 «Теория воздушно-реактивных двигателей»",
+      "sortorder": 1200007,
+      "summary": "<p>Кафедра 201 \"Теория воздушно-реактивных двигателей\"<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14972,
+          "fullname": "Агульник Алексей Борисович"
+        },
+        {
+          "id": 70927,
+          "fullname": "Гнесин Евгений Михайлович"
+        },
+        {
+          "id": 18793,
+          "fullname": "Горбунов Артем Александрович"
+        },
+        {
+          "id": 14852,
+          "fullname": "Гусаров Сергей Александрович"
+        },
+        {
+          "id": 14975,
+          "fullname": "Зуев Юрий Владимирович"
+        },
+        {
+          "id": 14977,
+          "fullname": "Картовицкий Лев Леонидович"
+        },
+        {
+          "id": 14978,
+          "fullname": "Киктев Сергей Игоревич"
+        },
+        {
+          "id": 14979,
+          "fullname": "Кравченко Ирина Васильевна"
+        },
+        {
+          "id": 47748,
+          "fullname": "Кучеров Никита Александрович"
+        },
+        {
+          "id": 14981,
+          "fullname": "Лепешинский Игорь Александрович"
+        },
+        {
+          "id": 14983,
+          "fullname": "Мещеряков Денис Викторович"
+        },
+        {
+          "id": 14985,
+          "fullname": "Митрохов Николай Вячеславович"
+        },
+        {
+          "id": 54172,
+          "fullname": "Набиева Диана Гумяровна"
+        },
+        {
+          "id": 14989,
+          "fullname": "Родионов Алексей Васильевич"
+        },
+        {
+          "id": 43303,
+          "fullname": "Склярова Анастасия Павловна"
+        },
+        {
+          "id": 76218,
+          "fullname": "Тармаев Анатолий Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11770,
+      "fullname": "Автоматика и регулирование ГТД и КЭУ",
+      "displayname": "Автоматика и регулирование ГТД и КЭУ",
+      "shortname": "АиР_СУЛА",
+      "categoryid": 202,
+      "categoryname": "Кафедра 201 «Теория воздушно-реактивных двигателей»",
+      "sortorder": 1200009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76218,
+          "fullname": "Тармаев Анатолий Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11995,
+      "fullname": "Пересдачи по кафедре 201 \"Теория ВРД\"",
+      "displayname": "Пересдачи по кафедре 201 \"Теория ВРД\"",
+      "shortname": "П_201",
+      "categoryid": 202,
+      "categoryname": "Кафедра 201 «Теория воздушно-реактивных двигателей»",
+      "sortorder": 1200008,
+      "summary": "<p>Пересдачи по всем дисциплинам кафедры 201 \"Теория воздушно-реактивных двигателей\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14975,
+          "fullname": "Зуев Юрий Владимирович"
+        },
+        {
+          "id": 14977,
+          "fullname": "Картовицкий Лев Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12530,
+      "fullname": "АЯиП для студентов очно-заочного обучения",
+      "displayname": "АЯиП для студентов очно-заочного обучения",
+      "shortname": "П_АЯиП",
+      "categoryid": 202,
+      "categoryname": "Кафедра 201 «Теория воздушно-реактивных двигателей»",
+      "sortorder": 1200006,
+      "summary": "<p>М2В-201С</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14983,
+          "fullname": "Мещеряков Денис Викторович"
+        },
+        {
+          "id": 14985,
+          "fullname": "Митрохов Николай Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15194,
+      "fullname": "Научный семинар по газотурбинным двигателям",
+      "displayname": "Научный семинар по газотурбинным двигателям",
+      "shortname": "Научный_семинар_207Мки",
+      "categoryid": 202,
+      "categoryname": "Кафедра 201 «Теория воздушно-реактивных двигателей»",
+      "sortorder": 1200005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76218,
+          "fullname": "Тармаев Анатолий Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15195,
+      "fullname": "Перспективы развития двигателей летательных аппаратов",
+      "displayname": "Перспективы развития двигателей летательных аппаратов",
+      "shortname": "Перспективы_ДЛА",
+      "categoryid": 202,
+      "categoryname": "Кафедра 201 «Теория воздушно-реактивных двигателей»",
+      "sortorder": 1200004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76218,
+          "fullname": "Тармаев Анатолий Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15196,
+      "fullname": "Управление и контроль рабочего процесса ГТУ и КЭУ",
+      "displayname": "Управление и контроль рабочего процесса ГТУ и КЭУ",
+      "shortname": "Рабочий_процесс_ГТУ_КЭУ",
+      "categoryid": 202,
+      "categoryname": "Кафедра 201 «Теория воздушно-реактивных двигателей»",
+      "sortorder": 1200003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76218,
+          "fullname": "Тармаев Анатолий Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15197,
+      "fullname": "Основы проектной деятельности",
+      "displayname": "Основы проектной деятельности",
+      "shortname": "Основы_проектной_деятельности",
+      "categoryid": 202,
+      "categoryname": "Кафедра 201 «Теория воздушно-реактивных двигателей»",
+      "sortorder": 1200002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76218,
+          "fullname": "Тармаев Анатолий Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15198,
+      "fullname": "Теория адаптивных, гибридных и комбинированных авиационных двигателей",
+      "displayname": "Теория адаптивных, гибридных и комбинированных авиационных двигателей",
+      "shortname": "Теория_АГКД",
+      "categoryid": 202,
+      "categoryname": "Кафедра 201 «Теория воздушно-реактивных двигателей»",
+      "sortorder": 1200001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76218,
+          "fullname": "Тармаев Анатолий Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

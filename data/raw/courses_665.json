@@ -1,0 +1,593 @@
+{
+  "courses": [
+    {
+      "id": 13381,
+      "fullname": "Методы контроля дефектов",
+      "displayname": "Методы контроля дефектов",
+      "shortname": "Дефекты",
+      "categoryid": 665,
+      "categoryname": "Кафедра 205 «Технология производства двигателей летательных аппаратов»",
+      "sortorder": 1160015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19152,
+          "fullname": "Еремкина Мария Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13382,
+      "fullname": "Сплавы металлов",
+      "displayname": "Сплавы металлов",
+      "shortname": "Сплавы_металлов",
+      "categoryid": 665,
+      "categoryname": "Кафедра 205 «Технология производства двигателей летательных аппаратов»",
+      "sortorder": 1160014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19152,
+          "fullname": "Еремкина Мария Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13383,
+      "fullname": "Создание и развитие перспективных технологий неразъемных соединений трудносвариваемых металлов и разнородных материалов",
+      "displayname": "Создание и развитие перспективных технологий неразъемных соединений трудносвариваемых металлов и разнородных материалов",
+      "shortname": "Разнородные_материалы",
+      "categoryid": 665,
+      "categoryname": "Кафедра 205 «Технология производства двигателей летательных аппаратов»",
+      "sortorder": 1160013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19152,
+          "fullname": "Еремкина Мария Сергеевна"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        },
+        {
+          "id": 11571,
+          "fullname": "Денисов Леонид Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13384,
+      "fullname": "Термическая обработка и эрозионно-коррозионные покрытия",
+      "displayname": "Термическая обработка и эрозионно-коррозионные покрытия",
+      "shortname": "Покрытия",
+      "categoryid": 665,
+      "categoryname": "Кафедра 205 «Технология производства двигателей летательных аппаратов»",
+      "sortorder": 1160012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19152,
+          "fullname": "Еремкина Мария Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13385,
+      "fullname": "Строение металлов. Дефекты кристаллического строения. Упругая и пластическая деформация.",
+      "displayname": "Строение металлов. Дефекты кристаллического строения. Упругая и пластическая деформация.",
+      "shortname": "Строение_металлов",
+      "categoryid": 665,
+      "categoryname": "Кафедра 205 «Технология производства двигателей летательных аппаратов»",
+      "sortorder": 1160011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19152,
+          "fullname": "Еремкина Мария Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13516,
+      "fullname": "Оформление конструкторской документации в Siemens NX",
+      "displayname": "Оформление конструкторской документации в Siemens NX",
+      "shortname": "ОКД_Siemens NX",
+      "categoryid": 665,
+      "categoryname": "Кафедра 205 «Технология производства двигателей летательных аппаратов»",
+      "sortorder": 1160010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Mechanical-Engineering (1).jpg",
+          "filepath": "/",
+          "filesize": 184829,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/758397/course/overviewfiles/Mechanical-Engineering%20%281%29.jpg",
+          "timemodified": 1653128079,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19000,
+          "fullname": "Бородкин Николай Михайлович"
+        },
+        {
+          "id": 15053,
+          "fullname": "Ионов Алексей Владимирович"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13568,
+      "fullname": "Перспективные технологии и материалы в производстве газотурбинных двигателей",
+      "displayname": "Перспективные технологии и материалы в производстве газотурбинных двигателей",
+      "shortname": "ПТМ_ГТД",
+      "categoryid": 665,
+      "categoryname": "Кафедра 205 «Технология производства двигателей летательных аппаратов»",
+      "sortorder": 1160009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15053,
+          "fullname": "Ионов Алексей Владимирович"
+        },
+        {
+          "id": 64228,
+          "fullname": "Лахин Антон Владиславович"
+        },
+        {
+          "id": 15056,
+          "fullname": "Ляховецкий Максим Александрович"
+        },
+        {
+          "id": 19540,
+          "fullname": "Селиверстов Сергей Дмитриевич"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        },
+        {
+          "id": 19226,
+          "fullname": "Агапов Андрей Владимирович"
+        },
+        {
+          "id": 64305,
+          "fullname": "Асланян Ирина Рудиковна"
+        },
+        {
+          "id": 54233,
+          "fullname": "Брыкин Вениамин Андреевич"
+        },
+        {
+          "id": 15055,
+          "fullname": "Лесневский Леонид Николаевич"
+        },
+        {
+          "id": 57145,
+          "fullname": "Ушаков Алексей Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14025,
+      "fullname": "Аддитивные технологии на основе применения порошковых металлических материалов в авиационном двигателестроении",
+      "displayname": "Аддитивные технологии на основе применения порошковых металлических материалов в авиационном двигателестроении",
+      "shortname": "АТнОППМвАД",
+      "categoryid": 665,
+      "categoryname": "Кафедра 205 «Технология производства двигателей летательных аппаратов»",
+      "sortorder": 1160008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19226,
+          "fullname": "Агапов Андрей Владимирович"
+        },
+        {
+          "id": 64305,
+          "fullname": "Асланян Ирина Рудиковна"
+        },
+        {
+          "id": 15053,
+          "fullname": "Ионов Алексей Владимирович"
+        },
+        {
+          "id": 19540,
+          "fullname": "Селиверстов Сергей Дмитриевич"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14166,
+      "fullname": "Программное обеспечение автоматизированных систем управления технологическими процессами",
+      "displayname": "Программное обеспечение автоматизированных систем управления технологическими процессами",
+      "shortname": "ПО_АСУ",
+      "categoryid": 665,
+      "categoryname": "Кафедра 205 «Технология производства двигателей летательных аппаратов»",
+      "sortorder": 1160007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19226,
+          "fullname": "Агапов Андрей Владимирович"
+        },
+        {
+          "id": 18981,
+          "fullname": "Дворяк Павел Анатольевич"
+        },
+        {
+          "id": 15053,
+          "fullname": "Ионов Алексей Владимирович"
+        },
+        {
+          "id": 15054,
+          "fullname": "Козинер Юрий Дмитриевич"
+        },
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        },
+        {
+          "id": 15056,
+          "fullname": "Ляховецкий Максим Александрович"
+        },
+        {
+          "id": 33440,
+          "fullname": "Пожидаев Алексей Алексеевич"
+        },
+        {
+          "id": 19540,
+          "fullname": "Селиверстов Сергей Дмитриевич"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14167,
+      "fullname": "Автоматизация и механизация производственных процессов",
+      "displayname": "Автоматизация и механизация производственных процессов",
+      "shortname": "АМ_ПП",
+      "categoryid": 665,
+      "categoryname": "Кафедра 205 «Технология производства двигателей летательных аппаратов»",
+      "sortorder": 1160006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19226,
+          "fullname": "Агапов Андрей Владимирович"
+        },
+        {
+          "id": 15053,
+          "fullname": "Ионов Алексей Владимирович"
+        },
+        {
+          "id": 15054,
+          "fullname": "Козинер Юрий Дмитриевич"
+        },
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        },
+        {
+          "id": 15056,
+          "fullname": "Ляховецкий Максим Александрович"
+        },
+        {
+          "id": 19540,
+          "fullname": "Селиверстов Сергей Дмитриевич"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14168,
+      "fullname": "Основы заготовительного производства и методы механической обработки",
+      "displayname": "Основы заготовительного производства и методы механической обработки",
+      "shortname": "ОЗП_ММО",
+      "categoryid": 665,
+      "categoryname": "Кафедра 205 «Технология производства двигателей летательных аппаратов»",
+      "sortorder": 1160005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19226,
+          "fullname": "Агапов Андрей Владимирович"
+        },
+        {
+          "id": 18981,
+          "fullname": "Дворяк Павел Анатольевич"
+        },
+        {
+          "id": 15053,
+          "fullname": "Ионов Алексей Владимирович"
+        },
+        {
+          "id": 15054,
+          "fullname": "Козинер Юрий Дмитриевич"
+        },
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        },
+        {
+          "id": 15056,
+          "fullname": "Ляховецкий Максим Александрович"
+        },
+        {
+          "id": 33440,
+          "fullname": "Пожидаев Алексей Алексеевич"
+        },
+        {
+          "id": 19540,
+          "fullname": "Селиверстов Сергей Дмитриевич"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14311,
+      "fullname": "Основы проектирования приспособлений",
+      "displayname": "Основы проектирования приспособлений",
+      "shortname": "ОПП",
+      "categoryid": 665,
+      "categoryname": "Кафедра 205 «Технология производства двигателей летательных аппаратов»",
+      "sortorder": 1160004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19226,
+          "fullname": "Агапов Андрей Владимирович"
+        },
+        {
+          "id": 15053,
+          "fullname": "Ионов Алексей Владимирович"
+        },
+        {
+          "id": 15054,
+          "fullname": "Козинер Юрий Дмитриевич"
+        },
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14767,
+      "fullname": "Технология обработки материалов резанием",
+      "displayname": "Технология обработки материалов резанием",
+      "shortname": "ТОМР",
+      "categoryid": 665,
+      "categoryname": "Кафедра 205 «Технология производства двигателей летательных аппаратов»",
+      "sortorder": 1160003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19226,
+          "fullname": "Агапов Андрей Владимирович"
+        },
+        {
+          "id": 18981,
+          "fullname": "Дворяк Павел Анатольевич"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14802,
+      "fullname": "Проектирование технологических процессов механической обработки деталей машин",
+      "displayname": "Проектирование технологических процессов механической обработки деталей машин",
+      "shortname": "ПТПМО ДМ",
+      "categoryid": 665,
+      "categoryname": "Кафедра 205 «Технология производства двигателей летательных аппаратов»",
+      "sortorder": 1160002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19226,
+          "fullname": "Агапов Андрей Владимирович"
+        },
+        {
+          "id": 15053,
+          "fullname": "Ионов Алексей Владимирович"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15116,
+      "fullname": "Промышленный дизайн, макетирование и прототипирование разработок и изделий для конструкторов",
+      "displayname": "Промышленный дизайн, макетирование и прототипирование разработок и изделий для конструкторов",
+      "shortname": "ПромДизайн",
+      "categoryid": 665,
+      "categoryname": "Кафедра 205 «Технология производства двигателей летательных аппаратов»",
+      "sortorder": 1160001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19226,
+          "fullname": "Агапов Андрей Владимирович"
+        },
+        {
+          "id": 15053,
+          "fullname": "Ионов Алексей Владимирович"
+        },
+        {
+          "id": 19540,
+          "fullname": "Селиверстов Сергей Дмитриевич"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        },
+        {
+          "id": 38734,
+          "fullname": "Кащеев Игорь Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,108 @@
+{
+  "courses": [
+    {
+      "id": 12332,
+      "fullname": "Technologies of production and assembly of GTD units and modules",
+      "displayname": "Technologies of production and assembly of GTD units and modules",
+      "shortname": "TP",
+      "categoryid": 605,
+      "categoryname": "Courses for international students",
+      "sortorder": 1360003,
+      "summary": "<p></p><p><br /></p><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64305,
+          "fullname": "Асланян Ирина Рудиковна"
+        },
+        {
+          "id": 19152,
+          "fullname": "Еремкина Мария Сергеевна"
+        },
+        {
+          "id": 15053,
+          "fullname": "Ионов Алексей Владимирович"
+        },
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12333,
+      "fullname": "Surface layer quality",
+      "displayname": "Surface layer quality",
+      "shortname": "SLQ",
+      "categoryid": 605,
+      "categoryname": "Courses for international students",
+      "sortorder": 1360002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19152,
+          "fullname": "Еремкина Мария Сергеевна"
+        },
+        {
+          "id": 43225,
+          "fullname": "Кравцов Дмитрий Александрович"
+        },
+        {
+          "id": 57146,
+          "fullname": "Ушаков Иван Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12334,
+      "fullname": "PLM technologies in the production of gas turbine engines",
+      "displayname": "PLM technologies in the production of gas turbine engines",
+      "shortname": "PLM-T",
+      "categoryid": 605,
+      "categoryname": "Courses for international students",
+      "sortorder": 1360001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19534,
+          "fullname": "Боровиков Дмитрий Александрович"
+        },
+        {
+          "id": 19152,
+          "fullname": "Еремкина Мария Сергеевна"
+        },
+        {
+          "id": 19182,
+          "fullname": "Ермакова Мария Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

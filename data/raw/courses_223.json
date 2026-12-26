@@ -1,0 +1,30 @@
+{
+  "courses": [
+    {
+      "id": 3372,
+      "fullname": "Информационная безопасность",
+      "displayname": "Информационная безопасность",
+      "shortname": "ИнфБез",
+      "categoryid": 223,
+      "categoryname": "Кафедра «Математическое моделирование»",
+      "sortorder": 1780001,
+      "summary": "<p>Дисциплина \"Информационная безопасность\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

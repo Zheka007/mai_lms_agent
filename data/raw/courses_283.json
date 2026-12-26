@@ -1,0 +1,185 @@
+{
+  "courses": [
+    {
+      "id": 3395,
+      "fullname": "Основы теории первого иностранного языка",
+      "displayname": "Основы теории первого иностранного языка",
+      "shortname": "ОТПИЯ",
+      "categoryid": 283,
+      "categoryname": "  Кафедра И-13 «Иностранный язык для физико-математических и инженерных специальностей»",
+      "sortorder": 3810006,
+      "summary": "<p>Основы теории первого иностранного языка</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "typewriter-407695_960_720.jpg",
+          "filepath": "/",
+          "filesize": 170384,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/95917/course/overviewfiles/typewriter-407695_960_720.jpg",
+          "timemodified": 1567676473,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16628,
+          "fullname": "Денисова Ольга Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 7526,
+      "fullname": "Французский язык (осенние семестры)",
+      "displayname": "Французский язык (осенние семестры)",
+      "shortname": "ФЯ",
+      "categoryid": 283,
+      "categoryname": "  Кафедра И-13 «Иностранный язык для физико-математических и инженерных специальностей»",
+      "sortorder": 3810005,
+      "summary": "<p>Французский язык</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16742,
+          "fullname": "Ременникова Ирина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7527,
+      "fullname": "Французский язык (весенние семестры)",
+      "displayname": "Французский язык (весенние семестры)",
+      "shortname": "ФрЯ",
+      "categoryid": 283,
+      "categoryname": "  Кафедра И-13 «Иностранный язык для физико-математических и инженерных специальностей»",
+      "sortorder": 3810004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16742,
+          "fullname": "Ременникова Ирина Александровна"
+        },
+        {
+          "id": 16736,
+          "fullname": "Татевосян Мария Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 13486,
+      "fullname": "Немецкий язык 2 семестр",
+      "displayname": "Немецкий язык 2 семестр",
+      "shortname": "Немецкий язык 2 семестр",
+      "categoryid": 283,
+      "categoryname": "  Кафедра И-13 «Иностранный язык для физико-математических и инженерных специальностей»",
+      "sortorder": 3810003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16731,
+          "fullname": "Вечеринина Елена Алексеевна"
+        },
+        {
+          "id": 16740,
+          "fullname": "Коротун Владилена Леонидовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 13530,
+      "fullname": "Немецкий язык 1 семестр",
+      "displayname": "Немецкий язык 1 семестр",
+      "shortname": "Немецкий язык 1 семестр И-13",
+      "categoryid": 283,
+      "categoryname": "  Кафедра И-13 «Иностранный язык для физико-математических и инженерных специальностей»",
+      "sortorder": 3810002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16731,
+          "fullname": "Вечеринина Елена Алексеевна"
+        },
+        {
+          "id": 16740,
+          "fullname": "Коротун Владилена Леонидовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 13535,
+      "fullname": "Немецкий язык 3 семестр",
+      "displayname": "Немецкий язык 3 семестр",
+      "shortname": "Немецкий язык 3 семестр И-13",
+      "categoryid": 283,
+      "categoryname": "  Кафедра И-13 «Иностранный язык для физико-математических и инженерных специальностей»",
+      "sortorder": 3810001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16731,
+          "fullname": "Вечеринина Елена Алексеевна"
+        },
+        {
+          "id": 16740,
+          "fullname": "Коротун Владилена Леонидовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,1462 @@
+{
+  "courses": [
+    {
+      "id": 5608,
+      "fullname": "ОГСЭ.03 Иностранный язык ",
+      "displayname": "ОГСЭ.03 Иностранный язык ",
+      "shortname": "ОГСЭ.03 Иностранный язык для Э21",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220021,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48489,
+          "fullname": "Бальчюнене Ирина Петрасовна"
+        },
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 48495,
+          "fullname": "Тоболина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5610,
+      "fullname": "ОГСЭ.04 Физическая культура ",
+      "displayname": "ОГСЭ.04 Физическая культура ",
+      "shortname": "ОГСЭ. 04 Физическая культура для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220022,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 16900,
+          "fullname": "Килярский Владимир Данилович"
+        },
+        {
+          "id": 56557,
+          "fullname": "Цыренов Элбэк Жундеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5613,
+      "fullname": "ЕН.01 Элементы высшей математики ",
+      "displayname": "ЕН.01 Элементы высшей математики ",
+      "shortname": "ЕН.01 Элементы высшей математики для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220023,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 48491,
+          "fullname": "Малова Наталья Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5614,
+      "fullname": "ЕН.02 Теория вероятностей и математическая статистика ",
+      "displayname": "ЕН.02 Теория вероятностей и математическая статистика ",
+      "shortname": "ЕН.02 Теория вероятностей и мат. статистика для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220024,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 48491,
+          "fullname": "Малова Наталья Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5616,
+      "fullname": "ОПЦ.01 Инженерная графика ",
+      "displayname": "ОПЦ.01 Инженерная графика ",
+      "shortname": "ОПЦ.01 Инженерная графика для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220025,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 56544,
+          "fullname": "Кронштатова Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5617,
+      "fullname": "ОПЦ.02 Основы электротехники ",
+      "displayname": "ОПЦ.02 Основы электротехники ",
+      "shortname": "ОПЦ.02 Основы электротехники для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220026,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 58657,
+          "fullname": "Абдуллина Гульнара Ряшитовна"
+        },
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5618,
+      "fullname": "ОПЦ.03 Прикладная электроника ",
+      "displayname": "ОПЦ.03 Прикладная электроника ",
+      "shortname": "ОПЦ.03 Прикладная электроника для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220027,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 41859,
+          "fullname": "Соломатин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5619,
+      "fullname": "ОПЦ.04 Электротехнические измерения ",
+      "displayname": "ОПЦ.04 Электротехнические измерения ",
+      "shortname": "ОПЦ.04 Электротехнические измерения для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220028,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 41859,
+          "fullname": "Соломатин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5620,
+      "fullname": "ОПЦ.08 Дискретная математика ",
+      "displayname": "ОПЦ.08 Дискретная математика ",
+      "shortname": "ОПЦ.08 Дискретная математика для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220032,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5621,
+      "fullname": "МДК 04.01 Теоретические основы по профессии 16199 Оператор электронно-вычислительных и вычислительных машин",
+      "displayname": "МДК 04.01 Теоретические основы по профессии 16199 Оператор электронно-вычислительных и вычислительных машин",
+      "shortname": "МДК 04.01 для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220046,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6663,
+      "fullname": "МДК 02.01 Микропроцессорные системы",
+      "displayname": "МДК 02.01 Микропроцессорные системы",
+      "shortname": "МДК 02.01 Микропроцессорные системы для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220041,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 84974,
+          "fullname": "Осипов Валерий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6834,
+      "fullname": "БД 01 Русский язык",
+      "displayname": "БД 01 Русский язык",
+      "shortname": "БД 01 Русский язык для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220004,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 56547,
+          "fullname": "Медведева Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6835,
+      "fullname": "БД 02 Литература",
+      "displayname": "БД 02 Литература",
+      "shortname": "БД 02 Литература для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220005,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 56547,
+          "fullname": "Медведева Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6836,
+      "fullname": "БД 03 Иностранный язык",
+      "displayname": "БД 03 Иностранный язык",
+      "shortname": "БД 03 Иностранный язык для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220006,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 48495,
+          "fullname": "Тоболина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6837,
+      "fullname": "БД 04 История",
+      "displayname": "БД 04 История",
+      "shortname": "БД 04 История для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220007,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 56543,
+          "fullname": "Кондрашкина Ольга Ивановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6838,
+      "fullname": "БД 05 Обществознание",
+      "displayname": "БД 05 Обществознание",
+      "shortname": "БД 05 Обществознание для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220008,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57861,
+          "fullname": "Белов Федор Рудольфович"
+        },
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 56542,
+          "fullname": "Калишенко Валентина Дмитриевна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6840,
+      "fullname": "БД 06 Естествознание - Химия",
+      "displayname": "БД 06 Естествознание - Химия",
+      "shortname": "БД 06 Химия для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220009,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 56531,
+          "fullname": "Ильченко Наталия Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6841,
+      "fullname": "БД 06 Естествознание - Биология",
+      "displayname": "БД 06 Естествознание - Биология",
+      "shortname": "БД 06 Биология для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220010,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6842,
+      "fullname": "БД 07 Астрономия",
+      "displayname": "БД 07 Астрономия",
+      "shortname": "БД 07 Астрономия для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220011,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6843,
+      "fullname": "БД 08 Физическая культура",
+      "displayname": "БД 08 Физическая культура",
+      "shortname": "БД 08 Физическая культура для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220012,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 16900,
+          "fullname": "Килярский Владимир Данилович"
+        },
+        {
+          "id": 56557,
+          "fullname": "Цыренов Элбэк Жундеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6844,
+      "fullname": "БД 09 Основы безопасности жизнедеятельности для ",
+      "displayname": "БД 09 Основы безопасности жизнедеятельности для ",
+      "shortname": "БД 09 ОБЖ для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220013,
+      "summary": "<p>Для специальности 38.02.01  Экономика и бухгалтерский учет<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6845,
+      "fullname": "ПД 01 Математика",
+      "displayname": "ПД 01 Математика",
+      "shortname": "ПД 01 Математика для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220014,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 48492,
+          "fullname": "Меликсетова Мария Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6846,
+      "fullname": "ПД 02 Информатика",
+      "displayname": "ПД 02 Информатика",
+      "shortname": "ПД 02 Информатика для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220015,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6847,
+      "fullname": "ПД 03 Физика",
+      "displayname": "ПД 03 Физика",
+      "shortname": "ПД 03 Физика для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220016,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56540,
+          "fullname": "Ершова Елена Гарриковна"
+        },
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6848,
+      "fullname": "ПОО.01 Основы проектной деятельности",
+      "displayname": "ПОО.01 Основы проектной деятельности",
+      "shortname": "ПОО.01 Основы проектной деятельности для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220017,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 56542,
+          "fullname": "Калишенко Валентина Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6849,
+      "fullname": "ПОО.01 Родной язык",
+      "displayname": "ПОО.01 Родной язык",
+      "shortname": "ПОО.01 Родной язык для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220018,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 56547,
+          "fullname": "Медведева Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6850,
+      "fullname": "ОГСЭ.01 Основы философии",
+      "displayname": "ОГСЭ.01 Основы философии",
+      "shortname": "ОГСЭ.01 Основы философии для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220019,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57861,
+          "fullname": "Белов Федор Рудольфович"
+        },
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6851,
+      "fullname": "ОГСЭ.02 История ",
+      "displayname": "ОГСЭ.02 История ",
+      "shortname": "ОГСЭ.02 История для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220020,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 56543,
+          "fullname": "Кондрашкина Ольга Ивановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6852,
+      "fullname": "ОПЦ.05 Информационные технологии",
+      "displayname": "ОПЦ.05 Информационные технологии",
+      "shortname": "ОПЦ.05 Информационные технологии для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220029,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6853,
+      "fullname": "ОПЦ.06 Метрология, стандартизация и сертификация",
+      "displayname": "ОПЦ.06 Метрология, стандартизация и сертификация",
+      "shortname": "ОПЦ.06 Метрология, стандартизация и сертификация для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220030,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84976,
+          "fullname": "Блоцкая Наталья Сергеевна"
+        },
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6854,
+      "fullname": "ОПЦ.07 Операционные системы и среды",
+      "displayname": "ОПЦ.07 Операционные системы и среды",
+      "shortname": "ОПЦ.07 Операционные системы и среды для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220031,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6855,
+      "fullname": "ОПЦ.09 Основы алгоритмизации и программирования",
+      "displayname": "ОПЦ.09 Основы алгоритмизации и программирования",
+      "shortname": "ОПЦ.09 Основы алгоритмизации и программирования для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220033,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6856,
+      "fullname": "ОПЦ.10 Безопасность жизнедеятельности",
+      "displayname": "ОПЦ.10 Безопасность жизнедеятельности",
+      "shortname": "ОПЦ.10 БЖД для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220034,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 86755,
+          "fullname": "Сухов Александр Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6857,
+      "fullname": "ОПЦ.11 Конструирование и производство компьютерных комплексов",
+      "displayname": "ОПЦ.11 Конструирование и производство компьютерных комплексов",
+      "shortname": "ОПЦ.11 Конструирование и производство комп. комплексов для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220035,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 55381,
+          "fullname": "Гуров Валерий Викторович"
+        },
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6858,
+      "fullname": "ОПЦ.12 Основы менеджмента и управленческой психологии",
+      "displayname": "ОПЦ.12 Основы менеджмента и управленческой психологии",
+      "shortname": "ОПЦ.12 Основы менеджмента и упр психологии для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220036,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6859,
+      "fullname": "ОПЦ.13 Основы экономики",
+      "displayname": "ОПЦ.13 Основы экономики",
+      "shortname": "ОПЦ.13 Основы экономики для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220037,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6860,
+      "fullname": "МДК 01.01 Цифровая схемотехника",
+      "displayname": "МДК 01.01 Цифровая схемотехника",
+      "shortname": "МДК 01.01 Цифровая схемотехника для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220038,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 41859,
+          "fullname": "Соломатин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6861,
+      "fullname": "МДК 01.02 Проектирование цифровых устройств",
+      "displayname": "МДК 01.02 Проектирование цифровых устройств",
+      "shortname": "МДК 01.02 Проектирование цифровых устройств для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220039,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6862,
+      "fullname": "УП 01.01 Учебная практика",
+      "displayname": "УП 01.01 Учебная практика",
+      "shortname": "УП 01.01 для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220040,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6863,
+      "fullname": "МДК 02.02 Установка и конфигурирование периферийного оборудования",
+      "displayname": "МДК 02.02 Установка и конфигурирование периферийного оборудования",
+      "shortname": "МДК 02.02 для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220042,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 55381,
+          "fullname": "Гуров Валерий Викторович"
+        },
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6864,
+      "fullname": "ПП 02.01 Производственная практика(Э31, Э41)",
+      "displayname": "ПП 02.01 Производственная практика(Э31, Э41)",
+      "shortname": "ПП 02.01 для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220043,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 56288,
+          "fullname": "Лосев Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6865,
+      "fullname": "МДК 03.01 Техническое обслуживание и ремонт компьютерных систем и комплексов",
+      "displayname": "МДК 03.01 Техническое обслуживание и ремонт компьютерных систем и комплексов",
+      "shortname": "МДК 03.01 для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220044,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 55381,
+          "fullname": "Гуров Валерий Викторович"
+        },
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6866,
+      "fullname": "ПП 03.01 Производственная практика",
+      "displayname": "ПП 03.01 Производственная практика",
+      "shortname": "ПП 03.01 для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220045,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 56288,
+          "fullname": "Лосев Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6868,
+      "fullname": "УП 04.01 Учебная практика",
+      "displayname": "УП 04.01 Учебная практика",
+      "shortname": "УП 04.01 для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220047,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6869,
+      "fullname": "ГИА. ДЭ",
+      "displayname": "ГИА. ДЭ",
+      "shortname": "ПДП для Э",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220048,
+      "summary": "<p>Для специальности 09.02.01 Компьютерные системы и комплексы<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14859,
+      "fullname": "ОП.07 Метрология и электротехнические измерения",
+      "displayname": "ОП.07 Метрология и электротехнические измерения",
+      "shortname": "ОП.07 МиЭИ",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14889,
+      "fullname": "ОПЦ 06. Основы алгоритмизации и программирования",
+      "displayname": "ОПЦ 06. Основы алгоритмизации и программирования",
+      "shortname": "ОПЦ.06",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 15032,
+      "fullname": "Цифровая схемотехника",
+      "displayname": "Цифровая схемотехника",
+      "shortname": "Источники питания",
+      "categoryid": 399,
+      "categoryname": "09.02.01 Компьютерные системы и комплексы",
+      "sortorder": 5220001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 55381,
+          "fullname": "Гуров Валерий Викторович"
+        },
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

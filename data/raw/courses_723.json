@@ -1,0 +1,640 @@
+{
+  "courses": [
+    {
+      "id": 13508,
+      "fullname": "Входное тестирование на ЦК МАИ 2023/2024",
+      "displayname": "Входное тестирование на ЦК МАИ 2023/2024",
+      "shortname": "ВТ_ЦК",
+      "categoryid": 723,
+      "categoryname": "2023/2024",
+      "sortorder": 180010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 86408,
+          "fullname": "Стречень Анна Борисовна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14279,
+      "fullname": "Методы искусственного интеллекта для ДЗЗ (2023/24)",
+      "displayname": "Методы искусственного интеллекта для ДЗЗ (2023/24)",
+      "shortname": "Методы искусственного интеллекта для дистанционного зондирования Земли",
+      "categoryid": 723,
+      "categoryname": "2023/2024",
+      "sortorder": 180009,
+      "summary": "<p>ДПП ПП для студентов IT-направлений подготовки<br />Программа стратегического академического лидерства «Приоритет-2030»<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ДЗЗ_2023.jpg",
+          "filepath": "/",
+          "filesize": 95069,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/932637/course/overviewfiles/%D0%94%D0%97%D0%97_2023.jpg",
+          "timemodified": 1695809871,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 86408,
+          "fullname": "Стречень Анна Борисовна"
+        },
+        {
+          "id": 63475,
+          "fullname": "Стрижак Сергей Владимирович"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 53437,
+          "fullname": "Федоров Антон Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14280,
+      "fullname": "Методы ИИ и предиктивная аналитика в проектах дефектоскопии (2023/24)",
+      "displayname": "Методы ИИ и предиктивная аналитика в проектах дефектоскопии (2023/24)",
+      "shortname": "Методы искусственного интеллекта и предиктивная аналитика в дефектоскопии",
+      "categoryid": 723,
+      "categoryname": "2023/2024",
+      "sortorder": 180008,
+      "summary": "<p>ДПП ПП для студентов IT-направлений подготовки<br />Программа стратегического академического лидерства «Приоритет–2030»<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ДСК_2024.jpg",
+          "filepath": "/",
+          "filesize": 126919,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/932643/course/overviewfiles/%D0%94%D0%A1%D0%9A_2024.jpg",
+          "timemodified": 1695809758,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 86408,
+          "fullname": "Стречень Анна Борисовна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14281,
+      "fullname": "Цифровое моделирование и супер-компьютерные технологии (2023/24)",
+      "displayname": "Цифровое моделирование и супер-компьютерные технологии (2023/24)",
+      "shortname": "Цифровое моделирование и суперкомпьютерные технологии",
+      "categoryid": 723,
+      "categoryname": "2023/2024",
+      "sortorder": 180007,
+      "summary": "<p>ДПП ПП для студентов IT-направлений подготовки<br />Программа стратегического академического лидерства «Приоритет–2030»<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "СКТ_2023.jpg",
+          "filepath": "/",
+          "filesize": 199862,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/932646/course/overviewfiles/%D0%A1%D0%9A%D0%A2_2023.jpg",
+          "timemodified": 1695809617,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 86408,
+          "fullname": "Стречень Анна Борисовна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 16039,
+          "fullname": "Аносова Наталья Павловна"
+        },
+        {
+          "id": 63475,
+          "fullname": "Стрижак Сергей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14282,
+      "fullname": "Прикладные системы инженерных расчетов (2023/24)",
+      "displayname": "Прикладные системы инженерных расчетов (2023/24)",
+      "shortname": "Прикладные системы инженерных расчетов",
+      "categoryid": 723,
+      "categoryname": "2023/2024",
+      "sortorder": 180006,
+      "summary": "<p>ДПП ПП для студентов не IT-направлений подготовки<br />Программа стратегического академического лидерства «Приоритет–2030»<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ПСИР_2023.jpg",
+          "filepath": "/",
+          "filesize": 349994,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/932649/course/overviewfiles/%D0%9F%D0%A1%D0%98%D0%A0_2023.jpg",
+          "timemodified": 1695809487,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 86408,
+          "fullname": "Стречень Анна Борисовна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 63555,
+          "fullname": "Февральских Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14283,
+      "fullname": "Прикладные задачи машинного обучения и анализа больших данных (2023/24)",
+      "displayname": "Прикладные задачи машинного обучения и анализа больших данных (2023/24)",
+      "shortname": "Технологии машинного обучения и анализа больших данных",
+      "categoryid": 723,
+      "categoryname": "2023/2024",
+      "sortorder": 180005,
+      "summary": "<p>ДПП ПП для студентов не IT-направлений ( подготовки<br />Программа стратегического академического лидерства «Приоритет–2030»<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ML_2023.jpg",
+          "filepath": "/",
+          "filesize": 223434,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/932653/course/overviewfiles/ML_2023.jpg",
+          "timemodified": 1695809104,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 16070,
+          "fullname": "Сошников Дмитрий Валерьевич"
+        },
+        {
+          "id": 86408,
+          "fullname": "Стречень Анна Борисовна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 16062,
+          "fullname": "Левинская Мария Александровна"
+        },
+        {
+          "id": 39366,
+          "fullname": "Мчедлишвили Давид Гелович"
+        },
+        {
+          "id": 15984,
+          "fullname": "Платонов Евгений Николаевич"
+        },
+        {
+          "id": 86540,
+          "fullname": "Чернышева Ольга Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14284,
+      "fullname": "Цифровые технологии в социально-гуманитарной сфере (2023/24)",
+      "displayname": "Цифровые технологии в социально-гуманитарной сфере (2023/24)",
+      "shortname": "Цифровые технологии в социально-гуманитарной сфере",
+      "categoryid": 723,
+      "categoryname": "2023/2024",
+      "sortorder": 180004,
+      "summary": "<p>ДПП ПП для студентов не IT-направлений подготовки<br />Программа стратегического академического лидерства «Приоритет–2030»<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ГУМ_2023.jpg",
+          "filepath": "/",
+          "filesize": 307317,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/932657/course/overviewfiles/%D0%93%D0%A3%D0%9C_2023.jpg",
+          "timemodified": 1695807825,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 86408,
+          "fullname": "Стречень Анна Борисовна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 83959,
+          "fullname": "Дмитриева Екатерина Анатольевна"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 39366,
+          "fullname": "Мчедлишвили Давид Гелович"
+        },
+        {
+          "id": 67224,
+          "fullname": "Суляева Алина Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14285,
+      "fullname": "Интеллектуальные технические системы (2023/24)",
+      "displayname": "Интеллектуальные технические системы (2023/24)",
+      "shortname": "Интеллектуальные технические системы",
+      "categoryid": 723,
+      "categoryname": "2023/2024",
+      "sortorder": 180003,
+      "summary": "<p>ДПП ПП для студентов не IT-направлений<br />Программа стратегического академического лидерства «Приоритет–2030»<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ИТС_2023.jpg",
+          "filepath": "/",
+          "filesize": 127138,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/932660/course/overviewfiles/%D0%98%D0%A2%D0%A1_2023.jpg",
+          "timemodified": 1695807539,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 37823,
+          "fullname": "Александров Александр Александрович"
+        },
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 38546,
+          "fullname": "Зайцев Максим Дмитриевич"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        },
+        {
+          "id": 15215,
+          "fullname": "Максимов Николай Анатольевич"
+        },
+        {
+          "id": 13741,
+          "fullname": "Павлов Олег Владимирович"
+        },
+        {
+          "id": 86408,
+          "fullname": "Стречень Анна Борисовна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        },
+        {
+          "id": 60068,
+          "fullname": "Веловатый Кирилл Евгеньевич"
+        },
+        {
+          "id": 60407,
+          "fullname": "Родин Федор Михайлович"
+        },
+        {
+          "id": 45171,
+          "fullname": "Симонов Алексей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14531,
+      "fullname": "Цифровая кафедра 2023/2024",
+      "displayname": "Цифровая кафедра 2023/2024",
+      "shortname": "ЦК_Общее",
+      "categoryid": 723,
+      "categoryname": "2023/2024",
+      "sortorder": 180002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 86408,
+          "fullname": "Стречень Анна Борисовна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 59985,
+          "fullname": "Воронцов Данила Артемьевич"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 59791,
+          "fullname": "Тихонов Фёдор Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14813,
+      "fullname": "Итоговые аттестационные работы 2023/2024",
+      "displayname": "Итоговые аттестационные работы 2023/2024",
+      "shortname": "ИАР23/24",
+      "categoryid": 723,
+      "categoryname": "2023/2024",
+      "sortorder": 180001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 86408,
+          "fullname": "Стречень Анна Борисовна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

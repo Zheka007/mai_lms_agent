@@ -1,0 +1,1653 @@
+{
+  "courses": [
+    {
+      "id": 3481,
+      "fullname": "Технологии монтажа и наладки электронного оборудования и САУ",
+      "displayname": "Технологии монтажа и наладки электронного оборудования и САУ",
+      "shortname": "ТМиНЭОиСАУ",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820039,
+      "summary": "<p>Настоящий курс \"Технология монтажа и наладки электронного оборудования и систем автоматического управления\" включает теоретический материал, состоящий из трёх лекций:</p>\r\n<p>1. Тема 1. Элементы электронного оборудования и систем автоматического управления</p>\r\n<p>1.1. Классификация элементов электронного оборудования и САУ</p>\r\n<p>1.2. Пассивные элементы</p>\r\n<p>1.3. Активные элементы.</p>\r\n<p>2. Тема 2 Аналоговые электронные устройства</p>\r\n<p>2.1. Классификация аналоговых электронных устройств</p>\r\n<p>2.2. Электронные усилительные устройства</p>\r\n<p>2.3. Электронные генераторы сигналов</p>\r\n<p>3. Тема 3. Дискретные электронные устройства</p>\r\n<p>3.1. Классификация дискретных электронных устройств.</p>\r\n<p>3.2. Логические устройства</p>\r\n<p>3.3. Комбинационные устройства</p>\r\n<p> а также практическое занятие и лабораторную работу.</p>\r\n<p>Также в курс включен раздел самостоятельной подготовки обучающихся согласно программе курса и ряд тестовых вопросов, позволяющих оценить способность обучающихся ответить на поставленный вопрос.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41859,
+          "fullname": "Соломатин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3495,
+      "fullname": "Компьютерные методы обработки информации",
+      "displayname": "Компьютерные методы обработки информации",
+      "shortname": "КМОИ",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820017,
+      "summary": "<p>Компьютерные методы обработки информации</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 22672,
+          "fullname": "Аревшатян Эдуард Сергеевич"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5122,
+      "fullname": "Theory of Discrete Control Systems",
+      "displayname": "Theory of Discrete Control Systems",
+      "shortname": "TDCS Теория цифровых систем управления 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820043,
+      "summary": "<h3><a href=\"https://lms.mai.ru/course/view.php?id=7184#section-0\"><u>Theory of Discrete Control Systems</u></a></h3><div></div><div><div><p>Theory of Digital Linear and Nonlinear Control Systems. There are 28 lectures (2 hours for every lectures, 5 Labs (4 hours for every laboratory work). Test control - 2 hours</p></div></div><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15090,
+          "fullname": "Белоногов Виктор Дмитриевич"
+        },
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        },
+        {
+          "id": 57859,
+          "fullname": "Симонов Михаил Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5123,
+      "fullname": "Контроль и диагностика систем управления движением летательных аппаратов",
+      "displayname": "Контроль и диагностика систем управления движением летательных аппаратов",
+      "shortname": "КиДСУДЛА 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "Контроль и диагностика САУ ЛА.pdf",
+          "filepath": "/",
+          "filesize": 484890,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/192032/course/summary/%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%20%D0%B8%20%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20%D0%A1%D0%90%D0%A3%20%D0%9B%D0%90.pdf",
+          "timemodified": 1585399140,
+          "mimetype": "application/pdf",
+          "isexternalfile": false
+        },
+        {
+          "filename": "КР контроль и диагностика электронных САУ СУ АД.docx",
+          "filepath": "/",
+          "filesize": 280740,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/192032/course/summary/%D0%9A%D0%A0%20%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%20%D0%B8%20%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D1%85%20%D0%A1%D0%90%D0%A3%20%D0%A1%D0%A3%20%D0%90%D0%94.docx",
+          "timemodified": 1585399140,
+          "mimetype": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "isexternalfile": false
+        },
+        {
+          "filename": "КР САУ и ТП АД.docx",
+          "filepath": "/",
+          "filesize": 169197,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/192032/course/summary/%D0%9A%D0%A0%20%D0%A1%D0%90%D0%A3%20%D0%B8%20%D0%A2%D0%9F%20%D0%90%D0%94.docx",
+          "timemodified": 1585399140,
+          "mimetype": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "isexternalfile": false
+        },
+        {
+          "filename": "Лекции контроль и диагностика электронных САУ СУ АД.docx",
+          "filepath": "/",
+          "filesize": 1121435,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/192032/course/summary/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%20%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8C%20%D0%B8%20%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D1%85%20%D0%A1%D0%90%D0%A3%20%D0%A1%D0%A3%20%D0%90%D0%94.docx",
+          "timemodified": 1585399140,
+          "mimetype": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "isexternalfile": false
+        },
+        {
+          "filename": "Лекции САУ и ТП АД.docx",
+          "filepath": "/",
+          "filesize": 2687275,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/192032/course/summary/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D0%B8%20%D0%A1%D0%90%D0%A3%20%D0%B8%20%D0%A2%D0%9F%20%D0%90%D0%94.docx",
+          "timemodified": 1585399140,
+          "mimetype": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "isexternalfile": false
+        },
+        {
+          "filename": "Уирс.docx",
+          "filepath": "/",
+          "filesize": 354969,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/192032/course/summary/%D0%A3%D0%B8%D1%80%D1%81.docx",
+          "timemodified": 1585399140,
+          "mimetype": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14853,
+          "fullname": "Березуев Александр Владимирович"
+        },
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 5132,
+      "fullname": "Сенсорные технологии",
+      "displayname": "Сенсорные технологии",
+      "shortname": "Сенсорные технологии 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        },
+        {
+          "id": 16294,
+          "fullname": "Симонов Владимир Львович"
+        },
+        {
+          "id": 34051,
+          "fullname": "Булычев Роман Павлович"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5136,
+      "fullname": "Математическое моделирование силовых установок",
+      "displayname": "Математическое моделирование силовых установок",
+      "shortname": "ММСУ 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15094,
+          "fullname": "Гольберг Феликс Давидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5137,
+      "fullname": "Автоматизация проектирования устройств систем управления",
+      "displayname": "Автоматизация проектирования устройств систем управления",
+      "shortname": "АПУСУ 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50455,
+          "fullname": "Егоров Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5186,
+      "fullname": "Программирование и основы алгоритмизации",
+      "displayname": "Программирование и основы алгоритмизации",
+      "shortname": "ПиОА 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820027,
+      "summary": "<p></p><p align=\"left\">Целью освоения дисциплины <u>Программирование и основы\nалгоритмизации</u> является достижение следующих результатов освоения(РО): </p>\n\n<table width=\"678\" cellspacing=\"0\" cellpadding=\"0\" border=\"1\">\n <tbody><tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><b><span lang=\"en-us\" xml:lang=\"en-us\">N</span></b></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p align=\"center\"><b>Шифр</b></p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p align=\"center\"><b>Результат освоения</b></p>\n  </td>\n </tr>\n <tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><span lang=\"en-us\" xml:lang=\"en-us\">1</span></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p>З-49</p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p>Знать основные принципы и методологию разработки прикладного программного\n  обеспечения, включая типовые способы организации данных и построения\n  алгоритмов обработки данных, синтаксис и семантику универсального\n  алгоритмического языка программирования высокого уровня</p>\n  </td>\n </tr>\n <tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><span lang=\"en-us\" xml:lang=\"en-us\">2</span></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p>У-48</p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p>Уметь анализировать исходные данные и выбирать подходящие алгоритмы\n  для решения задач, оценивать трудоемкости разработки программного продукта,\n  согласовывать постановки задач между проектировщиками</p>\n  </td>\n </tr>\n <tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><span lang=\"en-us\" xml:lang=\"en-us\">3</span></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p>У-49</p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p>Уметь проектирование алгоритмы и программные комплексы, обеспечивать\n  контроль их качества и сопровождение.</p>\n  </td>\n </tr>\n</tbody></table>\n\n<p><i> </i></p>\n\n<p>Перечисленные РО являются основой для\nформирования следующих компетенций: </p>\n\n<table width=\"678\" cellspacing=\"0\" cellpadding=\"0\" border=\"1\">\n <tbody><tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><b><span lang=\"en-us\" xml:lang=\"en-us\">N</span></b></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p align=\"center\"><b>Шифр</b></p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p align=\"center\"><b>Компетенция</b></p>\n  </td>\n </tr>\n <tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><span lang=\"en-us\" xml:lang=\"en-us\">1</span></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p>ОПК-3</p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p>Готовность приобретать новые знания в области естественных наук и\n  математики, используя современные образовательные и информационные технологи\n  для интерпретации результатов профессиональной деятельности</p>\n  </td>\n </tr>\n <tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><span lang=\"en-us\" xml:lang=\"en-us\">2</span></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p>ОПК-5</p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p>Готовность разрабатывать физические и математические модели\n  исследуемых процессов, явлений и объектов, относящихся к профессиональной\n  сфере деятельности для решения инженерных задач проектирования (разработки,\n  технологического обеспечения, обслуживания и т.п.)</p>\n  </td>\n </tr>\n</tbody></table><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15103,
+          "fullname": "Кананадзе Сергей Сергеевич"
+        },
+        {
+          "id": 60142,
+          "fullname": "Кузнецова Ася Михайловна"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "self",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5187,
+      "fullname": "Системное программное обеспечение ",
+      "displayname": "Системное программное обеспечение ",
+      "shortname": "СПО 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820034,
+      "summary": "<p></p><p align=\"left\">Целью освоения дисциплины <u>Системное программное\nобеспечение</u> является достижение следующих результатов освоения(РО): </p>\n\n<table width=\"678\" cellspacing=\"0\" cellpadding=\"0\" border=\"1\">\n <tbody><tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><b><span lang=\"en-us\" xml:lang=\"en-us\">N</span></b></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p align=\"center\"><b>Шифр</b></p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p align=\"center\"><b>Результат освоения</b></p>\n  </td>\n </tr>\n <tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><span lang=\"en-us\" xml:lang=\"en-us\">1</span></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p>З-78</p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p>Знать технологию работы на ПК в современных операционных средах,\n  основные методы разработки алгоритмов и программ, структуры данных,\n  используемые для представления типовых информационных объектов, типовые\n  алгоритмы обработки данных</p>\n  </td>\n </tr>\n <tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><span lang=\"en-us\" xml:lang=\"en-us\">2</span></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p>З-79</p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p>Знать основные принципы и методологию разработки прикладного\n  программного обеспечения, включая типовые способы организации данных и\n  построения алгоритмов обработки данных, синтаксис и семантику универсального\n  алгоритмического языка программирования высокого уровня</p>\n  </td>\n </tr>\n <tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><span lang=\"en-us\" xml:lang=\"en-us\">3</span></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p>У-75</p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p>Уметь создавать программы, расширяющие возможности операционных\n  систем</p>\n  </td>\n </tr>\n</tbody></table>\n\n<p><i> </i></p>\n\n<p>Перечисленные РО являются основой для\nформирования следующих компетенций: </p>\n\n<table width=\"678\" cellspacing=\"0\" cellpadding=\"0\" border=\"1\">\n <tbody><tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><b><span lang=\"en-us\" xml:lang=\"en-us\">N</span></b></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p align=\"center\"><b>Шифр</b></p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p align=\"center\"><b>Компетенция</b></p>\n  </td>\n </tr>\n <tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><span lang=\"en-us\" xml:lang=\"en-us\">1</span></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p>ОПК-6</p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p>Готовность использовать основные положения, законы и методы механики\n  и технологий в познавательной и профессиональной деятельности при решении\n  инженерных (проектных, проектно-конструкторских,\n  конструкторско-технологических) задач с использованием методов теоретического\n  и экспериментального исследования</p>\n  </td>\n </tr>\n <tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><span lang=\"en-us\" xml:lang=\"en-us\">2</span></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p>ПК-6</p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p>Готовность производить расчёты и проектирование отдельных блоков и\n  устройств систем автоматизации и управления и выбирать стандартные средства\n  автоматики, измерительной и вычислительной техники для проектирования систем\n  автоматизации и управления в соответствии с техническим</p>\n  </td>\n </tr>\n</tbody></table><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15103,
+          "fullname": "Кананадзе Сергей Сергеевич"
+        },
+        {
+          "id": 60142,
+          "fullname": "Кузнецова Ася Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5189,
+      "fullname": "Сети и телекоммуникации",
+      "displayname": "Сети и телекоммуникации",
+      "shortname": "СиТ 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "s003.jpg",
+          "filepath": "/",
+          "filesize": 65438,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/194749/course/summary/s003.jpg",
+          "timemodified": 1584737500,
+          "mimetype": "image/jpeg",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [
+        {
+          "filename": "s003.jpg",
+          "filepath": "/",
+          "filesize": 65438,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/194749/course/overviewfiles/s003.jpg",
+          "timemodified": 1604742210,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5190,
+      "fullname": "Современные проблемы теории управления",
+      "displayname": "Современные проблемы теории управления",
+      "shortname": "СПТУ 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15106,
+          "fullname": "Костиков Павел Алексеевич"
+        },
+        {
+          "id": 15110,
+          "fullname": "Лебедев Георгий Николаевич"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5196,
+      "fullname": "Теория решения изобретательских задач",
+      "displayname": "Теория решения изобретательских задач",
+      "shortname": "ТРИЗ 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15106,
+          "fullname": "Костиков Павел Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5197,
+      "fullname": "Математическое моделирование технических объектов и систем управления",
+      "displayname": "Математическое моделирование технических объектов и систем управления",
+      "shortname": "ММТОиСУ 301 ММС",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5200,
+      "fullname": "Интегрированные системы управления летательными аппаратами",
+      "displayname": "Интегрированные системы управления летательными аппаратами",
+      "shortname": "ИСУЛА 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15108,
+          "fullname": "Кузнецов Алексей Григорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5206,
+      "fullname": "Интеллектуальные системы управления",
+      "displayname": "Интеллектуальные системы управления",
+      "shortname": "ИСУ 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15110,
+          "fullname": "Лебедев Георгий Николаевич"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5256,
+      "fullname": "Основы передачи данных",
+      "displayname": "Основы передачи данных",
+      "shortname": "ОПД 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5260,
+      "fullname": "Технологии программирования",
+      "displayname": "Технологии программирования",
+      "shortname": "ТП 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        },
+        {
+          "id": 34051,
+          "fullname": "Булычев Роман Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5269,
+      "fullname": "Проектирование комплексов аппаратуры систем управления",
+      "displayname": "Проектирование комплексов аппаратуры систем управления",
+      "shortname": "ПКАСУ",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56389,
+          "fullname": "Миронов Павел Никитич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5271,
+      "fullname": "Проектирование комплексов аппаратуры",
+      "displayname": "Проектирование комплексов аппаратуры",
+      "shortname": "ПКА",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5274,
+      "fullname": "Алгоритмы цифровой обработки измерительной информации",
+      "displayname": "Алгоритмы цифровой обработки измерительной информации",
+      "shortname": "АЦОИИ 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15103,
+          "fullname": "Кананадзе Сергей Сергеевич"
+        },
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5277,
+      "fullname": "Микропроцессорные устройства систем управления",
+      "displayname": "Микропроцессорные устройства систем управления",
+      "shortname": "МУСУ 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820023,
+      "summary": "<h4><span><span><span>Бакалавриат 3 курс</span><span style=\"font-style:italic;\"> </span></span></span></h4><h4><span><span><span style=\"font-style:italic;\"><b><br /></b></span></span></span></h4><h4></h4><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        },
+        {
+          "id": 15113,
+          "fullname": "Можаев Виктор Александрович"
+        },
+        {
+          "id": 34051,
+          "fullname": "Булычев Роман Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5288,
+      "fullname": "Динамика полета",
+      "displayname": "Динамика полета",
+      "shortname": "ДП 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5302,
+      "fullname": "Компьютерные методы обработки информации - группы 101Б, 126Б",
+      "displayname": "Компьютерные методы обработки информации - группы 101Б, 126Б",
+      "shortname": "Курс: КМОИ",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15093,
+          "fullname": "Визильтер Юрий Валентинович"
+        },
+        {
+          "id": 50456,
+          "fullname": "Моржин Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5303,
+      "fullname": "Основы автоматизации проектирования устройств систем управления",
+      "displayname": "Основы автоматизации проектирования устройств систем управления",
+      "shortname": "ОАПУСУ 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16294,
+          "fullname": "Симонов Владимир Львович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5313,
+      "fullname": "Проектирование технических средств управления и автоматизации",
+      "displayname": "Проектирование технических средств управления и автоматизации",
+      "shortname": "ПТСУиА 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15125,
+          "fullname": "Шлеенкин Лев Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5566,
+      "fullname": "Сенсорные технологии (курс для иностранных  студентов)",
+      "displayname": "Сенсорные технологии (курс для иностранных  студентов)",
+      "shortname": "Сенсорные технологии РИ 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        },
+        {
+          "id": 16294,
+          "fullname": "Симонов Владимир Львович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6147,
+      "fullname": "Основы научных исследований",
+      "displayname": "Основы научных исследований",
+      "shortname": "Основы научных исследований",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15125,
+          "fullname": "Шлеенкин Лев Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6149,
+      "fullname": "Цифровая микроэлектроника",
+      "displayname": "Цифровая микроэлектроника",
+      "shortname": "ЦМ301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16294,
+          "fullname": "Симонов Владимир Львович"
+        },
+        {
+          "id": 15126,
+          "fullname": "Шульга Артем Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7077,
+      "fullname": "Цифровая микроэлектроника (бакалавры)",
+      "displayname": "Цифровая микроэлектроника (бакалавры)",
+      "shortname": "Цифровая микроэлектроника Б 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15126,
+          "fullname": "Шульга Артем Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7603,
+      "fullname": "ЗАСЕДАНИЕ КАФЕДРЫ 301",
+      "displayname": "ЗАСЕДАНИЕ КАФЕДРЫ 301",
+      "shortname": "ЗАСЕДАНИЕ КАФ. 301",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 22672,
+          "fullname": "Аревшатян Эдуард Сергеевич"
+        },
+        {
+          "id": 15090,
+          "fullname": "Белоногов Виктор Дмитриевич"
+        },
+        {
+          "id": 14853,
+          "fullname": "Березуев Александр Владимирович"
+        },
+        {
+          "id": 15091,
+          "fullname": "Боголюбов Александр Александрович"
+        },
+        {
+          "id": 50454,
+          "fullname": "Борзунов Аркадий Васильевич"
+        },
+        {
+          "id": 34051,
+          "fullname": "Булычев Роман Павлович"
+        },
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 15093,
+          "fullname": "Визильтер Юрий Валентинович"
+        },
+        {
+          "id": 15094,
+          "fullname": "Гольберг Феликс Давидович"
+        },
+        {
+          "id": 15097,
+          "fullname": "Гуревич Оскар Соломонович"
+        },
+        {
+          "id": 50455,
+          "fullname": "Егоров Александр Александрович"
+        },
+        {
+          "id": 15098,
+          "fullname": "Елисеев Валерий Дмитриевич"
+        },
+        {
+          "id": 15099,
+          "fullname": "Желтов Сергей Юрьевич"
+        },
+        {
+          "id": 15100,
+          "fullname": "Заведеев Аркадий Иванович"
+        },
+        {
+          "id": 54190,
+          "fullname": "Ишутин Дмитрий Владимирович"
+        },
+        {
+          "id": 15102,
+          "fullname": "Казарьян Александр Викторович"
+        },
+        {
+          "id": 15103,
+          "fullname": "Кананадзе Сергей Сергеевич"
+        },
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        },
+        {
+          "id": 15106,
+          "fullname": "Костиков Павел Алексеевич"
+        },
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        },
+        {
+          "id": 15108,
+          "fullname": "Кузнецов Алексей Григорьевич"
+        },
+        {
+          "id": 63479,
+          "fullname": "Кушнир Дмитрий Михайлович"
+        },
+        {
+          "id": 15110,
+          "fullname": "Лебедев Георгий Николаевич"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        },
+        {
+          "id": 56389,
+          "fullname": "Миронов Павел Никитич"
+        },
+        {
+          "id": 15113,
+          "fullname": "Можаев Виктор Александрович"
+        },
+        {
+          "id": 50456,
+          "fullname": "Моржин Александр Викторович"
+        },
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        },
+        {
+          "id": 15118,
+          "fullname": "Пашков Сергей Петрович"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        },
+        {
+          "id": 15120,
+          "fullname": "Рыбников Сергей Игорьевич"
+        },
+        {
+          "id": 16294,
+          "fullname": "Симонов Владимир Львович"
+        },
+        {
+          "id": 15196,
+          "fullname": "Следков Юрий Германович"
+        },
+        {
+          "id": 15122,
+          "fullname": "Степаньянц Георгий Аркадьевич"
+        },
+        {
+          "id": 63551,
+          "fullname": "Фомичев Алексей Викторович"
+        },
+        {
+          "id": 15124,
+          "fullname": "Чемоданов Владимир Борисович"
+        },
+        {
+          "id": 15126,
+          "fullname": "Шульга Артем Анатольевич"
+        },
+        {
+          "id": 14977,
+          "fullname": "Картовицкий Лев Леонидович"
+        },
+        {
+          "id": 57469,
+          "fullname": "Клигер Альбина Фаритовна"
+        },
+        {
+          "id": 57470,
+          "fullname": "Корольков Сергей Анатольевич"
+        },
+        {
+          "id": 57859,
+          "fullname": "Симонов Михаил Леонидович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        },
+        {
+          "id": 15125,
+          "fullname": "Шлеенкин Лев Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7983,
+      "fullname": "Защита ВКР 301 кафедра",
+      "displayname": "Защита ВКР 301 кафедра",
+      "shortname": "ВКР 301 кафедра ",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 34051,
+          "fullname": "Булычев Роман Павлович"
+        },
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        },
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        },
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        },
+        {
+          "id": 63551,
+          "fullname": "Фомичев Алексей Викторович"
+        },
+        {
+          "id": 15090,
+          "fullname": "Белоногов Виктор Дмитриевич"
+        },
+        {
+          "id": 14853,
+          "fullname": "Березуев Александр Владимирович"
+        },
+        {
+          "id": 57480,
+          "fullname": "Близнюков Леонид Георгиевич"
+        },
+        {
+          "id": 15091,
+          "fullname": "Боголюбов Александр Александрович"
+        },
+        {
+          "id": 50454,
+          "fullname": "Борзунов Аркадий Васильевич"
+        },
+        {
+          "id": 15093,
+          "fullname": "Визильтер Юрий Валентинович"
+        },
+        {
+          "id": 57476,
+          "fullname": "Выголов Олег Вячеславович"
+        },
+        {
+          "id": 16291,
+          "fullname": "Гаврилин Борис Николаевич"
+        },
+        {
+          "id": 15094,
+          "fullname": "Гольберг Феликс Давидович"
+        },
+        {
+          "id": 57354,
+          "fullname": "Гребёнкин Александр Витальевич"
+        },
+        {
+          "id": 57481,
+          "fullname": "Гулиенко Анатолий Иванович"
+        },
+        {
+          "id": 15097,
+          "fullname": "Гуревич Оскар Соломонович"
+        },
+        {
+          "id": 50455,
+          "fullname": "Егоров Александр Александрович"
+        },
+        {
+          "id": 15098,
+          "fullname": "Елисеев Валерий Дмитриевич"
+        },
+        {
+          "id": 15099,
+          "fullname": "Желтов Сергей Юрьевич"
+        },
+        {
+          "id": 15100,
+          "fullname": "Заведеев Аркадий Иванович"
+        },
+        {
+          "id": 15103,
+          "fullname": "Кананадзе Сергей Сергеевич"
+        },
+        {
+          "id": 14977,
+          "fullname": "Картовицкий Лев Леонидович"
+        },
+        {
+          "id": 57478,
+          "fullname": "Кербер Ольга Борисовна"
+        },
+        {
+          "id": 57482,
+          "fullname": "Кессельман Михаил Григорьевич"
+        },
+        {
+          "id": 57473,
+          "fullname": "Князь Владимир Александрович"
+        },
+        {
+          "id": 15106,
+          "fullname": "Костиков Павел Алексеевич"
+        },
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        },
+        {
+          "id": 57468,
+          "fullname": "Кулифеев Юрий Борисович"
+        },
+        {
+          "id": 15110,
+          "fullname": "Лебедев Георгий Николаевич"
+        },
+        {
+          "id": 57474,
+          "fullname": "Лизунов Александр Александрович"
+        },
+        {
+          "id": 57475,
+          "fullname": "Манбеков Дмитрий Рауфович"
+        },
+        {
+          "id": 56389,
+          "fullname": "Миронов Павел Никитич"
+        },
+        {
+          "id": 15113,
+          "fullname": "Можаев Виктор Александрович"
+        },
+        {
+          "id": 50456,
+          "fullname": "Моржин Александр Викторович"
+        },
+        {
+          "id": 56328,
+          "fullname": "Нагибин Сергей Яковлевич"
+        },
+        {
+          "id": 15120,
+          "fullname": "Рыбников Сергей Игорьевич"
+        },
+        {
+          "id": 16294,
+          "fullname": "Симонов Владимир Львович"
+        },
+        {
+          "id": 15122,
+          "fullname": "Степаньянц Георгий Аркадьевич"
+        },
+        {
+          "id": 57483,
+          "fullname": "Трофимов Александр Сергеевич"
+        },
+        {
+          "id": 57472,
+          "fullname": "Харьков Виталий Петрович"
+        },
+        {
+          "id": 57479,
+          "fullname": "Хлгатян Сусанна Вагинаковна"
+        },
+        {
+          "id": 26,
+          "fullname": "Хорошко Леонид Леонидович"
+        },
+        {
+          "id": 15124,
+          "fullname": "Чемоданов Владимир Борисович"
+        },
+        {
+          "id": 15125,
+          "fullname": "Шлеенкин Лев Алексеевич"
+        },
+        {
+          "id": 57477,
+          "fullname": "Яковлев Михаил Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8523,
+      "fullname": "Методы и технические средства получения измерительной информации в управляющих системах",
+      "displayname": "Методы и технические средства получения измерительной информации в управляющих системах",
+      "shortname": "Методы и технические средства получения измерительной информации в управляющих системах",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820022,
+      "summary": "<p>Аспирантура 2 курс</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 15113,
+          "fullname": "Можаев Виктор Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8657,
+      "fullname": "Введение в АРКТ (курс Зайцева А.В.)",
+      "displayname": "Введение в АРКТ (курс Зайцева А.В.)",
+      "shortname": "АРКТ-Зайцев",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 22672,
+          "fullname": "Аревшатян Эдуард Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8682,
+      "fullname": "Системы наведения и управления беспилотных летательных аппаратов",
+      "displayname": "Системы наведения и управления беспилотных летательных аппаратов",
+      "shortname": "Системы наведения и управления беспилотных летательных аппаратов",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15100,
+          "fullname": "Заведеев Аркадий Иванович"
+        },
+        {
+          "id": 15120,
+          "fullname": "Рыбников Сергей Игорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8684,
+      "fullname": "Обучающиеся технические системы - системы технического зрения",
+      "displayname": "Обучающиеся технические системы - системы технического зрения",
+      "shortname": "Системы технического зрения",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        },
+        {
+          "id": 50456,
+          "fullname": "Моржин Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9779,
+      "fullname": "Введение в АРКТ и АКТ (курс для иностранцев)",
+      "displayname": "Введение в АРКТ и АКТ (курс для иностранцев)",
+      "shortname": "АРКТ-АКТ",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13560,
+      "fullname": "Основы машинного обучения",
+      "displayname": "Основы машинного обучения",
+      "shortname": "301_ОМО",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 15486,
+      "fullname": "Основы теории управления",
+      "displayname": "Основы теории управления",
+      "shortname": "ОТУ 4 курс",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15487,
+      "fullname": "Информатика 141 группа",
+      "displayname": "Информатика 141 группа",
+      "shortname": "Информатика 141 группа 301 кафедра",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15488,
+      "fullname": "Теория автоматического управления",
+      "displayname": "Теория автоматического управления",
+      "shortname": "ТАУ для 310 кафедры",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15663,
+      "fullname": "Консультация по поступлению на СпецВО 27.04.04",
+      "displayname": "Консультация по поступлению на СпецВО 27.04.04",
+      "shortname": "Консультация 27.04.04",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15734,
+      "fullname": "Математический анализ (с применением ИИ)",
+      "displayname": "Математический анализ (с применением ИИ)",
+      "shortname": "МА 2026",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 66271,
+          "fullname": "Господарик Матвей Егорович"
+        },
+        {
+          "id": 54190,
+          "fullname": "Ишутин Дмитрий Владимирович"
+        },
+        {
+          "id": 11497,
+          "fullname": "Костиков Юрий Александрович"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15879,
+      "fullname": "Искусственный интеллект в социально-экономической сфере",
+      "displayname": "Искусственный интеллект в социально-экономической сфере",
+      "shortname": "ИИ в СЭС",
+      "categoryid": 212,
+      "categoryname": "Кафедра 301 «Системы автоматического и интеллектуального управления»",
+      "sortorder": 1820001,
+      "summary": "<p dir=\"ltr\" style=\"text-align:left;\"></p><p><br /></p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

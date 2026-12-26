@@ -1,0 +1,5256 @@
+{
+  "courses": [
+    {
+      "id": 4532,
+      "fullname": "Основы компьютерного проектирования и моделирования РЭС",
+      "displayname": "Основы компьютерного проектирования и моделирования РЭС",
+      "shortname": "ОКПиМ РЭС (306Б,307Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630176,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15386,
+          "fullname": "Коновальцева Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5952,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "Информатика(106Б,107Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630175,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15286,
+          "fullname": "Сычев Михаил Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5953,
+      "fullname": "Основы радиоэлектроники (сетевая программа)",
+      "displayname": "Основы радиоэлектроники (сетевая программа)",
+      "shortname": "Основы радиоэлектроники (сетевая)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630174,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5954,
+      "fullname": "Бортовые радиолокационные комплексы",
+      "displayname": "Бортовые радиолокационные комплексы",
+      "shortname": "Бортовые радиолокационные комплексы",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630173,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5955,
+      "fullname": "Адаптивная обработка сигналов в реальном времени",
+      "displayname": "Адаптивная обработка сигналов в реальном времени",
+      "shortname": "Адаптивная обработка сигналов",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630172,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Титульный лист.jpg",
+          "filepath": "/",
+          "filesize": 3422823,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/216501/course/overviewfiles/%D0%A2%D0%B8%D1%82%D1%83%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BB%D0%B8%D1%81%D1%82.jpg",
+          "timemodified": 1585055243,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56335,
+          "fullname": "Грубрин Игорь Валериевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5956,
+      "fullname": "Лазерные и оптические системы",
+      "displayname": "Лазерные и оптические системы",
+      "shortname": "Лазерные и оптические системы(201М)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630171,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15385,
+          "fullname": "Картуков Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5957,
+      "fullname": "Прикладное объектно-ориентированное программирование 2022",
+      "displayname": "Прикладное объектно-ориентированное программирование 2022",
+      "shortname": "Прикладное объектно-ориентированное программирование (ОФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630170,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 32851,
+          "fullname": "Дубовский Андрей Алексеевич"
+        },
+        {
+          "id": 15283,
+          "fullname": "Каменский Илья Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5958,
+      "fullname": "Электропреобразовательные устройства радиоэлектронных средств (бакалавриат) 2025/26 уч. год",
+      "displayname": "Электропреобразовательные устройства радиоэлектронных средств (бакалавриат) 2025/26 уч. год",
+      "shortname": "ЭПУ РЭС (бакалавриат)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630169,
+      "summary": "<p>Бакалавриат 3 курс.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Эту_3б.jpg",
+          "filepath": "/",
+          "filesize": 1020801,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/216543/course/overviewfiles/%D0%AD%D1%82%D1%83_3%D0%B1.jpg",
+          "timemodified": 1769709519,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15393,
+          "fullname": "Породин Борис Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5959,
+      "fullname": "Моделирование радиолокационных систем (магистратура) 2022",
+      "displayname": "Моделирование радиолокационных систем (магистратура) 2022",
+      "shortname": "Моделирование радиолокационных систем (201М)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630168,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15280,
+          "fullname": "Гаврилов Константин Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5960,
+      "fullname": "Научный семинар по радиолокационной и радионавигационной технике",
+      "displayname": "Научный семинар по радиолокационной и радионавигационной технике",
+      "shortname": "Научный семинар по радиолокационной и радионавигационной технике(201М)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630167,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5961,
+      "fullname": "Современные языки программирования",
+      "displayname": "Современные языки программирования",
+      "shortname": "Современные языки программирования(201С,202С,203С,205С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630166,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15286,
+          "fullname": "Сычев Михаил Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5962,
+      "fullname": "Программирование сигнальных процессоров",
+      "displayname": "Программирование сигнальных процессоров",
+      "shortname": "Программирование сигнальных процессоров(306Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630165,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15283,
+          "fullname": "Каменский Илья Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5963,
+      "fullname": "Цифровая обработка сигналов (бакалавриат) 2025",
+      "displayname": "Цифровая обработка сигналов (бакалавриат) 2025",
+      "shortname": "ЦОС (306Б, 307Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630164,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15283,
+          "fullname": "Каменский Илья Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5964,
+      "fullname": "Теоретические основы радиолокации и радионавигации",
+      "displayname": "Теоретические основы радиолокации и радионавигации",
+      "shortname": "ТО РЛ и РН (бакалавриат)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630163,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ТО РЛиРН.jpg",
+          "filepath": "/",
+          "filesize": 412115,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/216643/course/overviewfiles/%D0%A2%D0%9E%20%D0%A0%D0%9B%D0%B8%D0%A0%D0%9D.jpg",
+          "timemodified": 1704390106,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5965,
+      "fullname": "Программирование мобильных устройств",
+      "displayname": "Программирование мобильных устройств",
+      "shortname": "Программирование мобильных устройств(306Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630162,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15283,
+          "fullname": "Каменский Илья Владимирович"
+        },
+        {
+          "id": 16331,
+          "fullname": "Охотников Денис Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5966,
+      "fullname": "Программирование ПЛИС (бакалавриат)",
+      "displayname": "Программирование ПЛИС (бакалавриат)",
+      "shortname": "ОФО_Программирование ПЛИС(306Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630161,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 32851,
+          "fullname": "Дубовский Андрей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5967,
+      "fullname": "Оптоэлектроника 2022",
+      "displayname": "Оптоэлектроника 2022",
+      "shortname": "Оптоэлектроника (309Б, 312Б, 313Б))",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630160,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15385,
+          "fullname": "Картуков Андрей Владимирович"
+        },
+        {
+          "id": 15389,
+          "fullname": "Меркишин Геннадий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5968,
+      "fullname": "Физические основы оптоэлектроники (специалитет) 2022",
+      "displayname": "Физические основы оптоэлектроники (специалитет) 2022",
+      "shortname": "Физические основы оптоэлектроники(301с-303с)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630159,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5969,
+      "fullname": "Основы компьютерного проектирования и моделирования радиоэлектронных средств (3 курс) 2024",
+      "displayname": "Основы компьютерного проектирования и моделирования радиоэлектронных средств (3 курс) 2024",
+      "shortname": "ОКПиМРЭС (301С-306С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630158,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15386,
+          "fullname": "Коновальцева Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5970,
+      "fullname": "Устройства приёма и преобразования сигналов (специалитет)",
+      "displayname": "Устройства приёма и преобразования сигналов (специалитет)",
+      "shortname": "Устройства приёма и преобразования сигналов (специалитет)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630157,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56334,
+          "fullname": "Ананенков Андрей Евгеньевич"
+        },
+        {
+          "id": 15393,
+          "fullname": "Породин Борис Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5971,
+      "fullname": "ЭПУ РЭС (не используется)",
+      "displayname": "ЭПУ РЭС (не используется)",
+      "shortname": "ЭПУ РЭС (не используется)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630156,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5972,
+      "fullname": "Принципы распознавания образов (специалитет) 2022",
+      "displayname": "Принципы распознавания образов (специалитет) 2022",
+      "shortname": "Принципы распознавания образов (301С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630155,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5973,
+      "fullname": "Основы компьютерного проектирования и моделирования радиоэлектронных средств (4 курс)",
+      "displayname": "Основы компьютерного проектирования и моделирования радиоэлектронных средств (4 курс)",
+      "shortname": "ОКПиМРЭС (401С-406С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630154,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15386,
+          "fullname": "Коновальцева Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5974,
+      "fullname": "Не используется",
+      "displayname": "Не используется",
+      "shortname": "Не используется",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630153,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5975,
+      "fullname": "Электропреобразовательные устройства радиоэлектронных средств  2025/26.",
+      "displayname": "Электропреобразовательные устройства радиоэлектронных средств  2025/26.",
+      "shortname": "Электропреобразовательные устройства радиоэлектронных средств(301С - 306С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630152,
+      "summary": "<p>3 курс. Специалитет.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Эту_3с_crop.jpg",
+          "filepath": "/",
+          "filesize": 996739,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/216810/course/overviewfiles/%D0%AD%D1%82%D1%83_3%D1%81_crop.jpg",
+          "timemodified": 1769710054,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15393,
+          "fullname": "Породин Борис Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5976,
+      "fullname": "УИРС (М4О-507С-17)",
+      "displayname": "УИРС (М4О-507С-17)",
+      "shortname": "УИРС (М4О-507С-17)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630151,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15389,
+          "fullname": "Меркишин Геннадий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5977,
+      "fullname": "Проектирование аналоговых устройств с использованием современных пакетов моделирования",
+      "displayname": "Проектирование аналоговых устройств с использованием современных пакетов моделирования",
+      "shortname": "Проектирование аналоговых устройств с использованием современных пакетов моделирования",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630150,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15396,
+          "fullname": "Харламов Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5979,
+      "fullname": "Регулировщик РЭА",
+      "displayname": "Регулировщик РЭА",
+      "shortname": "Регулировщик РЭА",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630149,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ДПО РЭА.JPG",
+          "filepath": "/",
+          "filesize": 70943,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/216846/course/overviewfiles/%D0%94%D0%9F%D0%9E%20%D0%A0%D0%AD%D0%90.JPG",
+          "timemodified": 1719431193,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 28036,
+          "fullname": "Виноградов Максим Сергеевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5980,
+      "fullname": "Цифровые спутниковые радионавигационные системы (бакалавриат) 2022",
+      "displayname": "Цифровые спутниковые радионавигационные системы (бакалавриат) 2022",
+      "shortname": "Цифровые спутниковые радионавигационные системы (406Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630148,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5981,
+      "fullname": "Технология разработки программного обеспечения радиолокационных систем",
+      "displayname": "Технология разработки программного обеспечения радиолокационных систем",
+      "shortname": "М4З-501Бк_Технология разработки ПО РЛС",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630147,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Технология разработки ПО РЛС.jpg",
+          "filepath": "/",
+          "filesize": 113893,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/216855/course/overviewfiles/%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B8%20%D0%9F%D0%9E%20%D0%A0%D0%9B%D0%A1.jpg",
+          "timemodified": 1622792853,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 32851,
+          "fullname": "Дубовский Андрей Алексеевич"
+        },
+        {
+          "id": 16331,
+          "fullname": "Охотников Денис Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5982,
+      "fullname": "Преддипломная практика (бакалавриат)",
+      "displayname": "Преддипломная практика (бакалавриат)",
+      "shortname": "Преддипломная практика (М4О-406Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630146,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Практика_Преддипломная.jpg",
+          "filepath": "/",
+          "filesize": 330311,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/216860/course/overviewfiles/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0_%D0%9F%D1%80%D0%B5%D0%B4%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0%D1%8F.jpg",
+          "timemodified": 1674896871,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 28036,
+          "fullname": "Виноградов Максим Сергеевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5983,
+      "fullname": "Физические основы радиолокации и радионавигации (401С)",
+      "displayname": "Физические основы радиолокации и радионавигации (401С)",
+      "shortname": "Физические основы радиолокации и радионавигации (401С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630145,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5985,
+      "fullname": "Статистическая радиотехника 2022",
+      "displayname": "Статистическая радиотехника 2022",
+      "shortname": "Статистическая радиотехника (401С-407С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630144,
+      "summary": "<p><img src=\"https://lms.mai.ru/webservice/pluginfile.php/216879/course/summary/%D0%9C4%D0%9E-401_406%D0%A1-18_%D0%A8%D0%A0%D0%98%D0%A4%D0%A2_36_%D0%9E%D0%91%D0%A0%D0%95%D0%97.jpg\" alt=\"\" width=\"320\" height=\"332\" class=\"img-responsive atto_image_button_text-bottom\" /><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "М4О-401_406С-18_ШРИФТ_36_ОБРЕЗ.jpg",
+          "filepath": "/",
+          "filesize": 27246,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/216879/course/summary/%D0%9C4%D0%9E-401_406%D0%A1-18_%D0%A8%D0%A0%D0%98%D0%A4%D0%A2_36_%D0%9E%D0%91%D0%A0%D0%95%D0%97.jpg",
+          "timemodified": 1644231971,
+          "mimetype": "image/jpeg",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5986,
+      "fullname": "Основы теории радиолокационных систем и комплексов 2022",
+      "displayname": "Основы теории радиолокационных систем и комплексов 2022",
+      "shortname": "Основы теории радиолокационных систем и комплексов (401С-406С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630143,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15287,
+          "fullname": "Татарский Борис Григорьевич"
+        },
+        {
+          "id": 15288,
+          "fullname": "Ясенцев Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5987,
+      "fullname": "Квантовая и оптическая электроника 2022",
+      "displayname": "Квантовая и оптическая электроника 2022",
+      "shortname": "Квантовая и оптическая электроника (404Ск)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630142,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15385,
+          "fullname": "Картуков Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5989,
+      "fullname": "Искусственный интеллект в радиоэлектронике",
+      "displayname": "Искусственный интеллект в радиоэлектронике",
+      "shortname": "ИИ в радиоэлектронике",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630141,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5990,
+      "fullname": "Цифровые спутниковые радионавигационные системы (специалитет) 2026/2027",
+      "displayname": "Цифровые спутниковые радионавигационные системы (специалитет) 2026/2027",
+      "shortname": "Цифровые спутниковые радионавигационные системы (501С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630140,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5991,
+      "fullname": "Пространственно-временная обработка сигналов",
+      "displayname": "Пространственно-временная обработка сигналов",
+      "shortname": "Пространственно-временная обработка сигналов(501С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630139,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15286,
+          "fullname": "Сычев Михаил Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5992,
+      "fullname": "Моделирование в радиолокации (группа 4О-501С)",
+      "displayname": "Моделирование в радиолокации (группа 4О-501С)",
+      "shortname": "Моделирование в радиолокации",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630138,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5993,
+      "fullname": "Радиолокационные системы и комплексы с высокой разрешающей способностью",
+      "displayname": "Радиолокационные системы и комплексы с высокой разрешающей способностью",
+      "shortname": "Радиолокационные системы и комплексы с высокой разрешающей способностью",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630137,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15288,
+          "fullname": "Ясенцев Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5994,
+      "fullname": "Методы и техника распознавания радиолокационных целей",
+      "displayname": "Методы и техника распознавания радиолокационных целей",
+      "shortname": "Методы и техника распознавания радиолокационных целей",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630136,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5995,
+      "fullname": "Технология разработки программного обеспечения радиолокационных систем (специалитет) 2022",
+      "displayname": "Технология разработки программного обеспечения радиолокационных систем (специалитет) 2022",
+      "shortname": "Технология разработки программного обеспечения радиолокационных систем(501С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630135,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15286,
+          "fullname": "Сычев Михаил Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5996,
+      "fullname": "Программирование сигнальных процессоров",
+      "displayname": "Программирование сигнальных процессоров",
+      "shortname": "Программирование сигнальных процессоров(501С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630134,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15283,
+          "fullname": "Каменский Илья Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5997,
+      "fullname": "Оптоэлектронные системы передачи и извлечения информации",
+      "displayname": "Оптоэлектронные системы передачи и извлечения информации",
+      "shortname": "Оптоэлектронные системы передачи и извлечения информации(502С,503С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630133,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ОЭСПиИИ_152.jpg",
+          "filepath": "/",
+          "filesize": 86774,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/217004/course/overviewfiles/%D0%9E%D0%AD%D0%A1%D0%9F%D0%B8%D0%98%D0%98_152.jpg",
+          "timemodified": 1598966058,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15393,
+          "fullname": "Породин Борис Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5998,
+      "fullname": "Оптикоэлектронные средства РЭБ",
+      "displayname": "Оптикоэлектронные средства РЭБ",
+      "shortname": "Оптикоэлектронные средства РЭБ",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630132,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15383,
+          "fullname": "Выборный Вячеслав Георгиевич"
+        },
+        {
+          "id": 15385,
+          "fullname": "Картуков Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5999,
+      "fullname": "Приёмники оптического диапазона",
+      "displayname": "Приёмники оптического диапазона",
+      "shortname": "Приёмники оптического диапазона(507С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630131,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6000,
+      "fullname": "УИРС 2-3 курсы (Кафедра 410)",
+      "displayname": "УИРС 2-3 курсы (Кафедра 410)",
+      "shortname": "УИРС 2-3 (Кафедра 410)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630130,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Аннотация 2020-04-15 220613.jpg",
+          "filepath": "/",
+          "filesize": 175672,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/217029/course/overviewfiles/%D0%90%D0%BD%D0%BD%D0%BE%D1%82%D0%B0%D1%86%D0%B8%D1%8F%202020-04-15%20220613.jpg",
+          "timemodified": 1586977642,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 28036,
+          "fullname": "Виноградов Максим Сергеевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6001,
+      "fullname": "Лазерные технологии",
+      "displayname": "Лазерные технологии",
+      "shortname": "Лазерные технологии(507С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630129,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6002,
+      "fullname": "Преддипломная практика (М4О-201СВ)",
+      "displayname": "Преддипломная практика (М4О-201СВ)",
+      "shortname": "СПВО. Преддипломная",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630128,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6003,
+      "fullname": "Методы измерения характеристик лазерного излучения",
+      "displayname": "Методы измерения характеристик лазерного излучения",
+      "shortname": "Методы измерения характеристик лазерного излучения",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630127,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15387,
+          "fullname": "Лихарев Юрий Владиславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6004,
+      "fullname": "Проектирование цифровых радиоприемных устройств",
+      "displayname": "Проектирование цифровых радиоприемных устройств",
+      "shortname": "Проектирование цифровых радиоприемных устройств",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630126,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15396,
+          "fullname": "Харламов Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6005,
+      "fullname": "Лазерные системы передачи информации",
+      "displayname": "Лазерные системы передачи информации",
+      "shortname": "Лазерные системы передачи информации",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630125,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ЛСПД_152.jpg",
+          "filepath": "/",
+          "filesize": 81603,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/217085/course/overviewfiles/%D0%9B%D0%A1%D0%9F%D0%94_152.jpg",
+          "timemodified": 1587892549,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15393,
+          "fullname": "Породин Борис Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6006,
+      "fullname": "Лазерные и оптоэлектронные системы контроля воздушного и космического пространства",
+      "displayname": "Лазерные и оптоэлектронные системы контроля воздушного и космического пространства",
+      "shortname": "Лазерные и оптоэлектронные системы контроля воздушного и космического пространства(507С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630124,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15389,
+          "fullname": "Меркишин Геннадий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6007,
+      "fullname": "Системы наблюдения и охраны",
+      "displayname": "Системы наблюдения и охраны",
+      "shortname": "Системы наблюдения и охраны(507С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630123,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56334,
+          "fullname": "Ананенков Андрей Евгеньевич"
+        },
+        {
+          "id": 15391,
+          "fullname": "Нуждин Владимир Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6028,
+      "fullname": "Теория нейронных сетей",
+      "displayname": "Теория нейронных сетей",
+      "shortname": "Теория НС",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630122,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 67694,
+          "fullname": "Алексеев Алексей Дмитриевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6029,
+      "fullname": "Современные языки программирования (ВСГУТУ)",
+      "displayname": "Современные языки программирования (ВСГУТУ)",
+      "shortname": "Современные языки программирования (ВСГУТУ)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630121,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 32851,
+          "fullname": "Дубовский Андрей Алексеевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6033,
+      "fullname": "Программирование сигнальных процессоров (весна 2020/2021, вечернее отделение)",
+      "displayname": "Программирование сигнальных процессоров (весна 2020/2021, вечернее отделение)",
+      "shortname": "Программирование сигнальных процессоров(М4В-302Б, М4В-301Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630120,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15283,
+          "fullname": "Каменский Илья Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6034,
+      "fullname": "Схемотехника аналоговых электронных устройств (очно-заочный бакалавриат)",
+      "displayname": "Схемотехника аналоговых электронных устройств (очно-заочный бакалавриат)",
+      "shortname": "Схемотехника аналоговых электронных устройств (ОЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630119,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56336,
+          "fullname": "Егоров Василий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6037,
+      "fullname": "Физические основы радиолокации и радионавигации (405С)",
+      "displayname": "Физические основы радиолокации и радионавигации (405С)",
+      "shortname": "ФО РЛ и РН (405С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630118,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6038,
+      "fullname": "Цифровая обработка изображений 2022",
+      "displayname": "Цифровая обработка изображений 2022",
+      "shortname": "Цифровая обработка изображений (501С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630117,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56336,
+          "fullname": "Егоров Василий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6039,
+      "fullname": "Радиовидение (бакалавриат)",
+      "displayname": "Радиовидение (бакалавриат)",
+      "shortname": "Радиовидение (Вечернее отделение)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630116,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15288,
+          "fullname": "Ясенцев Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6040,
+      "fullname": "Радиолокационные системы (ЗФО)",
+      "displayname": "Радиолокационные системы (ЗФО)",
+      "shortname": "М4З-501Бк_РЛС",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630115,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Радиолокационные системы.jpg",
+          "filepath": "/",
+          "filesize": 90276,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/217339/course/overviewfiles/%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE%D0%BB%D0%BE%D0%BA%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B.jpg",
+          "timemodified": 1622790003,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6041,
+      "fullname": "Цифровые спутниковые радионавигационные системы (очно-заочный бакалавриат) 2022/2023",
+      "displayname": "Цифровые спутниковые радионавигационные системы (очно-заочный бакалавриат) 2022/2023",
+      "shortname": "Цифровые спутниковые радионавигационные системы (ОЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630114,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6043,
+      "fullname": "Программирование ПЛИС (ОЗФО)",
+      "displayname": "Программирование ПЛИС (ОЗФО)",
+      "shortname": "Программирование ПЛИС (ОЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630113,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6697,
+      "fullname": "Объектно-ориентированное программирование радиотехнических задач",
+      "displayname": "Объектно-ориентированное программирование радиотехнических задач",
+      "shortname": "ООП РТЗ",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630112,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15283,
+          "fullname": "Каменский Илья Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6701,
+      "fullname": "Радиоэлектронные системы с цифровой обработкой сигналов",
+      "displayname": "Радиоэлектронные системы с цифровой обработкой сигналов",
+      "shortname": "РЭС с ЦОС",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630111,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6702,
+      "fullname": "Основы оптоэлектронных систем (очно-заочный бакалавриат)",
+      "displayname": "Основы оптоэлектронных систем (очно-заочный бакалавриат)",
+      "shortname": "Основы оптоэлектронных систем (ОЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630110,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15389,
+          "fullname": "Меркишин Геннадий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6703,
+      "fullname": "Практика СпецВО кафедры 410",
+      "displayname": "Практика СпецВО кафедры 410",
+      "shortname": "Практика (СпецВО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630109,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Практика (магистратура).jpg",
+          "filepath": "/",
+          "filesize": 115136,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/252896/course/overviewfiles/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0%20%28%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0%29.jpg",
+          "timemodified": 1622826989,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6705,
+      "fullname": "УИРС (ВСГУТУ)",
+      "displayname": "УИРС (ВСГУТУ)",
+      "shortname": "УИРС (ВСГУТУ)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630108,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 67694,
+          "fullname": "Алексеев Алексей Дмитриевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6706,
+      "fullname": "Оптоэлектронные системы передачи и извлечения информации (часть 2)",
+      "displayname": "Оптоэлектронные системы передачи и извлечения информации (часть 2)",
+      "shortname": "Оптоэлектронные системы передачи и извлечения информации",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630107,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Снимок экрана 2021-02-15 140542.png",
+          "filepath": "/",
+          "filesize": 150049,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/252963/course/overviewfiles/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202021-02-15%20140542.png",
+          "timemodified": 1613387179,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15383,
+          "fullname": "Выборный Вячеслав Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6707,
+      "fullname": "Современные языки программирования (заочный бакалавриат)",
+      "displayname": "Современные языки программирования (заочный бакалавриат)",
+      "shortname": "Современные языки программирования (ЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630106,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16331,
+          "fullname": "Охотников Денис Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6709,
+      "fullname": "Физические основы радиолокации и радионавигации (БВО)",
+      "displayname": "Физические основы радиолокации и радионавигации (БВО)",
+      "shortname": "ФОРЛиРН (БВО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630105,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "generated-image2.png",
+          "filepath": "/",
+          "filesize": 471254,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/252973/course/overviewfiles/generated-image2.png",
+          "timemodified": 1789631899,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        },
+        {
+          "id": 67694,
+          "fullname": "Алексеев Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6710,
+      "fullname": "Резервная дисциплина 3",
+      "displayname": "Резервная дисциплина 3",
+      "shortname": "Резерв 3",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630104,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6711,
+      "fullname": "Основы локационных и навигационных систем (заочный бакалавриат)",
+      "displayname": "Основы локационных и навигационных систем (заочный бакалавриат)",
+      "shortname": "Основы локационных и навигационных систем (ЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630103,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6712,
+      "fullname": "УИРС (бакалавриат)",
+      "displayname": "УИРС (бакалавриат)",
+      "shortname": "УИРС (бакалавриат)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630102,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "УИРС.JPG",
+          "filepath": "/",
+          "filesize": 106402,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/252993/course/overviewfiles/%D0%A3%D0%98%D0%A0%D0%A1.JPG",
+          "timemodified": 1713606231,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 28036,
+          "fullname": "Виноградов Максим Сергеевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6713,
+      "fullname": "Современные системы и средства радиотехнической разведки",
+      "displayname": "Современные системы и средства радиотехнической разведки",
+      "shortname": "ССиСРТР (4-МРО-502С-16)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630101,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ССиСРТР.JPG",
+          "filepath": "/",
+          "filesize": 81444,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/253005/course/overviewfiles/%D0%A1%D0%A1%D0%B8%D0%A1%D0%A0%D0%A2%D0%A0.JPG",
+          "timemodified": 1612443000,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16336,
+          "fullname": "Грибанов Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7721,
+      "fullname": "Сверхширокополосные радиолокационные системы (ЗФО)",
+      "displayname": "Сверхширокополосные радиолокационные системы (ЗФО)",
+      "shortname": "СШП РЛС (ЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630100,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "СШП РЛС.jpg",
+          "filepath": "/",
+          "filesize": 101638,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/331470/course/overviewfiles/%D0%A1%D0%A8%D0%9F%20%D0%A0%D0%9B%D0%A1.jpg",
+          "timemodified": 1622791212,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7723,
+      "fullname": "Цифровые спутниковые радионавигационные системы",
+      "displayname": "Цифровые спутниковые радионавигационные системы",
+      "shortname": "Цифровые СРНС (ЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630099,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ЦСРНС.jpg",
+          "filepath": "/",
+          "filesize": 107943,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/331479/course/overviewfiles/%D0%A6%D0%A1%D0%A0%D0%9D%D0%A1.jpg",
+          "timemodified": 1641797484,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16336,
+          "fullname": "Грибанов Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7727,
+      "fullname": "УИРС 4-5 курс (Кафедра 410)",
+      "displayname": "УИРС 4-5 курс (Кафедра 410)",
+      "shortname": "УИРС 4-5 (Кафедра 410)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630098,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7730,
+      "fullname": "Прикладное объектно-ориентированное программирование",
+      "displayname": "Прикладное объектно-ориентированное программирование",
+      "shortname": "Прикладное объектно-ориентированное программирование (ЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630097,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Прикладное ООП (ЗФО).jpg",
+          "filepath": "/",
+          "filesize": 863408,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/331516/course/overviewfiles/%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%9E%D0%9E%D0%9F%20%28%D0%97%D0%A4%D0%9E%29.jpg",
+          "timemodified": 1610018718,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16331,
+          "fullname": "Охотников Денис Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7731,
+      "fullname": "Коворкинг 410",
+      "displayname": "Коворкинг 410",
+      "shortname": "Коворкинг 410",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630096,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7748,
+      "fullname": "Системы радиоуправления и передачи информации",
+      "displayname": "Системы радиоуправления и передачи информации",
+      "shortname": "К410_ЗФО_Систем РУиПИ",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630095,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 28036,
+          "fullname": "Виноградов Максим Сергеевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7750,
+      "fullname": "Электропреобразовательные устройства радиоэлектронных средств (очно-заочная форма)",
+      "displayname": "Электропреобразовательные устройства радиоэлектронных средств (очно-заочная форма)",
+      "shortname": "ЭПУ РЭС (ОЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630094,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Эту_3e_20.jpg",
+          "filepath": "/",
+          "filesize": 1018173,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/331645/course/overviewfiles/%D0%AD%D1%82%D1%83_3e_20.jpg",
+          "timemodified": 1693908767,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15393,
+          "fullname": "Породин Борис Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7751,
+      "fullname": "Радиоавтоматика (заочный бакалавриат)",
+      "displayname": "Радиоавтоматика (заочный бакалавриат)",
+      "shortname": "Радиоавтоматика (М4З-301Бк)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630093,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Радиоавтоматика (ЗФО).jpg",
+          "filepath": "/",
+          "filesize": 817568,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/331649/course/overviewfiles/%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%20%28%D0%97%D0%A4%D0%9E%29.jpg",
+          "timemodified": 1610020356,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56335,
+          "fullname": "Грубрин Игорь Валериевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7752,
+      "fullname": "Электропреобразовательные устройства радиоэлектронных средств (Заочный бакалавриат)",
+      "displayname": "Электропреобразовательные устройства радиоэлектронных средств (Заочный бакалавриат)",
+      "shortname": "Электропреобразовательные устройства радиоэлектронных средств (ЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630092,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Электропреобразовательные устройства РЭС (ЗФО).jpg",
+          "filepath": "/",
+          "filesize": 845174,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/331652/course/overviewfiles/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BF%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0%20%D0%A0%D0%AD%D0%A1%20%28%D0%97%D0%A4%D0%9E%29.jpg",
+          "timemodified": 1610021863,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15393,
+          "fullname": "Породин Борис Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7754,
+      "fullname": "Радиотехнические цепи и сигналы (ЗФО) 2023",
+      "displayname": "Радиотехнические цепи и сигналы (ЗФО) 2023",
+      "shortname": "РТЦС (ЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630091,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "М4З-401Бк-17_РТЦиС.jpg",
+          "filepath": "/",
+          "filesize": 281099,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/331658/course/summary/%D0%9C4%D0%97-401%D0%91%D0%BA-17_%D0%A0%D0%A2%D0%A6%D0%B8%D0%A1.jpg",
+          "timemodified": 1605205959,
+          "mimetype": "image/jpeg",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [
+        {
+          "filename": "Радиотехнические цепи и сигналы+.jpg",
+          "filepath": "/",
+          "filesize": 75417,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/331658/course/overviewfiles/%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D1%86%D0%B5%D0%BF%D0%B8%20%D0%B8%20%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D1%8B%2B.jpg",
+          "timemodified": 1622826615,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7757,
+      "fullname": "Основы компьютерного проектирования РЭС (Заочный бакалавриат)",
+      "displayname": "Основы компьютерного проектирования РЭС (Заочный бакалавриат)",
+      "shortname": "Основы компьютерного проектирования РЭС (ЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630090,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Основы компьютерного проектирования РЭС (ЗФО).jpg",
+          "filepath": "/",
+          "filesize": 838021,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/331667/course/overviewfiles/%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B%20%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%A0%D0%AD%D0%A1%20%28%D0%97%D0%A4%D0%9E%29.jpg",
+          "timemodified": 1610023430,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15387,
+          "fullname": "Лихарев Юрий Владиславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7759,
+      "fullname": "ГИА (председатель Вовшин Б.М.)",
+      "displayname": "ГИА (председатель Вовшин Б.М.)",
+      "shortname": "ГИА 410-1",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630089,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7761,
+      "fullname": "Основы радиоприемных устройств (Заочный бакалавриат)",
+      "displayname": "Основы радиоприемных устройств (Заочный бакалавриат)",
+      "shortname": "Основы радиоприемных устройств (ЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630088,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Основы радиоприемных устройств (ЗФО).jpg",
+          "filepath": "/",
+          "filesize": 830170,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/331679/course/overviewfiles/%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B%20%D1%80%D0%B0%D0%B4%D0%B8%D0%BE%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%BD%D1%8B%D1%85%20%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%20%28%D0%97%D0%A4%D0%9E%29.jpg",
+          "timemodified": 1610024369,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15383,
+          "fullname": "Выборный Вячеслав Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7762,
+      "fullname": "Кафедра 410: Учебная исследовательская работа студента",
+      "displayname": "Кафедра 410: Учебная исследовательская работа студента",
+      "shortname": "410_УИРС (БВО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630087,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "РЛС УИРС 3.jpg",
+          "filepath": "/",
+          "filesize": 757615,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/331686/course/overviewfiles/%D0%A0%D0%9B%D0%A1%20%D0%A3%D0%98%D0%A0%D0%A1%203.jpg",
+          "timemodified": 1740553150,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7766,
+      "fullname": "Программирование мобильных устройств (очно-заочный бакалавриат)",
+      "displayname": "Программирование мобильных устройств (очно-заочный бакалавриат)",
+      "shortname": "ПМУ (ОЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630086,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15283,
+          "fullname": "Каменский Илья Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7767,
+      "fullname": "Пересдачи Харламова А.Н.",
+      "displayname": "Пересдачи Харламова А.Н.",
+      "shortname": "Пересдачи Харламова А.Н.",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15396,
+          "fullname": "Харламов Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7920,
+      "fullname": "ГИА (председатель Филатов А.А.)",
+      "displayname": "ГИА (председатель Филатов А.А.)",
+      "shortname": "ГИА 410-3",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630085,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ГИА (Филатов А.А.).jpg",
+          "filepath": "/",
+          "filesize": 188885,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/382190/course/overviewfiles/%D0%93%D0%98%D0%90%20%28%D0%A4%D0%B8%D0%BB%D0%B0%D1%82%D0%BE%D0%B2%20%D0%90.%D0%90.%29.jpg",
+          "timemodified": 1610131531,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16336,
+          "fullname": "Грибанов Александр Сергеевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        },
+        {
+          "id": 63488,
+          "fullname": "Алдошин Владимир Михайлович"
+        },
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        },
+        {
+          "id": 15279,
+          "fullname": "Волкова Галина Алексеевна"
+        },
+        {
+          "id": 63490,
+          "fullname": "Леманский Дмитрий Александрович"
+        },
+        {
+          "id": 15287,
+          "fullname": "Татарский Борис Григорьевич"
+        },
+        {
+          "id": 63493,
+          "fullname": "Татарчук Иван Александрович"
+        },
+        {
+          "id": 63487,
+          "fullname": "Филатов Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8025,
+      "fullname": "Методы математического моделирования радиотехнических систем 2024",
+      "displayname": "Методы математического моделирования радиотехнических систем 2024",
+      "shortname": "Методы математического моделирования РТС (магистратура)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630084,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15286,
+          "fullname": "Сычев Михаил Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8041,
+      "fullname": "Программирование сигнальных процессоров ",
+      "displayname": "Программирование сигнальных процессоров ",
+      "shortname": "Программирование сигнальных процессоров (Заочная форма)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630083,
+      "summary": "В рамках данного курса студентам предоставляется возможность освоить на практике работу с цифровыми сигнальными процессорами в составе разрабатываемых ими устройств. Помимо ЦСП внимание уделяется также цифровой и аналоговой схемотехнике применения данных устройств и построению корректных алгоритмов их работы.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "2-.jpg",
+          "filepath": "/",
+          "filesize": 171654,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/425377/course/overviewfiles/2-.jpg",
+          "timemodified": 1651050678,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56336,
+          "fullname": "Егоров Василий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8042,
+      "fullname": "Аспирантура кафедры 410",
+      "displayname": "Аспирантура кафедры 410",
+      "shortname": "Аспирантура (410)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630082,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8045,
+      "fullname": "ЗФО_Теоретические основы радиолокации и радионавигации",
+      "displayname": "ЗФО_Теоретические основы радиолокации и радионавигации",
+      "shortname": "М4З-401Бк_ТО РЛиРН",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630081,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Теоретические основы РЛ и РН.jpg",
+          "filepath": "/",
+          "filesize": 83811,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/425592/course/overviewfiles/%D0%A2%D0%B5%D0%BE%D1%80%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B%20%D0%A0%D0%9B%20%D0%B8%20%D0%A0%D0%9D.jpg",
+          "timemodified": 1622825959,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8046,
+      "fullname": "Программирование ПЛИС (ЗФО)",
+      "displayname": "Программирование ПЛИС (ЗФО)",
+      "shortname": "М4З-401Бк_Программирование ПЛИС",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630080,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Программирование ПЛИС.jpg",
+          "filepath": "/",
+          "filesize": 84878,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/425595/course/overviewfiles/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%9F%D0%9B%D0%98%D0%A1.jpg",
+          "timemodified": 1622789435,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15282,
+          "fullname": "Жуков Сергей Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8051,
+      "fullname": "Основы оптоэлектронных систем (ЗФО)",
+      "displayname": "Основы оптоэлектронных систем (ЗФО)",
+      "shortname": "ЗФО_Основы оптоэлектронных систем",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630079,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Основы оптоэлектронных систем.jpg",
+          "filepath": "/",
+          "filesize": 93284,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/425619/course/overviewfiles/%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B%20%D0%BE%D0%BF%D1%82%D0%BE%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D1%85%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC.jpg",
+          "timemodified": 1622788174,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8052,
+      "fullname": "Программирование мобильных устройств (ЗФО)",
+      "displayname": "Программирование мобильных устройств (ЗФО)",
+      "shortname": "М4З-501Бк_ПМУ",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630078,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Программирование мобильных устройств.jpg",
+          "filepath": "/",
+          "filesize": 106587,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/425622/course/overviewfiles/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%20%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2.jpg",
+          "timemodified": 1622789062,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 32851,
+          "fullname": "Дубовский Андрей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8053,
+      "fullname": "Радиолокационные системы (очно-заочный бакалавриат)",
+      "displayname": "Радиолокационные системы (очно-заочный бакалавриат)",
+      "shortname": "РЛС (ОЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630077,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8054,
+      "fullname": "Преддипломная практика (М4В-501Б)",
+      "displayname": "Преддипломная практика (М4В-501Б)",
+      "shortname": "Преддипломная практика (ОЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630076,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Практика_Преддипломная+.jpg",
+          "filepath": "/",
+          "filesize": 41193,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/425646/course/overviewfiles/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0_%D0%9F%D1%80%D0%B5%D0%B4%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0%D1%8F%2B.jpg",
+          "timemodified": 1622826001,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8055,
+      "fullname": "Современные системы и средства радиотехнической разведки (ЗФО)",
+      "displayname": "Современные системы и средства радиотехнической разведки (ЗФО)",
+      "shortname": "М4З-501БК_ССиСРТР",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ССиСРТР.jpg",
+          "filepath": "/",
+          "filesize": 110068,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/425649/course/overviewfiles/%D0%A1%D0%A1%D0%B8%D0%A1%D0%A0%D0%A2%D0%A0.jpg",
+          "timemodified": 1622791802,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16336,
+          "fullname": "Грибанов Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8056,
+      "fullname": "Широкополосные линии передачи информации (Заочный бакалавриат)",
+      "displayname": "Широкополосные линии передачи информации (Заочный бакалавриат)",
+      "shortname": "Широкополосные линии передачи информации (ЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Широкополосные линии передачи информации.jpg",
+          "filepath": "/",
+          "filesize": 79452,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/425670/course/overviewfiles/%D0%A8%D0%B8%D1%80%D0%BE%D0%BA%D0%BE%D0%BF%D0%BE%D0%BB%D0%BE%D1%81%D0%BD%D1%8B%D0%B5%20%D0%BB%D0%B8%D0%BD%D0%B8%D0%B8%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%87%D0%B8%20%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%B8.jpg",
+          "timemodified": 1622825404,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 21531,
+          "fullname": "Гереева Екатерина Маратовна"
+        },
+        {
+          "id": 16336,
+          "fullname": "Грибанов Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8115,
+      "fullname": "Практика БВО:  Вычислительная (410 кафедра)",
+      "displayname": "Практика БВО:  Вычислительная (410 кафедра)",
+      "shortname": "Практика Вычислительная (410 кафедра)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630073,
+      "summary": "<p style=\"text-align:center;\"><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "Вычислительная практика 2026+.png",
+          "filepath": "/",
+          "filesize": 206824,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/445135/course/summary/%D0%92%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0%202026%2B.png",
+          "timemodified": 1782112987,
+          "mimetype": "image/png",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [
+        {
+          "filename": "Вычислительная практика 2026+.png",
+          "filepath": "/",
+          "filesize": 206824,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/445135/course/overviewfiles/%D0%92%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0%202026%2B.png",
+          "timemodified": 1782113043,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 67694,
+          "fullname": "Алексеев Алексей Дмитриевич"
+        },
+        {
+          "id": 32851,
+          "fullname": "Дубовский Андрей Алексеевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8116,
+      "fullname": "Практика Ознакомительная II (бакалавриат)",
+      "displayname": "Практика Ознакомительная II (бакалавриат)",
+      "shortname": "Практика Ознакомительная II (206Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Практика 2.jpg",
+          "filepath": "/",
+          "filesize": 193340,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/445138/course/overviewfiles/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0%202.jpg",
+          "timemodified": 1624621898,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 28036,
+          "fullname": "Виноградов Максим Сергеевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8117,
+      "fullname": "Практика: Проектная (бакалавриат)",
+      "displayname": "Практика: Проектная (бакалавриат)",
+      "shortname": "Практика Производственная (306Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Практика 3.jpg",
+          "filepath": "/",
+          "filesize": 193031,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/445150/course/overviewfiles/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0%203.jpg",
+          "timemodified": 1624622623,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 32945,
+          "fullname": "Монахов Максим Дмитриевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8118,
+      "fullname": "Практика БВО Ознакомительная",
+      "displayname": "Практика БВО Ознакомительная",
+      "shortname": "Практика: Ознакомительная БВО",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Ознакомительная практика 2026.png",
+          "filepath": "/",
+          "filesize": 73028,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/445153/course/overviewfiles/%D0%9E%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0%202026.png",
+          "timemodified": 1782143227,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 28036,
+          "fullname": "Виноградов Максим Сергеевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8119,
+      "fullname": "Практика: Проектная (специалитет)",
+      "displayname": "Практика: Проектная (специалитет)",
+      "shortname": "К410 Проектная практика",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Практика 4.jpg",
+          "filepath": "/",
+          "filesize": 194532,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/445165/course/overviewfiles/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0%204.jpg",
+          "timemodified": 1624622986,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 32945,
+          "fullname": "Монахов Максим Дмитриевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8120,
+      "fullname": "Физические основы построения радиосистем",
+      "displayname": "Физические основы построения радиосистем",
+      "shortname": "ЗФО_ФОПРС",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8121,
+      "fullname": "ГИА (председатель Глазов В.Н.)",
+      "displayname": "ГИА (председатель Глазов В.Н.)",
+      "shortname": "ГИА 410-2",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8122,
+      "fullname": "Цифровая обработка сигналов (Заочный бакалавриат)",
+      "displayname": "Цифровая обработка сигналов (Заочный бакалавриат)",
+      "shortname": "Цифровая обработка сигналов (ЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Цифровая обработка сигналов (ЗФО).jpg",
+          "filepath": "/",
+          "filesize": 843727,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/445184/course/overviewfiles/%D0%A6%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0%20%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2%20%28%D0%97%D0%A4%D0%9E%29.jpg",
+          "timemodified": 1610023701,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8123,
+      "fullname": "Практика: Научно-исследовательская работа",
+      "displayname": "Практика: Научно-исследовательская работа",
+      "shortname": "Практика Научно-исследовательская работа (К410)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8275,
+      "fullname": "Преддипломная практика (Заочный бакалавриат)",
+      "displayname": "Преддипломная практика (Заочный бакалавриат)",
+      "shortname": "Преддипломная практика (ЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Практика_Преддипломная.jpg",
+          "filepath": "/",
+          "filesize": 70630,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/460002/course/overviewfiles/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0_%D0%9F%D1%80%D0%B5%D0%B4%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0%D1%8F.jpg",
+          "timemodified": 1622825316,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8282,
+      "fullname": "Технологическая практика (ВСГУТУ)",
+      "displayname": "Технологическая практика (ВСГУТУ)",
+      "shortname": "Технологическая практика (ВСГУТУ)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8413,
+      "fullname": "Введение в профессию (410 кафедра)",
+      "displayname": "Введение в профессию (410 кафедра)",
+      "shortname": "Введение в профессию (106Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Введение в проф.jpg",
+          "filepath": "/",
+          "filesize": 142344,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/464079/course/overviewfiles/%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B2%20%D0%BF%D1%80%D0%BE%D1%84.jpg",
+          "timemodified": 1634643655,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8423,
+      "fullname": "Введение в радиоэлектронику (410 кафедра)",
+      "displayname": "Введение в радиоэлектронику (410 кафедра)",
+      "shortname": "Введение в РЭ (410 каф)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8428,
+      "fullname": "Устройства приема и обработки сигналов ",
+      "displayname": "Устройства приема и обработки сигналов ",
+      "shortname": "Устройства приема и обработки сигналов(101м, 105м)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15396,
+          "fullname": "Харламов Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8472,
+      "fullname": "Преддипломная практика (специалитет)",
+      "displayname": "Преддипломная практика (специалитет)",
+      "shortname": "Преддипломная практика (специалитет)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8479,
+      "fullname": "Теоретические основы радиолокации и радионавигации",
+      "displayname": "Теоретические основы радиолокации и радионавигации",
+      "shortname": "ТОРЛиРН (ОЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15288,
+          "fullname": "Ясенцев Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8482,
+      "fullname": "Принципы распознавания образов",
+      "displayname": "Принципы распознавания образов",
+      "shortname": "Принципы распознания образов(очно-заочная)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15280,
+          "fullname": "Гаврилов Константин Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8483,
+      "fullname": "Введение в бортовые радиолокационные системы (очно) 2024",
+      "displayname": "Введение в бортовые радиолокационные системы (очно) 2024",
+      "shortname": "Введение в бортовые радиолокационные системы (ОФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        },
+        {
+          "id": 56334,
+          "fullname": "Ананенков Андрей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8492,
+      "fullname": "Технология разработки ПО РЛС (вечернее отделение) 2024/2025",
+      "displayname": "Технология разработки ПО РЛС (вечернее отделение) 2024/2025",
+      "shortname": "Технология разработки ПО РЛС (ОЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8495,
+      "fullname": "Схемотехника аналоговых электронных устройств  (301Б, 302Б)",
+      "displayname": "Схемотехника аналоговых электронных устройств  (301Б, 302Б)",
+      "shortname": "Схемотехника аналоговых электронных устройств(301Б, 302Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "6600631-2.jpg",
+          "filepath": "/",
+          "filesize": 91657,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/464477/course/overviewfiles/6600631-2.jpg",
+          "timemodified": 1599075395,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15393,
+          "fullname": "Породин Борис Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8496,
+      "fullname": "Схемотехника аналоговых электронных устройств",
+      "displayname": "Схемотехника аналоговых электронных устройств",
+      "shortname": "Схемотехника аналоговых электронных устройств(306Б, 307Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15386,
+          "fullname": "Коновальцева Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8515,
+      "fullname": "Схемотехника аналоговых электронных устройств ",
+      "displayname": "Схемотехника аналоговых электронных устройств ",
+      "shortname": "Схемотехника аналоговых электронных устройств(301С-306С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 58997,
+          "fullname": "Косолапова Анастасия Олеговна"
+        },
+        {
+          "id": 15393,
+          "fullname": "Породин Борис Михайлович"
+        },
+        {
+          "id": 15396,
+          "fullname": "Харламов Александр Николаевич"
+        },
+        {
+          "id": 15383,
+          "fullname": "Выборный Вячеслав Георгиевич"
+        },
+        {
+          "id": 15387,
+          "fullname": "Лихарев Юрий Владиславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8573,
+      "fullname": "Основы радиоэлектроники",
+      "displayname": "Основы радиоэлектроники",
+      "shortname": "Основы радиоэлектроники(301С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56336,
+          "fullname": "Егоров Василий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8592,
+      "fullname": "Физические основы оптоэлектроники ",
+      "displayname": "Физические основы оптоэлектроники ",
+      "shortname": "Физические основы оптоэлектроники(306С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15385,
+          "fullname": "Картуков Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8641,
+      "fullname": "Основы локационных и навигационных систем",
+      "displayname": "Основы локационных и навигационных систем",
+      "shortname": "Основы локационных и навигационных систем(401Б, 402Б, 403Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8646,
+      "fullname": "Радиолокационные системы",
+      "displayname": "Радиолокационные системы",
+      "shortname": "Радиолокационные системы(406Б, 407Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15280,
+          "fullname": "Гаврилов Константин Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8647,
+      "fullname": "Основы оптоэлектронных систем",
+      "displayname": "Основы оптоэлектронных систем",
+      "shortname": "Основы оптоэлектронных систем(406Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15385,
+          "fullname": "Картуков Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8662,
+      "fullname": "Цифровая обработка сигналов (специалитет) 2026/2027",
+      "displayname": "Цифровая обработка сигналов (специалитет) 2026/2027",
+      "shortname": "Цифровая обработка сигналов (специалитет)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8673,
+      "fullname": "Физические основы радиолокации и радионавигации (406С)",
+      "displayname": "Физические основы радиолокации и радионавигации (406С)",
+      "shortname": "ФОРЛиРН (406С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 28036,
+          "fullname": "Виноградов Максим Сергеевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8683,
+      "fullname": "Радиолокационные системы и комплексы обнаружения и сопровождения",
+      "displayname": "Радиолокационные системы и комплексы обнаружения и сопровождения",
+      "shortname": "Радиолокационные системы и комплексы обнаружения и сопровождения(501С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15287,
+          "fullname": "Татарский Борис Григорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8686,
+      "fullname": "Основы теории радионавигационных систем и комплексов",
+      "displayname": "Основы теории радионавигационных систем и комплексов",
+      "shortname": "Основы теории радионавигационных систем и комплексов(501С-507С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        },
+        {
+          "id": 28036,
+          "fullname": "Виноградов Максим Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8695,
+      "fullname": "Программирование ПЛИС (501С)",
+      "displayname": "Программирование ПЛИС (501С)",
+      "shortname": "Программирование ПЛИС (501С))",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 32851,
+          "fullname": "Дубовский Андрей Алексеевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8697,
+      "fullname": "Радиовидение (специалитет)",
+      "displayname": "Радиовидение (специалитет)",
+      "shortname": "Радиовидение (501С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15288,
+          "fullname": "Ясенцев Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8725,
+      "fullname": "Приёмные устройства средств РЭБ",
+      "displayname": "Приёмные устройства средств РЭБ",
+      "shortname": "Приёмные устройства средств РЭБ(505С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15383,
+          "fullname": "Выборный Вячеслав Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8740,
+      "fullname": "Квантовая электроника",
+      "displayname": "Квантовая электроника",
+      "shortname": "Квантовая электроника(507С)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8741,
+      "fullname": "Технология разработки программного обеспечения РЛС (бакалавриат)",
+      "displayname": "Технология разработки программного обеспечения РЛС (бакалавриат)",
+      "shortname": "ТР ПО РЛС (406Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15286,
+          "fullname": "Сычев Михаил Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8744,
+      "fullname": "Теория нейронных сетей",
+      "displayname": "Теория нейронных сетей",
+      "shortname": "Теория нейронных сетей(201М)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8745,
+      "fullname": "Методы программирования аппаратных средств",
+      "displayname": "Методы программирования аппаратных средств",
+      "shortname": "Методы программирования аппаратных средств",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56336,
+          "fullname": "Егоров Василий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8746,
+      "fullname": "Радионавигационные системы и комплексы",
+      "displayname": "Радионавигационные системы и комплексы",
+      "shortname": "Радионавигационные системы и комплексы(201М)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        },
+        {
+          "id": 28036,
+          "fullname": "Виноградов Максим Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8747,
+      "fullname": "Радиовидение (магистратура) 2022",
+      "displayname": "Радиовидение (магистратура) 2022",
+      "shortname": "Радиовидение (201М)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15288,
+          "fullname": "Ясенцев Дмитрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8795,
+      "fullname": "Средства радиоэлектронного оснащения летательных аппаратов (М7О-313БВ-24)",
+      "displayname": "Средства радиоэлектронного оснащения летательных аппаратов (М7О-313БВ-24)",
+      "shortname": "Средства радиоэлектронного оснащения ЛА (1)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56335,
+          "fullname": "Грубрин Игорь Валериевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8799,
+      "fullname": "Радиоустройства систем автоматического управления летательных аппаратов",
+      "displayname": "Радиоустройства систем автоматического управления летательных аппаратов",
+      "shortname": "Радиоустройства систем автоматического управления летательных аппаратов (для 3 Института)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56335,
+          "fullname": "Грубрин Игорь Валериевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8801,
+      "fullname": "Проектная практика (М4В-401Б)",
+      "displayname": "Проектная практика (М4В-401Б)",
+      "shortname": "Проектная практика (ОЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Практика_Проектная.jpg",
+          "filepath": "/",
+          "filesize": 147581,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/467092/course/overviewfiles/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0_%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F.jpg",
+          "timemodified": 1674894857,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 28036,
+          "fullname": "Виноградов Максим Сергеевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8812,
+      "fullname": "Принципы распознавания образов в системах искусственного интеллекта",
+      "displayname": "Принципы распознавания образов в системах искусственного интеллекта",
+      "shortname": "К410_Принципы распознавания образов",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8815,
+      "fullname": "Схемотехника аналоговых электронных устройств БВО (ЛАБОРАТОРНЫЕ РАБОТЫ)",
+      "displayname": "Схемотехника аналоговых электронных устройств БВО (ЛАБОРАТОРНЫЕ РАБОТЫ)",
+      "shortname": "Схемотехника АЭУ (БВО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 28036,
+          "fullname": "Виноградов Максим Сергеевич"
+        },
+        {
+          "id": 74479,
+          "fullname": "Лохова Полина Васильевна"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9423,
+      "fullname": "Современные методы исследования радиолокационных систем",
+      "displayname": "Современные методы исследования радиолокационных систем",
+      "shortname": "Современные методы исследования радиолокационных систем(Аспирантура)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15280,
+          "fullname": "Гаврилов Константин Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9435,
+      "fullname": "Радиолокация и радионавигация",
+      "displayname": "Радиолокация и радионавигация",
+      "shortname": "Радиолокация и радионавигация(Аспирантура)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15280,
+          "fullname": "Гаврилов Константин Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10031,
+      "fullname": "Цифровые радиоприемные устройства",
+      "displayname": "Цифровые радиоприемные устройства",
+      "shortname": "Цифровые радиоприемные устройства",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15396,
+          "fullname": "Харламов Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10055,
+      "fullname": "Преподавательская 410",
+      "displayname": "Преподавательская 410",
+      "shortname": "Преподавательская 410",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "image-09-04-26-04-02-4.png",
+          "filepath": "/",
+          "filesize": 1187945,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/542162/course/overviewfiles/image-09-04-26-04-02-4.png",
+          "timemodified": 1790327201,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56334,
+          "fullname": "Ананенков Андрей Евгеньевич"
+        },
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        },
+        {
+          "id": 28036,
+          "fullname": "Виноградов Максим Сергеевич"
+        },
+        {
+          "id": 15383,
+          "fullname": "Выборный Вячеслав Георгиевич"
+        },
+        {
+          "id": 15280,
+          "fullname": "Гаврилов Константин Юрьевич"
+        },
+        {
+          "id": 56335,
+          "fullname": "Грубрин Игорь Валериевич"
+        },
+        {
+          "id": 32851,
+          "fullname": "Дубовский Андрей Алексеевич"
+        },
+        {
+          "id": 15283,
+          "fullname": "Каменский Илья Владимирович"
+        },
+        {
+          "id": 15385,
+          "fullname": "Картуков Андрей Владимирович"
+        },
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        },
+        {
+          "id": 15386,
+          "fullname": "Коновальцева Елена Николаевна"
+        },
+        {
+          "id": 47535,
+          "fullname": "Миронова Анна Олеговна"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        },
+        {
+          "id": 15393,
+          "fullname": "Породин Борис Михайлович"
+        },
+        {
+          "id": 15286,
+          "fullname": "Сычев Михаил Иванович"
+        },
+        {
+          "id": 15287,
+          "fullname": "Татарский Борис Григорьевич"
+        },
+        {
+          "id": 15396,
+          "fullname": "Харламов Александр Николаевич"
+        },
+        {
+          "id": 15288,
+          "fullname": "Ясенцев Дмитрий Александрович"
+        },
+        {
+          "id": 69864,
+          "fullname": "Антоньянц Александр Владимирович"
+        },
+        {
+          "id": 69860,
+          "fullname": "Хныкин Алексей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11340,
+      "fullname": "Проектная практика (ЗФО)",
+      "displayname": "Проектная практика (ЗФО)",
+      "shortname": "Проектная практика (ЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Практика_Проектная.jpg",
+          "filepath": "/",
+          "filesize": 288678,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/600478/course/overviewfiles/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0_%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%B0%D1%8F.jpg",
+          "timemodified": 1674894691,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11341,
+      "fullname": "Программирование сигнальных процессоров (ОЗФО)",
+      "displayname": "Программирование сигнальных процессоров (ОЗФО)",
+      "shortname": "ПСП (ОЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15283,
+          "fullname": "Каменский Илья Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11351,
+      "fullname": "Консультация аспирантов (Руководитель Гаврилов К.Ю.)",
+      "displayname": "Консультация аспирантов (Руководитель Гаврилов К.Ю.)",
+      "shortname": "Консультация аспирантов 410-1",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15280,
+          "fullname": "Гаврилов Константин Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11470,
+      "fullname": "Основы проектной деятельности (КАФЕДРА 410)",
+      "displayname": "Основы проектной деятельности (КАФЕДРА 410)",
+      "shortname": "Основы ПД (Кафедра 410)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "основы проектной деятельности.jpg",
+          "filepath": "/",
+          "filesize": 48425,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/607021/course/overviewfiles/%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%B5%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8.jpg",
+          "timemodified": 1758209736,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 11471,
+      "fullname": "Практика аспирантов (410 каф)",
+      "displayname": "Практика аспирантов (410 каф)",
+      "shortname": "Практика аспирантов (410 каф)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11472,
+      "fullname": "Основы статистической радиотехники 2026",
+      "displayname": "Основы статистической радиотехники 2026",
+      "shortname": "Основы статистической радиотехники (ОФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56335,
+          "fullname": "Грубрин Игорь Валериевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11546,
+      "fullname": "Методы математического моделирования радиотехнических систем (магистратура) 2022",
+      "displayname": "Методы математического моделирования радиотехнических систем (магистратура) 2022",
+      "shortname": "Методы математического моделирования радиотехнических систем (101м, 105м)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11547,
+      "fullname": "Цифровые приемные устройства 2024",
+      "displayname": "Цифровые приемные устройства 2024",
+      "shortname": "Цифровые приемные устройства (101М)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15396,
+          "fullname": "Харламов Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11548,
+      "fullname": "Проектирование радиолокационных систем (магистратура)",
+      "displayname": "Проектирование радиолокационных систем (магистратура)",
+      "shortname": "Проектирование РЛС (101М)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11565,
+      "fullname": "Прикладное объектно-ориентированное программирование (206Б)",
+      "displayname": "Прикладное объектно-ориентированное программирование (206Б)",
+      "shortname": "ПООП (206Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 32851,
+          "fullname": "Дубовский Андрей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11602,
+      "fullname": "Ознакомительная практика I (105Б-23)",
+      "displayname": "Ознакомительная практика I (105Б-23)",
+      "shortname": "Ознакомительная практика I (105Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11665,
+      "fullname": "«Специалист по разработке и модернизации бортового радиоэлектронного оборудования летательных аппаратов»",
+      "displayname": "«Специалист по разработке и модернизации бортового радиоэлектронного оборудования летательных аппаратов»",
+      "shortname": "ДПО  Специалист по разработке и модернизации БРЭО",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630012,
+      "summary": "<p></p><p>Содержание программы ориентировано на профессиональный стандарт \"Специалист по разработке и модернизации\nбортового радиоэлектронного оборудования летательных аппаратов\" (утв. приказом Министерства труда и социальной защиты Российской\nФедерации от 12.10.2021 № 715н).</p>\n\n<p>Наименование вида профессиональной деятельности: Разработка и\nмодернизация бортового радиоэлектронного оборудования (далее - БРЭО) самолетов,\nвертолетов и беспилотных летательных аппаратов (далее - ЛА) (код 32.001).</p>\n\n<p>Программа обеспечивает развитие компетенций для реализации, следующей\nобобщенной трудовой функции (ОТФ): Разработка рабочей конструкторской\nдокументации (далее - РКД) на установку БРЭО (Код <span lang=\"en-us\" xml:lang=\"en-us\">F</span>, уровень\nквалификации 6).</p>\n\n<p>Область\nпрофессиональной деятельности: Научные исследования и разработки в области\nестественных и технических наук.</p>\n\n<p>Объекты\nпрофессиональной деятельности: радиотехнические системы различного назначения и\nих составные части, а также методы и алгоритмы, использующиеся в них.</p>\n\n<p><span style=\"font-size:0.9375rem;\">Цель – разработка и модернизация БРЭО ЛА для авиастроительных организаций и\nконструкторских бюро</span><br /></p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "81d813796bbeae22.jpg",
+          "filepath": "/",
+          "filesize": 152444,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/611688/course/overviewfiles/81d813796bbeae22.jpg",
+          "timemodified": 1698338917,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 28036,
+          "fullname": "Виноградов Максим Сергеевич"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11680,
+      "fullname": "Основы компьютерного проектирования РЭС",
+      "displayname": "Основы компьютерного проектирования РЭС",
+      "shortname": "Основы компьютерного проектирования РЭС (306Б, 307Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15386,
+          "fullname": "Коновальцева Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11691,
+      "fullname": "Цифровая обработка сигналов (очно-заочный бакалавриат)",
+      "displayname": "Цифровая обработка сигналов (очно-заочный бакалавриат)",
+      "shortname": "ЦОС (ОЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "ЦОС (М4В-401Б-17).png",
+          "filepath": "/",
+          "filesize": 28143,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/611945/course/summary/%D0%A6%D0%9E%D0%A1%20%28%D0%9C4%D0%92-401%D0%91-17%29.png",
+          "timemodified": 1612782121,
+          "mimetype": "image/png",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [
+        {
+          "filename": "ЦОС (М4В-401Б-17).png",
+          "filepath": "/",
+          "filesize": 28143,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/611945/course/overviewfiles/%D0%A6%D0%9E%D0%A1%20%28%D0%9C4%D0%92-401%D0%91-17%29.png",
+          "timemodified": 1612782121,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11698,
+      "fullname": "Основы радиоприемных устройств 2024",
+      "displayname": "Основы радиоприемных устройств 2024",
+      "shortname": "Основы радиоприемных устройств (406Б, 407Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15396,
+          "fullname": "Харламов Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11699,
+      "fullname": "Введение в бортовые радиолокационные системы (очно-заочная форма)",
+      "displayname": "Введение в бортовые радиолокационные системы (очно-заочная форма)",
+      "shortname": "Введение в бортовые РЛС (бакалавриат) ОЗФО",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15280,
+          "fullname": "Гаврилов Константин Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11700,
+      "fullname": "ТРПОРЛС (бакалавриат)",
+      "displayname": "ТРПОРЛС (бакалавриат)",
+      "shortname": "Технология разработки программного обеспечения радиолокационных систем (406Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11825,
+      "fullname": "Прикладное объектно-ориентированное программирование (207Б)",
+      "displayname": "Прикладное объектно-ориентированное программирование (207Б)",
+      "shortname": "ПООП (М4О-207Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 32851,
+          "fullname": "Дубовский Андрей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11829,
+      "fullname": "Современные языки программирования 2022 (ЗФО)",
+      "displayname": "Современные языки программирования 2022 (ЗФО)",
+      "shortname": "СЯП (ЗФО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 32851,
+          "fullname": "Дубовский Андрей Алексеевич"
+        },
+        {
+          "id": 16331,
+          "fullname": "Охотников Денис Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11831,
+      "fullname": "Основы компьютерного проектирования РЭС (очно-заочный бакалавриат) 2022",
+      "displayname": "Основы компьютерного проектирования РЭС (очно-заочный бакалавриат) 2022",
+      "shortname": "Основы компьютерного проектирования РЭС (М4В-401Б)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15387,
+          "fullname": "Лихарев Юрий Владиславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11832,
+      "fullname": "Средства радиоэлектронного оснащения летательных аппаратов (М7О-312БВ-24)",
+      "displayname": "Средства радиоэлектронного оснащения летательных аппаратов (М7О-312БВ-24)",
+      "shortname": "Основы радиоэлектронного оснащения ЛА (2)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56335,
+          "fullname": "Грубрин Игорь Валериевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14982,
+      "fullname": "Цифровая кафедра 2024",
+      "displayname": "Цифровая кафедра 2024",
+      "shortname": "ЦК 24",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        },
+        {
+          "id": 15386,
+          "fullname": "Коновальцева Елена Николаевна"
+        },
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 47535,
+          "fullname": "Миронова Анна Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15306,
+      "fullname": "Введение в объектно-ориентирование программирование (БВО)",
+      "displayname": "Введение в объектно-ориентирование программирование (БВО)",
+      "shortname": "Введение в ООП (БВО)",
+      "categoryid": 339,
+      "categoryname": "Кафедра 410 «Радиолокация, радионавигация и бортовое радиоэлектронное оборудование»",
+      "sortorder": 2630001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 67694,
+          "fullname": "Алексеев Алексей Дмитриевич"
+        },
+        {
+          "id": 77531,
+          "fullname": "Андреев Дмитрий Андреевич"
+        },
+        {
+          "id": 32851,
+          "fullname": "Дубовский Андрей Алексеевич"
+        },
+        {
+          "id": 74479,
+          "fullname": "Лохова Полина Васильевна"
+        },
+        {
+          "id": 16338,
+          "fullname": "Нелин Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

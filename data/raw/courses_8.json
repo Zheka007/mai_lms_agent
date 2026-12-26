@@ -1,0 +1,121 @@
+{
+  "courses": [
+    {
+      "id": 12649,
+      "fullname": "Иностранный язык для технических специальностей (английский)",
+      "displayname": "Иностранный язык для технических специальностей (английский)",
+      "shortname": "ИЯТСа",
+      "categoryid": 8,
+      "categoryname": "Кафедра И-14 «Иностранный язык для технологических специальностей»",
+      "sortorder": 3820004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13456,
+          "fullname": "Журбенко Наталья Леонидовна"
+        },
+        {
+          "id": 16772,
+          "fullname": "Судилина Елена Владимировна"
+        },
+        {
+          "id": 16788,
+          "fullname": "Хоткина Екатерина Сергеевна"
+        },
+        {
+          "id": 16791,
+          "fullname": "Шейпак Ольга Анатольевна"
+        },
+        {
+          "id": 16794,
+          "fullname": "Яримака Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12650,
+      "fullname": "Иностранный язык для технических специальностей (французский)",
+      "displayname": "Иностранный язык для технических специальностей (французский)",
+      "shortname": "ИЯТСф",
+      "categoryid": 8,
+      "categoryname": "Кафедра И-14 «Иностранный язык для технологических специальностей»",
+      "sortorder": 3820003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16792,
+          "fullname": "Шелудько Людмила Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12651,
+      "fullname": "Иностранный язык для технических специальностей (русский) ",
+      "displayname": "Иностранный язык для технических специальностей (русский) ",
+      "shortname": "ИЯТСр",
+      "categoryid": 8,
+      "categoryname": "Кафедра И-14 «Иностранный язык для технологических специальностей»",
+      "sortorder": 3820002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9434,
+          "fullname": "Муравьева Наталья Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12736,
+      "fullname": "Иностранный язык для технических специальностей (немецкий)",
+      "displayname": "Иностранный язык для технических специальностей (немецкий)",
+      "shortname": "ИЯТСн",
+      "categoryid": 8,
+      "categoryname": "Кафедра И-14 «Иностранный язык для технологических специальностей»",
+      "sortorder": 3820001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16792,
+          "fullname": "Шелудько Людмила Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

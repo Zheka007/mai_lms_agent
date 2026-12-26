@@ -1,0 +1,59 @@
+{
+  "courses": [
+    {
+      "id": 5087,
+      "fullname": "Качественные и прикладные методы дифференциальных уравнений",
+      "displayname": "Качественные и прикладные методы дифференциальных уравнений",
+      "shortname": "Качественные и прикладные методы дифференциальных уравнений",
+      "categoryid": 593,
+      "categoryname": "8 институт, аспиранты",
+      "sortorder": 3300002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15903,
+          "fullname": "Бардин Борис Сабирович"
+        },
+        {
+          "id": 15918,
+          "fullname": "Руденко Татьяна Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11145,
+      "fullname": "Небесная механика и ее приложения к динамике полетов ИСЗ",
+      "displayname": "Небесная механика и ее приложения к динамике полетов ИСЗ",
+      "shortname": "НМиПрил",
+      "categoryid": 593,
+      "categoryname": "8 институт, аспиранты",
+      "sortorder": 3300001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

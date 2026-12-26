@@ -1,0 +1,479 @@
+{
+  "courses": [
+    {
+      "id": 5023,
+      "fullname": "Запасной курс",
+      "displayname": "Запасной курс",
+      "shortname": "Запасной курс",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8171,
+      "fullname": "Ознакомительная практика I  (очная форма, 105С, 106C)",
+      "displayname": "Ознакомительная практика I  (очная форма, 105С, 106C)",
+      "shortname": "Учебная практика I(105С, 106С)",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10320,
+      "fullname": "Пересдача по Информатике",
+      "displayname": "Пересдача по Информатике",
+      "shortname": "Пересдача по Информатике (208Б, 210Б, 214Б)",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15140,
+          "fullname": "Чечиков Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11702,
+      "fullname": "Компьтерное моделирование радиофизических задач (весна 2021/2022)",
+      "displayname": "Компьтерное моделирование радиофизических задач (весна 2021/2022)",
+      "shortname": "Компьтерное моделирование радиофизических задач (407Б)",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56333,
+          "fullname": "Шмачилин Павел Александрович"
+        },
+        {
+          "id": 15372,
+          "fullname": "Кондратьева Светлана Геннадьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12081,
+      "fullname": "Запасной курс 4",
+      "displayname": "Запасной курс 4",
+      "shortname": "Запасной курс 4",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12082,
+      "fullname": "Запасной курс 3",
+      "displayname": "Запасной курс 3",
+      "shortname": "Запасной курс 3",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12795,
+      "fullname": "ДПО магистры и аспиранты",
+      "displayname": "ДПО магистры и аспиранты",
+      "shortname": "ДПО магистры и аспиранты",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15383,
+          "fullname": "Выборный Вячеслав Георгиевич"
+        },
+        {
+          "id": 21531,
+          "fullname": "Гереева Екатерина Маратовна"
+        },
+        {
+          "id": 56335,
+          "fullname": "Грубрин Игорь Валериевич"
+        },
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12857,
+      "fullname": "Заседание заведующих кафедрами",
+      "displayname": "Заседание заведующих кафедрами",
+      "shortname": "Заседание заведующих кафедрами",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 56335,
+          "fullname": "Грубрин Игорь Валериевич"
+        },
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        },
+        {
+          "id": 15386,
+          "fullname": "Коновальцева Елена Николаевна"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        },
+        {
+          "id": 15327,
+          "fullname": "Орлов Валерий Павлович"
+        },
+        {
+          "id": 15409,
+          "fullname": "Петраков Александр Михайлович"
+        },
+        {
+          "id": 15344,
+          "fullname": "Ушкар Михаил Николаевич"
+        },
+        {
+          "id": 15412,
+          "fullname": "Шевцов Вячеслав Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12858,
+      "fullname": "Введение в профессию каф 404",
+      "displayname": "Введение в профессию каф 404",
+      "shortname": "Методисты",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450009,
+      "summary": "<p>ВВЕДЕНИЕ В ПРОФЕССИЮ КАФ 404</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12903,
+      "fullname": "Пересдача. 2 курс. \"Компьютерная графика\"",
+      "displayname": "Пересдача. 2 курс. \"Компьютерная графика\"",
+      "shortname": "Пересдача. 2 курс. \"Компьютерная графика\"",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15336,
+          "fullname": "Васильева Татьяна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12955,
+      "fullname": "ДПО \"Введение в технологию Интернет Вещей\"",
+      "displayname": "ДПО \"Введение в технологию Интернет Вещей\"",
+      "shortname": "ДПО \"Введение в технологию Интернет Вещей\"",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15400,
+          "fullname": "Бородин Вячеслав Васильевич"
+        },
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        },
+        {
+          "id": 15409,
+          "fullname": "Петраков Александр Михайлович"
+        },
+        {
+          "id": 38,
+          "fullname": "Трусова Евгения Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13500,
+      "fullname": "ДПО \"Радиоэлектронная борьба. Вводный курс\"",
+      "displayname": "ДПО \"Радиоэлектронная борьба. Вводный курс\"",
+      "shortname": "ДПО \"Радиоэлектронная борьба. Вводный курс\"",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15360,
+          "fullname": "Юдин Василий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13511,
+      "fullname": "Разработка программного обеспечения цифрового приемопередатчика спутниковой линии связи",
+      "displayname": "Разработка программного обеспечения цифрового приемопередатчика спутниковой линии связи",
+      "shortname": "Разработка программного обеспечения цифрового приемопередатчика спутниковой линии связи»",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15406,
+          "fullname": "Казачков Виталий Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13529,
+      "fullname": "Паяльщик радиоаппаратуры",
+      "displayname": "Паяльщик радиоаппаратуры",
+      "shortname": "Паяльщик радиоаппаратуры",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56335,
+          "fullname": "Грубрин Игорь Валериевич"
+        },
+        {
+          "id": 56336,
+          "fullname": "Егоров Василий Валерьевич"
+        },
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13797,
+      "fullname": "Старосты. Институт 4",
+      "displayname": "Старосты. Институт 4",
+      "shortname": "Старосты. Институт 4",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13952,
+      "fullname": "Вручение дипломов",
+      "displayname": "Вручение дипломов",
+      "shortname": "Вручение дипломов",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        },
+        {
+          "id": 47535,
+          "fullname": "Миронова Анна Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14054,
+      "fullname": "Паяльщик радиодеталей (весна 2022/2023)",
+      "displayname": "Паяльщик радиодеталей (весна 2022/2023)",
+      "shortname": "Паяльщик радиодеталей (весна 2022/2023)",
+      "categoryid": 226,
+      "categoryname": "Институт №4 «Радиоэлектроника, инфокоммуникации и информационная безопасность»",
+      "sortorder": 2450001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56336,
+          "fullname": "Егоров Василий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

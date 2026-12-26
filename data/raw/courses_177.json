@@ -1,0 +1,952 @@
+{
+  "courses": [
+    {
+      "id": 2627,
+      "fullname": "Теория литейных процессов",
+      "displayname": "Теория литейных процессов",
+      "shortname": "ТЛП 3А ТиСАПРМП",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9399,
+          "fullname": "Бережной Дмитрий Васильевич"
+        },
+        {
+          "id": 10998,
+          "fullname": "Варфоломеев Максим Сергеевич"
+        },
+        {
+          "id": 10999,
+          "fullname": "Телицына Ольга Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 2628,
+      "fullname": "Технология литейного производства",
+      "displayname": "Технология литейного производства",
+      "shortname": "ТЛП 4А ТиСАПРМП",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9399,
+          "fullname": "Бережной Дмитрий Васильевич"
+        },
+        {
+          "id": 10998,
+          "fullname": "Варфоломеев Максим Сергеевич"
+        },
+        {
+          "id": 10999,
+          "fullname": "Телицына Ольга Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 2629,
+      "fullname": "Практика аспирантура",
+      "displayname": "Практика аспирантура",
+      "shortname": "П А ТиСАПРМП",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9399,
+          "fullname": "Бережной Дмитрий Васильевич"
+        },
+        {
+          "id": 10998,
+          "fullname": "Варфоломеев Максим Сергеевич"
+        },
+        {
+          "id": 10999,
+          "fullname": "Телицына Ольга Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 2630,
+      "fullname": "Научно-исследовательская работа аспиранта",
+      "displayname": "Научно-исследовательская работа аспиранта",
+      "shortname": "НИР А ТиСАПРМП",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9399,
+          "fullname": "Бережной Дмитрий Васильевич"
+        },
+        {
+          "id": 10998,
+          "fullname": "Варфоломеев Максим Сергеевич"
+        },
+        {
+          "id": 10999,
+          "fullname": "Телицына Ольга Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 2632,
+      "fullname": "Итоговая государственная аттестация",
+      "displayname": "Итоговая государственная аттестация",
+      "shortname": "ИГА 9А ТиСАПРМП",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910034,
+      "summary": "<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9399,
+          "fullname": "Бережной Дмитрий Васильевич"
+        },
+        {
+          "id": 10998,
+          "fullname": "Варфоломеев Максим Сергеевич"
+        },
+        {
+          "id": 10999,
+          "fullname": "Телицына Ольга Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 4866,
+      "fullname": "Теория процессов создания современных материалов и покрытий",
+      "displayname": "Теория процессов создания современных материалов и покрытий",
+      "shortname": "Теория процессов создания современных материалов и покрытий",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 17197,
+          "fullname": "Лозован Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4868,
+      "fullname": "Технологии создания перспективных композиционных материалов и конструкций из них",
+      "displayname": "Технологии создания перспективных композиционных материалов и конструкций из них",
+      "shortname": "Технологии создания перспективных композиционных материалов и конструкций из них",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 17197,
+          "fullname": "Лозован Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9277,
+      "fullname": "Порошковая металлургия и композиционные материалы",
+      "displayname": "Порошковая металлургия и композиционные материалы",
+      "shortname": "ПМиКМ",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17197,
+          "fullname": "Лозован Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9278,
+      "fullname": "Спецглавы технологий пайки",
+      "displayname": "Спецглавы технологий пайки",
+      "shortname": "СТП",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17199,
+          "fullname": "Пашков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10571,
+      "fullname": "Научная деятельность, направленная на подготовку диссертации к защите (диссертации) (2.6.5. Порошковая металлургия и композиционные материалы)",
+      "displayname": "Научная деятельность, направленная на подготовку диссертации к защите (диссертации) (2.6.5. Порошковая металлургия и композиционные материалы)",
+      "shortname": "НИДиПНР (05.16.06 Порошковая металлургия)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17197,
+          "fullname": "Лозован Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10573,
+      "fullname": "Научно-исследовательская практика аспиранта (05.16.06 Порошковая металлургия)",
+      "displayname": "Научно-исследовательская практика аспиранта (05.16.06 Порошковая металлургия)",
+      "shortname": "НИП аспиранта (05.16.06 Порошковая металлургия)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17197,
+          "fullname": "Лозован Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10577,
+      "fullname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации)(05.16.06 Порошковая металлургия)",
+      "displayname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации)(05.16.06 Порошковая металлургия)",
+      "shortname": "ПНД (05.16.06 Порошковая металлургия)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17197,
+          "fullname": "Лозован Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10591,
+      "fullname": "Современное состояние и тенденции развития процессов обработки металлов давлением",
+      "displayname": "Современное состояние и тенденции развития процессов обработки металлов давлением",
+      "shortname": "ССТРПОМД",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13454,
+          "fullname": "Соколов Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10592,
+      "fullname": "Обработка металлов давлением",
+      "displayname": "Обработка металлов давлением",
+      "shortname": "ОМД(А)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13454,
+          "fullname": "Соколов Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10593,
+      "fullname": "Современные методы математического моделирования процессов обработки металлов давлением",
+      "displayname": "Современные методы математического моделирования процессов обработки металлов давлением",
+      "shortname": "СМММПОМД",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "99.png",
+          "filepath": "/",
+          "filesize": 462257,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/577731/course/overviewfiles/99.png",
+          "timemodified": 1710423955,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9642,
+          "fullname": "Галкин Виктор Иванович"
+        },
+        {
+          "id": 17219,
+          "fullname": "Преображенский Евгений Владимирович"
+        },
+        {
+          "id": 13454,
+          "fullname": "Соколов Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10611,
+      "fullname": "Педагогическая практика аспиранта (З, Профиль - ОМД)",
+      "displayname": "Педагогическая практика аспиранта (З, Профиль - ОМД)",
+      "shortname": "ПедПр аспиранта (З, ОМД)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9642,
+          "fullname": "Галкин Виктор Иванович"
+        },
+        {
+          "id": 9401,
+          "fullname": "Петров Анатолий Павлович"
+        },
+        {
+          "id": 13454,
+          "fullname": "Соколов Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10612,
+      "fullname": "Научно-исследовательская деятельность и подготовка научно-квалификационной работы (диссертации) (З, Профиль - ОМД)",
+      "displayname": "Научно-исследовательская деятельность и подготовка научно-квалификационной работы (диссертации) (З, Профиль - ОМД)",
+      "shortname": "НИДиПН-КР(З, Профиль - ОМД)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13454,
+          "fullname": "Соколов Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10613,
+      "fullname": "Научно-исследовательская практика аспиранта (З, 05.16.05 ОМД)",
+      "displayname": "Научно-исследовательская практика аспиранта (З, 05.16.05 ОМД)",
+      "shortname": "НИР аспиранта (З, 05.16.05 ОМД)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13454,
+          "fullname": "Соколов Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10614,
+      "fullname": "Государственный экзамен (З, 05.16.05 ОМД)",
+      "displayname": "Государственный экзамен (З, 05.16.05 ОМД)",
+      "shortname": "ГосЭк (З, 05.16.05 ОМД)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13454,
+          "fullname": "Соколов Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10615,
+      "fullname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации) (З, 05.16.05 ОМД))",
+      "displayname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации) (З, 05.16.05 ОМД))",
+      "shortname": "ПНДобРПН-КР(З, 05.16.05 ОМД))",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13454,
+          "fullname": "Соколов Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10616,
+      "fullname": "Педагогическая практика (05.16.06 Порошковая металлургия)",
+      "displayname": "Педагогическая практика (05.16.06 Порошковая металлургия)",
+      "shortname": "ПедПр (05.16.06 Порошковая металлургия)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17197,
+          "fullname": "Лозован Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10617,
+      "fullname": "Государственный экзамен (05.16.06 Порошковая металлургия)",
+      "displayname": "Государственный экзамен (05.16.06 Порошковая металлургия)",
+      "shortname": "ГосЭк (05.16.06 Порошковая металлургия)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17197,
+          "fullname": "Лозован Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10618,
+      "fullname": "Педагогическая практика аспиранта (05.02.10 Сварка)",
+      "displayname": "Педагогическая практика аспиранта (05.02.10 Сварка)",
+      "shortname": "Пед Пр (05.02.10 Сварка)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9326,
+          "fullname": "Власенко Артём Николаевич"
+        },
+        {
+          "id": 17199,
+          "fullname": "Пашков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10619,
+      "fullname": "Научная деятельность, направленная на подготовку диссертации к защите (2.5.8. Сварка, родственные процессы и технологии)",
+      "displayname": "Научная деятельность, направленная на подготовку диссертации к защите (2.5.8. Сварка, родственные процессы и технологии)",
+      "shortname": "НИДиПН-КР (05.02.10 Сварка)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9326,
+          "fullname": "Власенко Артём Николаевич"
+        },
+        {
+          "id": 17199,
+          "fullname": "Пашков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10620,
+      "fullname": "Государственный экзамен  (05.02.10 Сварка)",
+      "displayname": "Государственный экзамен  (05.02.10 Сварка)",
+      "shortname": "ГосЭк (05.02.10 Сварка)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9326,
+          "fullname": "Власенко Артём Николаевич"
+        },
+        {
+          "id": 17199,
+          "fullname": "Пашков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10621,
+      "fullname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации)  (05.02.10 Сварка)",
+      "displayname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации)  (05.02.10 Сварка)",
+      "shortname": "ПНДобОРПН-КР  (05.02.10 Сварка)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9326,
+          "fullname": "Власенко Артём Николаевич"
+        },
+        {
+          "id": 17199,
+          "fullname": "Пашков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10622,
+      "fullname": "Научно-исследовательская практика аспиранта (05.02.10 Сварка)",
+      "displayname": "Научно-исследовательская практика аспиранта (05.02.10 Сварка)",
+      "shortname": "НИП (05.02.10 Сварка)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9326,
+          "fullname": "Власенко Артём Николаевич"
+        },
+        {
+          "id": 17199,
+          "fullname": "Пашков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10623,
+      "fullname": "Педагогическая практика аспиранта  (05.16.05 ОМД)",
+      "displayname": "Педагогическая практика аспиранта  (05.16.05 ОМД)",
+      "shortname": "ПедПр (05.16.05 ОМД)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9642,
+          "fullname": "Галкин Виктор Иванович"
+        },
+        {
+          "id": 9401,
+          "fullname": "Петров Анатолий Павлович"
+        },
+        {
+          "id": 13454,
+          "fullname": "Соколов Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10624,
+      "fullname": "Научная деятельность, направленная на подготовку диссертации к защите (диссертации)(2.6.4. Обработка металлов давлением)",
+      "displayname": "Научная деятельность, направленная на подготовку диссертации к защите (диссертации)(2.6.4. Обработка металлов давлением)",
+      "shortname": "НИДиПН-КР (05.16.05 ОМД)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13454,
+          "fullname": "Соколов Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10625,
+      "fullname": "Государственный экзамен аспиранта (05.16.05 ОМД)",
+      "displayname": "Государственный экзамен аспиранта (05.16.05 ОМД)",
+      "shortname": "ГосЭк (05.16.05 ОМД)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13454,
+          "fullname": "Соколов Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10626,
+      "fullname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации) (05.16.05 ОМД)",
+      "displayname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации) (05.16.05 ОМД)",
+      "shortname": "ПНДобОРПНК-Р (05.16.05 ОМД)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13454,
+          "fullname": "Соколов Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10627,
+      "fullname": "Научно-исследовательская практика  (05.16.05 ОМД) ",
+      "displayname": "Научно-исследовательская практика  (05.16.05 ОМД) ",
+      "shortname": "НИП (05.16.05 ОМД)",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13454,
+          "fullname": "Соколов Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14215,
+      "fullname": "Подготовка публикации и (или) заявок на патенты на изобретения, полезные модели, и т.д., предусмотренных абзацем 4 п.5 ФГТ",
+      "displayname": "Подготовка публикации и (или) заявок на патенты на изобретения, полезные модели, и т.д., предусмотренных абзацем 4 п.5 ФГТ",
+      "shortname": "ПодПубл",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14216,
+      "fullname": "Научная деятельность, направленная на подготовку диссертации к защите (2.6.3. Литейное производство)",
+      "displayname": "Научная деятельность, направленная на подготовку диссертации к защите (2.6.3. Литейное производство)",
+      "shortname": "НаучДеятЛитье",
+      "categoryid": 177,
+      "categoryname": "Аспирантура",
+      "sortorder": 3910001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

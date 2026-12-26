@@ -1,0 +1,52 @@
+{
+  "courses": [
+    {
+      "id": 7368,
+      "fullname": "УиЭК 7 семестр",
+      "displayname": "УиЭК 7 семестр",
+      "shortname": "УиЭК 7с ВУС-042600",
+      "categoryid": 548,
+      "categoryname": "7 семестр",
+      "sortorder": 5640001,
+      "summary": "<p><span>Курс предназначен для студентов обучающихся в ВУЦ по специальности 042600.</span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ТОР.png",
+          "filepath": "/",
+          "filesize": 553194,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/307163/course/overviewfiles/%D0%A2%D0%9E%D0%A0.png",
+          "timemodified": 1605373159,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 55382,
+          "fullname": "Бондаренко Алексей Михайлович"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 61408,
+          "fullname": "Чалкин Дмитрий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

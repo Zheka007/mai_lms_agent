@@ -1,0 +1,244 @@
+{
+  "courses": [
+    {
+      "id": 6119,
+      "fullname": "Научный семинар по авиастроению",
+      "displayname": "Научный семинар по авиастроению",
+      "shortname": "Научный семинар по авиастроению 306",
+      "categoryid": 603,
+      "categoryname": "Магистратура",
+      "sortorder": 2080009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15191,
+          "fullname": "Анисимова Татьяна Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8368,
+      "fullname": "Авиационный автоматизированный электропривод и следящие системы",
+      "displayname": "Авиационный автоматизированный электропривод и следящие системы",
+      "shortname": "Авиационный автоматизированный электропривод и следящие системы",
+      "categoryid": 603,
+      "categoryname": "Магистратура",
+      "sortorder": 2080008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56402,
+          "fullname": "Чекин Андрей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8375,
+      "fullname": "Методы и средства бесконтактной защиты систем распределения электроэнергии",
+      "displayname": "Методы и средства бесконтактной защиты систем распределения электроэнергии",
+      "shortname": "Методы и средства бесконтактной защиты систем распределения электроэнергии",
+      "categoryid": 603,
+      "categoryname": "Магистратура",
+      "sortorder": 2080007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15195,
+          "fullname": "Машуков Евгений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8377,
+      "fullname": "Моделирование устройств авиационного электрооборудования",
+      "displayname": "Моделирование устройств авиационного электрооборудования",
+      "shortname": "Моделирование устройств авиационного электрооборудования",
+      "categoryid": 603,
+      "categoryname": "Магистратура",
+      "sortorder": 2080006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15193,
+          "fullname": "Крючков Василий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8381,
+      "fullname": "Практика по математическому моделированию",
+      "displayname": "Практика по математическому моделированию",
+      "shortname": "Практика по математическому моделированию",
+      "categoryid": 603,
+      "categoryname": "Магистратура",
+      "sortorder": 2080005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15192,
+          "fullname": "Данилина Анастасия Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8382,
+      "fullname": "Разработка проектно-конструкторской документации",
+      "displayname": "Разработка проектно-конструкторской документации",
+      "shortname": "Разработка проектно-конструкторской документации",
+      "categoryid": 603,
+      "categoryname": "Магистратура",
+      "sortorder": 2080004,
+      "summary": "<p>Курс \"Разработка проектно-конструкторской документации\" посвящен изучению требований и получению навыков по разработке комплектов конструкторских документов на изделия авиационного электрооборудования.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ЕСКД.png",
+          "filepath": "/",
+          "filesize": 217558,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/463712/course/overviewfiles/%D0%95%D0%A1%D0%9A%D0%94.png",
+          "timemodified": 1608402753,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15192,
+          "fullname": "Данилина Анастасия Николаевна"
+        },
+        {
+          "id": 15191,
+          "fullname": "Анисимова Татьяна Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8383,
+      "fullname": "Современные проблемы комплексной миниатюризации силовых преобразовательных устройств",
+      "displayname": "Современные проблемы комплексной миниатюризации силовых преобразовательных устройств",
+      "shortname": "Современные проблемы комплексной миниатюризации силовых преобразовательных устройств",
+      "categoryid": 603,
+      "categoryname": "Магистратура",
+      "sortorder": 2080003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15245,
+          "fullname": "Иванов Николай Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14757,
+      "fullname": "Теория, расчет и проектирование электрических машин",
+      "displayname": "Теория, расчет и проектирование электрических машин",
+      "shortname": "ЭМ ПИШ",
+      "categoryid": 603,
+      "categoryname": "Магистратура",
+      "sortorder": 2080002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15240,
+          "fullname": "Дежин Дмитрий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14769,
+      "fullname": "Устройства накопления, передачи и преобразования электрической энергии",
+      "displayname": "Устройства накопления, передачи и преобразования электрической энергии",
+      "shortname": "Электроэнергетика",
+      "categoryid": 603,
+      "categoryname": "Магистратура",
+      "sortorder": 2080001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15254,
+          "fullname": "Пенкин Владимир Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

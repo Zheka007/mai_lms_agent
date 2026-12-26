@@ -1,0 +1,2580 @@
+{
+  "courses": [
+    {
+      "id": 4824,
+      "fullname": "Управление затратами",
+      "displayname": "Управление затратами",
+      "shortname": "Упрзатратами",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15463,
+          "fullname": "Генова Анна Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4826,
+      "fullname": "Мотивация и стимулирование трудовой деятельности",
+      "displayname": "Мотивация и стимулирование трудовой деятельности",
+      "shortname": "Мотивистимул",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4829,
+      "fullname": "Экономика отрасли",
+      "displayname": "Экономика отрасли",
+      "shortname": "ЭкономОтрасли",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        },
+        {
+          "id": 56339,
+          "fullname": "Гуськов Сергей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk",
+        "category"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1584392400,
+      "enddate": 0,
+      "maxbytes": 0,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 4953,
+      "fullname": "Учёт  и анализ. Финансовый учёт",
+      "displayname": "Учёт  и анализ. Финансовый учёт",
+      "shortname": "Учет.ФинУчет",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        },
+        {
+          "id": 17271,
+          "fullname": "Скачко Галина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4954,
+      "fullname": "Экономика и организация промышленности",
+      "displayname": "Экономика и организация промышленности",
+      "shortname": "Экономика и ОП",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 15472,
+          "fullname": "Михайловская Наталья Михайловна"
+        },
+        {
+          "id": 15478,
+          "fullname": "Суркова Екатерина Валерьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        },
+        {
+          "id": 56339,
+          "fullname": "Гуськов Сергей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4957,
+      "fullname": "Экономика предприятия. Лекции",
+      "displayname": "Экономика предприятия. Лекции",
+      "shortname": "Эконом Предприятия",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4965,
+      "fullname": "Теория статистики",
+      "displayname": "Теория статистики",
+      "shortname": "ТеорСтат",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15471,
+          "fullname": "Малютина Ольга Александровна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4968,
+      "fullname": "Ценообразование",
+      "displayname": "Ценообразование",
+      "shortname": "Ценообр-е",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15476,
+          "fullname": "Сахарова Нина Флоровна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk",
+        "category"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1662026400,
+      "enddate": 1674644400,
+      "maxbytes": 0,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 1,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 4,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 4971,
+      "fullname": "Управленческий анализ и диагностика финансово-хозяйственной деятельности фирмы",
+      "displayname": "Управленческий анализ и диагностика финансово-хозяйственной деятельности фирмы",
+      "shortname": "Упр анализ и диагн-ка",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "b2f8c89e05e72e370278d49e95c1d1db.jpg",
+          "filepath": "/",
+          "filesize": 357581,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/188437/course/overviewfiles/b2f8c89e05e72e370278d49e95c1d1db.jpg",
+          "timemodified": 1698060730,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70241,
+          "fullname": "Болдычева Алла Григорьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4975,
+      "fullname": "Практикум по экономике фирмы",
+      "displayname": "Практикум по экономике фирмы",
+      "shortname": "Практикум по ЭФ",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk",
+        "category"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1584392400,
+      "enddate": 1616101200,
+      "maxbytes": 134217728,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 4979,
+      "fullname": "Преддипломный курс",
+      "displayname": "Преддипломный курс",
+      "shortname": "ПреддиплКурс",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4985,
+      "fullname": "Отчетность организации: бухгалтерская, налоговая и статистическая",
+      "displayname": "Отчетность организации: бухгалтерская, налоговая и статистическая",
+      "shortname": "Отчетность организации",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720030,
+      "summary": "<p></p><p></p><p></p><p>Дисциплина <u>Отчетность организации:\nбухгалтерская, налоговая и статистическая</u> является частью <u>Блока 1\nДисциплины</u>  дисциплин подготовки\nстудентов по направлению подготовки <u>38.03.01 Экономика.</u> Дисциплина\nреализуется на <u>5 институте «Московский авиационного института (национального\nисследовательского университета)»</u> кафедрой (кафедрами) <u>502</u>.</p>\n\n<p>Дисциплина нацелена на формирование следующих\nкомпетенций: <a></a><u>ПК-1 ,ДПК-13</u>.</p>\n\n<p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a><u>нормативным регулированием\nотчетности организации,  особенностями\nформирования и представления основных форм бухгалтерской, налоговой и\nстатистической отчетности организации, а также ответственностью за нарушение\nправил формирования и представления отчетности.</u></p>\n\n<p>Преподавание дисциплины предусматривает следующие\nформы организации учебного процесса: <a></a><u>Лекция,\nПрактическое занятие, Лабораторная работа</u>.<i></i></p>\n\n<p>Программой дисциплины предусмотрены следующие\nвиды контроля: <a></a>промежуточная аттестация в\nформе <u>Экзамен (4 семестр)</u>.<u></u></p>\n\n<p>Общая трудоемкость освоения дисциплины составляет\n<u>4</u> зачетных единиц, <u>144</u> часов. Программой дисциплины предусмотрены\nлекционные (<u>24</u> часов), практические (<u>24</u> часов), лабораторные (<u>20</u>\nчасов) занятия и (<u>40</u> часов) самостоятельной работы студента. <a></a></p>\n\n<br clear=\"all\" /><br /><p></p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15463,
+          "fullname": "Генова Анна Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        },
+        {
+          "id": 41013,
+          "fullname": "Костина Алина Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4986,
+      "fullname": "Управленческий учет",
+      "displayname": "Управленческий учет",
+      "shortname": "Упр.учет",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "eb99df98ba461dad968170d813424319.jpg",
+          "filepath": "/",
+          "filesize": 194035,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/188616/course/overviewfiles/eb99df98ba461dad968170d813424319.jpg",
+          "timemodified": 1741257955,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15463,
+          "fullname": "Генова Анна Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4987,
+      "fullname": "Корпоративная экономика и управление",
+      "displayname": "Корпоративная экономика и управление",
+      "shortname": "КорпЭкономика",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15469,
+          "fullname": "Лапенков Владимир Иванович"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4988,
+      "fullname": "Логистика",
+      "displayname": "Логистика",
+      "shortname": "Лог",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56340,
+          "fullname": "Тиньков Сергей Анатольевич"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4990,
+      "fullname": "Анализ и диагностика ФХД",
+      "displayname": "Анализ и диагностика ФХД",
+      "shortname": "АнализДиагнФХД",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17272,
+          "fullname": "Углова Лидия Алексеевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk",
+        "category"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1584392400,
+      "enddate": 1616101200,
+      "maxbytes": 134217728,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 4993,
+      "fullname": "Финансовый анализ",
+      "displayname": "Финансовый анализ",
+      "shortname": "Учет.ФинАнализ",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17272,
+          "fullname": "Углова Лидия Алексеевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk",
+        "category"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1584392400,
+      "enddate": 1616101200,
+      "maxbytes": 0,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 4995,
+      "fullname": "Основы оценки стоимости бизнеса",
+      "displayname": "Основы оценки стоимости бизнеса",
+      "shortname": "ООСБ",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56341,
+          "fullname": "Крутькова Светлана Анатольевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4996,
+      "fullname": "Налогообложение",
+      "displayname": "Налогообложение",
+      "shortname": "Налог-ение",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15468,
+          "fullname": "Клоницкая Анна Юрьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk",
+        "category"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1584392400,
+      "enddate": 1616101200,
+      "maxbytes": 134217728,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 4997,
+      "fullname": "Практикум по применению налогового законодательства",
+      "displayname": "Практикум по применению налогового законодательства",
+      "shortname": "Практикум по налогам",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15468,
+          "fullname": "Клоницкая Анна Юрьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "guest",
+        "self",
+        "itk",
+        "manual",
+        "category"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1584392400,
+      "enddate": 1616101200,
+      "maxbytes": 134217728,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 4998,
+      "fullname": "Управленческий учет",
+      "displayname": "Управленческий учет",
+      "shortname": "УправлУчет",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15468,
+          "fullname": "Клоницкая Анна Юрьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4999,
+      "fullname": "Финансовый учёт ",
+      "displayname": "Финансовый учёт ",
+      "shortname": "БухФинУчет",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15477,
+          "fullname": "Старкова Мария Михайловна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5000,
+      "fullname": "Бухгалтерский учет. М5О-401С-16",
+      "displayname": "Бухгалтерский учет. М5О-401С-16",
+      "shortname": "БухУчЁт",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5175,
+      "fullname": "Экономика отрасли",
+      "displayname": "Экономика отрасли",
+      "shortname": "ЭкономОтр2",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5179,
+      "fullname": "Экономика предприятия. ПЗ",
+      "displayname": "Экономика предприятия. ПЗ",
+      "shortname": "ЭкономПред2",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5180,
+      "fullname": "Экономика отрасли",
+      "displayname": "Экономика отрасли",
+      "shortname": "ЭкономОтрасл3",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk",
+        "category"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1584392400,
+      "enddate": 1616187600,
+      "maxbytes": 134217728,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 5181,
+      "fullname": "Теория статистики",
+      "displayname": "Теория статистики",
+      "shortname": "ТеорСтат2",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 29706,
+          "fullname": "Кузнецов Андрей Геннадьевич"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5633,
+      "fullname": "Экономика предприятия. ПЗ",
+      "displayname": "Экономика предприятия. ПЗ",
+      "shortname": "ПЗЭкономпред",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15468,
+          "fullname": "Клоницкая Анна Юрьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk",
+        "category"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1584738000,
+      "enddate": 1616274000,
+      "maxbytes": 134217728,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 5634,
+      "fullname": "Экономика предприятия. ПЗ.  Кузнецов",
+      "displayname": "Экономика предприятия. ПЗ.  Кузнецов",
+      "shortname": "ПЗЭкономПред2",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 29706,
+          "fullname": "Кузнецов Андрей Геннадьевич"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6731,
+      "fullname": "Экономика предприятия. ПЗ - Чайка Н.К.",
+      "displayname": "Экономика предприятия. ПЗ - Чайка Н.К.",
+      "shortname": "ПЗ Чайка",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6987,
+      "fullname": "Экономика предприятия (заочники) гр.  М5З-102Бк-19, М5З-103Бк-19,  М5З-104Бк-19,  М5З-106Бк-19 ",
+      "displayname": "Экономика предприятия (заочники) гр.  М5З-102Бк-19, М5З-103Бк-19,  М5З-104Бк-19,  М5З-106Бк-19 ",
+      "shortname": "ЭкономПредЗаочники",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 29706,
+          "fullname": "Кузнецов Андрей Геннадьевич"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 8008,
+      "fullname": "Учебная практика",
+      "displayname": "Учебная практика",
+      "shortname": "Практика1",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 15478,
+          "fullname": "Суркова Екатерина Валерьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 8009,
+      "fullname": "Производственна практика 1",
+      "displayname": "Производственна практика 1",
+      "shortname": "Практика2курс",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70241,
+          "fullname": "Болдычева Алла Григорьевна"
+        },
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 8010,
+      "fullname": "Производственная практика 2",
+      "displayname": "Производственная практика 2",
+      "shortname": "Практика3курс",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70241,
+          "fullname": "Болдычева Алла Григорьевна"
+        },
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 8149,
+      "fullname": "Экономика радиопромышленности",
+      "displayname": "Экономика радиопромышленности",
+      "shortname": "Эконрадиопром",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15464,
+          "fullname": "Гусарова Юлия Валерьевна"
+        },
+        {
+          "id": 15467,
+          "fullname": "Иванисов Владимир Юрьевич"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        },
+        {
+          "id": 63480,
+          "fullname": "Анохин Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9356,
+      "fullname": "Экономика и организация наукоёмких производств",
+      "displayname": "Экономика и организация наукоёмких производств",
+      "shortname": "Экономика и организация наукоёмких производств",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9357,
+      "fullname": "Экономика НИОКР",
+      "displayname": "Экономика НИОКР",
+      "shortname": "Экономика НИОКР",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9767,
+      "fullname": "Мировая экономика",
+      "displayname": "Мировая экономика",
+      "shortname": "Мировая экономика",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Рисунок1.jpg",
+          "filepath": "/",
+          "filesize": 391350,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/497393/course/overviewfiles/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA1.jpg",
+          "timemodified": 1698060028,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70241,
+          "fullname": "Болдычева Алла Григорьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9768,
+      "fullname": "Системы оплаты и стимулирование труда",
+      "displayname": "Системы оплаты и стимулирование труда",
+      "shortname": "Системы оплаты и стимулирование труда",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9769,
+      "fullname": "Стимулирование и мотивация труда",
+      "displayname": "Стимулирование и мотивация труда",
+      "shortname": "Стимулирование и мотивация труда",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9770,
+      "fullname": "Налоговое планирование на предприятии",
+      "displayname": "Налоговое планирование на предприятии",
+      "shortname": "Налоговое планирование на предприятии",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15468,
+          "fullname": "Клоницкая Анна Юрьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9771,
+      "fullname": "Налогообложение в антикризисном управлении",
+      "displayname": "Налогообложение в антикризисном управлении",
+      "shortname": "Налогообложение в антикризисном управлении",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15468,
+          "fullname": "Клоницкая Анна Юрьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 10037,
+      "fullname": "-",
+      "displayname": "-",
+      "shortname": "-",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 11174,
+      "fullname": "Заседания кафедры 502",
+      "displayname": "Заседания кафедры 502",
+      "shortname": "Заседания кафедры 502",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        },
+        {
+          "id": 15463,
+          "fullname": "Генова Анна Николаевна"
+        },
+        {
+          "id": 33330,
+          "fullname": "Григорова Карина Анатольевна"
+        },
+        {
+          "id": 56339,
+          "fullname": "Гуськов Сергей Викторович"
+        },
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 15467,
+          "fullname": "Иванисов Владимир Юрьевич"
+        },
+        {
+          "id": 15468,
+          "fullname": "Клоницкая Анна Юрьевна"
+        },
+        {
+          "id": 41013,
+          "fullname": "Костина Алина Сергеевна"
+        },
+        {
+          "id": 56341,
+          "fullname": "Крутькова Светлана Анатольевна"
+        },
+        {
+          "id": 15469,
+          "fullname": "Лапенков Владимир Иванович"
+        },
+        {
+          "id": 23397,
+          "fullname": "Лошакова Анастасия Андреевна"
+        },
+        {
+          "id": 15471,
+          "fullname": "Малютина Ольга Александровна"
+        },
+        {
+          "id": 15472,
+          "fullname": "Михайловская Наталья Михайловна"
+        },
+        {
+          "id": 17271,
+          "fullname": "Скачко Галина Александровна"
+        },
+        {
+          "id": 56340,
+          "fullname": "Тиньков Сергей Анатольевич"
+        },
+        {
+          "id": 17272,
+          "fullname": "Углова Лидия Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12504,
+      "fullname": "Резерв",
+      "displayname": "Резерв",
+      "shortname": "Дополнительный",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12697,
+      "fullname": "Аудит",
+      "displayname": "Аудит",
+      "shortname": "АУСкачко",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17271,
+          "fullname": "Скачко Галина Александровна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12876,
+      "fullname": "Основы цифровой экономики",
+      "displayname": "Основы цифровой экономики",
+      "shortname": "Основы цифровой экономики",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "maxresdefault.jpg",
+          "filepath": "/",
+          "filesize": 119777,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/715982/course/overviewfiles/maxresdefault.jpg",
+          "timemodified": 1698060492,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70241,
+          "fullname": "Болдычева Алла Григорьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12877,
+      "fullname": "Основы налогообложения",
+      "displayname": "Основы налогообложения",
+      "shortname": "Основы налогообложения",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "5.jpg",
+          "filepath": "/",
+          "filesize": 150124,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/716006/course/overviewfiles/5.jpg",
+          "timemodified": 1698060909,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70241,
+          "fullname": "Болдычева Алла Григорьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12878,
+      "fullname": "Налоговая безопасность юридических лиц",
+      "displayname": "Налоговая безопасность юридических лиц",
+      "shortname": "Налоговая безопасность юридических лиц",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "blokirovka_scheta_IFNS_uvedomlenie_ot_banka.jpg",
+          "filepath": "/",
+          "filesize": 546406,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/716057/course/overviewfiles/blokirovka_scheta_IFNS_uvedomlenie_ot_banka.jpg",
+          "timemodified": 1698061111,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70241,
+          "fullname": "Болдычева Алла Григорьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12879,
+      "fullname": "Экономическое управление предприятием",
+      "displayname": "Экономическое управление предприятием",
+      "shortname": "Экономическое управление предприятием",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15474,
+          "fullname": "Прозорова Валентина Сергеевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12880,
+      "fullname": "Основы рынка ценных бумаг",
+      "displayname": "Основы рынка ценных бумаг",
+      "shortname": "Основы рынка ценных бумаг",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16363,
+          "fullname": "Сивоплясова Светлана Юрьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12953,
+      "fullname": "Кросс-культурные коммуникации в управлении персоналом",
+      "displayname": "Кросс-культурные коммуникации в управлении персоналом",
+      "shortname": "Кросс-культурные коммуникации в управлении персоналом",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 30140,
+          "fullname": "Просвирина Наталья Викторовна"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 13785,
+      "fullname": "Основы предпринимательства и практических навыков ведения бизнеса",
+      "displayname": "Основы предпринимательства и практических навыков ведения бизнеса",
+      "shortname": "Основы предпринимательства ДПО",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70241,
+          "fullname": "Болдычева Алла Григорьевна"
+        },
+        {
+          "id": 15423,
+          "fullname": "Буланцева Любовь Васильевна"
+        },
+        {
+          "id": 15463,
+          "fullname": "Генова Анна Николаевна"
+        },
+        {
+          "id": 41013,
+          "fullname": "Костина Алина Сергеевна"
+        },
+        {
+          "id": 29706,
+          "fullname": "Кузнецов Андрей Геннадьевич"
+        },
+        {
+          "id": 23397,
+          "fullname": "Лошакова Анастасия Андреевна"
+        },
+        {
+          "id": 17271,
+          "fullname": "Скачко Галина Александровна"
+        },
+        {
+          "id": 56340,
+          "fullname": "Тиньков Сергей Анатольевич"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14102,
+      "fullname": "ДПО кафедры 502: \"Учетчик\", \"Статистик\"",
+      "displayname": "ДПО кафедры 502: \"Учетчик\", \"Статистик\"",
+      "shortname": "Учетчик, Статистик",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15422,
+          "fullname": "Бокарева Людмила Аркадьевна"
+        },
+        {
+          "id": 70241,
+          "fullname": "Болдычева Алла Григорьевна"
+        },
+        {
+          "id": 15463,
+          "fullname": "Генова Анна Николаевна"
+        },
+        {
+          "id": 41013,
+          "fullname": "Костина Алина Сергеевна"
+        },
+        {
+          "id": 29706,
+          "fullname": "Кузнецов Андрей Геннадьевич"
+        },
+        {
+          "id": 15573,
+          "fullname": "Москвичева Наталья Валерьевна"
+        },
+        {
+          "id": 15475,
+          "fullname": "Райкова Юлия Михайловна"
+        },
+        {
+          "id": 15477,
+          "fullname": "Старкова Мария Михайловна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14891,
+      "fullname": "Бюджетирование предприятия",
+      "displayname": "Бюджетирование предприятия",
+      "shortname": "БП 4 курс Генова А.Н.",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "f1d2c0c5672d412481074af7c98ea4030f8a6a9020b77fab3fa92b94148730cf.jpg",
+          "filepath": "/",
+          "filesize": 157579,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1014348/course/overviewfiles/f1d2c0c5672d412481074af7c98ea4030f8a6a9020b77fab3fa92b94148730cf.jpg",
+          "timemodified": 1726842711,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15463,
+          "fullname": "Генова Анна Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15442,
+      "fullname": "Экономика и организация производства продукта",
+      "displayname": "Экономика и организация производства продукта",
+      "shortname": "ВК ФХДП",
+      "categoryid": 326,
+      "categoryname": "Кафедра 502 «Экономика промышленности: учет, анализ и аудит»",
+      "sortorder": 2720001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "фхдп.jpg",
+          "filepath": "/",
+          "filesize": 71508,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1149418/course/overviewfiles/%D1%84%D1%85%D0%B4%D0%BF.jpg",
+          "timemodified": 1764414582,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 92924,
+          "fullname": "Нетреба Элина Анатольевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

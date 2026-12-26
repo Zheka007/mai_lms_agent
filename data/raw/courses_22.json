@@ -1,0 +1,135 @@
+{
+  "courses": [
+    {
+      "id": 3439,
+      "fullname": "Студентам и преподавателям заочного обучения кафедры 316",
+      "displayname": "Студентам и преподавателям заочного обучения кафедры 316",
+      "shortname": "СиПЗО316",
+      "categoryid": 22,
+      "categoryname": "Кафедра 316 «Системное моделирование и автоматизированное проектирование»",
+      "sortorder": 2230004,
+      "summary": "<p>В данном разделе системы электронного обучения располагается форум для обсуждения вопросов, связанных с обучением и сдачей сессии студентами заочного обучения кафедры 316. Здесь обсуждаются переносы занятий и другие вопросы заочного обучения.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13206,
+          "fullname": "Каверная Ирина Николаевна"
+        },
+        {
+          "id": 10763,
+          "fullname": "Квашнин Владимир Михайлович"
+        },
+        {
+          "id": 26,
+          "fullname": "Хорошко Леонид Леонидович"
+        },
+        {
+          "id": 10997,
+          "fullname": "Костыкова Ольга Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest"
+      ]
+    },
+    {
+      "id": 4474,
+      "fullname": "Студентам и преподавателям очного обучения кафедры 316",
+      "displayname": "Студентам и преподавателям очного обучения кафедры 316",
+      "shortname": "СиПОО316",
+      "categoryid": 22,
+      "categoryname": "Кафедра 316 «Системное моделирование и автоматизированное проектирование»",
+      "sortorder": 2230003,
+      "summary": "<p></p><p>В данном разделе системы электронного обучения располагается форум \nдля обсуждения вопросов, связанных с обучением и сдачей сессии \nстудентами очного обучения кафедры 316. Здесь обсуждаются переносы \nзанятий и другие вопросы очного обучения.</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10997,
+          "fullname": "Костыкова Ольга Сергеевна"
+        },
+        {
+          "id": 26,
+          "fullname": "Хорошко Леонид Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12089,
+      "fullname": "Кандидатский экзамен 05.13.18",
+      "displayname": "Кандидатский экзамен 05.13.18",
+      "shortname": "316_КЭ_05.13.18",
+      "categoryid": 22,
+      "categoryname": "Кафедра 316 «Системное моделирование и автоматизированное проектирование»",
+      "sortorder": 2230002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "smiap-head (2).png",
+          "filepath": "/",
+          "filesize": 69376,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/654968/course/overviewfiles/smiap-head%20%282%29.png",
+          "timemodified": 1625011411,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13178,
+      "fullname": "Кафедра №316",
+      "displayname": "Кафедра №316",
+      "shortname": "ЗК316",
+      "categoryid": 22,
+      "categoryname": "Кафедра 316 «Системное моделирование и автоматизированное проектирование»",
+      "sortorder": 2230001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "СМиАП.png",
+          "filepath": "/",
+          "filesize": 34406,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/741058/course/overviewfiles/%D0%A1%D0%9C%D0%B8%D0%90%D0%9F.png",
+          "timemodified": 1644239576,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 26,
+          "fullname": "Хорошко Леонид Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

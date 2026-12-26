@@ -1,0 +1,74 @@
+{
+  "courses": [
+    {
+      "id": 7374,
+      "fullname": "Тактика подразделений ПВО 042600 7 семестр(офицеры запаса)",
+      "displayname": "Тактика подразделений ПВО 042600 7 семестр(офицеры запаса)",
+      "shortname": "Тактика подразделений ПВО 042600 7 семестр(офицеры запаса)",
+      "categoryid": 571,
+      "categoryname": "7 семестр",
+      "sortorder": 5470002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56611,
+          "fullname": "Кабешов Андрей Владимирович"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12737,
+      "fullname": "Стрельба и боевая работа 7 семестр 042600 (офицеры запаса)",
+      "displayname": "Стрельба и боевая работа 7 семестр 042600 (офицеры запаса)",
+      "shortname": "Стрельба и боевая работа 7 семестр 042600 (офицеры запаса)",
+      "categoryid": 571,
+      "categoryname": "7 семестр",
+      "sortorder": 5470001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 61408,
+          "fullname": "Чалкин Дмитрий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

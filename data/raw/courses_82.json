@@ -1,0 +1,795 @@
+{
+  "courses": [
+    {
+      "id": 480,
+      "fullname": "Экспертные системы",
+      "displayname": "Экспертные системы",
+      "shortname": "ЭС",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310010,
+      "summary": "Дисциплина \"Экспертные системы\"<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9408,
+          "fullname": "Пилишкин Владимир Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 481,
+      "fullname": "Жизненный цикл изделий и управление качеством",
+      "displayname": "Жизненный цикл изделий и управление качеством",
+      "shortname": "ЖЦИиУК",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310021,
+      "summary": "<br /><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 483,
+      "fullname": "Вычислительные системы",
+      "displayname": "Вычислительные системы",
+      "shortname": "ВС ТИЭ",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310006,
+      "summary": "Дисциплина \"Вычислительные системы\": введение в дисциплину; принципы построения параллельных<br />\nвычислительных систем; моделирование и анализ параллельных вычислений; принципы<br />\nразработки параллельных алгоритмов и программ ; параллельные численные<br />\nалгоритмы для решения типовых задач вычислительной математики; системы<br />\nразработки параллельных программ<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 77873,
+          "fullname": "Илюхина Светлана Сергеевна"
+        },
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 16756,
+          "fullname": "Питомиц Евгений Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 484,
+      "fullname": "Технологии разработки программного обеспечения",
+      "displayname": "Технологии разработки программного обеспечения",
+      "shortname": "ТРПО ТИЭ",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310011,
+      "summary": "Дисциплина \"Технологии разработки программного обеспечения\": технологии объектно-ориентированного анализа и проектирования информационных систем; электронные средства для работы с языком UML и<br />\nпостроению диаграмм; основные элементы языка UML, отношения между элементами; диаграммы<br />\nвариантов использования, диаграммы компонентов; диаграммы классов, диаграммы<br />\nобъектов; диаграммы развертывания, диаграммы состояний; диаграммы<br />\nпоследовательности, диаграммы действий; мультипарадигменное проектирование; паттерны<br />\nпроектирования<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        },
+        {
+          "id": 16758,
+          "fullname": "Яковлев Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 486,
+      "fullname": "Проектирование автоматизированных систем",
+      "displayname": "Проектирование автоматизированных систем",
+      "shortname": "Проектирование АС (ИЛА)",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310005,
+      "summary": "<br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 13516,
+          "fullname": "Ртищев Алексей Викторович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 489,
+      "fullname": "Системный анализ и синтез автоматизированных систем",
+      "displayname": "Системный анализ и синтез автоматизированных систем",
+      "shortname": "САиСИИСиСУ 4 М ИЛА",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310009,
+      "summary": "Дисциплина \"Системный анализ и синтез автоматизированных систем: история, предмет, цели системного анализа; базовые концепции<br />\nанализа систем; информация: ее типы, классы, методы актуализации; проблемы<br />\nуправления системой; информационные системы; моделирование систем; модели<br />\nпредставления и формализации знаний; технологии проектирования анализа систем<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 77873,
+          "fullname": "Илюхина Светлана Сергеевна"
+        },
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 11566,
+          "fullname": "Кириллин Андрей Викторович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 545,
+      "fullname": " Пересдача \"Проектирование и сопровождение баз данных\"",
+      "displayname": " Пересдача \"Проектирование и сопровождение баз данных\"",
+      "shortname": "ПиСБД ТИЭ пересдача",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310024,
+      "summary": "<span style=\"font-size:12.5pt;line-height:120%;font-family:'trebuchet ms', sans-serif;\"><br /></span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16747,
+          "fullname": "Белкин Андрей Андреевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 587,
+      "fullname": "Современные проблемы системного анализа и управления (6)",
+      "displayname": "Современные проблемы системного анализа и управления (6)",
+      "shortname": "СПСАиУ 6 М К",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310018,
+      "summary": "<span style=\"line-height:120%;\">Дисциплина \"</span><span style=\"line-height:20px;\">Современные проблемы системного анализа и управления\" (6 з.е.): </span>системный подход; методы нечеткой логики; распознавание<br />\nобразов; кластерный анализ; эволюционные вычисления; системы массового<br />\nобслуживания; фракталы; синергетические процессы; нейросетевые технологии<br />\nобработки информации; методы вейвлет-анализа сигналов; системы реального<br />\nвремени; сети Петри; UML-технология разработки ПО<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 591,
+      "fullname": "Методы оптимизации и принятия решений",
+      "displayname": "Методы оптимизации и принятия решений",
+      "shortname": "ТИЭ МОиПР ",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310017,
+      "summary": "<br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17177,
+          "fullname": "Смирнов Николай Яковлевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 592,
+      "fullname": "Системы реального времени (3)",
+      "displayname": "Системы реального времени (3)",
+      "shortname": "СРВ 3 М К",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310016,
+      "summary": "<span style=\"line-height:120%;\">Дисциплина \"</span><span style=\"line-height:20px;\">Системы реального времени</span><span style=\"line-height:120%;\">\" (3 з.е.): </span>особенности систем реального времени; языки программирования<br />\nреального времени  ; системы управления в<br />\nреальном времени; моделирование вычислительных систем реального времени<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 594,
+      "fullname": "Эргономическое проектирование и экспертиза технических систем",
+      "displayname": "Эргономическое проектирование и экспертиза технических систем",
+      "shortname": "ЭПиЭТС 3 М К",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310015,
+      "summary": "<span style=\"line-height:120%;\">Дисциплина \"</span><span style=\"line-height:20px;\">Эргономическое\nпроектирование и экспертиза технических систем</span><span style=\"line-height:120%;\">\"</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17175,
+          "fullname": "Найченко Михаил Васильевич"
+        },
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 598,
+      "fullname": "Информационно-управляющие системы (3)",
+      "displayname": "Информационно-управляющие системы (3)",
+      "shortname": "ИУС 3 М К",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310014,
+      "summary": "<span style=\"line-height:120%;\">Дисциплина \"</span><span style=\"line-height:20px;\">Информационно-управляющие системы</span><span style=\"line-height:120%;\">\"(3 з.е.): </span>введение в дисциплину; основные классификационные признаки и<br />\nклассификация ИУС; системный подход и последовательность разработки ИУС; декомпозиция<br />\nкомплексной задачи управления, решаемой ИУС; проблема принятия решения в ИУС; формализация<br />\nэлемента принятия решения; особенности ИУС реального времени; обеспечивающие подсистемы<br />\nИУС и их характеристики; проблема адаптации ИУС к области применения; интеллектуализация<br />\nИУС; перспективные информационные технологии проектирования ИУС<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 600,
+      "fullname": "Информационная безопасность",
+      "displayname": "Информационная безопасность",
+      "shortname": "ИБ ТИЭ",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310022,
+      "summary": "<span style=\"line-height:120%;\">Дисциплина \"</span><span style=\"line-height:20px;\">Информационная безопасность</span><span style=\"line-height:120%;\">\"</span><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 601,
+      "fullname": "Системное программное обеспечение (2)",
+      "displayname": "Системное программное обеспечение (2)",
+      "shortname": "СПО 2 М К",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310013,
+      "summary": "<span style=\"font-size:12.5pt;line-height:120%;font-family:'trebuchet ms', sans-serif;\">Дисциплина \"</span><font face=\"trebuchet ms, sans-serif\" size=\"3\"><span style=\"line-height:19.9999980926514px;\">Системное программное обеспечение\" (2 з.е.): </span></font><span style=\"text-align:justify;text-indent:1cm;\">Целью освоения<br />\nдисциплины (модуля) </span><b style=\"text-align:justify;text-indent:1cm;\"><i>Системное программное<br />\nобеспечение </i></b><u style=\"text-align:justify;text-indent:1cm;\">  является</u><span style=\"text-align:justify;text-indent:1cm;\"></span><i style=\"text-align:justify;text-indent:1cm;\"> правильное понимание и<br />\nиспользование современных компьютерных программ, служащих для поддержания<br />\nработоспособности операционной системы.</i><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\">Для достижения поставленной цели при изучении<br />\nдисциплины решаются следующие задачи: изучаются <i>теоретические и практические аспекты функционирования компьютера,<br />\nоперационной системы и служебных программ.<span style=\"color:#FF0000;\"></span></i></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 930,
+      "fullname": "Имитационное моделирование",
+      "displayname": "Имитационное моделирование",
+      "shortname": "ИМ 3 М ИЛА",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310007,
+      "summary": "Дисциплина \"Математическое моделирование в технике\" (3 з.е.): линейное программирование; нелинейное и динамическое<br />\nпрограммирование<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10,
+          "fullname": "Козлова Ольга Васильевна"
+        },
+        {
+          "id": 11,
+          "fullname": "Куликов Сергей Николаевич"
+        },
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 936,
+      "fullname": "Надёжность и отказоустойчивость информационно-измерительных систем",
+      "displayname": "Надёжность и отказоустойчивость информационно-измерительных систем",
+      "shortname": "НиОИИС",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310019,
+      "summary": "Дисциплина \"Надёжность и отказоустойчивость информационно-измерительных систем\"<br /><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70777,
+          "fullname": "Антошина Виктория Михайловна"
+        },
+        {
+          "id": 11566,
+          "fullname": "Кириллин Андрей Викторович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1495,
+      "fullname": "Практика",
+      "displayname": "Практика",
+      "shortname": "П М К",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310012,
+      "summary": "Дисциплина \"Практика\": <span style=\"text-indent:1cm;\">Целями<br />\nпедагогической практики являются:</span><p class=\"MsoNormal\" style=\"margin:2pt 0cm 0.0001pt 27pt;text-align:justify;text-indent:-27pt;\">― знакомство студентов с предметом специальности;</p><p class=\"MsoNormal\" style=\"margin:2pt 0cm 0.0001pt 27pt;text-align:justify;text-indent:-27pt;\">― приобретение начальных профессиональных<br />\nнавыков, знаний и умений. </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 2038,
+      "fullname": "Проектирование и сопровождение баз данных",
+      "displayname": "Проектирование и сопровождение баз данных",
+      "shortname": "ТИЭ ПиС БД ",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310020,
+      "summary": "Проектирование и сопровождение баз данных<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16747,
+          "fullname": "Белкин Андрей Андреевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        },
+        {
+          "id": 30782,
+          "fullname": "Сачков Илья Эдуардович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 2049,
+      "fullname": "Восприятие и обработка информации оператором",
+      "displayname": "Восприятие и обработка информации оператором",
+      "shortname": "ТИЭ ВиОИО ",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 2980,
+      "fullname": "Программно-техническое обеспечение испытательных стендов (5)",
+      "displayname": "Программно-техническое обеспечение испытательных стендов (5)",
+      "shortname": "Программно-техническое обеспечение испытательных стендов",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3605,
+      "fullname": "Информационные технологии",
+      "displayname": "Информационные технологии",
+      "shortname": "ИТ ТИЭ ИВТ",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 11,
+          "fullname": "Куликов Сергей Николаевич"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9419,
+      "fullname": "Эргономический анализ процессов деятельности",
+      "displayname": "Эргономический анализ процессов деятельности",
+      "shortname": "ЭАПД",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310003,
+      "summary": "<p>Эргономический анализ процессов деятельности<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17173,
+          "fullname": "Богданова Ольга Александровна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 12303,
+      "fullname": "Методы моделирвания",
+      "displayname": "Методы моделирвания",
+      "shortname": "ММ 7М",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10,
+          "fullname": "Козлова Ольга Васильевна"
+        },
+        {
+          "id": 43924,
+          "fullname": "Рублева Даяна Бахтияровна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 12455,
+      "fullname": "Интеллектуальные системы",
+      "displayname": "Интеллектуальные системы",
+      "shortname": "ИнтС ТИЭ",
+      "categoryid": 82,
+      "categoryname": "09.04.01.М23 Программа магистратуры \"Интегрированные человеко-машинные системы\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 4310001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9408,
+          "fullname": "Пилишкин Владимир Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

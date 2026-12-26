@@ -1,0 +1,530 @@
+{
+  "courses": [
+    {
+      "id": 11265,
+      "fullname": "Вариационные принципы механики",
+      "displayname": "Вариационные принципы механики",
+      "shortname": "Вариационные принципы механики",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11266,
+      "fullname": "Динамика конструкций",
+      "displayname": "Динамика конструкций",
+      "shortname": "Динамика конструкций",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11267,
+      "fullname": "Динамика композитных конструкций",
+      "displayname": "Динамика композитных конструкций",
+      "shortname": "Динамика композитных конструкций",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11268,
+      "fullname": "Численные методы механики",
+      "displayname": "Численные методы механики",
+      "shortname": "Численные методы механики",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15662,
+          "fullname": "Григорьев Валерий Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11274,
+      "fullname": "Оптимальное проектирование композитных конструкций",
+      "displayname": "Оптимальное проектирование композитных конструкций",
+      "shortname": "Оптимальное проектирование композитных конструкций",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15665,
+          "fullname": "Дудченко Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11275,
+      "fullname": "Оптимальное проектирование конструкций",
+      "displayname": "Оптимальное проектирование конструкций",
+      "shortname": "Оптимальное проектирование конструкций",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15665,
+          "fullname": "Дудченко Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11277,
+      "fullname": "Строительная механика и прочность самолета",
+      "displayname": "Строительная механика и прочность самолета",
+      "shortname": "Строительная механика и прочность самолета",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15667,
+          "fullname": "Зотов Анатолий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11278,
+      "fullname": "Прочность конструкций самолета",
+      "displayname": "Прочность конструкций самолета",
+      "shortname": "Прочность конструкций самолета",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15667,
+          "fullname": "Зотов Анатолий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11282,
+      "fullname": "Основы механики разрушения",
+      "displayname": "Основы механики разрушения",
+      "shortname": "Основы механики разрушения",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15672,
+          "fullname": "Мовчан Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11283,
+      "fullname": "Основы теории пластичности и ползучести",
+      "displayname": "Основы теории пластичности и ползучести",
+      "shortname": "Основы теории пластичности и ползучести",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15672,
+          "fullname": "Мовчан Андрей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11284,
+      "fullname": "Устойчивость композитных конструкций",
+      "displayname": "Устойчивость композитных конструкций",
+      "shortname": "Устойчивость композитных конструкций",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 25008,
+          "fullname": "Маскайкина Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11285,
+      "fullname": "Устойчивость упругих систем",
+      "displayname": "Устойчивость упругих систем",
+      "shortname": "Устойчивость упругих систем",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 25008,
+          "fullname": "Маскайкина Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11286,
+      "fullname": "Прочность конструкций самолета",
+      "displayname": "Прочность конструкций самолета",
+      "shortname": "Прочность конструкций самолета Маскайкина",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 25008,
+          "fullname": "Маскайкина Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11287,
+      "fullname": "Основы прочности конструкций",
+      "displayname": "Основы прочности конструкций",
+      "shortname": "Основы прочности конструкций",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15674,
+          "fullname": "Нерубайло Борис Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11288,
+      "fullname": "Прочность КА",
+      "displayname": "Прочность КА",
+      "shortname": "Прочность КА",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15674,
+          "fullname": "Нерубайло Борис Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11290,
+      "fullname": "Нагрузки на летательные аппараты",
+      "displayname": "Нагрузки на летательные аппараты",
+      "shortname": "Нагрузки на летательные аппараты",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15674,
+          "fullname": "Нерубайло Борис Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11291,
+      "fullname": "Прочность конструкции ЛА",
+      "displayname": "Прочность конструкции ЛА",
+      "shortname": "Прочность конструкции ЛА",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43264,
+          "fullname": "Нагорнов Андрей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11292,
+      "fullname": "Вычислительная механика",
+      "displayname": "Вычислительная механика",
+      "shortname": "Вычислительная механика",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43264,
+          "fullname": "Нагорнов Андрей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11293,
+      "fullname": "Теория упругости",
+      "displayname": "Теория упругости",
+      "shortname": "Теория упругости",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11294,
+      "fullname": "Строительная механика",
+      "displayname": "Строительная механика",
+      "shortname": "Строительная механика Рыбкина",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11295,
+      "fullname": "Инженерные системы компьютерного моделирования",
+      "displayname": "Инженерные системы компьютерного моделирования",
+      "shortname": "Инженерные системы компьютерного моделирования",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15679,
+          "fullname": "Тютюнников Николай Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11297,
+      "fullname": "Теория упругости анизотропных материалов",
+      "displayname": "Теория упругости анизотропных материалов",
+      "shortname": "Теория упругости анизотропных материалов",
+      "categoryid": 574,
+      "categoryname": "Бакалавриат",
+      "sortorder": 3110001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15680,
+          "fullname": "Фирсанов Виктор Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

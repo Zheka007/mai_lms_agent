@@ -1,0 +1,232 @@
+{
+  "courses": [
+    {
+      "id": 5135,
+      "fullname": "Научный семинар по управлению в технических системах ",
+      "displayname": "Научный семинар по управлению в технических системах ",
+      "shortname": "НСпУвТС 301",
+      "categoryid": 482,
+      "categoryname": "Магистратура",
+      "sortorder": 1850009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 15125,
+          "fullname": "Шлеенкин Лев Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5254,
+      "fullname": "Математическое моделирование объектов и систем управления",
+      "displayname": "Математическое моделирование объектов и систем управления",
+      "shortname": "ММОиСУ",
+      "categoryid": 482,
+      "categoryname": "Магистратура",
+      "sortorder": 1850008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5291,
+      "fullname": "Автоматизированное проектирование средств и систем управления ",
+      "displayname": "Автоматизированное проектирование средств и систем управления ",
+      "shortname": "АПСиСУ 301",
+      "categoryid": 482,
+      "categoryname": "Магистратура",
+      "sortorder": 1850007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8519,
+      "fullname": "Компьютерные технологии управления в технических системах",
+      "displayname": "Компьютерные технологии управления в технических системах",
+      "shortname": "Компьютерные технологии управления в технических системах",
+      "categoryid": 482,
+      "categoryname": "Магистратура",
+      "sortorder": 1850006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8524,
+      "fullname": "Микропроцессорные устройства систем контроля и автоматизации",
+      "displayname": "Микропроцессорные устройства систем контроля и автоматизации",
+      "shortname": "Микропроцессорные устройства систем контроля и автоматизации",
+      "categoryid": 482,
+      "categoryname": "Магистратура",
+      "sortorder": 1850005,
+      "summary": "<h4>Магистратура 1 курс</h4><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        },
+        {
+          "id": 15113,
+          "fullname": "Можаев Виктор Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8527,
+      "fullname": "Обработка видеоинформации в системах управления",
+      "displayname": "Обработка видеоинформации в системах управления",
+      "shortname": "Обработка видеоинформации в системах управления",
+      "categoryid": 482,
+      "categoryname": "Магистратура",
+      "sortorder": 1850004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15093,
+          "fullname": "Визильтер Юрий Валентинович"
+        },
+        {
+          "id": 50456,
+          "fullname": "Моржин Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8531,
+      "fullname": "Объектно-ориентированное программирование",
+      "displayname": "Объектно-ориентированное программирование",
+      "shortname": "Объектно-ориентированное программирование 301",
+      "categoryid": 482,
+      "categoryname": "Магистратура",
+      "sortorder": 1850003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8533,
+      "fullname": "Оптические и волоконно-оптические устройства и системы",
+      "displayname": "Оптические и волоконно-оптические устройства и системы",
+      "shortname": "Оптические и волоконно-оптические устройства и системы",
+      "categoryid": 482,
+      "categoryname": "Магистратура",
+      "sortorder": 1850002,
+      "summary": "<p><b>Оптические и\nволоконно-оптические устройства и системы</b><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15102,
+          "fullname": "Казарьян Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8540,
+      "fullname": "Программные комплексы встраиваемых систем",
+      "displayname": "Программные комплексы встраиваемых систем",
+      "shortname": "Программные комплексы встраиваемых систем",
+      "categoryid": 482,
+      "categoryname": "Магистратура",
+      "sortorder": 1850001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

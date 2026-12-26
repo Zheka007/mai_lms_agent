@@ -1,0 +1,565 @@
+{
+  "courses": [
+    {
+      "id": 11979,
+      "fullname": "ИГА бакалавры шаблон",
+      "displayname": "ИГА бакалавры шаблон",
+      "shortname": "Шаблон бакалавры",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14371,
+      "fullname": "ИГА спецВО шаблон",
+      "displayname": "ИГА спецВО шаблон",
+      "shortname": "Шаблон магистры",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14372,
+      "fullname": "ИГА 501 очн бак Менеджмент и маркетинг ЦП",
+      "displayname": "ИГА 501 очн бак Менеджмент и маркетинг ЦП",
+      "shortname": "ИГА 501 очн МиМЦП",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого_501 каф-1.jpg",
+          "filepath": "/",
+          "filesize": 60316,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/972382/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE_501%20%D0%BA%D0%B0%D1%84-1.jpg",
+          "timemodified": 1705648612,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14374,
+      "fullname": "ИГА 501 очн бак Международный менеджмент",
+      "displayname": "ИГА 501 очн бак Международный менеджмент",
+      "shortname": "ИГА 501 очн ММ",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого_501 каф-1.jpg",
+          "filepath": "/",
+          "filesize": 60316,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/972406/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE_501%20%D0%BA%D0%B0%D1%84-1.jpg",
+          "timemodified": 1705649279,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14378,
+      "fullname": "ИГА 515 оч-заочн бак Управление персоналом",
+      "displayname": "ИГА 515 оч-заочн бак Управление персоналом",
+      "shortname": "ИГА 515 вечбак УП",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Лого_512 каф-3.jpg",
+          "filepath": "/",
+          "filesize": 96026,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/972462/course/overviewfiles/%D0%9B%D0%BE%D0%B3%D0%BE_512%20%D0%BA%D0%B0%D1%84-3.jpg",
+          "timemodified": 1768212460,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14381,
+      "fullname": "ИГА 501 очн спецВО Стратегический менеджмент в цифровой среде",
+      "displayname": "ИГА 501 очн спецВО Стратегический менеджмент в цифровой среде",
+      "shortname": "ИГА 501 очн СВО СМвЦС",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого_501 каф-1.jpg",
+          "filepath": "/",
+          "filesize": 60316,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/972507/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE_501%20%D0%BA%D0%B0%D1%84-1.jpg",
+          "timemodified": 1705651946,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14382,
+      "fullname": "ИГА 502 очн бак Экономика фирмы",
+      "displayname": "ИГА 502 очн бак Экономика фирмы",
+      "shortname": "ИГА 502 очн бак ЭФ",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого_502 каф-1.jpg",
+          "filepath": "/",
+          "filesize": 117107,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/972547/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE_502%20%D0%BA%D0%B0%D1%84-1.jpg",
+          "timemodified": 1705653160,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14384,
+      "fullname": "ИГА 502 очн спецВО Экономика и управление на предприятии",
+      "displayname": "ИГА 502 очн спецВО Экономика и управление на предприятии",
+      "shortname": "ИГА 502 очн маг Экономика",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого_502 каф-1.jpg",
+          "filepath": "/",
+          "filesize": 117107,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/972549/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE_502%20%D0%BA%D0%B0%D1%84-1.jpg",
+          "timemodified": 1705653307,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14385,
+      "fullname": "ИГА 505 очн бак Экономика инновационных проектов",
+      "displayname": "ИГА 505 очн бак Экономика инновационных проектов",
+      "shortname": "ИГА 505 очн бак ЭИнП",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Лого_505 каф-1.jpg",
+          "filepath": "/",
+          "filesize": 82111,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/972550/course/overviewfiles/%D0%9B%D0%BE%D0%B3%D0%BE_505%20%D0%BA%D0%B0%D1%84-1.jpg",
+          "timemodified": 1705653476,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14386,
+      "fullname": "ИГА 505 очн бак Управление проектами",
+      "displayname": "ИГА 505 очн бак Управление проектами",
+      "shortname": "ИГА 505 очн бак УП",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Лого_505 каф-1.jpg",
+          "filepath": "/",
+          "filesize": 82111,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/972551/course/overviewfiles/%D0%9B%D0%BE%D0%B3%D0%BE_505%20%D0%BA%D0%B0%D1%84-1.jpg",
+          "timemodified": 1705653567,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14387,
+      "fullname": "ИГА 505 очн бак Экономическая безопасность предприятия",
+      "displayname": "ИГА 505 очн бак Экономическая безопасность предприятия",
+      "shortname": "ИГА 505 очн бак ЭБП",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Лого_505 каф-1.jpg",
+          "filepath": "/",
+          "filesize": 82111,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/972552/course/overviewfiles/%D0%9B%D0%BE%D0%B3%D0%BE_505%20%D0%BA%D0%B0%D1%84-1.jpg",
+          "timemodified": 1705653633,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14388,
+      "fullname": "ИГА 505 очно-заочн бак Экономика инновационных проектов",
+      "displayname": "ИГА 505 очно-заочн бак Экономика инновационных проектов",
+      "shortname": "ИГА 505 очно-заочн бак ЭИП",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Лого_505 каф-1.jpg",
+          "filepath": "/",
+          "filesize": 82111,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/972553/course/overviewfiles/%D0%9B%D0%BE%D0%B3%D0%BE_505%20%D0%BA%D0%B0%D1%84-1.jpg",
+          "timemodified": 1705653839,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14390,
+      "fullname": "ИГА 505 очн спецВО Экономика и финансы корпораций",
+      "displayname": "ИГА 505 очн спецВО Экономика и финансы корпораций",
+      "shortname": "ИГА 505 очн магистры Экономика",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Лого_505 каф-1.jpg",
+          "filepath": "/",
+          "filesize": 82111,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/972573/course/overviewfiles/%D0%9B%D0%BE%D0%B3%D0%BE_505%20%D0%BA%D0%B0%D1%84-1.jpg",
+          "timemodified": 1705662417,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14392,
+      "fullname": "ИГА 507 очн бак Цифровая экономика",
+      "displayname": "ИГА 507 очн бак Цифровая экономика",
+      "shortname": "ИГА 507 очн бак ЦЭ",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "MAI_90_logo_russ-01.jpg",
+          "filepath": "/",
+          "filesize": 344768,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/972575/course/overviewfiles/MAI_90_logo_russ-01.jpg",
+          "timemodified": 1705662632,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14393,
+      "fullname": "ИГА 515 очн бак Управление персоналом",
+      "displayname": "ИГА 515 очн бак Управление персоналом",
+      "shortname": "ИГА 515 очн бак УП",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Лого_512 каф-3.jpg",
+          "filepath": "/",
+          "filesize": 96026,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/972576/course/overviewfiles/%D0%9B%D0%BE%D0%B3%D0%BE_512%20%D0%BA%D0%B0%D1%84-3.jpg",
+          "timemodified": 1705664222,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14395,
+      "fullname": "ИГА 515 очн бак Управление государственной и муниципальной собственностью",
+      "displayname": "ИГА 515 очн бак Управление государственной и муниципальной собственностью",
+      "shortname": "ИГА 515 очн бак УГМС",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого_515 каф-2.png",
+          "filepath": "/",
+          "filesize": 197259,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/972578/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE_515%20%D0%BA%D0%B0%D1%84-2.png",
+          "timemodified": 1705662935,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14396,
+      "fullname": "ИГА 515 очно-заочн бак Управление государственной и муниципальной собственностью",
+      "displayname": "ИГА 515 очно-заочн бак Управление государственной и муниципальной собственностью",
+      "shortname": "ИГА 515 очно-заочн бак УГМС",
+      "categoryid": 443,
+      "categoryname": "Кабинет дипломного проектирования",
+      "sortorder": 3010017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого_515 каф-2.png",
+          "filepath": "/",
+          "filesize": 197259,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/972579/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE_515%20%D0%BA%D0%B0%D1%84-2.png",
+          "timemodified": 1705663020,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15454,
+          "fullname": "Савилова Надежда Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

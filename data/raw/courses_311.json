@@ -1,0 +1,179 @@
+{
+  "courses": [
+    {
+      "id": 7914,
+      "fullname": "ГИА_Кафедра А21",
+      "displayname": "ГИА_Кафедра А21",
+      "shortname": "Гос.Ит.Ат.",
+      "categoryid": 311,
+      "categoryname": "Филиал «Взлет»",
+      "sortorder": 5050003,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "3213869_2.jpg",
+          "filepath": "/",
+          "filesize": 116287,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/373817/course/overviewfiles/3213869_2.jpg",
+          "timemodified": 1590148413,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56307,
+          "fullname": "Волотов Евгений Михайлович"
+        },
+        {
+          "id": 50531,
+          "fullname": "Гетманцев Алексей Юрьевич"
+        },
+        {
+          "id": 57440,
+          "fullname": "Зайко Татьяна Ивановна"
+        },
+        {
+          "id": 41543,
+          "fullname": "Илова Анна Анатольевна"
+        },
+        {
+          "id": 16443,
+          "fullname": "Клименко Анатолий Григорьевич"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 16460,
+          "fullname": "Быков Александр Владимирович"
+        },
+        {
+          "id": 56458,
+          "fullname": "Саакова Каринэ Манвеловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 7921,
+      "fullname": "УИРС_3, 4 семестр_ИАТ_вечер",
+      "displayname": "УИРС_3, 4 семестр_ИАТ_вечер",
+      "shortname": "УИРС (Окунева Т.Д.)",
+      "categoryid": 311,
+      "categoryname": "Филиал «Взлет»",
+      "sortorder": 5050004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16478,
+          "fullname": "Окунева Татьяна Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9805,
+      "fullname": "ГИА_Кафедра А11",
+      "displayname": "ГИА_Кафедра А11",
+      "shortname": "ГИА ИСП ОЧНОЕ",
+      "categoryid": 311,
+      "categoryname": "Филиал «Взлет»",
+      "sortorder": 5050002,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "diplom_specialista_2014.jpg",
+          "filepath": "/",
+          "filesize": 294583,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/503579/course/overviewfiles/diplom_specialista_2014.jpg",
+          "timemodified": 1601539181,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57441,
+          "fullname": "Бариев Радик Абрарович"
+        },
+        {
+          "id": 48514,
+          "fullname": "Жиделев Андрей Викторович"
+        },
+        {
+          "id": 57440,
+          "fullname": "Зайко Татьяна Ивановна"
+        },
+        {
+          "id": 16447,
+          "fullname": "Николаев Сергей Владимирович"
+        },
+        {
+          "id": 56458,
+          "fullname": "Саакова Каринэ Манвеловна"
+        },
+        {
+          "id": 16454,
+          "fullname": "Торопов Владимир Александрович"
+        },
+        {
+          "id": 56309,
+          "fullname": "Пенчученко Виктор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14012,
+      "fullname": "УИРС_3, 4 семестры",
+      "displayname": "УИРС_3, 4 семестры",
+      "shortname": "УИРС 3,4 семестр",
+      "categoryid": 311,
+      "categoryname": "Филиал «Взлет»",
+      "sortorder": 5050001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48514,
+          "fullname": "Жиделев Андрей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

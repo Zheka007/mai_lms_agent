@@ -1,0 +1,1109 @@
+{
+  "courses": [
+    {
+      "id": 5119,
+      "fullname": "Основы теории автоматического управления",
+      "displayname": "Основы теории автоматического управления",
+      "shortname": "ОТФУ 301",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15090,
+          "fullname": "Белоногов Виктор Дмитриевич"
+        },
+        {
+          "id": 15100,
+          "fullname": "Заведеев Аркадий Иванович"
+        },
+        {
+          "id": 15091,
+          "fullname": "Боголюбов Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5129,
+      "fullname": "Основы теории управления (каф.301 преп. Кудрявцев)",
+      "displayname": "Основы теории управления (каф.301 преп. Кудрявцев)",
+      "shortname": "ОТУ 301",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        },
+        {
+          "id": 63551,
+          "fullname": "Фомичев Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "itk"
+      ]
+    },
+    {
+      "id": 5133,
+      "fullname": "Электроника (бакалавриат)",
+      "displayname": "Электроника (бакалавриат)",
+      "shortname": "Электроника Б 301",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 15102,
+          "fullname": "Казарьян Александр Викторович"
+        },
+        {
+          "id": 16294,
+          "fullname": "Симонов Владимир Львович"
+        },
+        {
+          "id": 34051,
+          "fullname": "Булычев Роман Павлович"
+        },
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5138,
+      "fullname": "Динамика полета воздушных и космических летательных аппаратов",
+      "displayname": "Динамика полета воздушных и космических летательных аппаратов",
+      "shortname": "ДПВиКЛА 301",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14853,
+          "fullname": "Березуев Александр Владимирович"
+        },
+        {
+          "id": 15098,
+          "fullname": "Елисеев Валерий Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5145,
+      "fullname": "Теория автоматического управления (Кудрявцев, Фомичев, Симонов)",
+      "displayname": "Теория автоматического управления (Кудрявцев, Фомичев, Симонов)",
+      "shortname": "ТАУ 301",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "itk"
+      ]
+    },
+    {
+      "id": 5194,
+      "fullname": "Информационные технологии",
+      "displayname": "Информационные технологии",
+      "shortname": "ИТ 301",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15106,
+          "fullname": "Костиков Павел Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5272,
+      "fullname": "Программно-аппаратные средства систем управления",
+      "displayname": "Программно-аппаратные средства систем управления",
+      "shortname": "ПАССУ 301",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50455,
+          "fullname": "Егоров Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5284,
+      "fullname": "Системы аналитических вычислений (бакалавриат)",
+      "displayname": "Системы аналитических вычислений (бакалавриат)",
+      "shortname": "САВ 301",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5296,
+      "fullname": "Введение в авиационную и ракетно-космическую технику",
+      "displayname": "Введение в авиационную и ракетно-космическую технику",
+      "shortname": "ВвАиРКТ 301",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 22672,
+          "fullname": "Аревшатян Эдуард Сергеевич"
+        },
+        {
+          "id": 66259,
+          "fullname": "Коробкова Анна Вадимовна"
+        },
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        },
+        {
+          "id": 15120,
+          "fullname": "Рыбников Сергей Игорьевич"
+        },
+        {
+          "id": 34051,
+          "fullname": "Булычев Роман Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8393,
+      "fullname": "Вычислительные алгоритмы теории автоматического управления",
+      "displayname": "Вычислительные алгоритмы теории автоматического управления",
+      "shortname": "Вычислительные алгоритмы теории автоматического управления",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8395,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "Информатика 301",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840027,
+      "summary": "<p></p><p align=\"left\">Целью освоения дисциплины <u>Информатика</u> является\nдостижение следующих результатов освоения(РО): </p>\n\n<table width=\"678\" cellspacing=\"0\" cellpadding=\"0\" border=\"1\">\n <tbody><tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><b><span lang=\"en-us\" xml:lang=\"en-us\">N</span></b></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p align=\"center\"><b>Шифр</b></p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p align=\"center\"><b>Результат освоения</b></p>\n  </td>\n </tr>\n <tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><span lang=\"en-us\" xml:lang=\"en-us\">1</span></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p>З-70</p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p>Знать основные понятия информатики, роль и место информатики как\n  науки в практическом и теоретическом использовании для решения задач\n  обработки информации и в развитии современного общества, современные\n  тенденции развития информатики и вычислительной техники, а также\n  информационных технологий</p>\n  </td>\n </tr>\n <tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><span lang=\"en-us\" xml:lang=\"en-us\">2</span></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p>З-71</p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p>Знать методы и модели оценки количества информации, основные понятия,\n  идеи и методы теории алгоритмов, формы представления и способы преобразования\n  информации в ЭВМ; общую характеристику процессов сбора, передачи и обработки\n  информации</p>\n  </td>\n </tr>\n <tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><span lang=\"en-us\" xml:lang=\"en-us\">3</span></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p>У-70</p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p>Уметь классифицировать угрозы безопасности, ориентироваться в\n  технологиях обеспечения достоверности, сохранности и конфиденциальности\n  информации, а также применять шифрование с закрытым и открытым ключами</p>\n  </td>\n </tr>\n</tbody></table>\n\n<p><i> </i></p>\n\n<p>Перечисленные РО являются основой для\nформирования следующих компетенций: </p>\n\n<table width=\"678\" cellspacing=\"0\" cellpadding=\"0\" border=\"1\">\n <tbody><tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><b><span lang=\"en-us\" xml:lang=\"en-us\">N</span></b></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p align=\"center\"><b>Шифр</b></p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p align=\"center\"><b>Компетенция</b></p>\n  </td>\n </tr>\n <tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><span lang=\"en-us\" xml:lang=\"en-us\">1</span></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p>ОПК-3</p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p>Готовность приобретать новые знания в области естественных наук и\n  математики, используя современные образовательные и информационные технологи\n  для интерпретации результатов профессиональной деятельности</p>\n  </td>\n </tr>\n <tr>\n  <td width=\"62\" valign=\"top\">\n  <p align=\"center\"><span lang=\"en-us\" xml:lang=\"en-us\">2</span></p>\n  </td>\n  <td width=\"87\" valign=\"top\">\n  <p>ОПК-5</p>\n  </td>\n  <td width=\"529\" valign=\"top\">\n  <p>Готовность разрабатывать физические и математические модели\n  исследуемых процессов, явлений и объектов, относящихся к профессиональной\n  сфере деятельности для решения инженерных задач проектирования (разработки,\n  технологического обеспечения, обслуживания и т.п.)</p>\n  </td>\n </tr>\n</tbody></table><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15103,
+          "fullname": "Кананадзе Сергей Сергеевич"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8396,
+      "fullname": "Информационное обеспечение контроля и диагностики технических систем",
+      "displayname": "Информационное обеспечение контроля и диагностики технических систем",
+      "shortname": "Информационное обеспечение контроля и диагностики технических систем",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15110,
+          "fullname": "Лебедев Георгий Николаевич"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8517,
+      "fullname": "Информационное обеспечение систем управления",
+      "displayname": "Информационное обеспечение систем управления",
+      "shortname": "Информационное обеспечение систем управления",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8520,
+      "fullname": "Локальные системы управления",
+      "displayname": "Локальные системы управления",
+      "shortname": "Локальные системы управления",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63551,
+          "fullname": "Фомичев Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8521,
+      "fullname": "Математические методы обработки и распознавания изображений",
+      "displayname": "Математические методы обработки и распознавания изображений",
+      "shortname": "Математические методы обработки и распознавания изображений",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15099,
+          "fullname": "Желтов Сергей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8526,
+      "fullname": "Моделирование систем управления",
+      "displayname": "Моделирование систем управления",
+      "shortname": "Моделирование систем управления",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 15110,
+          "fullname": "Лебедев Георгий Николаевич"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        },
+        {
+          "id": 32480,
+          "fullname": "Климов Илья Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8537,
+      "fullname": "Основы проектирования электронных устройств систем управления",
+      "displayname": "Основы проектирования электронных устройств систем управления",
+      "shortname": "Основы проектирования электронных устройств систем управления",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15125,
+          "fullname": "Шлеенкин Лев Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8538,
+      "fullname": "Презентации и коммуникации",
+      "displayname": "Презентации и коммуникации",
+      "shortname": "Презентации и коммуникации",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8665,
+      "fullname": "Системы автоматизации инженерного труда",
+      "displayname": "Системы автоматизации инженерного труда",
+      "shortname": "Системы автоматизации инженерного труда",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840019,
+      "summary": "<p><br /></p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 258658,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/465622/course/summary/1.jpg",
+          "timemodified": 1604741303,
+          "mimetype": "image/jpeg",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 258658,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/465622/course/overviewfiles/1.jpg",
+          "timemodified": 1604741602,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8668,
+      "fullname": "Системы автоматического управления силовыми установками летательных аппаратов (бакалавриат)",
+      "displayname": "Системы автоматического управления силовыми установками летательных аппаратов (бакалавриат)",
+      "shortname": "Системы автоматического управления силовыми установками летательных аппаратов (бакалавриат)",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15124,
+          "fullname": "Чемоданов Владимир Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8679,
+      "fullname": "Основы теории управления 303Б, 304Б",
+      "displayname": "Основы теории управления 303Б, 304Б",
+      "shortname": "Основы теории управления 303Б, 304Б",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8687,
+      "fullname": "Теория автоматического управления",
+      "displayname": "Теория автоматического управления",
+      "shortname": "Теория автоматического управления",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15091,
+          "fullname": "Боголюбов Александр Александрович"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        },
+        {
+          "id": 63551,
+          "fullname": "Фомичев Алексей Викторович"
+        },
+        {
+          "id": 32480,
+          "fullname": "Климов Илья Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1598907600,
+      "enddate": 0,
+      "maxbytes": 52428800,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 8688,
+      "fullname": "Теория оптимальных систем",
+      "displayname": "Теория оптимальных систем",
+      "shortname": "Теория оптимальных систем",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15110,
+          "fullname": "Лебедев Георгий Николаевич"
+        },
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8689,
+      "fullname": "Технические средства автоматизации и управления",
+      "displayname": "Технические средства автоматизации и управления",
+      "shortname": "Технические средства автоматизации и управления",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15125,
+          "fullname": "Шлеенкин Лев Алексеевич"
+        },
+        {
+          "id": 66259,
+          "fullname": "Коробкова Анна Вадимовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8693,
+      "fullname": "Управление в биотехнических системах",
+      "displayname": "Управление в биотехнических системах",
+      "shortname": "Управление в биотехнических системах",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8698,
+      "fullname": "Физические основы микро- и оптоэлектроники",
+      "displayname": "Физические основы микро- и оптоэлектроники",
+      "shortname": "Физические основы микро- и оптоэлектроники",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 34051,
+          "fullname": "Булычев Роман Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8699,
+      "fullname": "Физические основы получения информации",
+      "displayname": "Физические основы получения информации",
+      "shortname": "Физические основы получения информации",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 34051,
+          "fullname": "Булычев Роман Павлович"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        },
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8702,
+      "fullname": "Элементы искусственного интеллекта",
+      "displayname": "Элементы искусственного интеллекта",
+      "shortname": "Элементы искусственного интеллекта",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15110,
+          "fullname": "Лебедев Георгий Николаевич"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11487,
+      "fullname": "Основы обучающихся систем",
+      "displayname": "Основы обучающихся систем",
+      "shortname": "Основы обучающихся систем 301",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11867,
+      "fullname": "Теория автоматического управления",
+      "displayname": "Теория автоматического управления",
+      "shortname": "Теория автоматического управления 4 семестр",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57859,
+          "fullname": "Симонов Михаил Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11868,
+      "fullname": "Теория цифровых систем управления",
+      "displayname": "Теория цифровых систем управления",
+      "shortname": "Теория цифровых систем управления",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11886,
+      "fullname": "Основы автоматизированного проектирования систем управления",
+      "displayname": "Основы автоматизированного проектирования систем управления",
+      "shortname": "Основы автоматизированного проектирования систем управления 301",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12170,
+      "fullname": "Система автоматического управления воздушными летательными аппаратами",
+      "displayname": "Система автоматического управления воздушными летательными аппаратами",
+      "shortname": "САУВЛА",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63551,
+          "fullname": "Фомичев Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12213,
+      "fullname": "Проектирование систем автоматического управления летательных аппаратов",
+      "displayname": "Проектирование систем автоматического управления летательных аппаратов",
+      "shortname": "Проектирование систем автоматического управления летательных аппаратов 301",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13132,
+      "fullname": "Интегрированные системы управления летательными аппаратами",
+      "displayname": "Интегрированные системы управления летательными аппаратами",
+      "shortname": "Интегрированные системы управления летательными аппаратами 301",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13407,
+      "fullname": "Системы управления баллистическими и космическими ЛА",
+      "displayname": "Системы управления баллистическими и космическими ЛА",
+      "shortname": "Системы управления баллистическими и космическими ЛА",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        },
+        {
+          "id": 63551,
+          "fullname": "Фомичев Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15190,
+      "fullname": "Информационные технологии в точных вычислениях",
+      "displayname": "Информационные технологии в точных вычислениях",
+      "shortname": "ИТвТВ 301 БВ",
+      "categoryid": 481,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1840001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

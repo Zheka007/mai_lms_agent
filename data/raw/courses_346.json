@@ -1,0 +1,30 @@
+{
+  "courses": [
+    {
+      "id": 3435,
+      "fullname": "Тактика подразделений войсковой ПВО 3 курс",
+      "displayname": "Тактика подразделений войсковой ПВО 3 курс",
+      "shortname": "ТПВО 3 Курс",
+      "categoryid": 346,
+      "categoryname": "Военная кафедра № 2",
+      "sortorder": 480001,
+      "summary": "<p>Курс \"<span>Тактика подразделений войсковой ПВО\":</span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41544,
+          "fullname": "Карасев Василий Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

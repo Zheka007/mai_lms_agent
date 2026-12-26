@@ -1,0 +1,73 @@
+{
+  "courses": [
+    {
+      "id": 11017,
+      "fullname": "3-й курс 5-й (осенний) семестр ВУС-041700 2021-2022  год",
+      "displayname": "3-й курс 5-й (осенний) семестр ВУС-041700 2021-2022  год",
+      "shortname": "ВТП (ВСП) с7 ВУС-041700",
+      "categoryid": 559,
+      "categoryname": "5 семестр",
+      "sortorder": 5430002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 57548,
+          "fullname": "Карасев Вячеслав Анатольевич"
+        },
+        {
+          "id": 56615,
+          "fullname": "Катюрин Андрей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 11050,
+      "fullname": "Тактика войсковой ПВО осенний 5-й семестр  ВУС-041700",
+      "displayname": "Тактика войсковой ПВО осенний 5-й семестр  ВУС-041700",
+      "shortname": "ТиТСП 5с ВУС-041700",
+      "categoryid": 559,
+      "categoryname": "5 семестр",
+      "sortorder": 5430001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 57548,
+          "fullname": "Карасев Вячеслав Анатольевич"
+        },
+        {
+          "id": 56615,
+          "fullname": "Катюрин Андрей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

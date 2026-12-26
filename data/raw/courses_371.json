@@ -1,0 +1,539 @@
+{
+  "courses": [
+    {
+      "id": 3991,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "ИКТ_И",
+      "categoryid": 371,
+      "categoryname": "ППиБД и ИКТ",
+      "sortorder": 110008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "unnamed (1).jpg",
+          "filepath": "/",
+          "filesize": 53630,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/124522/course/overviewfiles/unnamed%20%281%29.jpg",
+          "timemodified": 1602258432,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3993,
+      "fullname": "Объектно-ориентированное программирование на C++",
+      "displayname": "Объектно-ориентированное программирование на C++",
+      "shortname": "ППиБД_ООП",
+      "categoryid": 371,
+      "categoryname": "ППиБД и ИКТ",
+      "sortorder": 110005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "code-web-development-development-c-plus-plus-wallpaper (1).jpg",
+          "filepath": "/",
+          "filesize": 18679,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/124537/course/overviewfiles/code-web-development-development-c-plus-plus-wallpaper%20%281%29.jpg",
+          "timemodified": 1602253828,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        },
+        {
+          "id": 13495,
+          "fullname": "Семенов Григорий Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 3995,
+      "fullname": "Проектирование баз данных на PostgreSQL",
+      "displayname": "Проектирование баз данных на PostgreSQL",
+      "shortname": "ППиБД_БД",
+      "categoryid": 371,
+      "categoryname": "ППиБД и ИКТ",
+      "sortorder": 110010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1_115cqXTggxGeZq5m-yFnrw (1).png",
+          "filepath": "/",
+          "filesize": 170939,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/124550/course/overviewfiles/1_115cqXTggxGeZq5m-yFnrw%20%281%29.png",
+          "timemodified": 1602254208,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        },
+        {
+          "id": 10763,
+          "fullname": "Квашнин Владимир Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 3996,
+      "fullname": "Архитектура ЭВМ",
+      "displayname": "Архитектура ЭВМ",
+      "shortname": "ППиБД_АЭВМ",
+      "categoryid": 371,
+      "categoryname": "ППиБД и ИКТ",
+      "sortorder": 110004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "intel-materinskaya-plata (1).jpg",
+          "filepath": "/",
+          "filesize": 479512,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/124556/course/overviewfiles/intel-materinskaya-plata%20%281%29.jpg",
+          "timemodified": 1602255390,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        },
+        {
+          "id": 9429,
+          "fullname": "Бутко Антон Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 3998,
+      "fullname": "Операционные системы",
+      "displayname": "Операционные системы",
+      "shortname": "ППиБД_ОС",
+      "categoryid": 371,
+      "categoryname": "ППиБД и ИКТ",
+      "sortorder": 110006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "linux.jpg",
+          "filepath": "/",
+          "filesize": 98640,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/124561/course/overviewfiles/linux.jpg",
+          "timemodified": 1602255978,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        },
+        {
+          "id": 13495,
+          "fullname": "Семенов Григорий Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 3999,
+      "fullname": "Основы защиты информации",
+      "displayname": "Основы защиты информации",
+      "shortname": "ППиБД_ЗИ",
+      "categoryid": 371,
+      "categoryname": "ППиБД и ИКТ",
+      "sortorder": 110007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Informatsionnaya-bezopasnost-lichnosti-Retina (1).jpg",
+          "filepath": "/",
+          "filesize": 1042851,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/124571/course/overviewfiles/Informatsionnaya-bezopasnost-lichnosti-Retina%20%281%29.jpg",
+          "timemodified": 1602256505,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        },
+        {
+          "id": 9429,
+          "fullname": "Бутко Антон Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 4000,
+      "fullname": "Сети ЭВМ и телекоммуникации",
+      "displayname": "Сети ЭВМ и телекоммуникации",
+      "shortname": "ППиБД_СЭВМиТ",
+      "categoryid": 371,
+      "categoryname": "ППиБД и ИКТ",
+      "sortorder": 110011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "telecommunications (1).jpg",
+          "filepath": "/",
+          "filesize": 272379,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/124572/course/overviewfiles/telecommunications%20%281%29.jpg",
+          "timemodified": 1602257320,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        },
+        {
+          "id": 7655,
+          "fullname": "Новиков Александр Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 4007,
+      "fullname": "Алгоритмические языки и программирование на C",
+      "displayname": "Алгоритмические языки и программирование на C",
+      "shortname": "ППиБД_АЯиП",
+      "categoryid": 371,
+      "categoryname": "ППиБД и ИКТ",
+      "sortorder": 110003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "c-programming-course (1).png",
+          "filepath": "/",
+          "filesize": 122659,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/124609/course/overviewfiles/c-programming-course%20%281%29.png",
+          "timemodified": 1602253683,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        },
+        {
+          "id": 13495,
+          "fullname": "Семенов Григорий Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "category",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4008,
+      "fullname": "Web-технологии",
+      "displayname": "Web-технологии",
+      "shortname": "ППиБД_WТ",
+      "categoryid": 371,
+      "categoryname": "ППиБД и ИКТ",
+      "sortorder": 110013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "EDgMGyi (1).jpg",
+          "filepath": "/",
+          "filesize": 272349,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/124610/course/overviewfiles/EDgMGyi%20%281%29.jpg",
+          "timemodified": 1602257668,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        },
+        {
+          "id": 7655,
+          "fullname": "Новиков Александр Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "category",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4009,
+      "fullname": "Программирование микроконтроллеров Arduino",
+      "displayname": "Программирование микроконтроллеров Arduino",
+      "shortname": "ППиБД_ПМ",
+      "categoryid": 371,
+      "categoryname": "ППиБД и ИКТ",
+      "sortorder": 110009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "d831ab6f16f82c542868bbd8b708c828 (1).jpg",
+          "filepath": "/",
+          "filesize": 62937,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/124611/course/overviewfiles/d831ab6f16f82c542868bbd8b708c828%20%281%29.jpg",
+          "timemodified": 1602257053,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        },
+        {
+          "id": 10763,
+          "fullname": "Квашнин Владимир Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 4010,
+      "fullname": "Web-программирование на PHP",
+      "displayname": "Web-программирование на PHP",
+      "shortname": "ППиБД_WП",
+      "categoryid": 371,
+      "categoryname": "ППиБД и ИКТ",
+      "sortorder": 110012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "wiify1c776d-ye6fxn8wird4few (1).png",
+          "filepath": "/",
+          "filesize": 10570,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/124629/course/overviewfiles/wiify1c776d-ye6fxn8wird4few%20%281%29.png",
+          "timemodified": 1602257520,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        },
+        {
+          "id": 7655,
+          "fullname": "Новиков Александр Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 4011,
+      "fullname": "Прикладное программирование и базы данных",
+      "displayname": "Прикладное программирование и базы данных",
+      "shortname": "ППиБД_ППиБД",
+      "categoryid": 371,
+      "categoryname": "ППиБД и ИКТ",
+      "sortorder": 110002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "smiap-head.png",
+          "filepath": "/",
+          "filesize": 69376,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/124653/course/overviewfiles/smiap-head.png",
+          "timemodified": 1602260470,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 4012,
+      "fullname": "Информационно-коммуникационные технологии",
+      "displayname": "Информационно-коммуникационные технологии",
+      "shortname": "ИКТ_ИКТ",
+      "categoryid": 371,
+      "categoryname": "ППиБД и ИКТ",
+      "sortorder": 110001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "smiap-head.png",
+          "filepath": "/",
+          "filesize": 69376,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/124660/course/overviewfiles/smiap-head.png",
+          "timemodified": 1602260794,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4022,
+      "fullname": "Основы программирования на Python",
+      "displayname": "Основы программирования на Python",
+      "shortname": "ППиБД_ОПP",
+      "categoryid": 371,
+      "categoryname": "ППиБД и ИКТ",
+      "sortorder": 110014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Python-Wallpaper-2 (1).png",
+          "filepath": "/",
+          "filesize": 2116672,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/125904/course/overviewfiles/Python-Wallpaper-2%20%281%29.png",
+          "timemodified": 1602255189,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        },
+        {
+          "id": 11423,
+          "fullname": "Николаев Павел Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

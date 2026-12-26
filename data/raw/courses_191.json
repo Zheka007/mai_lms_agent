@@ -1,0 +1,43 @@
+{
+  "courses": [
+    {
+      "id": 12316,
+      "fullname": "УПРАВЛЕНИЕ ПЕРСОНАЛОМ (human resource management)",
+      "displayname": "УПРАВЛЕНИЕ ПЕРСОНАЛОМ (human resource management)",
+      "shortname": "УП(Hrm)",
+      "categoryid": 191,
+      "categoryname": "Институт №1 «Авиационная техника»",
+      "sortorder": 680001,
+      "summary": "Актуальные методы  процессного и превентивного управления человеческими ресурсами организации в системе TQM",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "HMR.jpg",
+          "filepath": "/",
+          "filesize": 127780,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/673990/course/overviewfiles/HMR.jpg",
+          "timemodified": 1631009999,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15420,
+          "fullname": "Базадзе Наталья Григорьевна"
+        },
+        {
+          "id": 45655,
+          "fullname": "Сафоклов Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

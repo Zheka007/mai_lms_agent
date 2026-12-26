@@ -1,0 +1,121 @@
+{
+  "courses": [
+    {
+      "id": 12184,
+      "fullname": "Формирование и обработка сигналов (осень 2021/2022)",
+      "displayname": "Формирование и обработка сигналов (осень 2021/2022)",
+      "shortname": "ФОС (осень 2021/2022)",
+      "categoryid": 754,
+      "categoryname": "ФОС",
+      "sortorder": 2550004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        },
+        {
+          "id": 54254,
+          "fullname": "Гущина Оксана Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13756,
+      "fullname": "Формирование и обработка сигналов (осень 2022/2023, бакалавриат) ",
+      "displayname": "Формирование и обработка сигналов (осень 2022/2023, бакалавриат) ",
+      "shortname": "Формирование и обработка сигналов (осень 2022/2023, бакалавриат)",
+      "categoryid": 754,
+      "categoryname": "ФОС",
+      "sortorder": 2550003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 54254,
+          "fullname": "Гущина Оксана Александровна"
+        },
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14447,
+      "fullname": "ФОС (осень 2023/24, бакалавриат)",
+      "displayname": "ФОС (осень 2023/24, бакалавриат)",
+      "shortname": "Электротехника (весна 2023/24, бакалавриат)",
+      "categoryid": 754,
+      "categoryname": "ФОС",
+      "sortorder": 2550002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 54254,
+          "fullname": "Гущина Оксана Александровна"
+        },
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15061,
+      "fullname": "ФОС (осень 2025/2026 бакалавриат)",
+      "displayname": "ФОС (осень 2025/2026 бакалавриат)",
+      "shortname": "Электротехника (весна 2024/2025 бакалавриат)",
+      "categoryid": 754,
+      "categoryname": "ФОС",
+      "sortorder": 2550001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

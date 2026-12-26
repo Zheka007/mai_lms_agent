@@ -1,0 +1,1525 @@
+{
+  "courses": [
+    {
+      "id": 5125,
+      "fullname": "Схемотехника",
+      "displayname": "Схемотехника",
+      "shortname": "схемотехника",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15191,
+          "fullname": "Анисимова Татьяна Викторовна"
+        },
+        {
+          "id": 15192,
+          "fullname": "Данилина Анастасия Николаевна"
+        },
+        {
+          "id": 15196,
+          "fullname": "Следков Юрий Германович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6114,
+      "fullname": "Техническая электроника",
+      "displayname": "Техническая электроника",
+      "shortname": "Техническая электроника 306",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15191,
+          "fullname": "Анисимова Татьяна Викторовна"
+        },
+        {
+          "id": 15192,
+          "fullname": "Данилина Анастасия Николаевна"
+        },
+        {
+          "id": 15199,
+          "fullname": "Шевцов Даниил Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6116,
+      "fullname": "Основы научных исследований",
+      "displayname": "Основы научных исследований",
+      "shortname": "Основы научных исследований 306",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15193,
+          "fullname": "Крючков Василий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6125,
+      "fullname": "Автоматизированное проектирование электрооборудования ЛА",
+      "displayname": "Автоматизированное проектирование электрооборудования ЛА",
+      "shortname": "АПЭЛА 306",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090053,
+      "summary": "<p>Дисциплина \"Автоматизированное проектирование электрооборудования ЛА\" включает в себя общие вопросы автоматизированного проектирования электрооборудования, а также рассмотрены вопросы создания схем, печатных плат, 3D-конструкций устройств и документации на них в системах САПР.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15191,
+          "fullname": "Анисимова Татьяна Викторовна"
+        },
+        {
+          "id": 15192,
+          "fullname": "Данилина Анастасия Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6132,
+      "fullname": "Комплексная миниатюризация электрооборудования ЛА",
+      "displayname": "Комплексная миниатюризация электрооборудования ЛА",
+      "shortname": "КМЭЛА 306",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15195,
+          "fullname": "Машуков Евгений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6134,
+      "fullname": "Источники вторичного элекропитания",
+      "displayname": "Источники вторичного элекропитания",
+      "shortname": "Источники вторичного элекропитания 306",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15199,
+          "fullname": "Шевцов Даниил Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6139,
+      "fullname": "Нерегулируемые электроприводы ЛА",
+      "displayname": "Нерегулируемые электроприводы ЛА",
+      "shortname": "Нерегулируемые электроприводы ЛА 306",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14844,
+          "fullname": "Серпичева Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6178,
+      "fullname": "Спецглавы электроники",
+      "displayname": "Спецглавы электроники",
+      "shortname": "спецглавы электроники",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15193,
+          "fullname": "Крючков Василий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6259,
+      "fullname": "Преобразовательные устройства электроэнергетических комплексов",
+      "displayname": "Преобразовательные устройства электроэнергетических комплексов",
+      "shortname": "Преобразовательные устройства электроэнергетических комплексов",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15238,
+          "fullname": "Вольский Сергей Иосифович"
+        },
+        {
+          "id": 15248,
+          "fullname": "Кован Юрий Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6261,
+      "fullname": "Моделирование биологических процессов и систем",
+      "displayname": "Моделирование биологических процессов и систем",
+      "shortname": "Моделирование биологических процессов и систем",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15240,
+          "fullname": "Дежин Дмитрий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6269,
+      "fullname": "Биотехнические системы медицинского назначения",
+      "displayname": "Биотехнические системы медицинского назначения",
+      "shortname": "Биотехнические системы медицинского назначения",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70472,
+          "fullname": "Торчинская Александра Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6273,
+      "fullname": "Электромеханика",
+      "displayname": "Электромеханика",
+      "shortname": "Электромеханика Журавлёв",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15243,
+          "fullname": "Журавлев Сергей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6340,
+      "fullname": "Проектирование электроэнергетических комплексов",
+      "displayname": "Проектирование электроэнергетических комплексов",
+      "shortname": "Проектирование электроэнергетических комплексов",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15244,
+          "fullname": "Зечихин Борис Семенович"
+        },
+        {
+          "id": 15246,
+          "fullname": "Ильясов Роман Ильдусович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6343,
+      "fullname": "Компьютерные технологии в проектировании электромеханических устройств электрооборудования ЛА",
+      "displayname": "Компьютерные технологии в проектировании электромеханических устройств электрооборудования ЛА",
+      "shortname": "М30-405Компьютерные технологии в проектировании электромеханических устройств электрооборудования ЛА",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15244,
+          "fullname": "Зечихин Борис Семенович"
+        },
+        {
+          "id": 15246,
+          "fullname": "Ильясов Роман Ильдусович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6348,
+      "fullname": "Электрические машины автоматики весна 2023",
+      "displayname": "Электрические машины автоматики весна 2023",
+      "shortname": "Электрические машины автоматики Кован",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15248,
+          "fullname": "Кован Юрий Игоревич"
+        },
+        {
+          "id": 15252,
+          "fullname": "Модестов Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6353,
+      "fullname": "Механические и тепловые расчеты",
+      "displayname": "Механические и тепловые расчеты",
+      "shortname": "Механические и тепловые расчеты",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15251,
+          "fullname": "Ларионов Анатолий Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6356,
+      "fullname": "Системы электрооборудования ЛА",
+      "displayname": "Системы электрооборудования ЛА",
+      "shortname": "Пенкин Системы электрооборудования ЛА",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15254,
+          "fullname": "Пенкин Владимир Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6357,
+      "fullname": "Автономные электроэнергетические комплексы ",
+      "displayname": "Автономные электроэнергетические комплексы ",
+      "shortname": "Автономные электроэнергетические комплексы ",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15254,
+          "fullname": "Пенкин Владимир Тимофеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6361,
+      "fullname": "Электромеханика",
+      "displayname": "Электромеханика",
+      "shortname": "Электромеханика Тулинова",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43325,
+          "fullname": "Тулинова Екатерина Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6362,
+      "fullname": "Электрические машины",
+      "displayname": "Электрические машины",
+      "shortname": "Электрические машины Тулинова",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15243,
+          "fullname": "Журавлев Сергей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6363,
+      "fullname": "Электрические машины автоматики",
+      "displayname": "Электрические машины автоматики",
+      "shortname": "Электрические машины автоматики",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43325,
+          "fullname": "Тулинова Екатерина Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6644,
+      "fullname": "Системы электрооборудования ЛА, курс Машукова Е.В.",
+      "displayname": "Системы электрооборудования ЛА, курс Машукова Е.В.",
+      "shortname": "СЭЛА, Машуков Е.В.",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15191,
+          "fullname": "Анисимова Татьяна Викторовна"
+        },
+        {
+          "id": 15192,
+          "fullname": "Данилина Анастасия Николаевна"
+        },
+        {
+          "id": 15195,
+          "fullname": "Машуков Евгений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8337,
+      "fullname": "Биология человека",
+      "displayname": "Биология человека",
+      "shortname": "Биология человека",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090027,
+      "summary": "<div>Дисциплина \"Биология человека\" является основополагающей для дальнейшего изучения медицинской техники, так как дает обучающимся общее представление о строении и функционировании организма человека на различных уровнях. <br /></div><div>Дисциплина включает в себя следующие темы: <br /></div><div>1. Биология. Предмет и задачи.</div><div>2. Химические компоненты организма.</div><div>3. Кругооборот энергии и вещества в природе.</div><div>4. Клетка. Строение и функционирование.</div><div>5. Ткани. Виды и отличительные особенности.<br /></div><div>6. Опорно-двигательный аппарат.</div><div>7. Мышцы и вспомогательный аппарат мышц.</div><div><br /></div>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 21189,
+          "fullname": "Подольская Наталья Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8338,
+      "fullname": "Введение в авиационную и ракетно-космическую технику",
+      "displayname": "Введение в авиационную и ракетно-космическую технику",
+      "shortname": "Введение в авиационную и ракетно-космическую технику",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15250,
+          "fullname": "Куприянов Андрей Дмитриевич"
+        },
+        {
+          "id": 43325,
+          "fullname": "Тулинова Екатерина Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8339,
+      "fullname": "Введение в медицинскую технику",
+      "displayname": "Введение в медицинскую технику",
+      "shortname": "Введение в медицинскую технику",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8340,
+      "fullname": "Динамика и регулирование преобразователей электроэнергетических комплексов",
+      "displayname": "Динамика и регулирование преобразователей электроэнергетических комплексов",
+      "shortname": "Динамика и регулирование преобразователей электроэнергетических комплексов",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56402,
+          "fullname": "Чекин Андрей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8341,
+      "fullname": "Источники и преобразователи энергии в медицинской технике",
+      "displayname": "Источники и преобразователи энергии в медицинской технике",
+      "shortname": "Источники и преобразователи энергии в медицинской технике",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "мои рисунки 582.jpg",
+          "filepath": "/",
+          "filesize": 257892,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/462962/course/overviewfiles/%D0%BC%D0%BE%D0%B8%20%D1%80%D0%B8%D1%81%D1%83%D0%BD%D0%BA%D0%B8%20582.jpg",
+          "timemodified": 1602492289,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57180,
+          "fullname": "Егошкина Людмила Александровна"
+        },
+        {
+          "id": 15248,
+          "fullname": "Кован Юрий Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8342,
+      "fullname": "Компьютерные технологии в тепловых и механических расчетах",
+      "displayname": "Компьютерные технологии в тепловых и механических расчетах",
+      "shortname": "Компьютерные технологии в тепловых и механических расчетах",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15251,
+          "fullname": "Ларионов Анатолий Евгеньевич"
+        },
+        {
+          "id": 43325,
+          "fullname": "Тулинова Екатерина Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8343,
+      "fullname": "Компьютерные технологии в электромеханике",
+      "displayname": "Компьютерные технологии в электромеханике",
+      "shortname": "Компьютерные технологии в электромеханике",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15246,
+          "fullname": "Ильясов Роман Ильдусович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8344,
+      "fullname": "Криогенные и сверхпроводниковые электроэнергетические устройства",
+      "displayname": "Криогенные и сверхпроводниковые электроэнергетические устройства",
+      "shortname": "Криогенные и сверхпроводниковые электроэнергетические устройства",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20369,
+          "fullname": "Кадеров Владимир Андреевич"
+        },
+        {
+          "id": 57183,
+          "fullname": "Клименко Евгений Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8345,
+      "fullname": "Микропроцессорная техника в системах электроэнергетических комплексов",
+      "displayname": "Микропроцессорная техника в системах электроэнергетических комплексов",
+      "shortname": "Микропроцессорная техника в системах электроэнергетических комплексов",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15257,
+          "fullname": "Шишов Дмитрий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8346,
+      "fullname": "Микропроцессорные средства электрооборудования ЛА",
+      "displayname": "Микропроцессорные средства электрооборудования ЛА",
+      "shortname": "Микропроцессорные средства электрооборудования ЛА",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15257,
+          "fullname": "Шишов Дмитрий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8347,
+      "fullname": "Микроэлектроника и микропроцессорная техника",
+      "displayname": "Микроэлектроника и микропроцессорная техника",
+      "shortname": "Микроэлектроника и микропроцессорная техника",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15257,
+          "fullname": "Шишов Дмитрий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8348,
+      "fullname": "Основы автоматизированного проектирования",
+      "displayname": "Основы автоматизированного проектирования",
+      "shortname": "Основы автоматизированного проектирования",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15246,
+          "fullname": "Ильясов Роман Ильдусович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8349,
+      "fullname": "Основы автоматизированного проектирования электроэнергетических комплексов",
+      "displayname": "Основы автоматизированного проектирования электроэнергетических комплексов",
+      "shortname": "Основы автоматизированного проектирования электроэнергетических комплексов",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15246,
+          "fullname": "Ильясов Роман Ильдусович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8350,
+      "fullname": "Основы теории БТС",
+      "displayname": "Основы теории БТС",
+      "shortname": "Основы теории БТС",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 21189,
+          "fullname": "Подольская Наталья Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8351,
+      "fullname": "Системы аналитических вычислений в электромеханике",
+      "displayname": "Системы аналитических вычислений в электромеханике",
+      "shortname": "Системы аналитических вычислений в электромеханике",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15247,
+          "fullname": "Ковалев Константин Львович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8352,
+      "fullname": "Узлы и элементы биотехнических систем",
+      "displayname": "Узлы и элементы биотехнических систем",
+      "shortname": "Узлы и элементы биотехнических систем",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15251,
+          "fullname": "Ларионов Анатолий Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8353,
+      "fullname": "Физико-технические основы электроэнергетики",
+      "displayname": "Физико-технические основы электроэнергетики",
+      "shortname": "Физико-технические основы электроэнергетики",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15245,
+          "fullname": "Иванов Николай Сергеевич"
+        },
+        {
+          "id": 15246,
+          "fullname": "Ильясов Роман Ильдусович"
+        },
+        {
+          "id": 57183,
+          "fullname": "Клименко Евгений Юрьевич"
+        },
+        {
+          "id": 43325,
+          "fullname": "Тулинова Екатерина Евгеньевна"
+        },
+        {
+          "id": 39593,
+          "fullname": "Подгузова Мария Андреевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8354,
+      "fullname": "Физиология человека",
+      "displayname": "Физиология человека",
+      "shortname": "Физиология человека",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 21189,
+          "fullname": "Подольская Наталья Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8355,
+      "fullname": "Электрические аппараты",
+      "displayname": "Электрические аппараты",
+      "shortname": "Электрические аппараты",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43325,
+          "fullname": "Тулинова Екатерина Евгеньевна"
+        },
+        {
+          "id": 57188,
+          "fullname": "Тарасов Константин Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8356,
+      "fullname": "Электрические аппараты электроэнергетических комплексов",
+      "displayname": "Электрические аппараты электроэнергетических комплексов",
+      "shortname": "Электрические аппараты электроэнергетических комплексов",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43325,
+          "fullname": "Тулинова Екатерина Евгеньевна"
+        },
+        {
+          "id": 57188,
+          "fullname": "Тарасов Константин Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8357,
+      "fullname": "Электромеханика и электромеханические преобразователи",
+      "displayname": "Электромеханика и электромеханические преобразователи",
+      "shortname": "Электромеханика и электромеханические преобразователи",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15253,
+          "fullname": "Некрасова Юлия Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8371,
+      "fullname": "Инженерные расчеты и моделирование",
+      "displayname": "Инженерные расчеты и моделирование",
+      "shortname": "Инженерные расчеты и моделирование",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15191,
+          "fullname": "Анисимова Татьяна Викторовна"
+        },
+        {
+          "id": 15192,
+          "fullname": "Данилина Анастасия Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8374,
+      "fullname": "Компьютерное 3D-моделирование устройств электрооборудования",
+      "displayname": "Компьютерное 3D-моделирование устройств электрооборудования",
+      "shortname": "Компьютерное 3D-моделирование устройств электрооборудования",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15192,
+          "fullname": "Данилина Анастасия Николаевна"
+        },
+        {
+          "id": 15191,
+          "fullname": "Анисимова Татьяна Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8376,
+      "fullname": "Микропроцессорное управление устройствами силовой электроники",
+      "displayname": "Микропроцессорное управление устройствами силовой электроники",
+      "shortname": "Микропроцессорное управление устройствами силовой электроники",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15192,
+          "fullname": "Данилина Анастасия Николаевна"
+        },
+        {
+          "id": 15191,
+          "fullname": "Анисимова Татьяна Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8378,
+      "fullname": "Моделирование электронных устройств",
+      "displayname": "Моделирование электронных устройств",
+      "shortname": "Моделирование электронных устройств",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15193,
+          "fullname": "Крючков Василий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8379,
+      "fullname": "Основы конструирования устройств СЭС ЛА",
+      "displayname": "Основы конструирования устройств СЭС ЛА",
+      "shortname": "Основы конструирования устройств СЭС ЛА",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15251,
+          "fullname": "Ларионов Анатолий Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8380,
+      "fullname": "Основы микроэлектроники",
+      "displayname": "Основы микроэлектроники",
+      "shortname": "Основы микроэлектроники",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15199,
+          "fullname": "Шевцов Даниил Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8386,
+      "fullname": "Устройства управления преобразователями электроэнергии",
+      "displayname": "Устройства управления преобразователями электроэнергии",
+      "shortname": "Устройства управления преобразователями электроэнергии",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15193,
+          "fullname": "Крючков Василий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11926,
+      "fullname": "Технические методы диагностических исследований и лечебных воздействий",
+      "displayname": "Технические методы диагностических исследований и лечебных воздействий",
+      "shortname": "Технические методы диагностических исследований и лечебных воздействий 310",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70472,
+          "fullname": "Торчинская Александра Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12238,
+      "fullname": "Техническая электроника 2021",
+      "displayname": "Техническая электроника 2021",
+      "shortname": "Техническая электроника 2021 уч.г.",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13204,
+      "fullname": "Информационная поддержка жизненного цикла изделия",
+      "displayname": "Информационная поддержка жизненного цикла изделия",
+      "shortname": "Информационная поддержка ",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15191,
+          "fullname": "Анисимова Татьяна Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13410,
+      "fullname": "Помехоустойчивость  электронных устройств",
+      "displayname": "Помехоустойчивость  электронных устройств",
+      "shortname": "Помехоустойчивость",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15195,
+          "fullname": "Машуков Евгений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13459,
+      "fullname": "Электрические машины 206 группа семинары 2022 весна",
+      "displayname": "Электрические машины 206 группа семинары 2022 весна",
+      "shortname": "Элмаш",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43325,
+          "fullname": "Тулинова Екатерина Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14072,
+      "fullname": "Электротехника и электроника. Электроника",
+      "displayname": "Электротехника и электроника. Электроника",
+      "shortname": "ЭиЭЭ",
+      "categoryid": 468,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2090001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 77770,
+          "fullname": "Тихонов Филипп Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

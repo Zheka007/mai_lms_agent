@@ -1,0 +1,63 @@
+{
+  "courses": [
+    {
+      "id": 13571,
+      "fullname": "Создание двигателей нового поколения с учетом экономических факторов",
+      "displayname": "Создание двигателей нового поколения с учетом экономических факторов",
+      "shortname": "СДНП_ЭФ",
+      "categoryid": 678,
+      "categoryname": "Научно-образовательный центр развития технологий двигателестроения",
+      "sortorder": 1190002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 54172,
+          "fullname": "Набиева Диана Гумяровна"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13572,
+      "fullname": "Оценка эффективности создания продукции двигателестроения нового поколения",
+      "displayname": "Оценка эффективности создания продукции двигателестроения нового поколения",
+      "shortname": "ОЭСПД",
+      "categoryid": 678,
+      "categoryname": "Научно-образовательный центр развития технологий двигателестроения",
+      "sortorder": 1190001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 54172,
+          "fullname": "Набиева Диана Гумяровна"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

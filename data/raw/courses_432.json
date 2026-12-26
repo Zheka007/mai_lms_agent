@@ -1,0 +1,124 @@
+{
+  "courses": [
+    {
+      "id": 11171,
+      "fullname": "СЭО МАИ кафедра ЗРС БД",
+      "displayname": "СЭО МАИ кафедра ЗРС БД",
+      "shortname": "СЭО МАИ кафедра ЗРС БД",
+      "categoryid": 432,
+      "categoryname": "Кафедра «Зенитных ракетных систем ближнего действия»",
+      "sortorder": 5380003,
+      "summary": "<p>Создание курса дистанционного обучения.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "МАИ УВЦ.png",
+          "filepath": "/",
+          "filesize": 494427,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/593325/course/overviewfiles/%D0%9C%D0%90%D0%98%20%D0%A3%D0%92%D0%A6.png",
+          "timemodified": 1608526589,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 55382,
+          "fullname": "Бондаренко Алексей Михайлович"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 61408,
+          "fullname": "Чалкин Дмитрий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 11272,
+      "fullname": "Тестовый курс",
+      "displayname": "Тестовый курс",
+      "shortname": "Тест",
+      "categoryid": 432,
+      "categoryname": "Кафедра «Зенитных ракетных систем ближнего действия»",
+      "sortorder": 5380002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 55382,
+          "fullname": "Бондаренко Алексей Михайлович"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 12939,
+      "fullname": "Военно-политическая работа",
+      "displayname": "Военно-политическая работа",
+      "shortname": "ВПР",
+      "categoryid": 432,
+      "categoryname": "Кафедра «Зенитных ракетных систем ближнего действия»",
+      "sortorder": 5380001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56611,
+          "fullname": "Кабешов Андрей Владимирович"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 61408,
+          "fullname": "Чалкин Дмитрий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

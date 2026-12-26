@@ -1,0 +1,933 @@
+{
+  "courses": [
+    {
+      "id": 4437,
+      "fullname": "Управление проектами",
+      "displayname": "Управление проектами",
+      "shortname": "Управление проектами",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69731,
+          "fullname": "Буянов Сергей Васильевич"
+        },
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 15208,
+          "fullname": "Таскин Роман Игоревич"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8952,
+      "fullname": "Организация производства ИВТ",
+      "displayname": "Организация производства ИВТ",
+      "shortname": "ОПИВТ 307",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15203,
+          "fullname": "Медведев Аркадий Максимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8953,
+      "fullname": "Киберфизические системы",
+      "displayname": "Киберфизические системы",
+      "shortname": "Киберфизические системы",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8960,
+      "fullname": "Индустриальный интернет вещей",
+      "displayname": "Индустриальный интернет вещей",
+      "shortname": "Индустриальный интернет вещей",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 56605,
+          "fullname": "Камардин Андрей Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8964,
+      "fullname": "Вычислительные системы",
+      "displayname": "Вычислительные системы",
+      "shortname": "Вычислительные системы",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8965,
+      "fullname": "Производственная практика",
+      "displayname": "Производственная практика",
+      "shortname": "Производственная практика Васильев",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8967,
+      "fullname": "Ознакомительная практика",
+      "displayname": "Ознакомительная практика",
+      "shortname": "Ознакомительная практика 307",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8969,
+      "fullname": "Научно-исследовательская работа",
+      "displayname": "Научно-исследовательская работа",
+      "shortname": "Научно-исследовательская работа",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8976,
+      "fullname": "Схемотехническое проектирование электронных средств",
+      "displayname": "Схемотехническое проектирование электронных средств",
+      "shortname": "СПЭС 307",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20133,
+          "fullname": "Коробков Максим Андреевич"
+        },
+        {
+          "id": 15207,
+          "fullname": "Сокольский Михаил Львович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8977,
+      "fullname": "Технологии разработки программного обеспечения",
+      "displayname": "Технологии разработки программного обеспечения",
+      "shortname": "ТРПО 307",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8979,
+      "fullname": "Мониторинг проектной деятельности",
+      "displayname": "Мониторинг проектной деятельности",
+      "shortname": "Мониторинг проектной деятельности 307",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15215,
+          "fullname": "Максимов Николай Анатольевич"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        },
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 15219,
+          "fullname": "Склеймин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8980,
+      "fullname": "Технология производства авиационных приборов",
+      "displayname": "Технология производства авиационных приборов",
+      "shortname": "ТПАП М 307",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15203,
+          "fullname": "Медведев Аркадий Максимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8981,
+      "fullname": "Технология производства средств информационно-вычислительной техники",
+      "displayname": "Технология производства средств информационно-вычислительной техники",
+      "shortname": "ТПСИВТ 307",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        },
+        {
+          "id": 15203,
+          "fullname": "Медведев Аркадий Максимович"
+        },
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8984,
+      "fullname": "Конструирование авиационных приборов",
+      "displayname": "Конструирование авиационных приборов",
+      "shortname": "Конструирование авиационных приборов",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8985,
+      "fullname": "Контроль и испытания авиационных приборов",
+      "displayname": "Контроль и испытания авиационных приборов",
+      "shortname": "Контроль и испытания авиационных приборов 307",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8986,
+      "fullname": "Организация производства авиационных приборов",
+      "displayname": "Организация производства авиационных приборов",
+      "shortname": "Организация производства авиационных приборов 307",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15203,
+          "fullname": "Медведев Аркадий Максимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8987,
+      "fullname": "Педагогическая практика",
+      "displayname": "Педагогическая практика",
+      "shortname": "Педагогическая практика 307",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11853,
+      "fullname": "Системный анализ, методы оптимизации и принятия проектных решений",
+      "displayname": "Системный анализ, методы оптимизации и принятия проектных решений",
+      "shortname": "МетодыОпт307",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50461,
+          "fullname": "Маркарян Анна Оганесовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11898,
+      "fullname": "Визуализация процессов в IoT",
+      "displayname": "Визуализация процессов в IoT",
+      "shortname": "ВизПроцессовIoT",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11900,
+      "fullname": "Методы и средства производства",
+      "displayname": "Методы и средства производства",
+      "shortname": "Методы и Ср Произв",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12457,
+      "fullname": "Архитектура облачных приложений",
+      "displayname": "Архитектура облачных приложений",
+      "shortname": "АрхитектураОблака",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12460,
+      "fullname": "СИСТЕМНАЯ ИНЖЕНЕРИЯ ",
+      "displayname": "СИСТЕМНАЯ ИНЖЕНЕРИЯ ",
+      "shortname": "СистИнж",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 15211,
+          "fullname": "Гридин Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12468,
+      "fullname": "Интеллектуальные системы",
+      "displayname": "Интеллектуальные системы",
+      "shortname": "ИСистемы",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12469,
+      "fullname": "Интеллектуальные системы",
+      "displayname": "Интеллектуальные системы",
+      "shortname": "ИСист",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15218,
+          "fullname": "Протасов Владислав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12760,
+      "fullname": "Вычислительные системы 126М",
+      "displayname": "Вычислительные системы 126М",
+      "shortname": "ВычСис126",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70191,
+          "fullname": "Рязанов Дмитрий Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12761,
+      "fullname": "Системная интеграция интернета вещей.",
+      "displayname": "Системная интеграция интернета вещей.",
+      "shortname": "СистИнтИВ",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70190,
+          "fullname": "Ильченко Андрей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12762,
+      "fullname": "Технологии разработки ПО",
+      "displayname": "Технологии разработки ПО",
+      "shortname": "ТехРазПО126",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15127,
+          "fullname": "Барчев Николай Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12763,
+      "fullname": "Проектирование и сопровождение баз данных 126",
+      "displayname": "Проектирование и сопровождение баз данных 126",
+      "shortname": "БД 126",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15219,
+          "fullname": "Склеймин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13185,
+      "fullname": "Информационная безопасность 307",
+      "displayname": "Информационная безопасность 307",
+      "shortname": "ИБ 307",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 70762,
+          "fullname": "Клочкова Екатерина Николаевна"
+        },
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13360,
+      "fullname": "Лидерство в ИТ",
+      "displayname": "Лидерство в ИТ",
+      "shortname": "Л в ИТ",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13665,
+      "fullname": "Современные методы построения математических моделей на основе искусственных нейронных сетей",
+      "displayname": "Современные методы построения математических моделей на основе искусственных нейронных сетей",
+      "shortname": "СоврМетод",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76156,
+          "fullname": "Танцов Петр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13666,
+      "fullname": "Интеллектуальный анализ данных",
+      "displayname": "Интеллектуальный анализ данных",
+      "shortname": "ИАДанных",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76156,
+          "fullname": "Танцов Петр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14156,
+      "fullname": "UX/UI-дизайн и прототипирование",
+      "displayname": "UX/UI-дизайн и прототипирование",
+      "shortname": "UX/UI",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84376,
+          "fullname": "Колмогорцева Вероника Владимировна"
+        },
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14163,
+      "fullname": "Психология_магистратура 307",
+      "displayname": "Психология_магистратура 307",
+      "shortname": "Психология 307",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16952,
+          "fullname": "Лысаков Николай Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 14632,
+      "fullname": "Автоматизация технологических процессов",
+      "displayname": "Автоматизация технологических процессов",
+      "shortname": "АТП",
+      "categoryid": 493,
+      "categoryname": "Магистратура",
+      "sortorder": 2040001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70190,
+          "fullname": "Ильченко Андрей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

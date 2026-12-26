@@ -1,0 +1,109 @@
+{
+  "courses": [
+    {
+      "id": 9834,
+      "fullname": "Информатика, 1 семестр, ИНО",
+      "displayname": "Информатика, 1 семестр, ИНО",
+      "shortname": "И 1.ИНО",
+      "categoryid": 43,
+      "categoryname": "Кафедра «Радиоэлектроника, телекоммуникации и нанотехнологии»",
+      "sortorder": 4510003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10,
+          "fullname": "Козлова Ольга Васильевна"
+        },
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        },
+        {
+          "id": 3915,
+          "fullname": "Томилин Вячеслав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12932,
+      "fullname": "Технология 3D печати  для изготовления микро и нано устройств (ДПО)",
+      "displayname": "Технология 3D печати  для изготовления микро и нано устройств (ДПО)",
+      "shortname": "Т3DП (ДПО)",
+      "categoryid": 43,
+      "categoryname": "Кафедра «Радиоэлектроника, телекоммуникации и нанотехнологии»",
+      "sortorder": 4510002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11555,
+          "fullname": "Кондрашин Александр Алексеевич"
+        },
+        {
+          "id": 4415,
+          "fullname": "Кукушкин Дмитрий Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13492,
+      "fullname": "УМО каф. РТН",
+      "displayname": "УМО каф. РТН",
+      "shortname": "УРТН",
+      "categoryid": 43,
+      "categoryname": "Кафедра «Радиоэлектроника, телекоммуникации и нанотехнологии»",
+      "sortorder": 4510001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "paperstacks.jpg",
+          "filepath": "/",
+          "filesize": 82061,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/753163/course/overviewfiles/paperstacks.jpg",
+          "timemodified": 1649071831,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 4415,
+          "fullname": "Кукушкин Дмитрий Юрьевич"
+        },
+        {
+          "id": 9423,
+          "fullname": "Осипов Владислав Вадимович"
+        },
+        {
+          "id": 16807,
+          "fullname": "Сухов Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

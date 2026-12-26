@@ -1,0 +1,761 @@
+{
+  "courses": [
+    {
+      "id": 5447,
+      "fullname": "Основы теории цепей",
+      "displayname": "Основы теории цепей",
+      "shortname": "Основы теории цепей(201С-206С)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        },
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        },
+        {
+          "id": 54254,
+          "fullname": "Гущина Оксана Александровна"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5449,
+      "fullname": "Теория электрических цепей",
+      "displayname": "Теория электрических цепей",
+      "shortname": "Теория электрических цепей(204Ск)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15357,
+          "fullname": "Ручьев Михаил Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6027,
+      "fullname": "Теория электрических цепей",
+      "displayname": "Теория электрических цепей",
+      "shortname": "Теория электрических цепей(210Б,211Б,208Б,214Б)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8464,
+      "fullname": "Основы теории цепей",
+      "displayname": "Основы теории цепей",
+      "shortname": "Основы теории цепей(206Б, 207Б)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8474,
+      "fullname": "Основы теории цепей",
+      "displayname": "Основы теории цепей",
+      "shortname": "Основы теории цепей (очно-заочная)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11541,
+      "fullname": "Теория электрических цепей (весна 2020/2021)",
+      "displayname": "Теория электрических цепей (весна 2020/2021)",
+      "shortname": "Теория электрических цепей (108б, 110б, 111б, 114б)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11597,
+      "fullname": "Теория электрических цепей (весна 2020/2021)",
+      "displayname": "Теория электрических цепей (весна 2020/2021)",
+      "shortname": "Теория электрических цепей (204Ск)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15357,
+          "fullname": "Ручьев Михаил Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12181,
+      "fullname": "Основы теории цепей (осень 2021-2022)",
+      "displayname": "Основы теории цепей (осень 2021-2022)",
+      "shortname": "ОТЦ (осень 2021-2022)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15349,
+          "fullname": "Голованов Вадим Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12183,
+      "fullname": "Теория электрических цепей (осень 2021/2022)",
+      "displayname": "Теория электрических цепей (осень 2021/2022)",
+      "shortname": "ТЭЦ (осень 2021/2022)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        },
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12199,
+      "fullname": "Основы теории цепей (осень 2021/2022), очно-заочн.",
+      "displayname": "Основы теории цепей (осень 2021/2022), очно-заочн.",
+      "shortname": "ОТЦ, очно-заочн.",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13103,
+      "fullname": "Теория электрических цепей (весна 2021/2022)",
+      "displayname": "Теория электрических цепей (весна 2021/2022)",
+      "shortname": "ТЭЦ 108Б, 109Б, 110Б, 111Б",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13594,
+      "fullname": "Основы теории цепей (осень 2022/2023, бакалавриат)",
+      "displayname": "Основы теории цепей (осень 2022/2023, бакалавриат)",
+      "shortname": "Основы теории цепей (осень 2022/2023, бакалавриат)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        },
+        {
+          "id": 54254,
+          "fullname": "Гущина Оксана Александровна"
+        },
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13595,
+      "fullname": "Основы теории цепей (осень 2022, вечернее обучение)",
+      "displayname": "Основы теории цепей (осень 2022, вечернее обучение)",
+      "shortname": "ОТЦ (вечернее обучение)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13596,
+      "fullname": "Теория электрических цепей (осень 2022, бакалавриат)",
+      "displayname": "Теория электрических цепей (осень 2022, бакалавриат)",
+      "shortname": "ТЭЦ (М4О-208Б-21, М4О-209Б-21, М4О-210Б-21, М4О-211Б-21)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 54254,
+          "fullname": "Гущина Оксана Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13598,
+      "fullname": "Основы теории цепей (осень 2022/2023, специалитет)",
+      "displayname": "Основы теории цепей (осень 2022/2023, специалитет)",
+      "shortname": "Основы теории цепей (осень 2022/2023, специалитет)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13995,
+      "fullname": "Основы теории цепей (весна 2022/2023, специалитет)",
+      "displayname": "Основы теории цепей (весна 2022/2023, специалитет)",
+      "shortname": "ОТЦ (весна 22/23, спец.)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        },
+        {
+          "id": 54254,
+          "fullname": "Гущина Оксана Александровна"
+        },
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14153,
+      "fullname": "Основы теории электрических цепей (2023/2024, бакалавриат)",
+      "displayname": "Основы теории электрических цепей (2023/2024, бакалавриат)",
+      "shortname": "ОТЭЦ (2023/2024, бакалавриат)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 54254,
+          "fullname": "Гущина Оксана Александровна"
+        },
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14832,
+      "fullname": "ОТЭЦ 2025/2026 (лектор Баев А.Б.)",
+      "displayname": "ОТЭЦ 2025/2026 (лектор Баев А.Б.)",
+      "shortname": "ОТЭЦ 2025/2026 (лектор Баев А.Б.)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14833,
+      "fullname": "Основы теории электрических цепей (2024/2025, специалитет)",
+      "displayname": "Основы теории электрических цепей (2024/2025, специалитет)",
+      "shortname": "ОТЭЦ (2024/2025, специалитет)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14912,
+      "fullname": "ОТЭЦ (2025/2026, специалитет, Улан-Удэ)",
+      "displayname": "ОТЭЦ (2025/2026, специалитет, Улан-Удэ)",
+      "shortname": "ОТЭЦ (2024/2025, специалитет, Улан-Удэ)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15140,
+      "fullname": "Теория электрических цепей (2024/2025, специалитет)",
+      "displayname": "Теория электрических цепей (2024/2025, специалитет)",
+      "shortname": "ТЭЦ (2024/2025, специалитет)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15163,
+      "fullname": "ОТЭЦ 2026/2027 (лектор Коновалюк М.А.)",
+      "displayname": "ОТЭЦ 2026/2027 (лектор Коновалюк М.А.)",
+      "shortname": "ОТЭЦ 2025/2026 (лектор Коновалюк М.А.)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15546,
+      "fullname": "ОТЭЦ - методические материалы",
+      "displayname": "ОТЭЦ - методические материалы",
+      "shortname": "ОТЭЦ - методические материалы",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        },
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15743,
+      "fullname": "ОТЭЦ 2026/2027 (лектор Кузнецов Ю.В.)",
+      "displayname": "ОТЭЦ 2026/2027 (лектор Кузнецов Ю.В.)",
+      "shortname": "ОТЭЦ 2026/2027 (лектор Кузнецов Ю.В.)",
+      "categoryid": 752,
+      "categoryname": "ОТЭЦ",
+      "sortorder": 2530001,
+      "summary": "<p dir=\"ltr\" style=\"text-align:left;\">Основы теории электрических цепей, осенний семестр 2026/2027 учебного года. Лектор Кузнецов Юрий Владимирович.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

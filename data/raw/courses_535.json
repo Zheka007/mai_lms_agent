@@ -1,0 +1,100 @@
+{
+  "courses": [
+    {
+      "id": 11970,
+      "fullname": "Архивный",
+      "displayname": "Архивный",
+      "shortname": "Архивный",
+      "categoryid": 535,
+      "categoryname": "ВУС-042600",
+      "sortorder": 5570003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 11971,
+      "fullname": "Устройство и эксплуатация боевой машины",
+      "displayname": "Устройство и эксплуатация боевой машины",
+      "shortname": "УиЭ БМ 6 семестр",
+      "categoryid": 535,
+      "categoryname": "ВУС-042600",
+      "sortorder": 5570002,
+      "summary": "<p><span>Курс предназначен для студентов обучающихся в ВУЦ.</span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "VPIMG_115.png",
+          "filepath": "/",
+          "filesize": 3455265,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/632444/course/overviewfiles/VPIMG_115.png",
+          "timemodified": 1588055979,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14079,
+      "fullname": "042600 набор 2020 г.",
+      "displayname": "042600 набор 2020 г.",
+      "shortname": "ОК 042600 набор 2020 г.",
+      "categoryid": 535,
+      "categoryname": "ВУС-042600",
+      "sortorder": 5570001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 85004,
+          "fullname": "Колягин Дмитрий Александрович"
+        },
+        {
+          "id": 91290,
+          "fullname": "Фролов Илья Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

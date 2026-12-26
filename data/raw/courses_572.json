@@ -1,0 +1,99 @@
+{
+  "courses": [
+    {
+      "id": 10395,
+      "fullname": "Техническая подготовка  (072103 сержанты запаса)",
+      "displayname": "Техническая подготовка  (072103 сержанты запаса)",
+      "shortname": "Техническая подготовка (072103 сержанты запаса)",
+      "categoryid": 572,
+      "categoryname": "5 семестр",
+      "sortorder": 5530003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56613,
+          "fullname": "Андреев Василий Терентьевич"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 10396,
+      "fullname": "Тактика подразделений ПВО (072103 сержанты запаса)",
+      "displayname": "Тактика подразделений ПВО (072103 сержанты запаса)",
+      "shortname": "Тактика подразделений ПВО (072103 сержанты запаса)",
+      "categoryid": 572,
+      "categoryname": "5 семестр",
+      "sortorder": 5530002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56613,
+          "fullname": "Андреев Василий Терентьевич"
+        },
+        {
+          "id": 56611,
+          "fullname": "Кабешов Андрей Владимирович"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 10397,
+      "fullname": "Специальная подготовка (072103 сержанты запаса)",
+      "displayname": "Специальная подготовка (072103 сержанты запаса)",
+      "shortname": "Специальная подготовка (072103 сержанты запаса)",
+      "categoryid": 572,
+      "categoryname": "5 семестр",
+      "sortorder": 5530001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 61408,
+          "fullname": "Чалкин Дмитрий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,84 @@
+{
+  "courses": [
+    {
+      "id": 4035,
+      "fullname": "Делопроизводство (2) копия 2",
+      "displayname": "Делопроизводство (2) копия 2",
+      "shortname": "ДП 2 Б ИЛА_2",
+      "categoryid": 38,
+      "categoryname": "Кафедра «Технология производства летательных аппаратов»",
+      "sortorder": 4390003,
+      "summary": "<p><font face=\"trebuchet ms, sans-serif\"><span style=\"font-size:17.77777862548828px;line-height:21.111112594604492px;\">Дисциплина \"Делопроизводство\" (2 з.е.): </span></font>основы документирования; организационные документы; распорядительные<br />\nдокументы; информационно-справочные документы; организация работы с документами;<br />\nноменклатура дел; формирование дел; система <br />\nхранения документов; передача дел в архив; работа  с конфиденциальными документами</p><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9833,
+      "fullname": "Компьютерное моделирование 1 семестр(ИНО)",
+      "displayname": "Компьютерное моделирование 1 семестр(ИНО)",
+      "shortname": "КМ 1,ИНО",
+      "categoryid": 38,
+      "categoryname": "Кафедра «Технология производства летательных аппаратов»",
+      "sortorder": 4390002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13329,
+          "fullname": "Гончаров Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11912,
+      "fullname": "Инженерная графика (Институт 12) 3 семестр",
+      "displayname": "Инженерная графика (Институт 12) 3 семестр",
+      "shortname": "Инженерная графика (Институт 12) 3 семестр",
+      "categoryid": 38,
+      "categoryname": "Кафедра «Технология производства летательных аппаратов»",
+      "sortorder": 4390001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "8d40f2ac0d708bf9a871593297ef1653.jpg",
+          "filepath": "/",
+          "filesize": 168679,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/620160/course/overviewfiles/8d40f2ac0d708bf9a871593297ef1653.jpg",
+          "timemodified": 1613731317,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13328,
+          "fullname": "Астапов Виктор Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

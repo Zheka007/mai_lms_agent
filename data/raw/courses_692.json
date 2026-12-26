@@ -1,0 +1,67 @@
+{
+  "courses": [
+    {
+      "id": 14157,
+      "fullname": "Моделирование архитектуры программного обеспечения",
+      "displayname": "Моделирование архитектуры программного обеспечения",
+      "shortname": "Моделирование архитектуры программного обеспечения ППП",
+      "categoryid": 692,
+      "categoryname": "Управление архитектурой программного обеспечения",
+      "sortorder": 220002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14158,
+      "fullname": "Методы технического описания архитектуры ПО",
+      "displayname": "Методы технического описания архитектуры ПО",
+      "shortname": "Методы технического описания архитектуры ПО ППП",
+      "categoryid": 692,
+      "categoryname": "Управление архитектурой программного обеспечения",
+      "sortorder": 220001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

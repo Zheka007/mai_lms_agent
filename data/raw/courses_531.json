@@ -1,0 +1,40 @@
+{
+  "courses": [
+    {
+      "id": 7377,
+      "fullname": "Тактическая и тактико-специальная подготовка",
+      "displayname": "Тактическая и тактико-специальная подготовка",
+      "shortname": "ТиТСП 7с ВУС-041700",
+      "categoryid": 531,
+      "categoryname": "ВУС-041700",
+      "sortorder": 5400001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11609,
+          "fullname": "Градов Игорь Павлович"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

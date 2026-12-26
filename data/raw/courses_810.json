@@ -1,0 +1,55 @@
+{
+  "courses": [
+    {
+      "id": 15867,
+      "fullname": "Инженерная этика",
+      "displayname": "Инженерная этика",
+      "shortname": "ИЭ 917 А",
+      "categoryid": 810,
+      "categoryname": "Аспирантура",
+      "sortorder": 3670002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16855,
+          "fullname": "Цвык Ирина Вячеславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15868,
+      "fullname": "Логика",
+      "displayname": "Логика",
+      "shortname": "Логика 917 А",
+      "categoryid": 810,
+      "categoryname": "Аспирантура",
+      "sortorder": 3670001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16856,
+          "fullname": "Шевцов Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

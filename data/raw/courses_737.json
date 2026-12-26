@@ -1,0 +1,80 @@
+{
+  "courses": [
+    {
+      "id": 15216,
+      "fullname": "Начертательная геометрия",
+      "displayname": "Начертательная геометрия",
+      "shortname": "Начертательная геометрия БВ 904",
+      "categoryid": 737,
+      "categoryname": "Базовое высшее",
+      "sortorder": 3540003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16150,
+          "fullname": "Анамова Рушана Ришатовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15217,
+      "fullname": "Инженерная графика  (1 семестр)",
+      "displayname": "Инженерная графика  (1 семестр)",
+      "shortname": "ИнжГраф 1с БВ 904",
+      "categoryid": 737,
+      "categoryname": "Базовое высшее",
+      "sortorder": 3540002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16150,
+          "fullname": "Анамова Рушана Ришатовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15218,
+      "fullname": "Инженерная графика  (2 семестр)",
+      "displayname": "Инженерная графика  (2 семестр)",
+      "shortname": "ИнжГраф 2с БВ 904",
+      "categoryid": 737,
+      "categoryname": "Базовое высшее",
+      "sortorder": 3540001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16150,
+          "fullname": "Анамова Рушана Ришатовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

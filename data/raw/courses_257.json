@@ -1,0 +1,2311 @@
+{
+  "courses": [
+    {
+      "id": 29,
+      "fullname": "Физика ч.1",
+      "displayname": "Физика ч.1",
+      "shortname": "Физика 1 У",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610048,
+      "summary": "<p>Дисциплина \"Физика ч.1.\" (4 з.е.): классическая и релятивистская механика; электричество и магнетизм.<br /> <br /> <br /> </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16080,
+          "fullname": "Биткина Нина Сергеевна"
+        },
+        {
+          "id": 6,
+          "fullname": "Браун Александр Георгиевич"
+        },
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 9395,
+          "fullname": "Каленова Наталья Валерьевна"
+        },
+        {
+          "id": 13102,
+          "fullname": "Левитина Изабелла Григорьевна"
+        },
+        {
+          "id": 15875,
+          "fullname": "Лихушина Екатерина Валентиновна"
+        },
+        {
+          "id": 14987,
+          "fullname": "Решетников Вячеслав Анатольевич"
+        },
+        {
+          "id": 11509,
+          "fullname": "Родченкова Вероника Владимировна"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15898,
+          "fullname": "Ципенко Антон Владимирович"
+        },
+        {
+          "id": 14834,
+          "fullname": "Балыбердин Юрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 30,
+      "fullname": "Физика ч.2",
+      "displayname": "Физика ч.2",
+      "shortname": "Физика 2 У",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610047,
+      "summary": "<p><br /> <br /> </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14834,
+          "fullname": "Балыбердин Юрий Александрович"
+        },
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 13102,
+          "fullname": "Левитина Изабелла Григорьевна"
+        },
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        },
+        {
+          "id": 11509,
+          "fullname": "Родченкова Вероника Владимировна"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15898,
+          "fullname": "Ципенко Антон Владимирович"
+        },
+        {
+          "id": 6,
+          "fullname": "Браун Александр Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 31,
+      "fullname": "Физика ч.3",
+      "displayname": "Физика ч.3",
+      "shortname": "Физика 3 У",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610046,
+      "summary": "<p>Дисциплина \"Физика ч.3.\" (3 з.е.): молекулярная (статистическая) физика и термодинамика; основы квантовой физики, физики атома и ядра.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 13102,
+          "fullname": "Левитина Изабелла Григорьевна"
+        },
+        {
+          "id": 11509,
+          "fullname": "Родченкова Вероника Владимировна"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 6,
+          "fullname": "Браун Александр Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 32,
+      "fullname": "Физика ч.4 6з.е. (6)",
+      "displayname": "Физика ч.4 6з.е. (6)",
+      "shortname": "Физика4(6)",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610045,
+      "summary": "Дисциплина \"Физика ч.4.\" (6 з.е.): электрические свойства вещества (диэлектрики); магнитные свойства вещества (магнетики); физика твёрдого тела, металлы; физика твёрдого тела, полупроводники.<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 9395,
+          "fullname": "Каленова Наталья Валерьевна"
+        },
+        {
+          "id": 13102,
+          "fullname": "Левитина Изабелла Григорьевна"
+        },
+        {
+          "id": 11509,
+          "fullname": "Родченкова Вероника Владимировна"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 6,
+          "fullname": "Браун Александр Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 3633,
+      "fullname": "Физика Семинары М9О-102Б, М4О-105С, 6О-101Б, 3О-105Б, 3О-106Б",
+      "displayname": "Физика Семинары М9О-102Б, М4О-105С, 6О-101Б, 3О-105Б, 3О-106Б",
+      "shortname": "Ф Семинары Решетникова В.А.",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 14987,
+          "fullname": "Решетников Вячеслав Анатольевич"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "itk",
+        "manual",
+        "self",
+        "category"
+      ]
+    },
+    {
+      "id": 4021,
+      "fullname": "Физика",
+      "displayname": "Физика",
+      "shortname": "Ф Б 915",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610043,
+      "summary": "<p>Материалы (презентации, теория, примеры решения задач, опорный конспект) по отдельным темам курса \"Физика\" (авторы: Кодикова Е.С., Поярков И.В., Ципенко А.В.)</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "geometry-1044090_1920.jpg",
+          "filepath": "/",
+          "filesize": 446923,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/125095/course/overviewfiles/geometry-1044090_1920.jpg",
+          "timemodified": 1567531558,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 56489,
+          "fullname": "Калион Виталий Анатольевич"
+        },
+        {
+          "id": 16083,
+          "fullname": "Каминская Лидия Ивановна"
+        },
+        {
+          "id": 15876,
+          "fullname": "Лобов Александр Георгиевич"
+        },
+        {
+          "id": 11592,
+          "fullname": "Павлов Виталий Юрьевич"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15898,
+          "fullname": "Ципенко Антон Владимирович"
+        },
+        {
+          "id": 15862,
+          "fullname": "Бабайцева Мария Владимировна"
+        },
+        {
+          "id": 14834,
+          "fullname": "Балыбердин Юрий Александрович"
+        },
+        {
+          "id": 6,
+          "fullname": "Браун Александр Георгиевич"
+        },
+        {
+          "id": 15864,
+          "fullname": "Валиуллин Фаат Хабибуллович"
+        },
+        {
+          "id": 15866,
+          "fullname": "Данилова Ирина Николаевна"
+        },
+        {
+          "id": 16082,
+          "fullname": "Демков Владимир Павлович"
+        },
+        {
+          "id": 15869,
+          "fullname": "Кодикова Елена Сергеевна"
+        },
+        {
+          "id": 56492,
+          "fullname": "Корнев Александр Георгиевич"
+        },
+        {
+          "id": 15871,
+          "fullname": "Кули-Заде Марина Евгеньевна"
+        },
+        {
+          "id": 64273,
+          "fullname": "Кули-Заде Филипп Тахирович"
+        },
+        {
+          "id": 13102,
+          "fullname": "Левитина Изабелла Григорьевна"
+        },
+        {
+          "id": 15875,
+          "fullname": "Лихушина Екатерина Валентиновна"
+        },
+        {
+          "id": 56488,
+          "fullname": "Мосеев Дмитрий Сергеевич"
+        },
+        {
+          "id": 15878,
+          "fullname": "Озолин Владимир Викторович"
+        },
+        {
+          "id": 15879,
+          "fullname": "Перминов Сергей Петрович"
+        },
+        {
+          "id": 15880,
+          "fullname": "Побережский Сергей Юрьевич"
+        },
+        {
+          "id": 15881,
+          "fullname": "Поздеева Татьяна Олеговна"
+        },
+        {
+          "id": 14987,
+          "fullname": "Решетников Вячеслав Анатольевич"
+        },
+        {
+          "id": 15884,
+          "fullname": "Решетникова Ольга Федоровна"
+        },
+        {
+          "id": 11509,
+          "fullname": "Родченкова Вероника Владимировна"
+        },
+        {
+          "id": 16090,
+          "fullname": "Сазонов Сергей Владимирович"
+        },
+        {
+          "id": 15887,
+          "fullname": "Свирина Вероника Валентиновна"
+        },
+        {
+          "id": 16091,
+          "fullname": "Сладков Олег Сергеевич"
+        },
+        {
+          "id": 14831,
+          "fullname": "Суров Олег Иванович"
+        },
+        {
+          "id": 15892,
+          "fullname": "Тарасов Василий Евгеньевич"
+        },
+        {
+          "id": 15893,
+          "fullname": "Тимохин Максим Юрьевич"
+        },
+        {
+          "id": 15894,
+          "fullname": "Третьякова Ольга Николаевна"
+        },
+        {
+          "id": 15896,
+          "fullname": "Убушаева Эльза Николаевна"
+        },
+        {
+          "id": 15897,
+          "fullname": "Храпко Радий Игоревич"
+        },
+        {
+          "id": 15899,
+          "fullname": "Черепанов Валерий Вениаминович"
+        },
+        {
+          "id": 15900,
+          "fullname": "Черкасова Мария Владимировна"
+        },
+        {
+          "id": 15901,
+          "fullname": "Чокпарова Галина Александровна"
+        },
+        {
+          "id": 16093,
+          "fullname": "Шаньков Андрей Валериевич"
+        },
+        {
+          "id": 64284,
+          "fullname": "Шилак Владимир Николаевич"
+        },
+        {
+          "id": 56494,
+          "fullname": "Ющенко Татьяна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "self",
+        "category"
+      ]
+    },
+    {
+      "id": 5488,
+      "fullname": "Физика (3 семестра)",
+      "displayname": "Физика (3 семестра)",
+      "shortname": "Физика 3с 801",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15862,
+          "fullname": "Бабайцева Мария Владимировна"
+        },
+        {
+          "id": 14834,
+          "fullname": "Балыбердин Юрий Александрович"
+        },
+        {
+          "id": 6,
+          "fullname": "Браун Александр Георгиевич"
+        },
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 16082,
+          "fullname": "Демков Владимир Павлович"
+        },
+        {
+          "id": 56489,
+          "fullname": "Калион Виталий Анатольевич"
+        },
+        {
+          "id": 15871,
+          "fullname": "Кули-Заде Марина Евгеньевна"
+        },
+        {
+          "id": 64273,
+          "fullname": "Кули-Заде Филипп Тахирович"
+        },
+        {
+          "id": 13102,
+          "fullname": "Левитина Изабелла Григорьевна"
+        },
+        {
+          "id": 15875,
+          "fullname": "Лихушина Екатерина Валентиновна"
+        },
+        {
+          "id": 15876,
+          "fullname": "Лобов Александр Георгиевич"
+        },
+        {
+          "id": 15878,
+          "fullname": "Озолин Владимир Викторович"
+        },
+        {
+          "id": 15881,
+          "fullname": "Поздеева Татьяна Олеговна"
+        },
+        {
+          "id": 14987,
+          "fullname": "Решетников Вячеслав Анатольевич"
+        },
+        {
+          "id": 11509,
+          "fullname": "Родченкова Вероника Владимировна"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 14831,
+          "fullname": "Суров Олег Иванович"
+        },
+        {
+          "id": 15894,
+          "fullname": "Третьякова Ольга Николаевна"
+        },
+        {
+          "id": 15898,
+          "fullname": "Ципенко Антон Владимирович"
+        },
+        {
+          "id": 15901,
+          "fullname": "Чокпарова Галина Александровна"
+        },
+        {
+          "id": 56494,
+          "fullname": "Ющенко Татьяна Александровна"
+        },
+        {
+          "id": 56488,
+          "fullname": "Мосеев Дмитрий Сергеевич"
+        },
+        {
+          "id": 15879,
+          "fullname": "Перминов Сергей Петрович"
+        },
+        {
+          "id": 15892,
+          "fullname": "Тарасов Василий Евгеньевич"
+        },
+        {
+          "id": 15897,
+          "fullname": "Храпко Радий Игоревич"
+        },
+        {
+          "id": 15900,
+          "fullname": "Черкасова Мария Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "self",
+        "category"
+      ]
+    },
+    {
+      "id": 5609,
+      "fullname": "Физика (2 семестра)",
+      "displayname": "Физика (2 семестра)",
+      "shortname": "Физика 2 с 801",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 11509,
+          "fullname": "Родченкова Вероника Владимировна"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 16082,
+          "fullname": "Демков Владимир Павлович"
+        },
+        {
+          "id": 15871,
+          "fullname": "Кули-Заде Марина Евгеньевна"
+        },
+        {
+          "id": 15876,
+          "fullname": "Лобов Александр Георгиевич"
+        },
+        {
+          "id": 15895,
+          "fullname": "Тюрин Владимир Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "category"
+      ]
+    },
+    {
+      "id": 6092,
+      "fullname": "Physics for foreign students 801",
+      "displayname": "Physics for foreign students 801",
+      "shortname": "Physics 801",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610040,
+      "summary": "<p>Theory, literature, questions, etc. for study and preparation for the course \"Physics\" of department 801<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15898,
+          "fullname": "Ципенко Антон Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12528,
+      "fullname": "Физика для иностранных студентов, обучающихся дистанционно",
+      "displayname": "Физика для иностранных студентов, обучающихся дистанционно",
+      "shortname": "Физика для иностранцев в ДСО",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15896,
+          "fullname": "Убушаева Эльза Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12534,
+      "fullname": "Физика Браун  2 курс",
+      "displayname": "Физика Браун  2 курс",
+      "shortname": "Физика Браун 2 курс",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 6,
+          "fullname": "Браун Александр Георгиевич"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12535,
+      "fullname": "Физика Браун 3 семестра 1 курс",
+      "displayname": "Физика Браун 3 семестра 1 курс",
+      "shortname": "Физика Браун 3 семестра",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 6,
+          "fullname": "Браун Александр Георгиевич"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12542,
+      "fullname": "Физика 7 институт 1 курс",
+      "displayname": "Физика 7 институт 1 курс",
+      "shortname": "Физика 7 ин-т 1 к",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 14831,
+          "fullname": "Суров Олег Иванович"
+        },
+        {
+          "id": 6,
+          "fullname": "Браун Александр Георгиевич"
+        },
+        {
+          "id": 15876,
+          "fullname": "Лобов Александр Георгиевич"
+        },
+        {
+          "id": 15879,
+          "fullname": "Перминов Сергей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12548,
+      "fullname": "Физика 2 институт 2 курс Специалисты",
+      "displayname": "Физика 2 институт 2 курс Специалисты",
+      "shortname": "Физика 2 ин-т 2 курс С",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 16082,
+          "fullname": "Демков Владимир Павлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15900,
+          "fullname": "Черкасова Мария Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12549,
+      "fullname": "Физика 6 институт 202, 212, 214С",
+      "displayname": "Физика 6 институт 202, 212, 214С",
+      "shortname": "Физика 6 ин-т 2к С",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 56489,
+          "fullname": "Калион Виталий Анатольевич"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15900,
+          "fullname": "Черкасова Мария Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12553,
+      "fullname": "Физика 12 институт 1 и 2 курс Специалисты",
+      "displayname": "Физика 12 институт 1 и 2 курс Специалисты",
+      "shortname": "Физика 12 ин-т С",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15866,
+          "fullname": "Данилова Ирина Николаевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12554,
+      "fullname": "Физика 1 институт 201, 202, 203, 204, 205, 207, 208 С",
+      "displayname": "Физика 1 институт 201, 202, 203, 204, 205, 207, 208 С",
+      "shortname": "Физика 1 ин-т 201,202,203,204,205,207,208С",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 56489,
+          "fullname": "Калион Виталий Анатольевич"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12555,
+      "fullname": "Физика 8 институт 202Б, 204Б, 205Б, 211Б, 213Б",
+      "displayname": "Физика 8 институт 202Б, 204Б, 205Б, 211Б, 213Б",
+      "shortname": "Физика 4 ин-т 101,103,104,105,106С ",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 56489,
+          "fullname": "Калион Виталий Анатольевич"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12563,
+      "fullname": "Физика 8 институт 310Б, 311Б ",
+      "displayname": "Физика 8 институт 310Б, 311Б ",
+      "shortname": "Физика 8 ин-т 310,311Б ",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 11509,
+          "fullname": "Родченкова Вероника Владимировна"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12676,
+      "fullname": "Физика 12 институт 106Б, 107Б",
+      "displayname": "Физика 12 институт 106Б, 107Б",
+      "shortname": "Физика 12 ин-т 106,107Б",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 11509,
+          "fullname": "Родченкова Вероника Владимировна"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12686,
+      "fullname": "Физика 6 институт 108, 109, 110, 121 С",
+      "displayname": "Физика 6 институт 108, 109, 110, 121 С",
+      "shortname": "Физика 6 ин-т 108, 9, 10, 21 С ",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15862,
+          "fullname": "Бабайцева Мария Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12687,
+      "fullname": "Физика 4 ин-т 101, 102, 106, 107 Б",
+      "displayname": "Физика 4 ин-т 101, 102, 106, 107 Б",
+      "shortname": "Физика 4 ин-т 101,2,6,7Б",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15862,
+          "fullname": "Бабайцева Мария Владимировна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 15878,
+          "fullname": "Озолин Владимир Викторович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12688,
+      "fullname": "Физика М3О-119Бк, М3О-125Бк",
+      "displayname": "Физика М3О-119Бк, М3О-125Бк",
+      "shortname": "Физика М3О-119Бк, М3О-125Бк",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 56494,
+          "fullname": "Ющенко Татьяна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12696,
+      "fullname": "Физика 12 институт 201, 202, 208, 209Б",
+      "displayname": "Физика 12 институт 201, 202, 208, 209Б",
+      "shortname": "Физика 12 ин-т 201,202,208,209Б",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 56488,
+          "fullname": "Мосеев Дмитрий Сергеевич"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12701,
+      "fullname": "Физика пересдача",
+      "displayname": "Физика пересдача",
+      "shortname": "Ф пересдача",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 6,
+          "fullname": "Браун Александр Георгиевич"
+        },
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 56489,
+          "fullname": "Калион Виталий Анатольевич"
+        },
+        {
+          "id": 56488,
+          "fullname": "Мосеев Дмитрий Сергеевич"
+        },
+        {
+          "id": 11592,
+          "fullname": "Павлов Виталий Юрьевич"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15898,
+          "fullname": "Ципенко Антон Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "self",
+        "category"
+      ]
+    },
+    {
+      "id": 12713,
+      "fullname": "Физика 8 институт 210Б, 211Б и 2 институт 1 курс С",
+      "displayname": "Физика 8 институт 210Б, 211Б и 2 институт 1 курс С",
+      "shortname": "Физика 8 ин-т 210,211Б и 2 ин-т 1 к С",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 14987,
+          "fullname": "Решетников Вячеслав Анатольевич"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15862,
+          "fullname": "Бабайцева Мария Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12726,
+      "fullname": "Физика М3О-215Б, М9О-202Б, М6О-204Б",
+      "displayname": "Физика М3О-215Б, М9О-202Б, М6О-204Б",
+      "shortname": "Физика М3О-215,9О-202,6О-204Б",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15901,
+          "fullname": "Чокпарова Галина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12748,
+      "fullname": "Физика 7 институт 2 курс С, М1О-209Б, М7О-201Б, 2О-204Б,3О-206С, М7О-102С, 7О-210Б",
+      "displayname": "Физика 7 институт 2 курс С, М1О-209Б, М7О-201Б, 2О-204Б,3О-206С, М7О-102С, 7О-210Б",
+      "shortname": "Физика 7 ин-т 2 к, 3О-206С, 7О-210Б",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610021,
+      "summary": "<p>экзамен самосееваеева<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 15875,
+          "fullname": "Лихушина Екатерина Валентиновна"
+        },
+        {
+          "id": 15884,
+          "fullname": "Решетникова Ольга Федоровна"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12751,
+      "fullname": "Физика 3 институт Б 3х сем курс",
+      "displayname": "Физика 3 институт Б 3х сем курс",
+      "shortname": "Физика 3 ин-т Б 3х сем",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 15878,
+          "fullname": "Озолин Владимир Викторович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12828,
+      "fullname": "Физика вечерники 1 курс",
+      "displayname": "Физика вечерники 1 курс",
+      "shortname": "Ф вечерники 1 курс ",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 15879,
+          "fullname": "Перминов Сергей Петрович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12841,
+      "fullname": "Физика (Ларина Е.В.)",
+      "displayname": "Физика (Ларина Е.В.)",
+      "shortname": "Ф А 801",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12848,
+      "fullname": "Физика Ласточкина",
+      "displayname": "Физика Ласточкина",
+      "shortname": "Физика Ласточкина",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15862,
+          "fullname": "Бабайцева Мария Владимировна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12864,
+      "fullname": "Физика 2 институт 2 курс Бакалавры",
+      "displayname": "Физика 2 институт 2 курс Бакалавры",
+      "shortname": "Физика 2 ин-т 2 курс Б",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12867,
+      "fullname": "КАФЕДРА 915",
+      "displayname": "КАФЕДРА 915",
+      "shortname": "КАФ 915",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610015,
+      "summary": "<p>Для преподавателей кафедры 801 \"Физика\" (только)</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16077,
+          "fullname": "Агафонов Александр Иванович"
+        },
+        {
+          "id": 15862,
+          "fullname": "Бабайцева Мария Владимировна"
+        },
+        {
+          "id": 14834,
+          "fullname": "Балыбердин Юрий Александрович"
+        },
+        {
+          "id": 6,
+          "fullname": "Браун Александр Георгиевич"
+        },
+        {
+          "id": 15864,
+          "fullname": "Валиуллин Фаат Хабибуллович"
+        },
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 16082,
+          "fullname": "Демков Владимир Павлович"
+        },
+        {
+          "id": 56489,
+          "fullname": "Калион Виталий Анатольевич"
+        },
+        {
+          "id": 56491,
+          "fullname": "Колтачихина Елена Юрьевна"
+        },
+        {
+          "id": 13479,
+          "fullname": "Коновалов Кирилл Андреевич"
+        },
+        {
+          "id": 15871,
+          "fullname": "Кули-Заде Марина Евгеньевна"
+        },
+        {
+          "id": 64273,
+          "fullname": "Кули-Заде Филипп Тахирович"
+        },
+        {
+          "id": 56488,
+          "fullname": "Мосеев Дмитрий Сергеевич"
+        },
+        {
+          "id": 17299,
+          "fullname": "Никитин Александр Дмитриевич"
+        },
+        {
+          "id": 15878,
+          "fullname": "Озолин Владимир Викторович"
+        },
+        {
+          "id": 11592,
+          "fullname": "Павлов Виталий Юрьевич"
+        },
+        {
+          "id": 15879,
+          "fullname": "Перминов Сергей Петрович"
+        },
+        {
+          "id": 70032,
+          "fullname": "Петраева Елена Геннадьевна"
+        },
+        {
+          "id": 15880,
+          "fullname": "Побережский Сергей Юрьевич"
+        },
+        {
+          "id": 14987,
+          "fullname": "Решетников Вячеслав Анатольевич"
+        },
+        {
+          "id": 11509,
+          "fullname": "Родченкова Вероника Владимировна"
+        },
+        {
+          "id": 16090,
+          "fullname": "Сазонов Сергей Владимирович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15887,
+          "fullname": "Свирина Вероника Валентиновна"
+        },
+        {
+          "id": 16091,
+          "fullname": "Сладков Олег Сергеевич"
+        },
+        {
+          "id": 14831,
+          "fullname": "Суров Олег Иванович"
+        },
+        {
+          "id": 15892,
+          "fullname": "Тарасов Василий Евгеньевич"
+        },
+        {
+          "id": 15893,
+          "fullname": "Тимохин Максим Юрьевич"
+        },
+        {
+          "id": 70472,
+          "fullname": "Торчинская Александра Владимировна"
+        },
+        {
+          "id": 15894,
+          "fullname": "Третьякова Ольга Николаевна"
+        },
+        {
+          "id": 15896,
+          "fullname": "Убушаева Эльза Николаевна"
+        },
+        {
+          "id": 15897,
+          "fullname": "Храпко Радий Игоревич"
+        },
+        {
+          "id": 15898,
+          "fullname": "Ципенко Антон Владимирович"
+        },
+        {
+          "id": 15899,
+          "fullname": "Черепанов Валерий Вениаминович"
+        },
+        {
+          "id": 15900,
+          "fullname": "Черкасова Мария Владимировна"
+        },
+        {
+          "id": 16093,
+          "fullname": "Шаньков Андрей Валериевич"
+        },
+        {
+          "id": 56494,
+          "fullname": "Ющенко Татьяна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12869,
+      "fullname": "Физика М1О-104Б, 106Б, 111Б",
+      "displayname": "Физика М1О-104Б, 106Б, 111Б",
+      "shortname": "Физика М1О-104,106,111Б",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15862,
+          "fullname": "Бабайцева Мария Владимировна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 16093,
+          "fullname": "Шаньков Андрей Валериевич"
+        },
+        {
+          "id": 61472,
+          "fullname": "Сорокин Егор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12904,
+      "fullname": "7ф аэро",
+      "displayname": "7ф аэро",
+      "shortname": "7ф",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 15879,
+          "fullname": "Перминов Сергей Петрович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12918,
+      "fullname": "Физика 9 ин-т 1 курс",
+      "displayname": "Физика 9 ин-т 1 курс",
+      "shortname": "Физика 9 ин-т 1 к",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12920,
+      "fullname": "Физика Ципенко",
+      "displayname": "Физика Ципенко",
+      "shortname": "Физика Ц",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15862,
+          "fullname": "Бабайцева Мария Владимировна"
+        },
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 15878,
+          "fullname": "Озолин Владимир Викторович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15898,
+          "fullname": "Ципенко Антон Владимирович"
+        },
+        {
+          "id": 15900,
+          "fullname": "Черкасова Мария Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "category"
+      ]
+    },
+    {
+      "id": 13036,
+      "fullname": "Квантовая механика (Агафонов)",
+      "displayname": "Квантовая механика (Агафонов)",
+      "shortname": "Квантовая механика (Агафонов)",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16077,
+          "fullname": "Агафонов Александр Иванович"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 15871,
+          "fullname": "Кули-Заде Марина Евгеньевна"
+        },
+        {
+          "id": 15876,
+          "fullname": "Лобов Александр Георгиевич"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 13182,
+      "fullname": "Физика 3 институт 2 семестра(Третьякова О.Н.)",
+      "displayname": "Физика 3 институт 2 семестра(Третьякова О.Н.)",
+      "shortname": "Физика 3ин-т 2 сем",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15894,
+          "fullname": "Третьякова Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 13183,
+      "fullname": "Физика группы 3О-103БВ, 104БВ, 105БВ",
+      "displayname": "Физика группы 3О-103БВ, 104БВ, 105БВ",
+      "shortname": "Физика 1 ин-т 1 курс Б",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 56488,
+          "fullname": "Мосеев Дмитрий Сергеевич"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 13184,
+      "fullname": "Физика 3 институт 1 курс Специалисты и М7О-110С",
+      "displayname": "Физика 3 институт 1 курс Специалисты и М7О-110С",
+      "shortname": "Физика 3 инс-т 1к С и М7О-110С",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15862,
+          "fullname": "Бабайцева Мария Владимировна"
+        },
+        {
+          "id": 6,
+          "fullname": "Браун Александр Георгиевич"
+        },
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 15869,
+          "fullname": "Кодикова Елена Сергеевна"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15900,
+          "fullname": "Черкасова Мария Владимировна"
+        },
+        {
+          "id": 14834,
+          "fullname": "Балыбердин Юрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 13307,
+      "fullname": "Физика иностранцы 2 курс",
+      "displayname": "Физика иностранцы 2 курс",
+      "shortname": "Физика ин-цы 2 курс",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15894,
+          "fullname": "Третьякова Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 13766,
+      "fullname": "Физика Браун 2 семестра",
+      "displayname": "Физика Браун 2 семестра",
+      "shortname": "Физика Браун 2 семестра",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 6,
+          "fullname": "Браун Александр Георгиевич"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 13773,
+      "fullname": "Физика Гаврилова 1 курс",
+      "displayname": "Физика Гаврилова 1 курс",
+      "shortname": "Физика 6ф 1 курс",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15865,
+          "fullname": "Гаврилова Анна Юрьевна"
+        },
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 13790,
+      "fullname": "Тестирование",
+      "displayname": "Тестирование",
+      "shortname": "Тесты 915",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610003,
+      "summary": "<p>Тестирование усвоения студентами пройденного материала согласно темам</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "logo.jpg",
+          "filepath": "/",
+          "filesize": 54158,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/791405/course/overviewfiles/logo.jpg",
+          "timemodified": 1665385353,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 13479,
+          "fullname": "Коновалов Кирилл Андреевич"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 6,
+          "fullname": "Браун Александр Георгиевич"
+        },
+        {
+          "id": 17299,
+          "fullname": "Никитин Александр Дмитриевич"
+        },
+        {
+          "id": 11592,
+          "fullname": "Павлов Виталий Юрьевич"
+        },
+        {
+          "id": 15880,
+          "fullname": "Побережский Сергей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 13987,
+      "fullname": "Учебные пособия для студентов",
+      "displayname": "Учебные пособия для студентов",
+      "shortname": "Пособия К 915",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610002,
+      "summary": "<p>Данный курс содержит актуальные версии учебных пособий (сборники задач, учебники) для использования студентами.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 17299,
+          "fullname": "Никитин Александр Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14070,
+      "fullname": "Физика 8 институт Черепанов",
+      "displayname": "Физика 8 институт Черепанов",
+      "shortname": "Физика 8 инст Черепанов",
+      "categoryid": 257,
+      "categoryname": "Кафедра 915 «Физика»",
+      "sortorder": 3610001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76237,
+          "fullname": "Девяткин Евгений Михайлович"
+        },
+        {
+          "id": 100724,
+          "fullname": "Сафронов Иван Сергеевич"
+        },
+        {
+          "id": 15899,
+          "fullname": "Черепанов Валерий Вениаминович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

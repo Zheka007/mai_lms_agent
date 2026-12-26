@@ -1,0 +1,2860 @@
+{
+  "courses": [
+    {
+      "id": 867,
+      "fullname": " Интерфейсы АСОИУ Ступино",
+      "displayname": " Интерфейсы АСОИУ Ступино",
+      "shortname": "ИАСОИУ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820037,
+      "summary": "<br /><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49030,
+          "fullname": "Горелов Николай Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 870,
+      "fullname": "Микропроцессорные средства Ступино ",
+      "displayname": "Микропроцессорные средства Ступино ",
+      "shortname": "МС Ступино",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820063,
+      "summary": "<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 871,
+      "fullname": "Спецглавы математики 2сем Ступино ИВТ",
+      "displayname": "Спецглавы математики 2сем Ступино ИВТ",
+      "shortname": "Спец._мат-ки_Ступ_ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820084,
+      "summary": "Дисциплина \"Спецглавы математики\": Введение; Теория множеств,\nотношений и функций; Теория групп,\nколец и полей; Графы;",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "math.jpg",
+          "filepath": "/",
+          "filesize": 1341312,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/10175/course/overviewfiles/math.jpg",
+          "timemodified": 1586358244,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 872,
+      "fullname": "Схемотехника Ступино ",
+      "displayname": "Схемотехника Ступино ",
+      "shortname": "Схемотехника Ступино",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820086,
+      "summary": "Дисциплина: введение; схемотехника усилительных устройств; операционные усилители на ИМС; импульсные и цифровые устройства; лекционное введение к разработке диагностического теста цифрового узла.<p class=\"MsoNormal\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13509,
+          "fullname": "Былов Борис Борисович"
+        },
+        {
+          "id": 49033,
+          "fullname": "Котов Олег Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1852,
+      "fullname": "Архитектура ЭВМ (Ступино)",
+      "displayname": "Архитектура ЭВМ (Ступино)",
+      "shortname": "АЭВМ МСиИТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820040,
+      "summary": "<p class=\"MsoNormal\"> Курс \"Архитектура ЭВМ\" - это углубленный курс научных и технологических основ, лежащих в основе разработки компьютерных систем, их аппаратных и программных компонентов, а также связанных с ними приложений. В рамках курса можно получить знания о структуре компьютера, начиная от электроники и основных элементов, таких как процессор, микросхемы, память, диски и многие другие, заканчивая высокоуровневыми компонентами, такими как языки программирования, операционные системы, сети и базы данных.</p><p class=\"MsoNormal\">Курс включает в себя изучение следующих тем: </p><p class=\"MsoNormal\"></p><ul><li>Принципы построения современных вычислительных систем; </li><li>Основы архитектуры микропроцессорных систем;</li><li>Программное обеспечение машинного обучения и искусственного интеллекта; </li><li>Методы повышения производительности и оптимизации программного кода; </li><li>Разработка операционных систем и программного обеспечения.</li></ul><span style=\"font-size:0.9375rem;\"> На курсе студенты получат навыки работы с аппаратной и программной частью компьютеров, а также научатся разрабатывать современные информационные системы с использованием различных языков программирования, в том числе с учетом требований к безопасности и производительности.</span><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 49029,
+          "fullname": "Бурашников Сергей Ростиславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1855,
+      "fullname": "Базы данных Ступино ИВТ",
+      "displayname": "Базы данных Ступино ИВТ",
+      "shortname": "Базы данных Ступино ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820042,
+      "summary": "Дисциплина \"Базы данных\": проектирование баз данных, нормализация; индексы; многопользовательский доступ к данным; транзакции; блокировки; хранимые процедуры.<p class=\"MsoNormal\"> <br /></p><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1856,
+      "fullname": "Информатика 2сем Ступино ИВТ",
+      "displayname": "Информатика 2сем Ступино ИВТ",
+      "shortname": "И2С_Ступ_ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820048,
+      "summary": "<br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "info.jpg",
+          "filepath": "/",
+          "filesize": 4529135,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/32721/course/overviewfiles/info.jpg",
+          "timemodified": 1586355559,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 47687,
+          "fullname": "Каратаева Елена Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1858,
+      "fullname": "Информатика Ступино МЕН (з)",
+      "displayname": "Информатика Ступино МЕН (з)",
+      "shortname": "Информатика Ступино МЕН (з)",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 48814,
+          "fullname": "Лезжова Алена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1863,
+      "fullname": "Информационные технологии (2) 1 семестр ",
+      "displayname": "Информационные технологии (2) 1 семестр ",
+      "shortname": "ИТ1С 2 БВ МСиИТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820050,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13.333333969116211px;background-color:rgb(238,244,251);\">Информационные технологии</span>\" (2 з.е.) 1 семестр: введение; язык QBASIC ; ввод и вывод данных;<br />\nпрограммирование алгоритмов; линейной структуры; программирование алгоритмов;<br />\nразветвляющейся структуры; программирование алгоритмов; циклической структуры;<br />\nобращение к файлам<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1864,
+      "fullname": "Информационные технологии (3) 2 семестр ",
+      "displayname": "Информационные технологии (3) 2 семестр ",
+      "shortname": "ИТ 3 БВ МСиИТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820051,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13.333333969116211px;background-color:rgb(238,244,251);\">Информационные технологии</span>\" (3 з.е.) 2 семестр: технология программирования; основные конструктивные<br />\nособенности компьютеров; элементы определения архитектуры; операционные<br />\nсистемы; методы решения нелинейных <br />\nуравнений; методы решения задач линейной алгебры; интерполирование функций;<br />\nчисленное дифференцирование; приближенное вычисление интегралов<p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1865,
+      "fullname": "История профессии 1сем Ступино ИВТ",
+      "displayname": "История профессии 1сем Ступино ИВТ",
+      "shortname": "ИП1_Ступ_ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1866,
+      "fullname": "Моделирование систем 6сем Ступино ИВТ",
+      "displayname": "Моделирование систем 6сем Ступино ИВТ",
+      "shortname": "МС6_Ступ_ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820064,
+      "summary": "Дисциплина \"Моделирование систем \" (3 з.е.): введение; основные понятия, принципы построения моделей;<br />\nматематические схемы моделирования систем; формализация и алгоритмизация<br />\nпроцессов функционирования систем; статистическое моделирование систем; оценка<br />\nточности и достоверности результатов моделирования систем; моделирование с<br />\nиспользованием типовых математических схем; инструментальные средства<br />\nреализации моделей; моделирование производственных процессов и систем;  оптимизация технологических процессов<p class=\"MsoNormal\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1869,
+      "fullname": "Сетевые технологии Ступино ИВТ",
+      "displayname": "Сетевые технологии Ступино ИВТ",
+      "shortname": "СТ ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820075,
+      "summary": "<p>Дисциплина \"Сетевые технологии\" включает: </p><p></p><ul><li>история и тенденции развития сетевых технологий; </li><li>основные понятия о сетевых технологиях; базовые сетевые технологии; </li><li>перспективные сетевые технологии;</li><li>средства управления вычислительными сетями; </li><li>технологии ЛВС;</li><li> технологии высокоскоростных ЛВС; </li><li>технологии ISDN и ATM; </li><li>технологии распределенных вычислений; </li><li>структура и информационные услуги территориальных сетей; </li><li>WEB-технологии; </li><li>особенности построения специализированных сетей передачи данных.</li></ul><p></p>\n<p class=\"MsoNormal\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "sfmai.jpg",
+          "filepath": "/",
+          "filesize": 94485,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/32978/course/overviewfiles/sfmai.jpg",
+          "timemodified": 1587652514,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 1870,
+      "fullname": "Сети и базы данных МЕН Ступино",
+      "displayname": "Сети и базы данных МЕН Ступино",
+      "shortname": "СиБД МЕН Ступино",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820077,
+      "summary": "<br /><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1871,
+      "fullname": "Сети и базы данных (з)",
+      "displayname": "Сети и базы данных (з)",
+      "shortname": "СиБД 2 БВ МСиИТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820076,
+      "summary": "<br /><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48814,
+          "fullname": "Лезжова Алена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1872,
+      "fullname": "Сети и телекоммуникации 1 Ступино ИВТ",
+      "displayname": "Сети и телекоммуникации 1 Ступино ИВТ",
+      "shortname": "СиТ1 ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820078,
+      "summary": "<p>Дисциплина \"Сети и телекоммуникации\": классификация информационно-вычислительных сетей; способы<br /> коммутации; одноранговые сети и сети типа «клиент-сервер»; уровни и протоколы;<br /> эталонная модель взаимодействия открытых систем OSI; аналоговые каналы передачи<br /> данных; способы модуляции; модемы; цифровые каналы передачи данных; кодирование<br /> информации; локальные вычислительные сети</p>\n<p class=\"MsoNormal\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 1873,
+      "fullname": "Сети и телекоммуникации 2 Ступино ИВТ",
+      "displayname": "Сети и телекоммуникации 2 Ступино ИВТ",
+      "shortname": "СиТ2 ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820079,
+      "summary": "<p>Дисциплина \"Сети и телекоммуникации\": сети <span lang=\"en-us\" xml:lang=\"en-us\">Token</span><span lang=\"en-us\" xml:lang=\"en-us\"></span><span lang=\"en-us\" xml:lang=\"en-us\">Ring</span><span lang=\"en-us\" xml:lang=\"en-us\"></span>и <span lang=\"en-us\" xml:lang=\"en-us\">FDDI</span><span lang=\"en-us\" xml:lang=\"en-us\"></span>; высокоскоростные локальные сети; сетевое оборудование<br /> локальных сетей; организация корпоративных сетей; алгоритмы маршрутизации; протоколы<br /> TCP/IP; маршрутизация в сетях; TCP/IP; особенности технологий Frame Relay, ATM,<br /> SDH ; технологии ISDN и ATM; сетевые операционные системы; технологии<br /> распределенных вычислений; структура и информационные услуги территориальных<br /> сетей; виды конференц-связи; WEB-технологии</p>\n<p class=\"MsoNormal\"></p>\n<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest"
+      ]
+    },
+    {
+      "id": 1876,
+      "fullname": "Общая Химия  Ступино ",
+      "displayname": "Общая Химия  Ступино ",
+      "shortname": "Химия 2с Ст ИВТ,АТП,МтМ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820066,
+      "summary": "Дисциплина \"Химия\" охватывает следующий круг вопросов:<br /><span style=\"font-size:0.9375rem;\">        </span><br /><ul><li></li><li>Электронное строение атомов. Периодическая система элементов и электронная структура атомов.</li><li>Химическая связь, элементы, вещества и соединения¶</li><li>Химическая термодинамика</li><li>Химическая кинетика.</li><li>Водные растворы в неорганической химии.</li><li>Растворы электролитов и ионные  реакции.</li><li>Окислительно-восстановительные реакции</li><li>Электро-химические процессы.<br /></li></ul><br /><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11502,
+          "fullname": "Белова Светлана Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1877,
+      "fullname": "Физическая химия 3 семестр Ступино МтМ",
+      "displayname": "Физическая химия 3 семестр Ступино МтМ",
+      "shortname": "Физ. Химия  3 сем Ст МтМ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820099,
+      "summary": "Дисциплина \"Физическая химия\" охватывает круг вопросов, связанных с изучением физико-химических явлений с помощью теоретических и экспериментальных методов химии и\nфизики,  необходимых\nдля  обеспечения дальнейшей профессиональной деятельности<br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11502,
+          "fullname": "Белова Светлана Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1878,
+      "fullname": "Физическая химия (3)",
+      "displayname": "Физическая химия (3)",
+      "shortname": "ФХ 3 Б МСиИТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820098,
+      "summary": "Дисциплина \"Физическая химия\" (3 з.е.): термодинамика; первый закон<br />\nтермодинамики; термохимия; второй закон термодинамики; энтропия; химическая<br />\nтермодинамика; теория растворов; поверхностные явления; кинетика химических<br />\nреакций<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1887,
+      "fullname": "Химия (3) ВО 1 семестр ",
+      "displayname": "Химия (3) ВО 1 семестр ",
+      "shortname": "Х1С 3 БВ МСиИТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820102,
+      "summary": "Дисциплина \"Химия\" (3 з.е.) 1 семестр: общая и неорганическая химия; физическая химия<p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1888,
+      "fullname": "Химия (3) ВО 2 семестр",
+      "displayname": "Химия (3) ВО 2 семестр",
+      "shortname": "Х2С 3 БВ МСиИТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820103,
+      "summary": "Дисциплина \"Химия\" (3 з.е.) 2 семестр: аналитическая химия; коллоидная химия<p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1889,
+      "fullname": "Химия (3) 1 семестр",
+      "displayname": "Химия (3) 1 семестр",
+      "shortname": "Х1С 3 Б МСиИТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820100,
+      "summary": "Дисциплина \"Химия\" (3 з.е.) 1 семестр: общая и неорганическая химия; физическая химия<p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1890,
+      "fullname": "Химия (3) 2 семестр",
+      "displayname": "Химия (3) 2 семестр",
+      "shortname": "Х2С 3 Б МСиИТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820101,
+      "summary": "Дисциплина \"Химия\" (3 з.е.) 2 семестр: аналитическая химия; коллоидная химия<p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1905,
+      "fullname": "Электротехника и электроника Ступино ИВТ, ДЛА, МТМ",
+      "displayname": "Электротехника и электроника Ступино ИВТ, ДЛА, МТМ",
+      "shortname": "Электротехника и электроника 4сем Ступино ИВТ, ДЛА, МТМ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820105,
+      "summary": "<p>Основные законы и методы расчёта\nлинейных  и нелинейных электрических\nцепей постоянного тока.</p>\n\n<p>Анализ линейных электрических цепей переменного тока.</p>\n\n<p>Анализ цепей при несинусоидальных воздействиях.</p>\n\n<p>Классический метод.</p>\n\n<p>Операторный метод.</p><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1906,
+      "fullname": "Электротехника и электроника Ступино",
+      "displayname": "Электротехника и электроника Ступино",
+      "shortname": "ЭиЭ2Ст_МСиИТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820104,
+      "summary": "Дисциплина \"Электротехника и электроника\" (4 з.е.) 2 семестр: электрические и магнитные цепи; электромагнитные устройства,<br />\nтрансформаторы и электрические машины; основы аналоговой электроники; основы<br />\nцифровой электроники и оптоэлектронные приборы<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2553,
+      "fullname": "Объектно-ориентированное программирование 6сем Ступино ИВТ",
+      "displayname": "Объектно-ориентированное программирование 6сем Ступино ИВТ",
+      "shortname": "ООП_6с_Ступ_ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820067,
+      "summary": "Дисциплина \"Объектно-ориентированное программирование\" . Основы объектно-ориентированного программирования на языке C#. Введение в платформу ASP.NET Core MVC для разработки веб-приложений.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "oop.jpg",
+          "filepath": "/",
+          "filesize": 1540261,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/48110/course/overviewfiles/oop.jpg",
+          "timemodified": 1586356062,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2555,
+      "fullname": "Математика ч.2 (5) МСИТ",
+      "displayname": "Математика ч.2 (5) МСИТ",
+      "shortname": "Математика2(5) МСИТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820058,
+      "summary": "Дисциплина \"Математика ч.2\" (5 з.е.): комплексные числа; интегральное исчисление функций одной переменной; дифференциальное исчисление функций нескольких переменных; числовые ряды.<br />\n<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2558,
+      "fullname": "Математическая статистика МСиИТ Ступино",
+      "displayname": "Математическая статистика МСиИТ Ступино",
+      "shortname": "Матстат МСиИТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820059,
+      "summary": "<br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9413,
+          "fullname": "Егорова Юлия Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2559,
+      "fullname": "Теория принятия решений Ступино ИВТ",
+      "displayname": "Теория принятия решений Ступино ИВТ",
+      "shortname": "ТПР ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820089,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "tpr.jpg",
+          "filepath": "/",
+          "filesize": 85411,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/48293/course/overviewfiles/tpr.jpg",
+          "timemodified": 1603874309,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest"
+      ]
+    },
+    {
+      "id": 2560,
+      "fullname": "Проектирование АСОИУ Ступино ИВТ",
+      "displayname": "Проектирование АСОИУ Ступино ИВТ",
+      "shortname": "ПрАСОИУ ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820073,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "logo.jpg",
+          "filepath": "/",
+          "filesize": 133244,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/48305/course/overviewfiles/logo.jpg",
+          "timemodified": 1586360161,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        },
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest"
+      ]
+    },
+    {
+      "id": 2561,
+      "fullname": "Технологии программирования 8сем Ступино ИВТ",
+      "displayname": "Технологии программирования 8сем Ступино ИВТ",
+      "shortname": "ТП ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820090,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest"
+      ]
+    },
+    {
+      "id": 2562,
+      "fullname": "Информационные технологии Ступино ИВТ",
+      "displayname": "Информационные технологии Ступино ИВТ",
+      "shortname": "ИТ ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        },
+        {
+          "id": 16843,
+          "fullname": "Соломыков Василий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "guest"
+      ]
+    },
+    {
+      "id": 2563,
+      "fullname": "Системное программное обеспечение 7сем Ступино ИВТ",
+      "displayname": "Системное программное обеспечение 7сем Ступино ИВТ",
+      "shortname": "СПО О Б МСиИТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820081,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2564,
+      "fullname": "Системы искусственного интеллекта 8сем Ступино ИВТ",
+      "displayname": "Системы искусственного интеллекта 8сем Ступино ИВТ",
+      "shortname": "СИИ МСиИТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820082,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48814,
+          "fullname": "Лезжова Алена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2565,
+      "fullname": "Системное программирование",
+      "displayname": "Системное программирование",
+      "shortname": "СП О Б МСиИТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820080,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 6124,
+      "fullname": "Инженерная графика 1сем Ступино ИВТ",
+      "displayname": "Инженерная графика 1сем Ступино ИВТ",
+      "shortname": "ИГ МСиИТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6131,
+      "fullname": "Методы и средства защиты компьютерной информации Ступино ИВТ",
+      "displayname": "Методы и средства защиты компьютерной информации Ступино ИВТ",
+      "shortname": "МиСЗКИ ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Logo MSZKI.jpg",
+          "filepath": "/",
+          "filesize": 124812,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/221213/course/overviewfiles/Logo%20MSZKI.jpg",
+          "timemodified": 1587219880,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16843,
+          "fullname": "Соломыков Василий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6507,
+      "fullname": "OLD КГ Ступино ИВТ",
+      "displayname": "OLD КГ Ступино ИВТ",
+      "shortname": "OLD КГ ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "cg.jpg",
+          "filepath": "/",
+          "filesize": 284516,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/235938/course/overviewfiles/cg.jpg",
+          "timemodified": 1585671096,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "itk"
+      ]
+    },
+    {
+      "id": 7107,
+      "fullname": "OLD АЯиП Ступино ИВТ",
+      "displayname": "OLD АЯиП Ступино ИВТ",
+      "shortname": "OLD АЯиПИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "cplusplus-programlama-dili.jpg",
+          "filepath": "/",
+          "filesize": 124475,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/268362/course/overviewfiles/cplusplus-programlama-dili.jpg",
+          "timemodified": 1586359952,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 7122,
+      "fullname": "Физика для менеджеров  Ступино МЕН",
+      "displayname": "Физика для менеджеров  Ступино МЕН",
+      "shortname": "Физика 2 сем. Ст. Мен",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820097,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11502,
+          "fullname": "Белова Светлана Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7312,
+      "fullname": "Теория информации Ступино ИВТ",
+      "displayname": "Теория информации Ступино ИВТ",
+      "shortname": "ТИ Ступино ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820088,
+      "summary": "<p></p><div>В учебном пособии излагаются основные понятия и <span style=\"font-size:0.9375rem;\">факты теории информации. Рассмотрены способы изме</span><span style=\"font-size:0.9375rem;\">рения, передачи и обработки информации. Значительное </span><span style=\"font-size:0.9375rem;\">внимание уделено свойствам меры информации, характе</span><span style=\"font-size:0.9375rem;\">ристикам канала связи, помехозащитному, уплотняюще</span><span style=\"font-size:0.9375rem;\">му и криптографическому кодированию.</span></div><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 48814,
+          "fullname": "Лезжова Алена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7867,
+      "fullname": "Преддипломная практика Ступино ИВТ",
+      "displayname": "Преддипломная практика Ступино ИВТ",
+      "shortname": "ППИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "pp.jpg",
+          "filepath": "/",
+          "filesize": 45038,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/334476/course/overviewfiles/pp.jpg",
+          "timemodified": 1589191935,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        },
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7892,
+      "fullname": "Алгоритмические языки и программирование (заочное)  Ступино ИВТ",
+      "displayname": "Алгоритмические языки и программирование (заочное)  Ступино ИВТ",
+      "shortname": "АЯиП_ЗО",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820038,
+      "summary": "<p>Дисциплина \"Алгоритмические языки и программирование\": Введение в C#. Переменные, литералы, типы данных. Консольный ввод-вывод, операции. Преобразования базовых типов данных. Преобразования базовых типов данных. Условные выражения и условные конструкции. Циклы. Массивы. Методы. Передача параметров по ссылке и значению. Выходные параметры. Массив параметров. Область видимости (контекст) переменных. Перечисления enum. Кортежи.<br /><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7894,
+      "fullname": "Операционные системы 8сем (заочное) Ступино ИВТ",
+      "displayname": "Операционные системы 8сем (заочное) Ступино ИВТ",
+      "shortname": "ОС_ЗО",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820070,
+      "summary": "<p>Дисциплина \"Операционные системы\": Введение в Windows PowerShell. Язык программирования Windows PowerShell. Передача параметров в скрипты и функции, создание командлетов. Работа с объектами, собственные классы.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7902,
+      "fullname": "Государственная итоговая аттестация Ступино ИВТ",
+      "displayname": "Государственная итоговая аттестация Ступино ИВТ",
+      "shortname": "ГИА_ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820043,
+      "summary": "<p>Государственная итоговая аттестация (ГИА) является завершающим этапом в структуре образовательного процесса и проводится для проверки знаний, умений и навыков, полученных обучающимися в ходе изучения учебных дисциплин и прохождения всех видов практик, установленных рабочим учебным планом, соответствующей основной образовательной программой направления подготовки.</p><p>Государственная итоговая аттестация включает разработку и процедуру защиты выпускной квалификационной работы (ВКР). </p><p>Целью подготовки ВКР является систематизация и углубление теоретических и практических знаний студентов, полученных ими в ходе освоения учебного плана, закрепление навыков самостоятельной исследовательской работы. Работа должна свидетельствовать об уровне владения профессиональными компетенциями выпускника и степени его готовности к практической деятельности. По результатам защиты выпускной квалификационной работы Государственная экзаменационная комиссия (ГЭК) решает вопрос о присвоении выпускнику соответствующей квалификации.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "gia.jpg",
+          "filepath": "/",
+          "filesize": 73063,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/364731/course/overviewfiles/gia.jpg",
+          "timemodified": 1589796257,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49028,
+          "fullname": "Артюхов Сергей Алексеевич"
+        },
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        },
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        },
+        {
+          "id": 57508,
+          "fullname": "Раевский Александр Владимирович"
+        },
+        {
+          "id": 57509,
+          "fullname": "Сухачев Александр Николаевич"
+        },
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8168,
+      "fullname": "Учебная практика 2сем Ступино ИВТ",
+      "displayname": "Учебная практика 2сем Ступино ИВТ",
+      "shortname": "УП2семИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820091,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        },
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self"
+      ]
+    },
+    {
+      "id": 8199,
+      "fullname": "Производственная практика 1 Ступино ИВТ",
+      "displayname": "Производственная практика 1 Ступино ИВТ",
+      "shortname": "ПроизвПИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ПРОИЗВОДСТВЕННАЯ.jpg",
+          "filepath": "/",
+          "filesize": 28037,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/453638/course/overviewfiles/%D0%9F%D0%A0%D0%9E%D0%98%D0%97%D0%92%D0%9E%D0%94%D0%A1%D0%A2%D0%92%D0%95%D0%9D%D0%9D%D0%90%D0%AF.jpg",
+          "timemodified": 1593850064,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 9795,
+      "fullname": "Программирование в 1С:Предприятие",
+      "displayname": "Программирование в 1С:Предприятие",
+      "shortname": "1С",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49028,
+          "fullname": "Артюхов Сергей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9796,
+      "fullname": "Надежность, эргономика и качество АСОИУ",
+      "displayname": "Надежность, эргономика и качество АСОИУ",
+      "shortname": "НАСОИУ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49028,
+          "fullname": "Артюхов Сергей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9809,
+      "fullname": "Операционные системы 7 сем Ступино ИВТ",
+      "displayname": "Операционные системы 7 сем Ступино ИВТ",
+      "shortname": "ОС_7со",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9910,
+      "fullname": "Линейная алгебра и аналитическая геометрия 1 сем Ступино",
+      "displayname": "Линейная алгебра и аналитическая геометрия 1 сем Ступино",
+      "shortname": "ЛАиАГСт",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9911,
+      "fullname": "Математический анализ 1 сем Ступино",
+      "displayname": "Математический анализ 1 сем Ступино",
+      "shortname": "МАТАН",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9916,
+      "fullname": "Физика 1 сем Ступино",
+      "displayname": "Физика 1 сем Ступино",
+      "shortname": "ФИЗСт1",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820093,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41786,
+          "fullname": "Дергилева Наталья Ивановна"
+        },
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9917,
+      "fullname": "Физика 2 сем Ступино",
+      "displayname": "Физика 2 сем Ступино",
+      "shortname": "ФИЗСт2",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820094,
+      "summary": "<p></p><p align=\"center\"></p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41786,
+          "fullname": "Дергилева Наталья Ивановна"
+        },
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9918,
+      "fullname": "Физика 3 сем Ступино",
+      "displayname": "Физика 3 сем Ступино",
+      "shortname": "ФИЗСт3",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820095,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41786,
+          "fullname": "Дергилева Наталья Ивановна"
+        },
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9919,
+      "fullname": "Физика 4 сем Ступино",
+      "displayname": "Физика 4 сем Ступино",
+      "shortname": "ФИЗСт4",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820096,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41786,
+          "fullname": "Дергилева Наталья Ивановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10020,
+      "fullname": "Базы данных 5сем (з) Ступино ИВТ",
+      "displayname": "Базы данных 5сем (з) Ступино ИВТ",
+      "shortname": "БД ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48814,
+          "fullname": "Лезжова Алена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10038,
+      "fullname": "Дифференциальные уравнения 3сем Ступино",
+      "displayname": "Дифференциальные уравнения 3сем Ступино",
+      "shortname": "ДифУраСт",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10039,
+      "fullname": "Теория вероятностей 3сем Ступино",
+      "displayname": "Теория вероятностей 3сем Ступино",
+      "shortname": "ТеорВерСт",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820087,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9413,
+          "fullname": "Егорова Юлия Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10151,
+      "fullname": "Информатика 1сем Ступино ИВТ",
+      "displayname": "Информатика 1сем Ступино ИВТ",
+      "shortname": "И1С_Ступ_ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 47687,
+          "fullname": "Каратаева Елена Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10152,
+      "fullname": "Спецглавы математики 3сем Ступино ИВТ",
+      "displayname": "Спецглавы математики 3сем Ступино ИВТ",
+      "shortname": "СГМ3_Ступ_ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820085,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10175,
+      "fullname": "Системы реального времени. Кафедра МСИИТ. Ступинский филиал МАИ.",
+      "displayname": "Системы реального времени. Кафедра МСИИТ. Ступинский филиал МАИ.",
+      "shortname": "СРВ Ступино",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820083,
+      "summary": "<p>Понятия систем реального времени. Характеристики. Системы моделирования в сетях Петри. Операционная система QNX Neytrino. Инструменты взаимодействия потоков и процессов в ОСРВ. Система прерываний ЭВМ.  Примеры на С в среде QNX. Программирование микропроцессоров в АСУТП.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 49036,
+          "fullname": "Уздяев Геннадий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10178,
+      "fullname": "Объектно-ориентированное программирование 9сем (заочное) Ступино ИВТ",
+      "displayname": "Объектно-ориентированное программирование 9сем (заочное) Ступино ИВТ",
+      "shortname": "ООП9з_Ступ_ИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10180,
+      "fullname": "Информатика МЕН, ДЛА, АТП, МТМ Ступино",
+      "displayname": "Информатика МЕН, ДЛА, АТП, МТМ Ступино",
+      "shortname": "Информатика МЕН, ДЛА, АТП, МТМ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48814,
+          "fullname": "Лезжова Алена Михайловна"
+        },
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10281,
+      "fullname": "Физика (КСЕ) Ступино",
+      "displayname": "Физика (КСЕ) Ступино",
+      "shortname": "Физика (КСЕ)",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820092,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11502,
+          "fullname": "Белова Светлана Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10282,
+      "fullname": "Информационные технологии в менеджменте (Ступино)",
+      "displayname": "Информационные технологии в менеджменте (Ступино)",
+      "shortname": "ИТвМ Ступино",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49028,
+          "fullname": "Артюхов Сергей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10299,
+      "fullname": "Математический анализ 1 сем Ступино (з)",
+      "displayname": "Математический анализ 1 сем Ступино (з)",
+      "shortname": "МА Ступино з",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820061,
+      "summary": "<p>ВНИМАНИЕ!</p><p>Свои ответы по Индивидуальным заданиям сдавать в разделе \"Индивидуальное задание №1\".</p><p>Тем, у кого задание уже проверено очно и зачтено, ничего больше сдавать не нужно.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10300,
+      "fullname": "Линейная алгебра и аналитическая геометрия 1 сем Ступино (з)",
+      "displayname": "Линейная алгебра и аналитическая геометрия 1 сем Ступино (з)",
+      "shortname": "ЛАиАГ 1 сем (з)",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10308,
+      "fullname": "Технологии программирования Ступино",
+      "displayname": "Технологии программирования Ступино",
+      "shortname": "ТехПрогр",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "JSlogo2.png",
+          "filepath": "/",
+          "filesize": 52785,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/565911/course/overviewfiles/JSlogo2.png",
+          "timemodified": 1641667310,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16843,
+          "fullname": "Соломыков Василий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10334,
+      "fullname": "История профессии ИВТ Ступино",
+      "displayname": "История профессии ИВТ Ступино",
+      "shortname": "ИПроф",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49028,
+          "fullname": "Артюхов Сергей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10544,
+      "fullname": "Численные методы Ступино",
+      "displayname": "Численные методы Ступино",
+      "shortname": "ЧМСт",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10545,
+      "fullname": "Программирование Ступино",
+      "displayname": "Программирование Ступино",
+      "shortname": "ПСт",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10546,
+      "fullname": "Авиационные материалы и технологии Ступино",
+      "displayname": "Авиационные материалы и технологии Ступино",
+      "shortname": "АМиТСт",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10547,
+      "fullname": "Web-программирование Ступино",
+      "displayname": "Web-программирование Ступино",
+      "shortname": "WebПСт",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10548,
+      "fullname": "Защита информации Ступино",
+      "displayname": "Защита информации Ступино",
+      "shortname": "ЗИСт",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10549,
+      "fullname": "Организация ЭВМ Ступино",
+      "displayname": "Организация ЭВМ Ступино",
+      "shortname": "ОЭВМСт",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 49029,
+          "fullname": "Бурашников Сергей Ростиславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10783,
+      "fullname": "История профессии (заочное) Ступино",
+      "displayname": "История профессии (заочное) Ступино",
+      "shortname": "ИПз_Ст",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49028,
+          "fullname": "Артюхов Сергей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11350,
+      "fullname": "Программирование в\" 1С:Предприятие\" Ступино",
+      "displayname": "Программирование в\" 1С:Предприятие\" Ступино",
+      "shortname": "1ССт",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49028,
+          "fullname": "Артюхов Сергей Алексеевич"
+        },
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        },
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11459,
+      "fullname": "Информатика Ступино МЕН/ДЛА (з)",
+      "displayname": "Информатика Ступино МЕН/ДЛА (з)",
+      "shortname": "Информатика Ступино М/Д -з",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48814,
+          "fullname": "Лезжова Алена Михайловна"
+        },
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11763,
+      "fullname": "Математический анализ 2 сем Ступино (з)",
+      "displayname": "Математический анализ 2 сем Ступино (з)",
+      "shortname": "МА 2 сем Ступино (з)",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11765,
+      "fullname": "Математический анализ 2 сем Ступино",
+      "displayname": "Математический анализ 2 сем Ступино",
+      "shortname": "МА 2 сем Ступино",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11766,
+      "fullname": "Электротехника и электроника Ступино",
+      "displayname": "Электротехника и электроника Ступино",
+      "shortname": "ЭиЭСт",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13509,
+          "fullname": "Былов Борис Борисович"
+        },
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11769,
+      "fullname": "Численные методы Ступино (з)",
+      "displayname": "Численные методы Ступино (з)",
+      "shortname": "ЧМ Ступино (з)",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9328,
+          "fullname": "Мамонов Игорь Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11925,
+      "fullname": "Студсовет",
+      "displayname": "Студсовет",
+      "shortname": "СС",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11502,
+          "fullname": "Белова Светлана Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12042,
+      "fullname": "Учебная практика 4сем Ступино ИВТ (з)",
+      "displayname": "Учебная практика 4сем Ступино ИВТ (з)",
+      "shortname": "УП 4сем2021",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 47687,
+          "fullname": "Каратаева Елена Сергеевна"
+        },
+        {
+          "id": 48814,
+          "fullname": "Лезжова Алена Михайловна"
+        },
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12043,
+      "fullname": "Учебная практика 6сем Ступино ИВТ (з)",
+      "displayname": "Учебная практика 6сем Ступино ИВТ (з)",
+      "shortname": "УП6сем",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820019,
+      "summary": "Для получения зачета по практике необходимо подготовить <b>ДВА документа</b>:<br /><ol><li><b>Реферат </b>- тема должна <b>ОБЯЗАТЕЛЬНО </b>соответствовать теме из предложенного перечня.</li><li><b>Отчет </b>- темы рефератов необходимо взять из приложенного файла или придумать свою (реализация алгоритма, настройка роутера, создание электронного учебника, чат-бота и т.п.) .</li></ol><p><b>Все представленные к сдаче материалы будут проходить проверку на антиплагиат, проходной процент - 70% оригинальности.</b></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 47687,
+          "fullname": "Каратаева Елена Сергеевна"
+        },
+        {
+          "id": 48814,
+          "fullname": "Лезжова Алена Михайловна"
+        },
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12070,
+      "fullname": "Учебная практика 4сем Ступино ИВТ (очн.)",
+      "displayname": "Учебная практика 4сем Ступино ИВТ (очн.)",
+      "shortname": "УП2ИВТ2021",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820018,
+      "summary": "<p></p><p><span><span>Задание на практику состоит<b> из двух ОБЯЗАТЕЛЬНЫХ частей</b>: </span></span></p><p><span><span>1) практическая разработка с предоставлением отчета по проделанной работе и самой разработки;</span></span></p><p><span><span>2) реферат на утвержденную тему из обязательного списка.</span></span></p><p><i style=\"font-size:0.9375rem;\"><u><br /></u></i></p><p><span style=\"font-size:0.9375rem;\"><span><b>Отчет и реферат необходимо предоставить в эл. виде в ЛМС, файлам присвоить следующие имена:</b></span></span></p><p><span style=\"font-size:0.9375rem;\"><span>1) Фамилия И.О._ТСО-205Б-24_учебная_практика2_отчет.</span></span><span style=\"font-size:0.9375rem;\"><span><span lang=\"en-us\" xml:lang=\"en-us\">docx</span></span></span></p><p><span style=\"font-size:0.9375rem;\"><span><span lang=\"en-us\" xml:lang=\"en-us\">2) <span><span>Фамилия И.О._ТСО-205Б-24_учебная_практика2_реферат.</span></span><span><span><span lang=\"en-us\" xml:lang=\"en-us\">docx</span></span></span></span></span></span></p><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "online-education.png",
+          "filepath": "/",
+          "filesize": 22066,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/654228/course/overviewfiles/online-education.png",
+          "timemodified": 1624532411,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        },
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12159,
+      "fullname": "Программирование Ступино ИВТ",
+      "displayname": "Программирование Ступино ИВТ",
+      "shortname": "ПрИВТ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "cplusplus-programlama-dili.jpg",
+          "filepath": "/",
+          "filesize": 124475,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/666342/course/overviewfiles/cplusplus-programlama-dili.jpg",
+          "timemodified": 1586359952,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12642,
+      "fullname": "Компьютерная графика ИВТ Ступино",
+      "displayname": "Компьютерная графика ИВТ Ступино",
+      "shortname": "КГСт",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820016,
+      "summary": "<p></p><p></p><p>Целью\nосвоения  дисциплины  является  освоение студентами знаний\nсинтеза в ЭВМ и анализа геометрических объектов, решение задач геометрического\nхарактера; математических, технических и алгоритмических основ компьютерной\nграфики, а также программных средств моделирования двухмерных и трехмерных объектов.</p><p></p><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "cg.jpg",
+          "filepath": "/",
+          "filesize": 284516,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/694104/course/overviewfiles/cg.jpg",
+          "timemodified": 1634803769,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12866,
+      "fullname": "Информационный менеджмент Ступино ИВТ",
+      "displayname": "Информационный менеджмент Ступино ИВТ",
+      "shortname": "ИМСт",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820015,
+      "summary": "<p>Знакомство с информационными системами , системами моделирования ИС. Управление информационными потоками. Выборка информации при управлении предприятием. стандарты в области управления ИС, сервисный инженер...<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49036,
+          "fullname": "Уздяев Геннадий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13042,
+      "fullname": "Введение в специальность ИВТ Ступино",
+      "displayname": "Введение в специальность ИВТ Ступино",
+      "shortname": "ВвСпСт",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49028,
+          "fullname": "Артюхов Сергей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13418,
+      "fullname": "Информационные технологии очное Ступино",
+      "displayname": "Информационные технологии очное Ступино",
+      "shortname": "ИТоСт",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10903,
+          "fullname": "Новиков Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13476,
+      "fullname": "Цветные металлы и сплавы Ступино",
+      "displayname": "Цветные металлы и сплавы Ступино",
+      "shortname": "ЦМиС",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11502,
+          "fullname": "Белова Светлана Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13918,
+      "fullname": "Основы искусственного интеллекта",
+      "displayname": "Основы искусственного интеллекта",
+      "shortname": "Основы ИИ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48814,
+          "fullname": "Лезжова Алена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14082,
+      "fullname": "Физика 2 сем Ступино (заоч.)",
+      "displayname": "Физика 2 сем Ступино (заоч.)",
+      "shortname": "Физика 2 сем Ступино (заоч.)",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820010,
+      "summary": "<p>Дисциплина \"Физика 2 сем Ступино (заоч.)<br />Механические колебания; Пружинный маятник; Звуковые волны; Электромагнитные колебания;</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49034,
+          "fullname": "Мамонова Марина Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14083,
+      "fullname": "Алгоритмические языки и программирование (ТСО-103Б)",
+      "displayname": "Алгоритмические языки и программирование (ТСО-103Б)",
+      "shortname": "АЯиПТСО103",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "600x340.png",
+          "filepath": "/",
+          "filesize": 836768,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/891678/course/overviewfiles/600x340.png",
+          "timemodified": 1683279534,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48814,
+          "fullname": "Лезжова Алена Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14140,
+      "fullname": "Основы искусственного интеллекта Ступино",
+      "displayname": "Основы искусственного интеллекта Ступино",
+      "shortname": "Основы ИИ Ступино",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820008,
+      "summary": "<p>Основы искусственного интеллекта Ступино<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 47687,
+          "fullname": "Каратаева Елена Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14141,
+      "fullname": "Спецглавы математики 3 сем Ступино",
+      "displayname": "Спецглавы математики 3 сем Ступино",
+      "shortname": "Спецглавы математики 3 сем",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820007,
+      "summary": "<p>Спецглавы математики 3 сем Ступино<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 47687,
+          "fullname": "Каратаева Елена Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14142,
+      "fullname": "Системы искусственного интеллекта Ступино",
+      "displayname": "Системы искусственного интеллекта Ступино",
+      "shortname": "Системы ИИ",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820006,
+      "summary": "<p>Системы искусственного интеллекта Ступино<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 47687,
+          "fullname": "Каратаева Елена Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14231,
+      "fullname": "Теория информации Ступино",
+      "displayname": "Теория информации Ступино",
+      "shortname": "Теория информации Ступино",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820005,
+      "summary": "<p>Теория информации Ступино<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 47687,
+          "fullname": "Каратаева Елена Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14407,
+      "fullname": "Спецглавы математики 2 сем Ступино",
+      "displayname": "Спецглавы математики 2 сем Ступино",
+      "shortname": "Спецглавы математики 2 сем",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 47687,
+          "fullname": "Каратаева Елена Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14798,
+      "fullname": "Компьютерная графика",
+      "displayname": "Компьютерная графика",
+      "shortname": "КомпГр",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49036,
+          "fullname": "Уздяев Геннадий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15139,
+      "fullname": "Учебная практика 2 семестр Ступино ИВТ",
+      "displayname": "Учебная практика 2 семестр Ступино ИВТ",
+      "shortname": "УП2сем",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 47687,
+          "fullname": "Каратаева Елена Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15445,
+      "fullname": "Производственная практика 2 Ступино ИВТ",
+      "displayname": "Производственная практика 2 Ступино ИВТ",
+      "shortname": "ПроизвПр2",
+      "categoryid": 151,
+      "categoryname": "Бакалавриат",
+      "sortorder": 4820001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13374,
+          "fullname": "Челпанов Александр Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,1701 @@
+{
+  "courses": [
+    {
+      "id": 4259,
+      "fullname": "Технология производства электрооборудования ЛА",
+      "displayname": "Технология производства электрооборудования ЛА",
+      "shortname": "Технология производства электрооборудования ЛА",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030055,
+      "summary": "<p>Технология производства электрооборудования ЛА<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15205,
+          "fullname": "Пчельникова-Гротова Ольга Николаевна"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        },
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4269,
+      "fullname": "Конструирование и технология производства ЭВМ и систем",
+      "displayname": "Конструирование и технология производства ЭВМ и систем",
+      "shortname": "Конструирование и технология производства ЭВМ и систем",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030040,
+      "summary": "<p>Конструирование и технология производства ЭВМ и систем<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 4427,
+      "fullname": "Микроконтроллеры. Программирование на Ассемблере",
+      "displayname": "Микроконтроллеры. Программирование на Ассемблере",
+      "shortname": "Микроконтроллеры. Программирование на Ассемблере",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20133,
+          "fullname": "Коробков Максим Андреевич"
+        },
+        {
+          "id": 15208,
+          "fullname": "Таскин Роман Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4666,
+      "fullname": "Методы оптимизации информационных систем",
+      "displayname": "Методы оптимизации информационных систем",
+      "shortname": "Методы оптимизации информационных систем",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15217,
+          "fullname": "Осипчук Ольга Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4668,
+      "fullname": "Алгоритмы и обработка данных",
+      "displayname": "Алгоритмы и обработка данных",
+      "shortname": "Математическое моделирование систем",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50461,
+          "fullname": "Маркарян Анна Оганесовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4671,
+      "fullname": "Методы и средства проектирования информационных систем и технологий",
+      "displayname": "Методы и средства проектирования информационных систем и технологий",
+      "shortname": "Методы и средства проектирования информационных систем и технологий",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15215,
+          "fullname": "Максимов Николай Анатольевич"
+        },
+        {
+          "id": 15211,
+          "fullname": "Гридин Александр Николаевич"
+        },
+        {
+          "id": 15219,
+          "fullname": "Склеймин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8328,
+      "fullname": "Теория информационных процессов и систем",
+      "displayname": "Теория информационных процессов и систем",
+      "shortname": "Теория информационных процессов и систем 307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15210,
+          "fullname": "Горбачев Юрий Васильевич"
+        },
+        {
+          "id": 15217,
+          "fullname": "Осипчук Ольга Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8955,
+      "fullname": "Основы цифровой схемотехники",
+      "displayname": "Основы цифровой схемотехники",
+      "shortname": "ОЦС 307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20133,
+          "fullname": "Коробков Максим Андреевич"
+        },
+        {
+          "id": 15207,
+          "fullname": "Сокольский Михаил Львович"
+        },
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8956,
+      "fullname": "Цепочка робототехника",
+      "displayname": "Цепочка робототехника",
+      "shortname": "Управление роботами",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19826,
+          "fullname": "Бараковский Федор Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8958,
+      "fullname": "Спецтехнология",
+      "displayname": "Спецтехнология",
+      "shortname": "Спецтехнология Ванцов",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        },
+        {
+          "id": 15205,
+          "fullname": "Пчельникова-Гротова Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8959,
+      "fullname": "Общие вопросы технологии в информационных системах",
+      "displayname": "Общие вопросы технологии в информационных системах",
+      "shortname": "Общие вопросы технологии в информационных системах",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8962,
+      "fullname": "Автоматизированные системы технологической подготовки производства",
+      "displayname": "Автоматизированные системы технологической подготовки производства",
+      "shortname": "Автоматизированные системы технологической подготовки производства",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8971,
+      "fullname": "Испытания средств информационно-вычислительной техники",
+      "displayname": "Испытания средств информационно-вычислительной техники",
+      "shortname": "Испытания средств информационно-вычислительной техники",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8972,
+      "fullname": "Подготовка научных отчетов и презентаций",
+      "displayname": "Подготовка научных отчетов и презентаций",
+      "shortname": "ПНОиП 307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 62608,
+          "fullname": "Архангельская Елена Владимировна"
+        },
+        {
+          "id": 39083,
+          "fullname": "Лийн Евгения Анатольевна"
+        },
+        {
+          "id": 83189,
+          "fullname": "Павлов Всеволод Иванович"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        },
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8973,
+      "fullname": "САПР конструкций",
+      "displayname": "САПР конструкций",
+      "shortname": "САПРК 307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8974,
+      "fullname": "Технология производства медицинских аппаратов",
+      "displayname": "Технология производства медицинских аппаратов",
+      "shortname": "Технология производства медицинских аппаратов",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        },
+        {
+          "id": 15205,
+          "fullname": "Пчельникова-Гротова Ольга Николаевна"
+        },
+        {
+          "id": 33218,
+          "fullname": "Кадочников Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8982,
+      "fullname": "Управление качеством информационно-вычислительной техники",
+      "displayname": "Управление качеством информационно-вычислительной техники",
+      "shortname": "УКИВТ 307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15205,
+          "fullname": "Пчельникова-Гротова Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8983,
+      "fullname": "Экология",
+      "displayname": "Экология",
+      "shortname": "Экология 307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 15205,
+          "fullname": "Пчельникова-Гротова Ольга Николаевна"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8997,
+      "fullname": "Информационные системы и технологии",
+      "displayname": "Информационные системы и технологии",
+      "shortname": "Информационные системы и технологии",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15211,
+          "fullname": "Гридин Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8998,
+      "fullname": "Основы теории систем",
+      "displayname": "Основы теории систем",
+      "shortname": "Основы теории систем",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15211,
+          "fullname": "Гридин Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8999,
+      "fullname": "Системный анализ",
+      "displayname": "Системный анализ",
+      "shortname": "Системный анализ 307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15211,
+          "fullname": "Гридин Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9000,
+      "fullname": "Инструментальные средства информационных систем",
+      "displayname": "Инструментальные средства информационных систем",
+      "shortname": "Инструментальные средства информационных систем",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9005,
+      "fullname": "Программирование на С++",
+      "displayname": "Программирование на С++",
+      "shortname": "Программирование на С++",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        },
+        {
+          "id": 13741,
+          "fullname": "Павлов Олег Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9006,
+      "fullname": "Информационные  системы аэрокосмических комплексов",
+      "displayname": "Информационные  системы аэрокосмических комплексов",
+      "shortname": "Информационные  системы аэрокосмических комплексов",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50461,
+          "fullname": "Маркарян Анна Оганесовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9007,
+      "fullname": "Обработка экспериментальных данных на ЭВМ",
+      "displayname": "Обработка экспериментальных данных на ЭВМ",
+      "shortname": "Обработка экспериментальных данных на ЭВМ 307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50461,
+          "fullname": "Маркарян Анна Оганесовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9008,
+      "fullname": "Безопасность и надежность медицинской техники",
+      "displayname": "Безопасность и надежность медицинской техники",
+      "shortname": "Безопасность и надежность медицинской техники",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15217,
+          "fullname": "Осипчук Ольга Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9009,
+      "fullname": "Инфокоммуникационные системы и сети",
+      "displayname": "Инфокоммуникационные системы и сети",
+      "shortname": "Инфокоммуникационные системы и сети",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15217,
+          "fullname": "Осипчук Ольга Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9010,
+      "fullname": "Контроль и диагностика информационных систем",
+      "displayname": "Контроль и диагностика информационных систем",
+      "shortname": "Контроль и диагностика информационных систем",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15217,
+          "fullname": "Осипчук Ольга Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9011,
+      "fullname": "Контроль и диагностика систем космических ЛА",
+      "displayname": "Контроль и диагностика систем космических ЛА",
+      "shortname": "Контроль и диагностика систем космических ЛА",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15217,
+          "fullname": "Осипчук Ольга Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9012,
+      "fullname": "Надежность информационных систем и защита информации",
+      "displayname": "Надежность информационных систем и защита информации",
+      "shortname": "Надежность информационных систем и защита информации",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15217,
+          "fullname": "Осипчук Ольга Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9013,
+      "fullname": "Информационные системы испытаний космических ЛА",
+      "displayname": "Информационные системы испытаний космических ЛА",
+      "shortname": "Информационные системы испытаний космических ЛА",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15218,
+          "fullname": "Протасов Владислав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9014,
+      "fullname": "Программирование на PHP",
+      "displayname": "Программирование на PHP",
+      "shortname": "Программирование на PHP 307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15218,
+          "fullname": "Протасов Владислав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9015,
+      "fullname": "Теория экспертных систем",
+      "displayname": "Теория экспертных систем",
+      "shortname": "Теория экспертных систем 307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15218,
+          "fullname": "Протасов Владислав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9016,
+      "fullname": "Базы данных",
+      "displayname": "Базы данных",
+      "shortname": "Базы данных 307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15219,
+          "fullname": "Склеймин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9017,
+      "fullname": "Распределенные базы и хранение данных",
+      "displayname": "Распределенные базы и хранение данных",
+      "shortname": "Распределенные базы и хранение данных",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15219,
+          "fullname": "Склеймин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9018,
+      "fullname": "Управление данными",
+      "displayname": "Управление данными",
+      "shortname": "Управление данными",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15219,
+          "fullname": "Склеймин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9262,
+      "fullname": "Языки программирования высокого уровня",
+      "displayname": "Языки программирования высокого уровня",
+      "shortname": "Языки программирования высокого уровня 307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9511,
+      "fullname": "Занятия М3О-112Б-20",
+      "displayname": "Занятия М3О-112Б-20",
+      "shortname": "112Б-20",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 58683,
+          "fullname": "Гуськова Юлия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9512,
+      "fullname": "Занятия М3О-114Б-20",
+      "displayname": "Занятия М3О-114Б-20",
+      "shortname": "114Б-20",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9513,
+      "fullname": "Занятия М3О-121Б-20",
+      "displayname": "Занятия М3О-121Б-20",
+      "shortname": "121Б-20",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9950,
+      "fullname": "Web-программирование",
+      "displayname": "Web-программирование",
+      "shortname": "Web-программирование 307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9993,
+      "fullname": "Информатика 307",
+      "displayname": "Информатика 307",
+      "shortname": "Информатика 307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13741,
+          "fullname": "Павлов Олег Владимирович"
+        },
+        {
+          "id": 15208,
+          "fullname": "Таскин Роман Игоревич"
+        },
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 11709,
+      "fullname": "Программирование для ОС UNIX",
+      "displayname": "Программирование для ОС UNIX",
+      "shortname": "Программирование для ОС UNIX",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        },
+        {
+          "id": 13741,
+          "fullname": "Павлов Олег Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11710,
+      "fullname": "Программирование на языках высокого уровня",
+      "displayname": "Программирование на языках высокого уровня",
+      "shortname": "Программирование на языках высокого уровня 307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 52123,
+          "fullname": "Боровской Кирилл Иванович"
+        },
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        },
+        {
+          "id": 15217,
+          "fullname": "Осипчук Ольга Константиновна"
+        },
+        {
+          "id": 13741,
+          "fullname": "Павлов Олег Владимирович"
+        },
+        {
+          "id": 15208,
+          "fullname": "Таскин Роман Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1612818000,
+      "enddate": 1644354000,
+      "maxbytes": 52428800,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 11842,
+      "fullname": "Интеллектуальная собственность",
+      "displayname": "Интеллектуальная собственность",
+      "shortname": "ИнтСобств 307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        },
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11882,
+      "fullname": "Геоинформационные системы",
+      "displayname": "Геоинформационные системы",
+      "shortname": "ГеоИнфСист307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11899,
+      "fullname": "Автоматизированные системы конструирования СИВТ",
+      "displayname": "Автоматизированные системы конструирования СИВТ",
+      "shortname": "АСКСИВТ",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12085,
+      "fullname": "Летняя практика М3О-212,214,221Б",
+      "displayname": "Летняя практика М3О-212,214,221Б",
+      "shortname": "ЛетняяПрактика307",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        },
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12511,
+      "fullname": "Представление знаний в информационных системах",
+      "displayname": "Представление знаний в информационных системах",
+      "shortname": "ПреЗнвИС",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15217,
+          "fullname": "Осипчук Ольга Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13354,
+      "fullname": "Методы оптимального планирования космических ЛА",
+      "displayname": "Методы оптимального планирования космических ЛА",
+      "shortname": "МОПКЛА",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15218,
+          "fullname": "Протасов Владислав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14044,
+      "fullname": "Летняя практика 3 курса 09.03.02 ",
+      "displayname": "Летняя практика 3 курса 09.03.02 ",
+      "shortname": "Практика 307 3 курс",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 20133,
+          "fullname": "Коробков Максим Андреевич"
+        },
+        {
+          "id": 15215,
+          "fullname": "Максимов Николай Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 14198,
+      "fullname": "Драйверы устройств",
+      "displayname": "Драйверы устройств",
+      "shortname": "Драйверы устройств",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "driver-free (1).png",
+          "filepath": "/",
+          "filesize": 41717,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/924939/course/overviewfiles/driver-free%20%281%29.png",
+          "timemodified": 1694416996,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14481,
+      "fullname": "Анализ данных",
+      "displayname": "Анализ данных",
+      "shortname": "АОД",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50461,
+          "fullname": "Маркарян Анна Оганесовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14823,
+      "fullname": "Анализ данных на Python_НГУ_МАИ",
+      "displayname": "Анализ данных на Python_НГУ_МАИ",
+      "shortname": "Анализ_данных",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 88694,
+          "fullname": "Ковалевская Мария Артемовна"
+        },
+        {
+          "id": 88693,
+          "fullname": "Ковалевский Артем Павлович"
+        },
+        {
+          "id": 93841,
+          "fullname": "Тылевич Наталия Максимовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 14913,
+      "fullname": "Информационная безопасность",
+      "displayname": "Информационная безопасность",
+      "shortname": "ИнфоБез",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50331,
+          "fullname": "Кузеванов Дмитрий Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14974,
+      "fullname": "Разработка на платформе 1С:Предприятие",
+      "displayname": "Разработка на платформе 1С:Предприятие",
+      "shortname": "Разработка  1С",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 92642,
+          "fullname": "Городилов Павел Сергеевич"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15062,
+      "fullname": "Алгоритмы на графах",
+      "displayname": "Алгоритмы на графах",
+      "shortname": "АнГ",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030002,
+      "summary": "<p>Элективная дисциплина «Алгоритмы на графах», преподаватель — Павлов Олег Владимирович.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "616-6163307_outerplanar-graph-hd-png-download.png",
+          "filepath": "/",
+          "filesize": 91257,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1048508/course/overviewfiles/616-6163307_outerplanar-graph-hd-png-download.png",
+          "timemodified": 1739191005,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13741,
+          "fullname": "Павлов Олег Владимирович"
+        },
+        {
+          "id": 37823,
+          "fullname": "Александров Александр Александрович"
+        },
+        {
+          "id": 38546,
+          "fullname": "Зайцев Максим Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15155,
+      "fullname": "Прикладное программирование на языке Python",
+      "displayname": "Прикладное программирование на языке Python",
+      "shortname": "ПрПрог на Python",
+      "categoryid": 492,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2030001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13741,
+          "fullname": "Павлов Олег Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

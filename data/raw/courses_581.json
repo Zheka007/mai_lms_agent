@@ -1,0 +1,458 @@
+{
+  "courses": [
+    {
+      "id": 11636,
+      "fullname": "Aircraft Design (Simonyan)",
+      "displayname": "Aircraft Design (Simonyan)",
+      "shortname": "Aircraft Design (Simonyan)",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18218,
+          "fullname": "Константинов Илья Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11637,
+      "fullname": "Chassis and control systems (Konstantinov)",
+      "displayname": "Chassis and control systems (Konstantinov)",
+      "shortname": "Chassis and control systems (Konstantinov)",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18218,
+          "fullname": "Константинов Илья Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11638,
+      "fullname": "Maintainability and Reliability (Konstantinov)",
+      "displayname": "Maintainability and Reliability (Konstantinov)",
+      "shortname": "Maintainability and Reliability (Konstantinov) 4",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18218,
+          "fullname": "Константинов Илья Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11639,
+      "fullname": "Quality Control (Osipova)",
+      "displayname": "Quality Control (Osipova)",
+      "shortname": "Quality Control (Osipova)",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 18218,
+          "fullname": "Константинов Илья Алексеевич"
+        },
+        {
+          "id": 50428,
+          "fullname": "Осипова Софья Армаисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11640,
+      "fullname": "Aircraft Structure (Gueresh)",
+      "displayname": "Aircraft Structure (Gueresh)",
+      "shortname": "Aircraft Structure (Gueresh)",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43351,
+          "fullname": "Гуереш Джахид"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11641,
+      "fullname": "Manufacturing Technology of Parts and Assemblage of Aircraft Powerplant (Denisov)",
+      "displayname": "Manufacturing Technology of Parts and Assemblage of Aircraft Powerplant (Denisov)",
+      "shortname": "Manufacturing Technology of Parts and Assemblage of Aircraft Powerplant (Denisov)",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11571,
+          "fullname": "Денисов Леонид Владимирович"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11642,
+      "fullname": "Powerplants and Assemblies of Gas-Turbine Engines and Combined Energy Installations (Davydov)",
+      "displayname": "Powerplants and Assemblies of Gas-Turbine Engines and Combined Energy Installations (Davydov)",
+      "shortname": "Powerplants and Assemblies of Gas-Turbine Engines and Combined Energy Installations (Davydov)",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50713,
+          "fullname": "Давыдов Аркадий Валентинович"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11643,
+      "fullname": "Systems and Assemblies of Aircraft Powerplants (Shirokov)",
+      "displayname": "Systems and Assemblies of Aircraft Powerplants (Shirokov)",
+      "shortname": "Systems and Assemblies of Aircraft Powerplants (Shirokov)",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 15029,
+          "fullname": "Широков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11644,
+      "fullname": "Avionic systems (Neretin)",
+      "displayname": "Avionic systems (Neretin)",
+      "shortname": "Avionic systems (Neretin)",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15116,
+          "fullname": "Неретин Евгений Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11645,
+      "fullname": "Fundamentals of Learning Systems (Kudryavtsev)",
+      "displayname": "Fundamentals of Learning Systems (Kudryavtsev)",
+      "shortname": "Fundamentals of Learning Systems (Kudryavtsev)",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11646,
+      "fullname": "Instrumentation Engineering Systems (Koshelev)",
+      "displayname": "Instrumentation Engineering Systems (Koshelev)",
+      "shortname": "Instrumentation Engineering Systems (Koshelev)",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15185,
+          "fullname": "Кошелев Борис Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11647,
+      "fullname": "Technology of Spacecraft Production (Bronfman)",
+      "displayname": "Technology of Spacecraft Production (Bronfman)",
+      "shortname": "Technology of Spacecraft Production (Bronfman)",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15604,
+          "fullname": "Бронфман Владимир Юльевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11648,
+      "fullname": "Spacecraft and Complexes Design (Vikulov)",
+      "displayname": "Spacecraft and Complexes Design (Vikulov)",
+      "shortname": "Spacecraft and Complexes Design (Vikulov)",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56602,
+          "fullname": "Викулов Алексей Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11649,
+      "fullname": "Spacecraft Engineering (Rudoy)",
+      "displayname": "Spacecraft Engineering (Rudoy)",
+      "shortname": "Spacecraft Engineering (Rudoy)",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43294,
+          "fullname": "Рудой Иван Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11650,
+      "fullname": "Flight Operations Support (Katkov)",
+      "displayname": "Flight Operations Support (Katkov)",
+      "shortname": "Flight Operations Support (Katkov)",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15774,
+          "fullname": "Катков Всеволод Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11651,
+      "fullname": "Engineering Measures of Flight Safety (Koshelev)",
+      "displayname": "Engineering Measures of Flight Safety (Koshelev)",
+      "shortname": "Engineering Measures of Flight Safety (Koshelev)",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15185,
+          "fullname": "Кошелев Борис Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11652,
+      "fullname": "Scientific Workshop on Control in Engineering Systems (Busurin)",
+      "displayname": "Scientific Workshop on Control in Engineering Systems (Busurin)",
+      "shortname": "Scientific Workshop on Control in Engineering Systems (Busurin)",
+      "categoryid": 581,
+      "categoryname": "4th year groups",
+      "sortorder": 440001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

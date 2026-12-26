@@ -1,0 +1,1478 @@
+{
+  "courses": [
+    {
+      "id": 3444,
+      "fullname": "Материаловедение_2",
+      "displayname": "Материаловедение_2",
+      "shortname": "Матвед",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520054,
+      "summary": "<p><span style=\"font-size:0.9375rem;\">НЕМЕТАЛЛИЧЕСКИЕ МАТЕРИАЛЫ.</span></p><p><span style=\"font-size:0.9375rem;\">В курсе рассматриваются следующие темы:</span></p><ol><li><span style=\"font-size:0.9375rem;\">Полимерные материалы</span></li><li>Композиционные материалы</li><li>Неорганические материалы</li></ol>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Заставка.png",
+          "filepath": "/",
+          "filesize": 518076,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/104058/course/overviewfiles/%D0%97%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0.png",
+          "timemodified": 1600027698,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16141,
+          "fullname": "Задорина Елена Николаевна"
+        },
+        {
+          "id": 16142,
+          "fullname": "Капуткина Наталья Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest",
+        "self"
+      ]
+    },
+    {
+      "id": 4308,
+      "fullname": "Инженерные методы и средства исследования в медицине",
+      "displayname": "Инженерные методы и средства исследования в медицине",
+      "shortname": "Инж. мет. и сред. иссл. в мед.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520061,
+      "summary": "<p>Курс \"Инженерные методы и средства исследования в медицине\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16436,
+          "fullname": "Пузин Сергей Никифорович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4309,
+      "fullname": "Реабилитационная инженерия",
+      "displayname": "Реабилитационная инженерия",
+      "shortname": "Реабил. инж.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520060,
+      "summary": "<p>Курс \"Реабилитационная инженерия\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49288,
+          "fullname": "Айдемир Тимур"
+        },
+        {
+          "id": 16436,
+          "fullname": "Пузин Сергей Никифорович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4311,
+      "fullname": "Нанотехнологии в биомедицине",
+      "displayname": "Нанотехнологии в биомедицине",
+      "shortname": "Нанотех. в биомед.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520059,
+      "summary": "<p>Курс \"Нанотехнологии в биомедицине\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16102,
+          "fullname": "Джардималиева Гульжиан Искаковна"
+        },
+        {
+          "id": 16104,
+          "fullname": "Кыдралиева Камиля Асылбековна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4312,
+      "fullname": "Научный семинар по авиастроению",
+      "displayname": "Научный семинар по авиастроению",
+      "shortname": "Науч. сем. по авиастр.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520058,
+      "summary": "<p>Курс \"Научный семинар по авиастроению\"<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4313,
+      "fullname": "Инновационные технологические процессы в авиастроении",
+      "displayname": "Инновационные технологические процессы в авиастроении",
+      "shortname": "Инн. техн. проц. в авиастр.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520057,
+      "summary": "<p>Курс \"Инновационные технологические процессы в авиастроении\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49288,
+          "fullname": "Айдемир Тимур"
+        },
+        {
+          "id": 16104,
+          "fullname": "Кыдралиева Камиля Асылбековна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4314,
+      "fullname": "Аддитивные технологии в авиационной промышленности ",
+      "displayname": "Аддитивные технологии в авиационной промышленности ",
+      "shortname": "Адд. техн. в авиац. пром.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520056,
+      "summary": "<p>Курс \"Аддитивные технологии в авиационной промышленности \"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49288,
+          "fullname": "Айдемир Тимур"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4877,
+      "fullname": "Автоматизация обработки биомедицинской информации",
+      "displayname": "Автоматизация обработки биомедицинской информации",
+      "shortname": "Авт. обр. биомед. инф.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520053,
+      "summary": "<p>Дисциплина: Автоматизация обработки биомедицинской информации; преподаватель: Денискин Юрий Иванович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16100,
+          "fullname": "Денискин Юрий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4878,
+      "fullname": "Биотехнические системы медицинского назначения",
+      "displayname": "Биотехнические системы медицинского назначения",
+      "shortname": "Биотех. сис. мед. назнач.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15719,
+          "fullname": "Васин Юрий Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4880,
+      "fullname": "Введение в медицинскую технику",
+      "displayname": "Введение в медицинскую технику",
+      "shortname": "Введ. в мед. техн.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520051,
+      "summary": "<p>Дисциплина: Введение в медицинскую технику; преподаватель: Тибрин Геннадий Серафимович</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16112,
+          "fullname": "Тибрин Геннадий Серафимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4881,
+      "fullname": "Инженерные основы ортопедии",
+      "displayname": "Инженерные основы ортопедии",
+      "shortname": "Инж. осн. орт.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520050,
+      "summary": "<p>Дисциплина: Инженерные основы ортопедии; преподаватель: Багиров Акшин Беюк ага оглы</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16112,
+          "fullname": "Тибрин Геннадий Серафимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4883,
+      "fullname": "Компьютерное моделирование в проектировании изделий медицинской техники",
+      "displayname": "Компьютерное моделирование в проектировании изделий медицинской техники",
+      "shortname": "Комп. мод. в проект. из. мед. техн.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520049,
+      "summary": "Дисциплина: Компьютерное моделирование в проектировании изделий медицинской техники; преподаватель: Денискин Юрий Иванович",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16100,
+          "fullname": "Денискин Юрий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4888,
+      "fullname": "Конструкционные и биоматериалы",
+      "displayname": "Конструкционные и биоматериалы",
+      "shortname": "Констр. и биомат.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520048,
+      "summary": "<p>Дисциплина: Конструкционные и биоматериалы; преподаватель <br />Кыдралиева Камиля Асылбековна<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 26784,
+          "fullname": "Добрянский Василий Николаевич"
+        },
+        {
+          "id": 16104,
+          "fullname": "Кыдралиева Камиля Асылбековна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4894,
+      "fullname": "Конструкционные материалы",
+      "displayname": "Конструкционные материалы",
+      "shortname": "Констр. мат.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520047,
+      "summary": "Дисциплина: Конструкционные материалы; преподаватель: Вишневский Георгий Евгеньевич; Задорина Елена Николаевна; Капуткина Наталья Анатольевна; Кутина Елена Валентиновна; Погодин Вениамин Александрович; Прокофьев Михаил Владимирович; Солдатенко Ирина Викторовна; Фурашов Алексей Сергеевич",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16139,
+          "fullname": "Вишневский Георгий Евгеньевич"
+        },
+        {
+          "id": 16141,
+          "fullname": "Задорина Елена Николаевна"
+        },
+        {
+          "id": 16142,
+          "fullname": "Капуткина Наталья Анатольевна"
+        },
+        {
+          "id": 16144,
+          "fullname": "Кутина Елена Валентиновна"
+        },
+        {
+          "id": 16145,
+          "fullname": "Прокофьев Михаил Владимирович"
+        },
+        {
+          "id": 16146,
+          "fullname": "Солдатенко Ирина Викторовна"
+        },
+        {
+          "id": 16148,
+          "fullname": "Фурашов Алексей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4984,
+      "fullname": "Конструкционные материалы",
+      "displayname": "Конструкционные материалы",
+      "shortname": "Констр. мат_2",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520046,
+      "summary": "<p>Дисциплина: Конструкционные материалы; преподаватель: Вишневский Георгий Евгеньевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16139,
+          "fullname": "Вишневский Георгий Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6831,
+      "fullname": "Технология конструкционных и биоматериалов",
+      "displayname": "Технология конструкционных и биоматериалов",
+      "shortname": "Технол. констр. и биоматер.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520045,
+      "summary": "<p>Дисциплина: \"Технология конструкционных и биоматериалов\"; преподаватель: Джардималиева Гульжиан Искаковна </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16102,
+          "fullname": "Джардималиева Гульжиан Искаковна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6906,
+      "fullname": "Технология конструкционных материалов",
+      "displayname": "Технология конструкционных материалов",
+      "shortname": "Техн. констр. мат.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520044,
+      "summary": "<p>Дисциплина: \"Технология конструкционных материалов\"; преподаватель: Стрельцова Алла Николаевна</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7108,
+      "fullname": "Технология производства изделий биомедицинской техники",
+      "displayname": "Технология производства изделий биомедицинской техники",
+      "shortname": "Техн. произв. изд. биомед. техники",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520043,
+      "summary": "<p>Дисциплина: Технология производства изделий биомедицинской техники; преподаватель: Помогайло Светлана Ибрагимовна</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16107,
+          "fullname": "Помогайло Светлана Ибрагимовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7147,
+      "fullname": "Конструкционные материалы",
+      "displayname": "Конструкционные материалы",
+      "shortname": "Констр. мат. Астапов",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520042,
+      "summary": "<p>Дисциплина: \"Конструкционные материалы\", преподаватель: Астапов Алексей Николаевич</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7148,
+      "fullname": "Материаловедение",
+      "displayname": "Материаловедение",
+      "shortname": "Материаловед. Астапов",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520041,
+      "summary": "<p>Дисциплина \"Материаловедение\"; преподаватель: Астапов Алексей Николаевич</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7205,
+      "fullname": "Теория пластин и оболочек",
+      "displayname": "Теория пластин и оболочек",
+      "shortname": "Теор. пласт. и оболоч.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520055,
+      "summary": "<p>Дисциплина: \"Теория пластин и оболочек\", преподаватель: Курдюмов Николай Николаевич, ассистент: Бабайцев Арсений Владимирович</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43141,
+          "fullname": "Бабайцев Арсений Владимирович"
+        },
+        {
+          "id": 16434,
+          "fullname": "Курдюмов Николай Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7348,
+      "fullname": "Материаловедение",
+      "displayname": "Материаловедение",
+      "shortname": "мат.вед.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16145,
+          "fullname": "Прокофьев Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7403,
+      "fullname": "Технология конструкционных материалов",
+      "displayname": "Технология конструкционных материалов",
+      "shortname": "Техн.констр.мат._2",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7404,
+      "fullname": "Технология конструкционных материалов",
+      "displayname": "Технология конструкционных материалов",
+      "shortname": "Техн.констр.мат._3",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16096,
+          "fullname": "Ахметова Елена Равильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7529,
+      "fullname": "Тепловые основы технологических процессов",
+      "displayname": "Тепловые основы технологических процессов",
+      "shortname": "Тепл. осн. технол. проц.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16112,
+          "fullname": "Тибрин Геннадий Серафимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7530,
+      "fullname": "Введение в медицинскую технику",
+      "displayname": "Введение в медицинскую технику",
+      "shortname": "Введ. в мед. техн._1",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16112,
+          "fullname": "Тибрин Геннадий Серафимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7531,
+      "fullname": "Управление в биотехнических системах",
+      "displayname": "Управление в биотехнических системах",
+      "shortname": "Управ. в биотех. сис.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16112,
+          "fullname": "Тибрин Геннадий Серафимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7532,
+      "fullname": "Технология конструкционных материалов",
+      "displayname": "Технология конструкционных материалов",
+      "shortname": "Технол.констр.мат.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16112,
+          "fullname": "Тибрин Геннадий Серафимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7648,
+      "fullname": "Технология обработки конструкционных материалов",
+      "displayname": "Технология обработки конструкционных материалов",
+      "shortname": "ТОКМ_1",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520033,
+      "summary": "<p>Преподаватель: Ахметова Елена Равильевна</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16096,
+          "fullname": "Ахметова Елена Равильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7649,
+      "fullname": "Technology of construction materials",
+      "displayname": "Technology of construction materials",
+      "shortname": "TCM",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16096,
+          "fullname": "Ахметова Елена Равильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 9613,
+      "fullname": "MATERIALS SCIENCE. NONMETALS",
+      "displayname": "MATERIALS SCIENCE. NONMETALS",
+      "shortname": "mat.sci",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520031,
+      "summary": "<p>The basic themes:</p><p></p><ol><li>Polymer materials</li><li>Composites</li><li>Inorganic materials</li></ol><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Заставка-4.png",
+          "filepath": "/",
+          "filesize": 775703,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/480624/course/overviewfiles/%D0%97%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0-4.png",
+          "timemodified": 1600031874,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16141,
+          "fullname": "Задорина Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 11239,
+      "fullname": "Биология человека",
+      "displayname": "Биология человека",
+      "shortname": "Биолог. чел.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11240,
+      "fullname": "Биомедицинское материаловедение",
+      "displayname": "Биомедицинское материаловедение",
+      "shortname": "Биомед.материал.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11241,
+      "fullname": "Биотехнические технологии",
+      "displayname": "Биотехнические технологии",
+      "shortname": "Биотех.технол.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11242,
+      "fullname": "Инновационные технологии в авиастроении",
+      "displayname": "Инновационные технологии в авиастроении",
+      "shortname": "Иннов. технол. в авиастр.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11243,
+      "fullname": "Государственный экзамен",
+      "displayname": "Государственный экзамен",
+      "shortname": "Гос.экз.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11244,
+      "fullname": "Динамика, прочность машин, приборов и аппаратуры",
+      "displayname": "Динамика, прочность машин, приборов и аппаратуры",
+      "shortname": "Дин., прочн. маш., приб. и апп.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11245,
+      "fullname": "Научно-исследовательская деятельность и подготовка научно-квалификационной работы (диссертации)",
+      "displayname": "Научно-исследовательская деятельность и подготовка научно-квалификационной работы (диссертации)",
+      "shortname": "НИД и подготовка дис.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11246,
+      "fullname": "Электротехнические и конструкционные материалы",
+      "displayname": "Электротехнические и конструкционные материалы",
+      "shortname": "Эл-тех. и констр. мат.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11247,
+      "fullname": "Физико-химические основы технологии конструкционных материалов",
+      "displayname": "Физико-химические основы технологии конструкционных материалов",
+      "shortname": "Физ.-хим. основы технол. констр. мат.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11248,
+      "fullname": "Технология обработки конструкционных материалов",
+      "displayname": "Технология обработки конструкционных материалов",
+      "shortname": "Техн. обр. констр. мат.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11249,
+      "fullname": "Практика, аспирантура",
+      "displayname": "Практика, аспирантура",
+      "shortname": "Асп. практика",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11250,
+      "fullname": "Практика, бакалавриат",
+      "displayname": "Практика, бакалавриат",
+      "shortname": "Практ.бакалавр",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11251,
+      "fullname": "Узлы и элементы биотехнических систем",
+      "displayname": "Узлы и элементы биотехнических систем",
+      "shortname": "Узл. и элем. биотех. сис.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11252,
+      "fullname": "Управление в биотехнических системах",
+      "displayname": "Управление в биотехнических системах",
+      "shortname": "Упр. в биотех. сис.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11253,
+      "fullname": "Компьютерное моделирование в проектировании изделий медицинской техники",
+      "displayname": "Компьютерное моделирование в проектировании изделий медицинской техники",
+      "shortname": "Комп. мод.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11254,
+      "fullname": "Материаловедение, аспирантура",
+      "displayname": "Материаловедение, аспирантура",
+      "shortname": "Матер. асп.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11255,
+      "fullname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации)",
+      "displayname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации)",
+      "shortname": "Науч. доклад.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11256,
+      "fullname": "Технические методы диагностических исследований и лечебных воздействий",
+      "displayname": "Технические методы диагностических исследований и лечебных воздействий",
+      "shortname": "Диагност.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11257,
+      "fullname": "Конструкция изделий биомедицинской техники",
+      "displayname": "Конструкция изделий биомедицинской техники",
+      "shortname": "Констр. изд.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11258,
+      "fullname": "Технология машиностроения",
+      "displayname": "Технология машиностроения",
+      "shortname": "Технол. маш.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11259,
+      "fullname": "Технологическая надежность конструкций биомедицинской техники",
+      "displayname": "Технологическая надежность конструкций биомедицинской техники",
+      "shortname": "Технол. над. констр.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11260,
+      "fullname": "Нанотехнологии в биомедицине",
+      "displayname": "Нанотехнологии в биомедицине",
+      "shortname": "Нанотехнол. в биомед.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11261,
+      "fullname": "Методы исследования биологических наноструктур",
+      "displayname": "Методы исследования биологических наноструктур",
+      "shortname": "Мет. иссл. биолог. наностр.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11262,
+      "fullname": "Итоговая гос. аттестация",
+      "displayname": "Итоговая гос. аттестация",
+      "shortname": "Гос. аттест.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12428,
+      "fullname": "Технология обработки конструкционных материалов",
+      "displayname": "Технология обработки конструкционных материалов",
+      "shortname": "Технол.обр.констр.мат.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17216,
+          "fullname": "Галкин Евгений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13311,
+      "fullname": "Технология конструкционных материалов",
+      "displayname": "Технология конструкционных материалов",
+      "shortname": "Технол. конструкц. мат.",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17216,
+          "fullname": "Галкин Евгений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14890,
+      "fullname": "Материаловедение_СмолГУ_Белокопытова",
+      "displayname": "Материаловедение_СмолГУ_Белокопытова",
+      "shortname": "Матвед_СмолГУ",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16138,
+          "fullname": "Белокопытова Елена Славовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15213,
+      "fullname": "Материаловедение_СмолГУ_Прокофьев",
+      "displayname": "Материаловедение_СмолГУ_Прокофьев",
+      "shortname": "Матвед_СмолГУ_Прокофьев",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 26784,
+          "fullname": "Добрянский Василий Николаевич"
+        },
+        {
+          "id": 16145,
+          "fullname": "Прокофьев Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 15249,
+      "fullname": "Технология конструкционных материалов (Сильченко О.Б.)",
+      "displayname": "Технология конструкционных материалов (Сильченко О.Б.)",
+      "shortname": "ТКМ_Сильченко",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17243,
+          "fullname": "Сильченко Ольга Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 15490,
+      "fullname": "Материаловедение",
+      "displayname": "Материаловедение",
+      "shortname": "Матвед_Ремизова",
+      "categoryid": 268,
+      "categoryname": "Кафедра 903 «Перспективные материалы и технологии аэрокосмического назначения»",
+      "sortorder": 3520001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70139,
+          "fullname": "Ремизова Надежда Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

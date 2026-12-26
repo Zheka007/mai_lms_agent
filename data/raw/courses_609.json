@@ -1,0 +1,39 @@
+{
+  "courses": [
+    {
+      "id": 9358,
+      "fullname": "Управленческая экономика (2)",
+      "displayname": "Управленческая экономика (2)",
+      "shortname": "Управленческая экономика (2)",
+      "categoryid": 609,
+      "categoryname": "Магистратура ",
+      "sortorder": 2830001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57142,
+          "fullname": "Андреева Эльвира Эльдаровна"
+        },
+        {
+          "id": 15434,
+          "fullname": "Золотова Вероника Анатольевна"
+        },
+        {
+          "id": 15522,
+          "fullname": "Соболев Леонид Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    }
+  ],
+  "warnings": []
+}

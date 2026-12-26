@@ -1,0 +1,369 @@
+{
+  "courses": [
+    {
+      "id": 11216,
+      "fullname": "Конструкция, авиационное оборудование и вооружение воздушных судов",
+      "displayname": "Конструкция, авиационное оборудование и вооружение воздушных судов",
+      "shortname": "КАОиВ ВС",
+      "categoryid": 564,
+      "categoryname": "Кафедра «Радиоэлектронного оборудования»",
+      "sortorder": 5720010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30316,
+          "fullname": "Архипов Александр Вачаганович"
+        },
+        {
+          "id": 76259,
+          "fullname": "Борисов Алексей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 11217,
+      "fullname": "Авиационное радиоэлектронное оборудование",
+      "displayname": "Авиационное радиоэлектронное оборудование",
+      "shortname": "АРК",
+      "categoryid": 564,
+      "categoryname": "Кафедра «Радиоэлектронного оборудования»",
+      "sortorder": 5720009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30316,
+          "fullname": "Архипов Александр Вачаганович"
+        },
+        {
+          "id": 76259,
+          "fullname": "Борисов Алексей Александрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 63602,
+          "fullname": "Ушаков Юрий Александрович"
+        },
+        {
+          "id": 61668,
+          "fullname": "Мельниченко Сергей Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 11218,
+      "fullname": "Техническая эксплуатация и ремонт авиационных радиоэлектронных комплексов",
+      "displayname": "Техническая эксплуатация и ремонт авиационных радиоэлектронных комплексов",
+      "shortname": "ТЭиРАРК",
+      "categoryid": 564,
+      "categoryname": "Кафедра «Радиоэлектронного оборудования»",
+      "sortorder": 5720008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30316,
+          "fullname": "Архипов Александр Вачаганович"
+        },
+        {
+          "id": 76259,
+          "fullname": "Борисов Алексей Александрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 63602,
+          "fullname": "Ушаков Юрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 11219,
+      "fullname": "Тактика Военно-воздушных сил",
+      "displayname": "Тактика Военно-воздушных сил",
+      "shortname": "Т ВВС",
+      "categoryid": 564,
+      "categoryname": "Кафедра «Радиоэлектронного оборудования»",
+      "sortorder": 5720007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30316,
+          "fullname": "Архипов Александр Вачаганович"
+        },
+        {
+          "id": 76259,
+          "fullname": "Борисов Алексей Александрович"
+        },
+        {
+          "id": 61668,
+          "fullname": "Мельниченко Сергей Валерьевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 63602,
+          "fullname": "Ушаков Юрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 11220,
+      "fullname": "Военно-техническая (военно-специальная) подготовка",
+      "displayname": "Военно-техническая (военно-специальная) подготовка",
+      "shortname": "ВТ(ВС)П",
+      "categoryid": 564,
+      "categoryname": "Кафедра «Радиоэлектронного оборудования»",
+      "sortorder": 5720006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76259,
+          "fullname": "Борисов Алексей Александрович"
+        },
+        {
+          "id": 61668,
+          "fullname": "Мельниченко Сергей Валерьевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 11221,
+      "fullname": "Техническая (специальная) подготовка",
+      "displayname": "Техническая (специальная) подготовка",
+      "shortname": "Т(С)П",
+      "categoryid": 564,
+      "categoryname": "Кафедра «Радиоэлектронного оборудования»",
+      "sortorder": 5720005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76259,
+          "fullname": "Борисов Алексей Александрович"
+        },
+        {
+          "id": 61668,
+          "fullname": "Мельниченко Сергей Валерьевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12785,
+      "fullname": "Второй год обучения РЭО (взвода 24, 25, 26)",
+      "displayname": "Второй год обучения РЭО (взвода 24, 25, 26)",
+      "shortname": "Второй год обучения РЭО (взвода 24, 25, 26)",
+      "categoryid": 564,
+      "categoryname": "Кафедра «Радиоэлектронного оборудования»",
+      "sortorder": 5720004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64217,
+          "fullname": "Артамонов Андрей Валентинович"
+        },
+        {
+          "id": 76259,
+          "fullname": "Борисов Алексей Александрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12786,
+      "fullname": "Третий год обучения РЭО (взвода 31, 32, 33, 34)",
+      "displayname": "Третий год обучения РЭО (взвода 31, 32, 33, 34)",
+      "shortname": "Третий год обучения РЭО (взвода 31, 32, 33)",
+      "categoryid": 564,
+      "categoryname": "Кафедра «Радиоэлектронного оборудования»",
+      "sortorder": 5720003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64217,
+          "fullname": "Артамонов Андрей Валентинович"
+        },
+        {
+          "id": 76259,
+          "fullname": "Борисов Алексей Александрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12853,
+      "fullname": "Радиоэлектронное оборудование С",
+      "displayname": "Радиоэлектронное оборудование С",
+      "shortname": "РЭО С",
+      "categoryid": 564,
+      "categoryname": "Кафедра «Радиоэлектронного оборудования»",
+      "sortorder": 5720002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76259,
+          "fullname": "Борисов Алексей Александрович"
+        },
+        {
+          "id": 64202,
+          "fullname": "Долгов Павел Александрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12940,
+      "fullname": "Авиационное радиоэлектронное оборудование ЗАПАС",
+      "displayname": "Авиационное радиоэлектронное оборудование ЗАПАС",
+      "shortname": "АРЭО З",
+      "categoryid": 564,
+      "categoryname": "Кафедра «Радиоэлектронного оборудования»",
+      "sortorder": 5720001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30316,
+          "fullname": "Архипов Александр Вачаганович"
+        },
+        {
+          "id": 76259,
+          "fullname": "Борисов Алексей Александрович"
+        },
+        {
+          "id": 61668,
+          "fullname": "Мельниченко Сергей Валерьевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 63602,
+          "fullname": "Ушаков Юрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

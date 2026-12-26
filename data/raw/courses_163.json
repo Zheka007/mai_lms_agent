@@ -1,0 +1,2617 @@
+{
+  "courses": [
+    {
+      "id": 1251,
+      "fullname": "Бизнес-планирование",
+      "displayname": "Бизнес-планирование",
+      "shortname": "Бизнес-планирование ЭСиУЭ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970009,
+      "summary": "<br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/20555/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630071454,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 9560,
+          "fullname": "Тарасова Наталья Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1700,
+      "fullname": "Альтернативные источники энергии",
+      "displayname": "Альтернативные источники энергии",
+      "shortname": "АльтИстЭн ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970048,
+      "summary": "Дисциплина \"Альтернативная энергетика\" - 4 з.е.<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/29354/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630071186,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1701,
+      "fullname": "Антикризисное управление",
+      "displayname": "Антикризисное управление",
+      "shortname": "АнтиМен",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970049,
+      "summary": "Дисциплина \"Антикризисное управление\" (4 з.е.): <span style=\"line-height:150%;text-align:justify;text-indent:35.45pt;\">Ознакомить студентов с сущностью антикризисного управления, с методиками<br />\nфинансового оздоровления предприятия. Дать представление о процедурах и<br />\nсредствах антикризисного управления, а также об инструментарии, который<br />\nиспользует антикризисный управляющий в процессе своей работы. Определить место<br />\nантикризисного менеджмента в системе управления хозяйствующим субъектом.</span><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:35.45pt;line-height:150%;\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/29355/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630071519,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56338,
+          "fullname": "Ковальчук Юлия Александровна"
+        },
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1702,
+      "fullname": "Аутсорсинг в энергетическом менеджменте",
+      "displayname": "Аутсорсинг в энергетическом менеджменте",
+      "shortname": "АвЭМ 3 Б ЭСиУЭ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970050,
+      "summary": "Дисциплина \"Аутсорсинг в энергетическом менеджменте\" (3 з.е.): <span style=\"text-align:justify;text-indent:26.95pt;\">Дисциплина<br />\n«Аутсорсинг в в энергоменеджменте» предназначена для получения студентами<br />\nзнаний в области аутсорсинга, представляющего собой одну из стратегий<br />\nуправления компанией, предполагающей передачу стороннему подрядчику (аутсорсинговой<br />\nкомпании) некоторых бизнес-функций или частей бизнес-процессов; развитие у студентов<br />\nзнаний и навыков, позволяющих принимать решения относительно того «производить<br />\nили покупать»; получение студентами прикладных знаний по управлению<br />\nбизнес-процессами компании в условиях применения стратегии аутсорсинга.</span><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:26.95pt;\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/29372/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630071532,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1705,
+      "fullname": "История экономических учений",
+      "displayname": "История экономических учений",
+      "shortname": "ИЭУ ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970051,
+      "summary": "Дисциплина \"История экономических учений\" (4 з.е.): <p class=\"MsoNormal\" style=\"text-align:justify;text-indent:1cm;\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 41790,
+          "fullname": "Смирнов Виталий Георгиевич"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1706,
+      "fullname": "Корпоративные финансы",
+      "displayname": "Корпоративные финансы",
+      "shortname": "КФ ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970052,
+      "summary": "Дисциплина \"Корпоративные финансы\"(3 з.э.): <span style=\"text-align:justify;text-indent:1cm;\">Содержание<br />\nдисциплины охватывает круг вопросов, связанных с управлением финансовой<br />\nдеятельностью компании (корпорации) в условиях современной российской экономики<br />\nс целью оптимизации ее капитала, внедрением эффективных инструментов управления<br />\nфинансовыми потоками и повышением уровня финансово-экономических показателей<br />\nкомпании. Дисциплина включает в себя весь основной комплекс методов и<br />\nинструментов управления финансовой системой компании, позволяя учащимся<br />\nполучить максимально полное представление о теории и практике управления<br />\nфинансами компании (корпорации).</span><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:1cm;\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56338,
+          "fullname": "Ковальчук Юлия Александровна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1707,
+      "fullname": "Налогообложение",
+      "displayname": "Налогообложение",
+      "shortname": "Налогообложение ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970053,
+      "summary": "Дисциплина \"Налогообложение\" (3 з.е.): Цель преподавания дисциплины-<span style=\"line-height:150%;text-align:justify;text-indent:35.45pt;\">ознакомить студентов с сущностью антикризисного управления, с методиками<br />\nфинансового оздоровления предприятия. Дать представление о процедурах и<br />\nсредствах антикризисного управления, а также об инструментарии, который<br />\nиспользует антикризисный управляющий в процессе своей работы. Определить место<br />\nантикризисного менеджмента в системе управления хозяйствующим субъектом.</span><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:35.45pt;line-height:150%;\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56338,
+          "fullname": "Ковальчук Юлия Александровна"
+        },
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1708,
+      "fullname": "Правовые основы энергетического менеджмента",
+      "displayname": "Правовые основы энергетического менеджмента",
+      "shortname": "ПОЭМ 3 Б ЭСиУЭ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970054,
+      "summary": "Дисциплина \"Правовове обеспечение энергетического менеджмента\" (3 з.е.): <span style=\"text-align:justify;text-indent:1cm;\">Содержание<br />\nдисциплины охватывает круг вопросов, связанных с формированием правового<br />\nобеспечения энергетического менеджмента, процесс создания которого происходит в<br />\nрамках развития в России систем энергосбережения и повышения энергетической<br />\nэффективности, включая такие уровни обеспечения как федеральные законы,<br /></span><div><span style=\"text-align:justify;text-indent:1cm;\">\nрегиональные законодательные акты и профильные государственные стандарты.</span></div><div><span style=\"text-align:justify;text-indent:1cm;\"></span><p><br /></p><p>Международный\nстандарт для управления энергопотреблением ISO 50001 «Energy management\nsystems» – инструмент разработки полноценной стратегии действий в менеджерской\nи технических областях с целью повышения эффективности энергетической системы\nорганизации.</p><span style=\"text-align:justify;text-indent:1cm;\"></span><p>ISO 50001 позволяет\nорганизовать системный подход в достижении последовательного улучшения системы,\nвключая энергосбережение, энергобезопасность и энергопотребление. </p><span style=\"text-align:justify;text-indent:1cm;\"></span><span style=\"text-align:justify;text-indent:1cm;\"></span><span style=\"text-align:justify;text-indent:1cm;\"></span><span style=\"text-align:justify;text-indent:1cm;\"></span><span style=\"text-align:justify;text-indent:1cm;\"></span><span style=\"text-align:justify;text-indent:1cm;\"></span><span style=\"text-align:justify;text-indent:1cm;\">\n\n</span><p>При описании\nсистемы ISO 50001 использована методология, известная как «цикл РDСА» (Рlan-Do-Сhek-Аct,\n«планирование – осуществление – проверка – действие»), что позволяет дать\nорганизациям возможность создания процессов, необходимых для улучшения\nэнергетических параметров, в том числе энергетической эффективности,\nэнергоиспользования и энергопотребления. </p>\n\n<p>Энергоменеджмент\nприменим для организаций всех типов и размеров и становится одним из условий\nосуществления их эффективной работы, позволяет постоянно совершенствоваться и\nвнедрять лучшие практики.</p>\n\n<p>Успешная\nреализация системы энергоменеджмента зависит от вовлеченности всех уровней и\nфункций управления организации и особенно от высшего руководства. </p>\n\n<p>Актуальность\nданной системы возрастает из года в год, так как она позволяет решать\nглобальные проблемы, а именно вопросы загрязнения окружающей среды и\nистощаемости природных ресурсов. </p><br /></div><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:1cm;\"><i><span style=\"color:#FF0000;\"> </span></i></p><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:1cm;\"><i><span style=\"color:#FF0000;\"> </span></i></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Энергоменеджмент.jpg",
+          "filepath": "/",
+          "filesize": 165391,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/29388/course/overviewfiles/%D0%AD%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%BC%D0%B5%D0%BD%D1%82.jpg",
+          "timemodified": 1598944403,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56366,
+          "fullname": "Мишучков Валерий Иванович"
+        },
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1709,
+      "fullname": "Учебная практика",
+      "displayname": "Учебная практика",
+      "shortname": "Практика Б ЭСиУЭ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970061,
+      "summary": "Дисциплина \"Учебная практика\" (2 з.е.): <span style=\"text-align:justify;text-indent:1cm;\">Цель практики магистрантов</span><span style=\"text-align:justify;text-indent:1cm;\"> -</span><span style=\"text-align:justify;text-indent:1cm;\"> </span><span style=\"text-align:justify;text-indent:1cm;\">создать условия для формирования<br />\nпедагогической компетенции магистрантов, обучающихся по направлению<br />\n«Менеджмент».</span><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:1cm;\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/29389/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630071254,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1710,
+      "fullname": "Управление рисками",
+      "displayname": "Управление рисками",
+      "shortname": "УпрРиск",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/29390/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630071217,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11610,
+          "fullname": "Колосова Валерия Валерьевна"
+        },
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1711,
+      "fullname": "Рынок ценных бумаг",
+      "displayname": "Рынок ценных бумаг",
+      "shortname": "РЦБ ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970056,
+      "summary": "Дисциплина \"Рынок ценных бумаг\" (4 з.е.): Цель преподавания дисциплины: ознакомить студентов с сущностью антикризисного управления, с методиками финансового оздоровления предприятия. Дать представление о процедурах и средствах антикризисного управления, а также об инструментарии, который использует антикризисный управляющий в процессе своей работы. Определить место антикризисного менеджмента в системе управления хозяйствующим субъектом. <div><br /></div>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/29391/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630071231,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9335,
+          "fullname": "Землянская Наталия Борисовна"
+        },
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1712,
+      "fullname": "Теория и практика управленческих решений в области энергоменеджмента",
+      "displayname": "Теория и практика управленческих решений в области энергоменеджмента",
+      "shortname": "ТиПУРвОЭ ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/29392/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630071621,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 13348,
+          "fullname": "Сазонов Андрей Александрович"
+        },
+        {
+          "id": 41790,
+          "fullname": "Смирнов Виталий Георгиевич"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 17337,
+          "fullname": "Теплышев Вячеслав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1713,
+      "fullname": "Технологии энергетического менеджмента ",
+      "displayname": "Технологии энергетического менеджмента ",
+      "shortname": "ТЭМ ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970058,
+      "summary": "Дисциплина \"Технологии энергетического менеджмента\" (9 з.е.): <span style=\"text-align:justify;text-indent:1cm;\">Содержание<br />\nдисциплины охватывает круг вопросов, связанных с существующими инновационными<br />\nэнергоэффективными технологиями в различных сферах жизнедеятельности, включая<br />\nсектор ЖКХ, промышленность, муниципальную недвижимость, а также проблемы<br />\nразвития энергосбережения в России в условиях модернизации национальной<br />\nэнергетической системы.</span><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:1cm;\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/29393/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630071572,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11610,
+          "fullname": "Колосова Валерия Валерьевна"
+        },
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1714,
+      "fullname": "Управление изменениями",
+      "displayname": "Управление изменениями",
+      "shortname": "УИ ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "управление-изменениями-на-предприятии-815x350.jpg",
+          "filepath": "/",
+          "filesize": 50465,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/29394/course/overviewfiles/%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8-%D0%BD%D0%B0-%D0%BF%D1%80%D0%B5%D0%B4%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D0%B8-815x350.jpg",
+          "timemodified": 1609962232,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 9560,
+          "fullname": "Тарасова Наталья Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1715,
+      "fullname": "Управление проектами",
+      "displayname": "Управление проектами",
+      "shortname": "УП 3 Б ЭСиУЭ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970060,
+      "summary": "Дисциплина \"Управление проектами\" (3 з.е.): <span style=\"font-size:11pt;line-height:115%;font-family:calibri, sans-serif;\">Цель<br />\nпреподавания дисциплины: ознакомить студентов с сущностью антикризисного<br />\nуправления, с методиками финансового оздоровления предприятия. Дать<br />\nпредставление о процедурах и средствах антикризисного управления, а также об<br />\nинструментарии, который использует антикризисный управляющий в процессе своей<br />\nработы. Определить место антикризисного менеджмента в системе управления<br />\nхозяйствующим субъектом.</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/29395/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630071587,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 41790,
+          "fullname": "Смирнов Виталий Георгиевич"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 17337,
+          "fullname": "Теплышев Вячеслав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1717,
+      "fullname": "Ценообразование и тарифообразование в энергетике ",
+      "displayname": "Ценообразование и тарифообразование в энергетике ",
+      "shortname": "ЦиТвЭ ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970062,
+      "summary": "<div>Дисциплина \"Ценообразование и тарифообразование в энергетике\" (5 з.е.):</div><div><span style=\"text-align:justify;text-indent:35.45pt;\"><span>  </span></span></div><p>    В СССР в\nдоперестроечные времена, в эпоху дешевых энергоресурсов и безусловной монополии\nих поставщиков, применялись весьма примитивные тарифы, не отражавшие\nфактических затрат на производство и доставку энергоресурсов, не\nстимулировавшие ни производителей, ни потребителей к их эффективному\nиспользованию.<br /></p><p>    Доля затрат на ТЭР не отражала их\nдействительную стоимость в себестоимости продукции промышленного производства. \n\n</p><p>     При плановой экономике вплоть до начала\n90-х годов тарифы на энергоресурсы и оплату коммунальных услуг населением не\nменялись в течение десятилетий. Низкая плата населения за коммунальные услуги\nобеспечивалась значительными необоснованными дотациями из государственного\nбюджета. Стоимость 1 кВт-часа электроэнергии составляла 4 коп. при\nсреднемесячной зарплате инженера 120 рублей, а водопроводная вода и газ были\nчрезвычайно дёшевы, оплачивались населением страны по нормативам в зависимости\nот количества проживающих. </p>\n\n<p>     Действовавшая в СССР система тарифов не способствовала\nэнергоэффективному характеру экономики и не создавала конкурентной среды по сравнению\nс экономиками развитых стран.  </p>\n\n<p>     В 1994—1998 гг. появились базовые правовые акты,\nрегулирующие новые экономические отношения в отрасли. Был принят ряд\nфедеральных законов. Появились нормативные документы, регламентирующие функции\nэнергоснабжения, устанавливающие основы ценообразования на энергию, систему тарифов\nв электроэнергетике и т.д. </p>\n\n<p>     Общий принцип тарифообразования в условиях\nрегулируемой рыночной экономики заключается в соответствии тарифов на\nэнергоносители и цен на топливо для всех категорий потребителей (промышленность,\nтранспорт, энергетика, сельское хозяйство, коммунально-бытовой сектор)\nфактическим затратам на производство и транспорт всех видов энергоносителей. </p>\n\n<p>     Система тарифов служит средством\nгосударственного регулирования взаимоотношений поставщиков и потребителей\nэнергии для реализации энергетической политики и важным элементом системы\nуправления энергосбережением. </p>\n\n<p>     Система тарифов на энергоносители является\nключевым звеном в экономическом механизме стимулирования энергосбережения. Поэтому,\nнеобходимость изучения дисциплины «Ценообразование и тарифообразование в\nэнергетике» становится очевидной.</p><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:35.45pt;\"><span></span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Тариф на электроэнергию СССР.jpg",
+          "filepath": "/",
+          "filesize": 286003,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/29397/course/overviewfiles/%D0%A2%D0%B0%D1%80%D0%B8%D1%84%20%D0%BD%D0%B0%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%B8%D1%8E%20%D0%A1%D0%A1%D0%A1%D0%A0.jpg",
+          "timemodified": 1584865321,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56366,
+          "fullname": "Мишучков Валерий Иванович"
+        },
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1719,
+      "fullname": "Энергетический менеджмент ",
+      "displayname": "Энергетический менеджмент ",
+      "shortname": "ЭнергоМен ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970063,
+      "summary": "<span style=\"font-size:13px;font-family:arial, helvetica, sans-serif;background-color:rgb(243,249,235);\">Дисциплина \"Энергетический менеджмент\" (5 з.е.):</span><span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(243,249,235);\"> </span> <br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 50476,
+          "fullname": "Прокофьев Дмитрий Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1720,
+      "fullname": "Энергетическое планирование",
+      "displayname": "Энергетическое планирование",
+      "shortname": "ЭнергоПлан ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970064,
+      "summary": "Дисциплина \"Энергетическое планирование\" (3 з.е.): <span style=\"text-align:justify;text-indent:1cm;\">Содержание<br />\nдисциплины охватывает круг вопросов, связанных с управлением экономическим<br />\nпотенциалом компании или предприятия при реализации энергосберегающих программ<br />\nи мероприятий, а также иные вопросы, относящиеся к экономической специфике<br />\nэнергетического менеджмента. Среди таких вопросов можно выделить оценку<br />\nэффективности инвестиций в энергосберегающие мероприятия, анализ экономической<br />\nэффективности методов и инструментов энергетического менеджмента, подходы и<br />\nметоды управления различными экономическими факторами и показателями<br />\nдеятельности компании при проведении энергосберегающих мероприятий.</span><p class=\"MsoNormal\" style=\"text-align:justify;text-indent:1cm;\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56366,
+          "fullname": "Мишучков Валерий Иванович"
+        },
+        {
+          "id": 50476,
+          "fullname": "Прокофьев Дмитрий Алексеевич"
+        },
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1721,
+      "fullname": "Энергоаудит и энергетическое планирование",
+      "displayname": "Энергоаудит и энергетическое планирование",
+      "shortname": "Энергоаудит ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56366,
+          "fullname": "Мишучков Валерий Иванович"
+        },
+        {
+          "id": 50476,
+          "fullname": "Прокофьев Дмитрий Алексеевич"
+        },
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1722,
+      "fullname": "ЭКОНОМИКА ОТРАСЛИ ВЕЧЕРНИКИ ",
+      "displayname": "ЭКОНОМИКА ОТРАСЛИ ВЕЧЕРНИКИ ",
+      "shortname": "ЭФО ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970066,
+      "summary": "<br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "эконом отрасли.png",
+          "filepath": "/",
+          "filesize": 35686,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/29403/course/overviewfiles/%D1%8D%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%20%D0%BE%D1%82%D1%80%D0%B0%D1%81%D0%BB%D0%B8.png",
+          "timemodified": 1696249552,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 13345,
+          "fullname": "Лаврова Людмила Афанасьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 4456,
+      "fullname": "Финансовые модели ЭСКО",
+      "displayname": "Финансовые модели ЭСКО",
+      "shortname": "ФинМодЭСКО",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/176002/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630071161,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4457,
+      "fullname": "Управление качеством",
+      "displayname": "Управление качеством",
+      "shortname": "УКС",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/176019/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630071144,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9335,
+          "fullname": "Землянская Наталия Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4458,
+      "fullname": "Маркетинг",
+      "displayname": "Маркетинг",
+      "shortname": "МАрк",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1543d4e904b596724faddc19b4523968.jpg",
+          "filepath": "/",
+          "filesize": 33967,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/176020/course/overviewfiles/1543d4e904b596724faddc19b4523968.jpg",
+          "timemodified": 1725608276,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9335,
+          "fullname": "Землянская Наталия Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4459,
+      "fullname": "Теория менеджмента. Организационное поведение",
+      "displayname": "Теория менеджмента. Организационное поведение",
+      "shortname": "ТМ.ОП",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/176029/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630071093,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13211,
+          "fullname": "Казакова Наталья Вячеславовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4460,
+      "fullname": "Организация и планирование деятельности предприятий сервиса",
+      "displayname": "Организация и планирование деятельности предприятий сервиса",
+      "shortname": "ОиПДПС",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/176071/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630071105,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13334,
+          "fullname": "Путятина Людмила Михайловна"
+        },
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4461,
+      "fullname": "Профессиональная этика и этикет",
+      "displayname": "Профессиональная этика и этикет",
+      "shortname": "ПрофЭтиЭт",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "business-ethics-concept-illustration_23-2148722278.jpg",
+          "filepath": "/",
+          "filesize": 45246,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/176075/course/overviewfiles/business-ethics-concept-illustration_23-2148722278.jpg",
+          "timemodified": 1630071067,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11610,
+          "fullname": "Колосова Валерия Валерьевна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4462,
+      "fullname": "Теория менеджмента. История управленческой мысли",
+      "displayname": "Теория менеджмента. История управленческой мысли",
+      "shortname": "ТМ.ИУМ.",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/176084/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070989,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 9560,
+          "fullname": "Тарасова Наталья Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4463,
+      "fullname": "Управление инновационно-инвестиционной деятельностью",
+      "displayname": "Управление инновационно-инвестиционной деятельностью",
+      "shortname": "УИИД",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Innovacionnaya-deyatelnost.jpg",
+          "filepath": "/",
+          "filesize": 8545,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/176093/course/overviewfiles/Innovacionnaya-deyatelnost.jpg",
+          "timemodified": 1612887267,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 9560,
+          "fullname": "Тарасова Наталья Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4464,
+      "fullname": "Ценообразование",
+      "displayname": "Ценообразование",
+      "shortname": "Цены",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/176094/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070948,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 9560,
+          "fullname": "Тарасова Наталья Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4465,
+      "fullname": "Инвестиционный анализ",
+      "displayname": "Инвестиционный анализ",
+      "shortname": "ИнвестАн",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "images_2.jpg",
+          "filepath": "/",
+          "filesize": 10364,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/176095/course/overviewfiles/images_2.jpg",
+          "timemodified": 1609962681,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 9560,
+          "fullname": "Тарасова Наталья Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4466,
+      "fullname": "Внешнеэкономическая деятельность",
+      "displayname": "Внешнеэкономическая деятельность",
+      "shortname": "ВнешЭк",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/176104/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070961,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41790,
+          "fullname": "Смирнов Виталий Георгиевич"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5463,
+      "fullname": "Долгосрочная и краткосрочная финансовая политика",
+      "displayname": "Долгосрочная и краткосрочная финансовая политика",
+      "shortname": "ДолгКраткФинПол",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/203710/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070918,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5637,
+      "fullname": "Оценка бизнеса",
+      "displayname": "Оценка бизнеса",
+      "shortname": "Оценка бизнеса 516",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/207692/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070781,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41790,
+          "fullname": "Смирнов Виталий Георгиевич"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6746,
+      "fullname": "Преддипломная практика",
+      "displayname": "Преддипломная практика",
+      "shortname": "ПреддипломнаяПракт",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/256161/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070717,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13345,
+          "fullname": "Лаврова Людмила Афанасьевна"
+        },
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7503,
+      "fullname": "Учет и анализ. Финансовый анализ.",
+      "displayname": "Учет и анализ. Финансовый анализ.",
+      "shortname": "фин анализ заочка",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/310900/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070765,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11432,
+          "fullname": "Ласточкина Вера Владимировна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7505,
+      "fullname": "Учет и анализ. Финансовый учет",
+      "displayname": "Учет и анализ. Финансовый учет",
+      "shortname": "Фин учет заочка",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/310922/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070730,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11432,
+          "fullname": "Ласточкина Вера Владимировна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7507,
+      "fullname": "Информационные технологии в менеджменте",
+      "displayname": "Информационные технологии в менеджменте",
+      "shortname": "ИТвМ 516",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/310986/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070687,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 10988,
+          "fullname": "Инютин Сергей Арнольдович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7520,
+      "fullname": "Корпоративная социальная ответственность",
+      "displayname": "Корпоративная социальная ответственность",
+      "shortname": "КСО заочка",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "КСО.jpg",
+          "filepath": "/",
+          "filesize": 72015,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/311368/course/overviewfiles/%D0%9A%D0%A1%D0%9E.jpg",
+          "timemodified": 1612705226,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9538,
+          "fullname": "Грешневикова Наталья Александровна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7593,
+      "fullname": "Производственная практика",
+      "displayname": "Производственная практика",
+      "shortname": "ПроизвПр",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/317250/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070674,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 8543,
+      "fullname": "Менеджмент в сервисе",
+      "displayname": "Менеджмент в сервисе",
+      "shortname": "МвС 516",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/464908/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070659,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13345,
+          "fullname": "Лаврова Людмила Афанасьевна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 64,
+          "fullname": "Латыпов Эдгар Рашитович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 8544,
+      "fullname": "Формирование энергосервисных контрактов",
+      "displayname": "Формирование энергосервисных контрактов",
+      "shortname": "ФЭК 516",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Формирование ЭСКО.jpg",
+          "filepath": "/",
+          "filesize": 75538,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/464911/course/overviewfiles/%D0%A4%D0%BE%D1%80%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%AD%D0%A1%D0%9A%D0%9E.jpg",
+          "timemodified": 1598946456,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56366,
+          "fullname": "Мишучков Валерий Иванович"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 8545,
+      "fullname": "Управление рисками на производстве",
+      "displayname": "Управление рисками на производстве",
+      "shortname": "Р-М 516",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "scale_1200.png",
+          "filepath": "/",
+          "filesize": 247897,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/464914/course/overviewfiles/scale_1200.png",
+          "timemodified": 1604943808,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11610,
+          "fullname": "Колосова Валерия Валерьевна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 8546,
+      "fullname": "Финансовый менеджмент",
+      "displayname": "Финансовый менеджмент",
+      "shortname": "ФМ 516",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/464917/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070617,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56338,
+          "fullname": "Ковальчук Юлия Александровна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 8547,
+      "fullname": "Ресурсосберегающие технологии",
+      "displayname": "Ресурсосберегающие технологии",
+      "shortname": "Ресурсосберегающие технологии",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/464921/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070604,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56366,
+          "fullname": "Мишучков Валерий Иванович"
+        },
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 8607,
+      "fullname": "Теория менеджмента. Теория организации",
+      "displayname": "Теория менеджмента. Теория организации",
+      "shortname": "ТМ.ТО.516",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/465198/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070586,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13211,
+          "fullname": "Казакова Наталья Вячеславовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 8634,
+      "fullname": "Экономическая статистика",
+      "displayname": "Экономическая статистика",
+      "shortname": "ЭкСтат 516",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11432,
+          "fullname": "Ласточкина Вера Владимировна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 8635,
+      "fullname": "Мировая экономика",
+      "displayname": "Мировая экономика",
+      "shortname": "МирЭк516",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/465347/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070520,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41790,
+          "fullname": "Смирнов Виталий Георгиевич"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 8640,
+      "fullname": "Экономика недвижимости",
+      "displayname": "Экономика недвижимости",
+      "shortname": "ЭкНедв 516",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/465369/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070482,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 9560,
+          "fullname": "Тарасова Наталья Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 8723,
+      "fullname": "ТЕСТОВЫЙ",
+      "displayname": "ТЕСТОВЫЙ",
+      "shortname": "МПУР 516",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13348,
+          "fullname": "Сазонов Андрей Александрович"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 8729,
+      "fullname": "Стратегический менеджмент",
+      "displayname": "Стратегический менеджмент",
+      "shortname": "СтратМен 516",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/466068/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070454,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11610,
+          "fullname": "Колосова Валерия Валерьевна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 9023,
+      "fullname": "Управление энергосбережением организаций",
+      "displayname": "Управление энергосбережением организаций",
+      "shortname": "Управление энергосбережением организаций 516",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/470241/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070414,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 41790,
+          "fullname": "Смирнов Виталий Георгиевич"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10193,
+      "fullname": "Сервисология",
+      "displayname": "Сервисология",
+      "shortname": "Сервисология",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/556876/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070401,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9335,
+          "fullname": "Землянская Наталия Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10194,
+      "fullname": "Введение в профессию",
+      "displayname": "Введение в профессию",
+      "shortname": "Введение в профессию",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/556879/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070387,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 17337,
+          "fullname": "Теплышев Вячеслав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10374,
+      "fullname": "Стандартизация и управление качеством продукции",
+      "displayname": "Стандартизация и управление качеством продукции",
+      "shortname": "СиУКП",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/573232/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070338,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9335,
+          "fullname": "Землянская Наталия Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10420,
+      "fullname": "Международное энергетическое сотрудничество и интеграционные процессы в энергетике",
+      "displayname": "Международное энергетическое сотрудничество и интеграционные процессы в энергетике",
+      "shortname": "МЭСиИП",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/573999/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070323,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56338,
+          "fullname": "Ковальчук Юлия Александровна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10421,
+      "fullname": "Технологическое предпринимательство",
+      "displayname": "Технологическое предпринимательство",
+      "shortname": "ТехПредпр",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/574099/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070308,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 61805,
+          "fullname": "Гильд Антон Владиславович"
+        },
+        {
+          "id": 9644,
+          "fullname": "Пушкарева Мария Борисовна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 61798,
+          "fullname": "Шкут Андрей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10422,
+      "fullname": "Управление интеллектуальной собственностью",
+      "displayname": "Управление интеллектуальной собственностью",
+      "shortname": "УпрИнтС",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/574102/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070272,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 56338,
+          "fullname": "Ковальчук Юлия Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10423,
+      "fullname": "Сервисная деятельность",
+      "displayname": "Сервисная деятельность",
+      "shortname": "СервД",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "service11.png",
+          "filepath": "/",
+          "filesize": 271353,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/574132/course/overviewfiles/service11.png",
+          "timemodified": 1630070102,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10424,
+      "fullname": "Психодиагностика",
+      "displayname": "Психодиагностика",
+      "shortname": "Психодиагностика",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/574146/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070245,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10433,
+      "fullname": "Психологический практикум",
+      "displayname": "Психологический практикум",
+      "shortname": "ПсихПрак",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/574408/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070221,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10524,
+      "fullname": "Управление инновациями",
+      "displayname": "Управление инновациями",
+      "shortname": "УпрИнн",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/575542/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070202,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10525,
+      "fullname": "Управление человеческими ресурсами",
+      "displayname": "Управление человеческими ресурсами",
+      "shortname": "УпрЧелРес",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "лого (4).png",
+          "filepath": "/",
+          "filesize": 3727800,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/575549/course/overviewfiles/%D0%BB%D0%BE%D0%B3%D0%BE%20%284%29.png",
+          "timemodified": 1630070180,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 9538,
+          "fullname": "Грешневикова Наталья Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 11505,
+      "fullname": "Деловые коммуникации",
+      "displayname": "Деловые коммуникации",
+      "shortname": "ДелКом516",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "cover_effect_commun_ASPIR-935x590.jpg",
+          "filepath": "/",
+          "filesize": 58692,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/609125/course/overviewfiles/cover_effect_commun_ASPIR-935x590.jpg",
+          "timemodified": 1630069574,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        },
+        {
+          "id": 13345,
+          "fullname": "Лаврова Людмила Афанасьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 11660,
+      "fullname": "Деловое общение и профессиональный этикет",
+      "displayname": "Деловое общение и профессиональный этикет",
+      "shortname": "ДОиПЭ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "business-ethics-concept-illustration_23-2148722278.jpg",
+          "filepath": "/",
+          "filesize": 45246,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/611669/course/overviewfiles/business-ethics-concept-illustration_23-2148722278.jpg",
+          "timemodified": 1630069714,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13345,
+          "fullname": "Лаврова Людмила Афанасьевна"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 12432,
+      "fullname": "Глобальная энергетическая безопасность",
+      "displayname": "Глобальная энергетическая безопасность",
+      "shortname": "ГЭБ",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 13179,
+      "fullname": "Информационные технологии в сервисе",
+      "displayname": "Информационные технологии в сервисе",
+      "shortname": "ИТ в сервисе",
+      "categoryid": 163,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2970001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10988,
+          "fullname": "Инютин Сергей Арнольдович"
+        },
+        {
+          "id": 50477,
+          "fullname": "Солодова Анастасия Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

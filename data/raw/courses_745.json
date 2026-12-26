@@ -1,0 +1,47 @@
+{
+  "courses": [
+    {
+      "id": 15479,
+      "fullname": "Подготовка кадров для авиационной отрасли",
+      "displayname": "Подготовка кадров для авиационной отрасли",
+      "shortname": "Подготовка кадров для авиационной отрасли",
+      "categoryid": 745,
+      "categoryname": "Подготовка кадров для авиационной отрасли",
+      "sortorder": 6040001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15856,
+          "fullname": "Козорез Дмитрий Александрович"
+        },
+        {
+          "id": 56533,
+          "fullname": "Кущёв Николай Петрович"
+        },
+        {
+          "id": 69552,
+          "fullname": "Подкидышева Екатерина Владиславовна"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        },
+        {
+          "id": 18258,
+          "fullname": "Терехина Юлия Андреевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

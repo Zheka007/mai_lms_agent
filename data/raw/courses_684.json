@@ -1,0 +1,51 @@
+{
+  "courses": [
+    {
+      "id": 13794,
+      "fullname": "Педагогическая практика аспирантов",
+      "displayname": "Педагогическая практика аспирантов",
+      "shortname": "ПедПрактика Аспиранты Лавочкина",
+      "categoryid": 684,
+      "categoryname": "Аспирантура НПО им. Лавочкина",
+      "sortorder": 3750001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 16948,
+          "fullname": "Коломоец Елена Николаевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        },
+        {
+          "id": 16688,
+          "fullname": "Ткаченко Татьяна Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    }
+  ],
+  "warnings": []
+}

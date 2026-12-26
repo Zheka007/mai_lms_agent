@@ -1,0 +1,31 @@
+{
+  "courses": [
+    {
+      "id": 13652,
+      "fullname": "Элективные дисциплины ПТБиУР",
+      "displayname": "Элективные дисциплины ПТБиУР",
+      "shortname": "Элект  ПТБиУР",
+      "categoryid": 52,
+      "categoryname": "Кафедра 1104 «Природная и техногенная безопасность и управление риском»",
+      "sortorder": 4110001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56317,
+          "fullname": "Юлдашев Аскар Алиаскарович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

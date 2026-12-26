@@ -1,0 +1,65 @@
+{
+  "courses": [
+    {
+      "id": 10393,
+      "fullname": "Тактика войсковой ПВО 036103 3 семестр",
+      "displayname": "Тактика войсковой ПВО 036103 3 семестр",
+      "shortname": "Тактика войсковой ПВО 036103 3 семестр",
+      "categoryid": 614,
+      "categoryname": "3 семестр",
+      "sortorder": 5500002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 56618,
+          "fullname": "Сергеенков Василий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 10394,
+      "fullname": "Техническая подготовка 036103 3 семестр",
+      "displayname": "Техническая подготовка 036103 3 семестр",
+      "shortname": "Техническая подготовка 036103 3 семестр",
+      "categoryid": 614,
+      "categoryname": "3 семестр",
+      "sortorder": 5500001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 56618,
+          "fullname": "Сергеенков Василий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

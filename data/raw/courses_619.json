@@ -1,0 +1,77 @@
+{
+  "courses": [
+    {
+      "id": 12957,
+      "fullname": "Основы эргономического проектирования",
+      "displayname": "Основы эргономического проектирования",
+      "shortname": "ОЭП ТИЭ ПК",
+      "categoryid": 619,
+      "categoryname": "Программа ПК \"Основы эргономического проектирования\"",
+      "sortorder": 4340002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        },
+        {
+          "id": 38,
+          "fullname": "Трусова Евгения Юрьевна"
+        },
+        {
+          "id": 40641,
+          "fullname": "Фурсик Мария Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 12958,
+      "fullname": "Эргономическая экспертиза",
+      "displayname": "Эргономическая экспертиза",
+      "shortname": "ЭЭ ТИЭ ПК",
+      "categoryid": 619,
+      "categoryname": "Программа ПК \"Основы эргономического проектирования\"",
+      "sortorder": 4340001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        },
+        {
+          "id": 40641,
+          "fullname": "Фурсик Мария Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

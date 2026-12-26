@@ -1,0 +1,39 @@
+{
+  "courses": [
+    {
+      "id": 13141,
+      "fullname": "6 семестр (ВУС-072103)",
+      "displayname": "6 семестр (ВУС-072103)",
+      "shortname": "6 семестр (ВУС-072103)",
+      "categoryid": 534,
+      "categoryname": "ВУС-072103",
+      "sortorder": 5520001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56613,
+          "fullname": "Андреев Василий Терентьевич"
+        },
+        {
+          "id": 55382,
+          "fullname": "Бондаренко Алексей Михайлович"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

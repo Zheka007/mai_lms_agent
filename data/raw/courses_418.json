@@ -1,0 +1,360 @@
+{
+  "courses": [
+    {
+      "id": 6151,
+      "fullname": "Строительная механика",
+      "displayname": "Строительная механика",
+      "shortname": "СМмех",
+      "categoryid": 418,
+      "categoryname": "3 курс",
+      "sortorder": 1010013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "lm2969_1.jpg",
+          "filepath": "/",
+          "filesize": 48014,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/222938/course/overviewfiles/lm2969_1.jpg",
+          "timemodified": 1584989355,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6322,
+      "fullname": "УИРС, 3 курс",
+      "displayname": "УИРС, 3 курс",
+      "shortname": "УИРС, 3 курс",
+      "categoryid": 418,
+      "categoryname": "3 курс",
+      "sortorder": 1010014,
+      "summary": "<p>3 курс</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6332,
+      "fullname": "Гидродинамика ",
+      "displayname": "Гидродинамика ",
+      "shortname": "Гидродинамика 109",
+      "categoryid": 418,
+      "categoryname": "3 курс",
+      "sortorder": 1010012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "scale_1200.jpg",
+          "filepath": "/",
+          "filesize": 86459,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/229546/course/overviewfiles/scale_1200.jpg",
+          "timemodified": 1585071417,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6609,
+      "fullname": "Правоведение",
+      "displayname": "Правоведение",
+      "shortname": "Правоведение109",
+      "categoryid": 418,
+      "categoryname": "3 курс",
+      "sortorder": 1010011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6747,
+      "fullname": "Аэродинамика",
+      "displayname": "Аэродинамика",
+      "shortname": "Аэрод.",
+      "categoryid": 418,
+      "categoryname": "3 курс",
+      "sortorder": 1010010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6748,
+      "fullname": "Силовая установка",
+      "displayname": "Силовая установка",
+      "shortname": "СУ109",
+      "categoryid": 418,
+      "categoryname": "3 курс",
+      "sortorder": 1010009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7613,
+      "fullname": "Производственно- технологическая практика II",
+      "displayname": "Производственно- технологическая практика II",
+      "shortname": "ПТП2",
+      "categoryid": 418,
+      "categoryname": "3 курс",
+      "sortorder": 1010008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16264,
+          "fullname": "Пономарев Виктор Федорович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7640,
+      "fullname": "Физическая культура в профессиональной деятельности",
+      "displayname": "Физическая культура в профессиональной деятельности",
+      "shortname": "Физра109",
+      "categoryid": 418,
+      "categoryname": "3 курс",
+      "sortorder": 1010007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10218,
+      "fullname": "Экономика",
+      "displayname": "Экономика",
+      "shortname": "Эк ка",
+      "categoryid": 418,
+      "categoryname": "3 курс",
+      "sortorder": 1010006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16263,
+          "fullname": "Полиенко Алексей Викторович"
+        },
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10219,
+      "fullname": "Численные методы",
+      "displayname": "Численные методы",
+      "shortname": "С м ы",
+      "categoryid": 418,
+      "categoryname": "3 курс",
+      "sortorder": 1010005,
+      "summary": "<p>Численные методы решения нелинейных уравнений (способ половинного деления, способ хорд, способ касательных, способ простой итерации).</p><p>Способ простой итерации решения систем нелинейных уравнений.</p><p>Способ простой итерации решения СЛАУ (систем линейных алгебраических уравнений).</p><p>Интерполяция и экстраполяция. Интерполяционные многочлены Лагранжа, Эрмита. Естественные кубические сплайны и др.</p><p>Аппроксимация. Метод наименьших квадратов.</p><p>Численное интегрирование. Квадратурные формы.<br /></p><p>Решение одного дифференциального уравнения и систем дифференциальных уравнений. Задача Коши. Метод Рунге-Кутта.<br /></p><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16258,
+          "fullname": "Ледовских Ирина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10220,
+      "fullname": "Термодинамика и теплопередача",
+      "displayname": "Термодинамика и теплопередача",
+      "shortname": "И и ча",
+      "categoryid": 418,
+      "categoryname": "3 курс",
+      "sortorder": 1010004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10221,
+      "fullname": "Теория машин и механизмов",
+      "displayname": "Теория машин и механизмов",
+      "shortname": "Там ов",
+      "categoryid": 418,
+      "categoryname": "3 курс",
+      "sortorder": 1010003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16269,
+          "fullname": "Сущенко Андрей Альбертович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10222,
+      "fullname": "Сопротивление материалов",
+      "displayname": "Сопротивление материалов",
+      "shortname": "Сопротивление мат",
+      "categoryid": 418,
+      "categoryname": "3 курс",
+      "sortorder": 1010002,
+      "summary": "<p>5 семестр</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16255,
+          "fullname": "Кузьменко Ольга Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10279,
+      "fullname": "Технология обработки конструкционных материалов",
+      "displayname": "Технология обработки конструкционных материалов",
+      "shortname": "Те об ко ма",
+      "categoryid": 418,
+      "categoryname": "3 курс",
+      "sortorder": 1010001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,261 @@
+{
+  "courses": [
+    {
+      "id": 6597,
+      "fullname": "Уравнения математической физики",
+      "displayname": "Уравнения математической физики",
+      "shortname": "КМФ109",
+      "categoryid": 417,
+      "categoryname": "2 курс",
+      "sortorder": 1000011,
+      "summary": "Уравнение математической физики. <br /> ",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6600,
+      "fullname": "Теоретическая механика",
+      "displayname": "Теоретическая механика",
+      "shortname": "ТМ109",
+      "categoryid": 417,
+      "categoryname": "2 курс",
+      "sortorder": 1000010,
+      "summary": "<p>109б</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16269,
+          "fullname": "Сущенко Андрей Альбертович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6870,
+      "fullname": "Метрология и стандартизация",
+      "displayname": "Метрология и стандартизация",
+      "shortname": "мс",
+      "categoryid": 417,
+      "categoryname": "2 курс",
+      "sortorder": 1000009,
+      "summary": "<p>109б</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6871,
+      "fullname": "Конструкционные материалы",
+      "displayname": "Конструкционные материалы",
+      "shortname": "км109",
+      "categoryid": 417,
+      "categoryname": "2 курс",
+      "sortorder": 1000008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7600,
+      "fullname": "Производственно-технологическая практика 1",
+      "displayname": "Производственно-технологическая практика 1",
+      "shortname": "ПТП_1",
+      "categoryid": 417,
+      "categoryname": "2 курс",
+      "sortorder": 1000007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7601,
+      "fullname": "УИРС, 2 курс",
+      "displayname": "УИРС, 2 курс",
+      "shortname": "УИРС, 2 курс",
+      "categoryid": 417,
+      "categoryname": "2 курс",
+      "sortorder": 1000006,
+      "summary": "<p>2 курс</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16262,
+          "fullname": "Пелипенко Михаил Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10214,
+      "fullname": "Философия",
+      "displayname": "Философия",
+      "shortname": "Фи я",
+      "categoryid": 417,
+      "categoryname": "2 курс",
+      "sortorder": 1000005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10215,
+      "fullname": "Иностранный язык",
+      "displayname": "Иностранный язык",
+      "shortname": "Ияз",
+      "categoryid": 417,
+      "categoryname": "2 курс",
+      "sortorder": 1000004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56511,
+          "fullname": "Овчаренко Виктория Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10216,
+      "fullname": "Физика",
+      "displayname": "Физика",
+      "shortname": "Фика",
+      "categoryid": 417,
+      "categoryname": "2 курс",
+      "sortorder": 1000003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10217,
+      "fullname": "Инженерная графика",
+      "displayname": "Инженерная графика",
+      "shortname": "Инжгр",
+      "categoryid": 417,
+      "categoryname": "2 курс",
+      "sortorder": 1000002,
+      "summary": "<p>3 семестр</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10278,
+      "fullname": "Обыкновенные дифференциальные уравнения и операционное исчисление",
+      "displayname": "Обыкновенные дифференциальные уравнения и операционное исчисление",
+      "shortname": "Об Ди ур и опять ис",
+      "categoryid": 417,
+      "categoryname": "2 курс",
+      "sortorder": 1000001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

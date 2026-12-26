@@ -1,0 +1,983 @@
+{
+  "courses": [
+    {
+      "id": 242,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "Информатика 6 Б ИЛА",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290005,
+      "summary": "Дисциплина \"Информатика\" (6 з.е.): понятие информатики; основы теории информации; измерение<br />\nинформации; системы счисления; технические средства информатики; программные<br />\nсредства информатики; алгоритмизация; основы структурного программирования; программные<br />\nсредства языка СИ<br />\n<br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9429,
+          "fullname": "Бутко Антон Олегович"
+        },
+        {
+          "id": 13478,
+          "fullname": "Молчанова Светлана Ивановна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 395,
+      "fullname": "Программирование на языках высокого уровня",
+      "displayname": "Программирование на языках высокого уровня",
+      "shortname": "ПнЯВУ 6 Б ИЛА",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290002,
+      "summary": "<span style=\"font-size:12.5pt;line-height:120%;font-family:'trebuchet ms', sans-serif;\">Программирование на языках высокого уровня: </span>основы структурного программирования; программные средства<br />\nязыка СИ; принципы ООП; введение в С++.<p class=\"MsoNormal\"></p><p class=\"MsoNormal\"> </p><p class=\"MsoNormal\"> </p><p class=\"MsoNormal\"> </p><p class=\"MsoNormal\"> </p><p class=\"MsoNormal\"> </p><p class=\"MsoNormal\"> </p><p class=\"MsoNormal\"> </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13478,
+          "fullname": "Молчанова Светлана Ивановна"
+        },
+        {
+          "id": 45981,
+          "fullname": "Федорчук Андрей Андреевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 396,
+      "fullname": "Базы знаний",
+      "displayname": "Базы знаний",
+      "shortname": "ТИЭ БЗ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290008,
+      "summary": "<div><span style=\"font-size:12.5pt;line-height:120%;font-family:'trebuchet ms', sans-serif;\">Будет читаться по 27.03.03 на 4 курсе<br /></span></div><div><span style=\"font-size:12.5pt;line-height:120%;font-family:'trebuchet ms', sans-serif;\"><br /></span></div><div><span style=\"font-size:12.5pt;line-height:120%;font-family:'trebuchet ms', sans-serif;\">Дисциплина \"Базы знаний\": </span>компоненты СУБД; реляционная модель; теория языков баз</div>\nданных; манипулирование данными; описание данных; управление транзакциями,<br />\nуправление параллельностью; проектирование баз данных, нормализация; хранимые<br />\nпроцедуры; оптимизация обработки запросов<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 397,
+      "fullname": "Программирование на языках высокого уровня (для досдачи долгов)",
+      "displayname": "Программирование на языках высокого уровня (для досдачи долгов)",
+      "shortname": "ТИЭ ПЯВУ для досдачи",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290029,
+      "summary": "<span style=\"font-size:12.5pt;line-height:120%;font-family:'trebuchet ms', sans-serif;\">Программирование на языках высокого уровня (для досдачи долгов гр. 209Б)</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13478,
+          "fullname": "Молчанова Светлана Ивановна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 398,
+      "fullname": "Введение в специальность",
+      "displayname": "Введение в специальность",
+      "shortname": "ВВС 4 Б ИЛА",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290003,
+      "summary": "Курс \"Введение в специальность\"для группы Т12О-109Б-19, преподаватель Невровский Виктор Александрович<br /><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 399,
+      "fullname": "Информационные технологии",
+      "displayname": "Информационные технологии",
+      "shortname": "ИТ ТИЭ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290020,
+      "summary": "<div>будет читаться в 2022/23 уч. году<br /></div><div><br /></div><div>Дисциплина \"Информационные технологии\"</div><div>введение в информационные технологии; спецификации информационной системы; проектирование информационной системы; реализация программной части информационной системы; тестирование и эксплуатация информационной системы.</div>\n <p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13478,
+          "fullname": "Молчанова Светлана Ивановна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 401,
+      "fullname": "Методология научных исследований",
+      "displayname": "Методология научных исследований",
+      "shortname": "МНИ ТИЭ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290022,
+      "summary": "<div>будет читаться по 27.03.03 на 4 курсе<br /></div><div><br /></div><div>Дисциплина \"Методология научных исследований\": <br /></div><div>предмет и задачи курса;   основные этапы НИР;   разработки и исследования;   основные понятия об эксперименте;   основные понятия теории подобия и</div>\nмоделирования;   основные понятия о теории планирования экспериментов;   типы и виды активных планов;  дисперсия;<br />\nрегрессивная модель;  решение экспериментальных задач для нахождения оптимальных условий;   проверка данных и их статистический анализ;   графический и математический анализ данных МНК;<br />разработка существенно новых способов и устройств<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16752,
+          "fullname": "Круглов Виктор Иванович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 544,
+      "fullname": "Дискретная математика",
+      "displayname": "Дискретная математика",
+      "shortname": "ДМ К",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290004,
+      "summary": "<div><span style=\"font-size:12.5pt;line-height:120%;font-family:'trebuchet ms', sans-serif;\">Дисциплина \"Дискретная математика\": <br /></span></div><div><span style=\"font-size:12.5pt;line-height:120%;font-family:'trebuchet ms', sans-serif;\"></span><span style=\"text-align:justify;text-indent:36pt;\">Целью курса является ознакомление студентов с основами дискретной</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">математики как</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">естественно-научной</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">дисциплины, начальное освоение ими классических и современных методов исследования</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">и проектирования</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">дискретных управляющих систем, подготовка теоретического фундамента</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">для изучения специальных естественно-научных и технических дисциплин,</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">предполагающих знание понятий и методов дискретной математики. Для достижения этого студентам излагаются</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">исторические аспекты развития дискретной математики, ее</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">цели</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">и</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">задачи, объект</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">и</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">предмет изучения, система основополагающих законов и теорем,</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">проблематика</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">и типовые</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">задачи,</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">вопросы</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">инженерных</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">приложений</span><span style=\"text-align:justify;text-indent:36pt;\"> </span><span style=\"text-align:justify;text-indent:36pt;\">результатов теории дискретной математики.</span> <br /></div><div>Наряду с лекционными занятия предусмотрены  также и практические занятия, связанные с решением типовых задач по основным разделам читаемого курса с целью закрепления полученных теоретических знаний, а также формирования необходимых практических  навыков  самостоятельной расчетно-аналитической работы.</div>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17177,
+          "fullname": "Смирнов Николай Яковлевич"
+        },
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 549,
+      "fullname": "Эргономика человеко-машинных систем",
+      "displayname": "Эргономика человеко-машинных систем",
+      "shortname": "ЭЧМС",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290019,
+      "summary": "<div><span style=\"line-height:120%;\">будет читаться по 27.03.03 на 4 курсе<br /></span></div><div><span style=\"line-height:120%;\"><br /></span></div><div><span style=\"line-height:120%;\">Дисциплина \"</span><span style=\"line-height:20px;\">Основы эргономики </span><span style=\"line-height:120%;\">\"(3 з.е.):</span>Введение.<span style=\"text-align:justify;\">Система «человек-машина» (СЧМ)</span></div><div><span style=\"text-align:justify;\"></span></div><span style=\"text-align:justify;\">\nи ее эволюция.</span>Эргономика в проектировании технических систем. Эргономика в эксплуатации.Организация деятельности операторов.Эргономическая экспертиза. Нормативно-техническая база эргономики<i>. </i>Основные задачи эргономики и эргономическая оптимизация.<span style=\"text-align:justify;\">Эргономика и рынок.</span>Заключение.<p class=\"MsoNoSpacing\" style=\"text-align:justify;\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 938,
+      "fullname": "Экспертиза технических систем",
+      "displayname": "Экспертиза технических систем",
+      "shortname": "ЭТС ТИЭ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290026,
+      "summary": "Дисциплина будет читаться по 27.03.03 на 4 курсе<br /><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 977,
+      "fullname": "Эргономическая экспертиза технических систем",
+      "displayname": "Эргономическая экспертиза технических систем",
+      "shortname": "ТИЭ ЭЭТС",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290025,
+      "summary": "<div><span style=\"font-size:12.5pt;line-height:20px;font-family:'trebuchet ms', sans-serif;\">будет читаться по 27.03.03 на 4 курсе<br /></span></div><div><span style=\"font-size:12.5pt;line-height:20px;font-family:'trebuchet ms', sans-serif;\"><br /></span></div><div><span style=\"font-size:12.5pt;line-height:20px;font-family:'trebuchet ms', sans-serif;\">Дисциплина \"</span><span style=\"font-size:17.3333339691162px;line-height:20px;\">Основы эргономической экспертизы (7 з.е)\": </span><span style=\"text-align:justify;\">Целью освоения дисциплины</span></div><div><span style=\"text-align:justify;\"></span></div><span style=\"text-align:justify;\">\n(модуля) является изучение основ и принципов эргономической экспертизы<br />\nтехнических систем, производств и промышленных изделий.</span><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\">Для достижения поставленной цели при изучении<br />\nдисциплины решаются следующие задачи: </p><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\">- организация и проведение эргономической экспертизы;</p><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\">- основные стадии и этапы эргономической экспертизы;</p><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\">- рабочая и экспертная группы: состав, функции и порядок формирования, включая подбор экспертов; анализ объектов экспертизы: выделение<br />\nоцениваемых свойств и параметров, их сравнение и проведение эргономической оценки;</p><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\">- методы эргономической экспертизы:<br />\nаналитические, экспериментальные, экспертные, моделирования;</p><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\">- обсуждение результатов эргономической оценки:<br />\nорганизация и документирование; документирование работы экспертной комиссии;<br />\nвыработка решения экспертной комиссии; разработка окончательного документа и приложений с рекомендациями.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 978,
+      "fullname": "Прикладные программные системы",
+      "displayname": "Прикладные программные системы",
+      "shortname": "ПКС",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290006,
+      "summary": "<span style=\"line-height:20px;\"></span><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 979,
+      "fullname": "Моделирование систем",
+      "displayname": "Моделирование систем",
+      "shortname": "МС ТИЭ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290023,
+      "summary": "<p><span style=\"line-height:20px;\"></span>Будет читаться по 27.03.03 на 4 курсе<br /></p><p>Системный анализ как метод научного познания.Общие положения теории управления. Управление технологическими процессами. Системы реального времени. Адаптивная модель операторской деятельности.  Моделирование САУ. Режимы работы САУ. Математические модели линейных систем. Типовые звенья математических моделей. Преобразование моделей САУ. Моделирование – инструмент.Многообразие моделей систем. Модели задач исследования операций. Модели математической статистики. Имитационное моделирование. Модели процессов принятия решений. Этапы моделирования систем.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 720,
+          "fullname": "Баймуратова Даяна Бахтияровна"
+        },
+        {
+          "id": 11,
+          "fullname": "Куликов Сергей Николаевич"
+        },
+        {
+          "id": 43924,
+          "fullname": "Рублева Даяна Бахтияровна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 984,
+      "fullname": "Эргономический анализ деятельности и психология операторов сложных систем",
+      "displayname": "Эргономический анализ деятельности и психология операторов сложных систем",
+      "shortname": "ЭАДиПОСС ТИЭ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290017,
+      "summary": "<br /><p class=\"MsoNormal\" style=\"text-align:justify;\"><span style=\"letter-spacing:-0.15pt;\"></span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 986,
+      "fullname": "Измерение технических и биологических величин",
+      "displayname": "Измерение технических и биологических величин",
+      "shortname": "ТИЭ ИТ и БВ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290012,
+      "summary": "<div><i>курс в разработке, будет читаться на 4 семестре                                       </i><br /></div><div><br /></div><div>Дисциплина \"Методы измерения технических и медико-биологических величин\" (8 з.е.):<span style=\"text-align:justify;\">Основные понятия теории</span></div><div><span style=\"text-align:justify;\"></span></div><span style=\"text-align:justify;\">\nизмерений.</span>Общие характеристики средств измерений. Обработка измерительных данных. Принципы измерения линейных размеров. <span style=\"text-align:justify;\">Преобразователи линейных размеров<br />\nв электрический сигнал. </span>Измерение давлений. <span style=\"text-align:justify;\">Измерение температуры. </span><span style=\"text-align:justify;\">Измерение скорости жидкости и<br />\nгаза. </span><span style=\"text-align:justify;\">Измерение уровня жидкости и<br />\nсыпучих тел. </span>Световые измерения. <span style=\"text-align:justify;\">Цветовые измерения. </span><span style=\"text-align:justify;\">Акустические измерения. </span><span style=\"text-align:justify;\">Сфигмография. </span>Реография. <span style=\"text-align:justify;\">Кожно-гальваническая реакция. </span><span style=\"text-align:justify;\">Электромиография. </span>Электрокардиография.  Сейсмокардиография. <span style=\"text-align:justify;\">Исследование внешнего дыхания. </span>Методы исследования вестибулярного аппарата.  Электроокулография. <span style=\"text-align:justify;\">Электроэнцефалография. </span><p class=\"MsoNormal\" style=\"text-align:justify;\"> <br /></p><p class=\"MsoNormal\" style=\"text-align:justify;\"><span style=\"font-size:14pt;\"></span></p><p class=\"MsoNormal\" style=\"text-align:justify;\"> <br /></p><p class=\"MsoNormal\" style=\"text-align:justify;\"> <br /></p><p class=\"MsoNormal\" style=\"text-align:justify;\"> <br /></p><p class=\"MsoNormal\" style=\"text-align:justify;\"> <br /></p><p class=\"MsoNormal\" style=\"text-align:justify;\"> <br /></p><p class=\"MsoNormal\" style=\"text-align:justify;\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 993,
+      "fullname": "Эргономика систем отображения информации",
+      "displayname": "Эргономика систем отображения информации",
+      "shortname": "ЭСОИ ТИЭ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290015,
+      "summary": "<div>27.03.03 3 курс<br /></div><div><span style=\"text-align:justify;text-indent:1cm;\"><br /></span></div><div><span style=\"text-align:justify;text-indent:1cm;\">Содержание</span><span style=\"text-align:justify;text-indent:1cm;\"> дисциплины охватывает круг вопросов, связанных с основными понятиями, входящих</span><span style=\"text-align:justify;text-indent:1cm;\"> в состав систем отображения информации элементов; базовой структурой </span><span style=\"text-align:justify;text-indent:1cm;\">организации высших психических функций человека, позволяющих воспринимать и перерабатывать информацию; правилами построения эффективных средств отображения информации с</span><span style=\"text-align:justify;text-indent:1cm;\"> учётом человеческого фактора и оптимума результативности деятельности</span></div>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 53804,
+          "fullname": "Баннов Артем Алексеевич"
+        },
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        },
+        {
+          "id": 17173,
+          "fullname": "Богданова Ольга Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1292,
+      "fullname": "Теоретические основы информатики",
+      "displayname": "Теоретические основы информатики",
+      "shortname": "ТОИ ТИЭ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290028,
+      "summary": "<span style=\"line-height:20px;\">Теоретические основы информатики</span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9429,
+          "fullname": "Бутко Антон Олегович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1625,
+      "fullname": "Теория автоматического управления",
+      "displayname": "Теория автоматического управления",
+      "shortname": "ТИЭ ТАУ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290013,
+      "summary": "<div><i>в разработке, будет читаться в 4 семестре                   </i><br /></div><div><br /></div><div><br /></div><div>Дисциплина \"Теория автоматического управления\": <br /></div><div>линейные системы управления; передаточные функции; расчёт</div>\nСАУ на основе графов; устойчивость систем управления; метод модального<br />\nуправления; нелинейные системы; дискретные системы; стохастические системы<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9408,
+          "fullname": "Пилишкин Владимир Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1773,
+      "fullname": "Теория конечных автоматов",
+      "displayname": "Теория конечных автоматов",
+      "shortname": "ТКА ТИЭ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290016,
+      "summary": "<div>27.03.03 3 курс<br /></div><div><br /></div><div><span style=\"text-align:justify;text-indent:1cm;\">Целью освоения</span><span style=\"text-align:justify;text-indent:1cm;\"> дисциплины </span><b style=\"text-align:justify;text-indent:1cm;\">”</b><b style=\"text-align:justify;text-indent:1cm;\">Теория конечных автоматов”</b><span style=\"text-align:justify;text-indent:1cm;\"></span><u style=\"text-align:justify;text-indent:1cm;\">является</u><span style=\"text-align:justify;text-indent:1cm;\"></span><i style=\"text-align:justify;text-indent:1cm;\"> эффективный синтез дискретных устройств</i><i style=\"text-align:justify;text-indent:1cm;\"> обработки информации и управления на основе теории конечных автоматов.<span style=\"color:#FF0000;\"> </span></i><span style=\"font-size:12pt;font-family:'times new roman', serif;\">Для достижения поставленной цели при изучении дисциплины решаются следующие задачи: изучаются <i>теоретические и практические аспекты эффективного синтеза</i><i>дискретных устройств обработки информации и управления на основе теории конечных автоматов</i></span></div>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9408,
+          "fullname": "Пилишкин Владимир Николаевич"
+        },
+        {
+          "id": 17177,
+          "fullname": "Смирнов Николай Яковлевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 2050,
+      "fullname": "Проектирование человеко-машинных систем",
+      "displayname": "Проектирование человеко-машинных систем",
+      "shortname": "ПЧМС ИЛА",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290024,
+      "summary": "<div>будет читаться по 27.03.03 на 4 курсе<br /></div><div><br /></div><div>Проектирование\nчеловеко-машинных систем</div><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17175,
+          "fullname": "Найченко Михаил Васильевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 2266,
+      "fullname": "Интеллектуальные системы",
+      "displayname": "Интеллектуальные системы",
+      "shortname": "ИС ТИЭ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290011,
+      "summary": "Дисциплина \"Интеллектуальные системы\" будет читаться на 4 курсе по 27.03.03<span class=\"nolink\"></span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 53804,
+          "fullname": "Баннов Артем Алексеевич"
+        },
+        {
+          "id": 9408,
+          "fullname": "Пилишкин Владимир Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 2267,
+      "fullname": "Информационно-управляющие системы",
+      "displayname": "Информационно-управляющие системы",
+      "shortname": "ИУС ТИЭ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290027,
+      "summary": "<div>Дисциплина будет читаться по 27.03.03 на 4 курсе<br /></div><span style=\"font-size:11pt;line-height:115%;font-family:calibri, sans-serif;\"></span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 2272,
+      "fullname": "Архитектура процессоров и ЭВМ",
+      "displayname": "Архитектура процессоров и ЭВМ",
+      "shortname": "АПиЭВМ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290010,
+      "summary": "Дисциплина \"<span class=\"nolink\"><span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(238,244,251);\">Архитектура процессоров и ЭВМ\"</span></span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11,
+          "fullname": "Куликов Сергей Николаевич"
+        },
+        {
+          "id": 17179,
+          "fullname": "Шерышев Алексей Евгеньевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 2273,
+      "fullname": "Системный инжиниринг",
+      "displayname": "Системный инжиниринг",
+      "shortname": "ТИЭ СисИнж",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290009,
+      "summary": "будет читаться по 27.03.03 на 4 курсе<br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 4515,
+          "fullname": "Абрашкин Денис Александрович"
+        },
+        {
+          "id": 70777,
+          "fullname": "Антошина Виктория Михайловна"
+        },
+        {
+          "id": 77873,
+          "fullname": "Илюхина Светлана Сергеевна"
+        },
+        {
+          "id": 11566,
+          "fullname": "Кириллин Андрей Викторович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 2274,
+      "fullname": "Имитационное моделирование",
+      "displayname": "Имитационное моделирование",
+      "shortname": "ИМ ТИЭ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290021,
+      "summary": "<span class=\"nolink\"><br /></span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11,
+          "fullname": "Куликов Сергей Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 2276,
+      "fullname": "Искусственный интеллект",
+      "displayname": "Искусственный интеллект",
+      "shortname": "ИИ ТИЭ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290018,
+      "summary": "Дисциплина будет читаться по 27.03.03 на 4 курсе<span class=\"nolink\"></span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9408,
+          "fullname": "Пилишкин Владимир Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 2277,
+      "fullname": "Системный анализ и принятие решений",
+      "displayname": "Системный анализ и принятие решений",
+      "shortname": "САиПР Б К",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290014,
+      "summary": "<div>будет читаться по 27.03.03 на 4 курсе</div><div><br /></div><div>Дисциплина \"Системный анализ и принятие решений\"</div>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 77873,
+          "fullname": "Илюхина Светлана Сергеевна"
+        },
+        {
+          "id": 43924,
+          "fullname": "Рублева Даяна Бахтияровна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 2279,
+      "fullname": "Технологии программирования",
+      "displayname": "Технологии программирования",
+      "shortname": "ТП ТИЭ",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290007,
+      "summary": "<pre>Основной целью преподавания дисциплины «Технологии программирования» является  освоение студентами  современных технологий программирования, а также процессов  разработки и сопровождения программного обеспечения, понятие информационной среды процесса обработки данных, понятие о программном средстве, как формализованном описании процесса. Определение требований к программному средству. Изучение  методов разработки структуры программы. Освоение  порядка разработки программного модуля,  парадигм программирования, освоение современных методологий разработки программного обеспечения на примере языка программирования С#. Для достижения заданной цели выделяются задачи курса:</pre>\n\n<p>обучение\nразработке алгоритмов на основе структурного, модульного,\nобъектно-ориентированного подхода и обобщенного программирования, обучение\nразработке программ в среде  <span lang=\"en-us\" xml:lang=\"en-us\">Visual</span><span lang=\"en-us\" xml:lang=\"en-us\"> </span><span lang=\"en-us\" xml:lang=\"en-us\">Studio</span> с\nподдержкой языка С#, изучение основных этапов \nрешения задач на ЭВМ, изучение критериев качества программ, изучение\nжизненного цикла программ, изучение способов конструирования программ,</p>\n\n<p>В\nрезультате освоения дисциплины обучающийся должен уметь:</p>\n\n<p>–  \nпроектировать архитектуру программного продукта в соответствии с парадигмами\nструктурного, модульного, объектно-ориентированного и обобщенного\nпрограммирования;</p>\n\n<p>–   составлять\nпрограммы на языке программирования C#;</p>\n\n<p>–   использовать\nсреду программирования  Visual <span lang=\"en-us\" xml:lang=\"en-us\">Studi</span>о  для\nразработки и отладки программ на языке C#.</p>\n\n<p>         </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 53804,
+          "fullname": "Баннов Артем Алексеевич"
+        },
+        {
+          "id": 13478,
+          "fullname": "Молчанова Светлана Ивановна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 9327,
+      "fullname": "Анализ данных",
+      "displayname": "Анализ данных",
+      "shortname": "АнДан",
+      "categoryid": 372,
+      "categoryname": "27.03.03.Б8 Программа бакалавриата \"Информационно-управляющие человеко-машинные системы\" по направлению \"Системный анализ и управление\"",
+      "sortorder": 4290001,
+      "summary": "<p>Анализ данных<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 53804,
+          "fullname": "Баннов Артем Алексеевич"
+        },
+        {
+          "id": 53294,
+          "fullname": "Белялова Жасмин Рустамовна"
+        },
+        {
+          "id": 11566,
+          "fullname": "Кириллин Андрей Викторович"
+        },
+        {
+          "id": 13213,
+          "fullname": "Тайманов Владимир Асанович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

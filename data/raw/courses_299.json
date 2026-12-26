@@ -1,0 +1,43 @@
+{
+  "courses": [
+    {
+      "id": 13011,
+      "fullname": "История России \"Аграрное общество\"",
+      "displayname": "История России \"Аграрное общество\"",
+      "shortname": "УК17161",
+      "categoryid": 299,
+      "categoryname": "Филиал «Стрела»",
+      "sortorder": 4900001,
+      "summary": "<p>Практические занятия. </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Логотип Стрела.jpg",
+          "filepath": "/",
+          "filesize": 228546,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/733635/course/overviewfiles/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF%20%D0%A1%D1%82%D1%80%D0%B5%D0%BB%D0%B0.jpg",
+          "timemodified": 1640269142,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 55501,
+          "fullname": "Моржин Александр Станиславович"
+        },
+        {
+          "id": 17161,
+          "fullname": "Снегирева Ирина Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

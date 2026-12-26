@@ -1,0 +1,878 @@
+{
+  "courses": [
+    {
+      "id": 6638,
+      "fullname": "Конструирование деталей и узлов агрегатов самолета",
+      "displayname": "Конструирование деталей и узлов агрегатов самолета",
+      "shortname": "КДиУАС",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730022,
+      "summary": "<p>Курс по дисциплине \"Конструирование деталей и узлов агрегатов самолета\"</p><p>Для учебных групп М1О-306Б-17, М1О-308Б-17, М1О-309Б-17, М1О-311Б-17</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14872,
+          "fullname": "Майсак Мария Викторовна"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 6646,
+      "fullname": "Проектирование самолетов",
+      "displayname": "Проектирование самолетов",
+      "shortname": "ПРС",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730011,
+      "summary": "<p>Курс по дисциплине \"Проектирование самолетов\"<br />Лекции/лабораторные работы</p><p>Для группы М1О-408Б-16</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14873,
+          "fullname": "Максимович Владимир Захарович"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 6756,
+      "fullname": "Конструкция самолетов",
+      "displayname": "Конструкция самолетов",
+      "shortname": "КСдля Бакалавров",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730029,
+      "summary": "<p></p><p>Курс по дисциплине \"Конструкция самолетов\" </p><p>для учебных групп М1О-306Б-17, М1О-308Б-17, М1О-309Б-17, М1О-311Б-17</p><p> </p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50432,
+          "fullname": "Плыкин Евгений Иванович"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 6762,
+      "fullname": "Конструкция самолетов",
+      "displayname": "Конструкция самолетов",
+      "shortname": "КС-МЛВ-301Бк-17",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730028,
+      "summary": "<p>Курс по дисциплине \"Конструкция самолетов\"</p><p>для учебной группы МЛВ-301Бк-17</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 6808,
+      "fullname": "Конструкция летательных аппаратов",
+      "displayname": "Конструкция летательных аппаратов",
+      "shortname": "КЛА-2",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730012,
+      "summary": "<p></p><p>Курс по дисциплине \"Конструкция летательных аппаратов\"</p><p>для учебных групп 2О-501С-15, 2О-509С-15, 2О-510С-15</p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50432,
+          "fullname": "Плыкин Евгений Иванович"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6833,
+      "fullname": "Конструкция летательных аппаратов (весна  2026)",
+      "displayname": "Конструкция летательных аппаратов (весна  2026)",
+      "shortname": "КонстЛА-2 ",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730025,
+      "summary": "<p>Курс по дисциплине \"Конструкция летательных аппаратов\"</p><p>для института 2 и 7</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Слайд1.GIF",
+          "filepath": "/",
+          "filesize": 209943,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/258929/course/overviewfiles/%D0%A1%D0%BB%D0%B0%D0%B9%D0%B41.GIF",
+          "timemodified": 1586530924,
+          "mimetype": "image/gif"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50422,
+          "fullname": "Ларионова Елена Виталиевна"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        },
+        {
+          "id": 61538,
+          "fullname": "Черкунов Максим Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 7314,
+      "fullname": "Информационная поддержка жизненного цикла изделия ",
+      "displayname": "Информационная поддержка жизненного цикла изделия ",
+      "shortname": "ИПЖЦИ бакалавриат",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        },
+        {
+          "id": 61538,
+          "fullname": "Черкунов Максим Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 7370,
+      "fullname": "Конструкция летательных аппаратов",
+      "displayname": "Конструкция летательных аппаратов",
+      "shortname": "Конст ЛА 501Б",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730024,
+      "summary": "<p>Курс по \"Конструкция летательных аппаратов\"</p><p>Для учебной группы 2В-501Б-15</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 8075,
+      "fullname": "Методология проектирования и оценки конкурентоспособности АТ",
+      "displayname": "Методология проектирования и оценки конкурентоспособности АТ",
+      "shortname": "МПиОК АТ",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14864,
+          "fullname": "Клягин Виктор Анатольевич"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        },
+        {
+          "id": 72625,
+          "fullname": "Цапков Иван Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 8961,
+      "fullname": "Устройство конструирование и проектирование самолетов (2022)",
+      "displayname": "Устройство конструирование и проектирование самолетов (2022)",
+      "shortname": "УКиПС 403Б",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43351,
+          "fullname": "Гуереш Джахид"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9408,
+      "fullname": "Устройство, конструирование и проектирование объектов (2022)",
+      "displayname": "Устройство, конструирование и проектирование объектов (2022)",
+      "shortname": "УКиП объектов",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730005,
+      "summary": "<p></p><p>Курс по дисциплине \"Устройство, конструирование и проектирование объектов\"</p><p>для учебной группы М1О-401Б-18</p><p>Семестр 7 </p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43351,
+          "fullname": "Гуереш Джахид"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 9687,
+      "fullname": "Конструкция авиационной техники (2022)",
+      "displayname": "Конструкция авиационной техники (2022)",
+      "shortname": "КАТ 310Б",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43351,
+          "fullname": "Гуереш Джахид"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9693,
+      "fullname": "Моделирование инженерных задач",
+      "displayname": "Моделирование инженерных задач",
+      "shortname": "МИЗ 408Б, 409Б ",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730020,
+      "summary": "<p>Курс по дисциплине \"Моделирование инженерных задач\" </p><p>Для учебных групп : М1О-408Б-17, М1О-409Б-17</p><p>Семестр 7</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50405,
+          "fullname": "Грищенко Сергей Викторович"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 9695,
+      "fullname": "Конструкция ЛА",
+      "displayname": "Конструкция ЛА",
+      "shortname": "КЛА 404Б",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730019,
+      "summary": "<p>Кудс по дисциплине \"Конструкция ЛА\" </p><p>Для учебной группы: М1О-404Б-17</p><p>Семестр 7 </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 9777,
+      "fullname": " Методология проектирования и оценки конкурентоспособности ЛА весна 2023",
+      "displayname": " Методология проектирования и оценки конкурентоспособности ЛА весна 2023",
+      "shortname": " Методология проектирования и оценки конкурентоспособности ЛА",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        },
+        {
+          "id": 72625,
+          "fullname": "Цапков Иван Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 9870,
+      "fullname": "Конструкция самолетов (Ларионова Е.В. )",
+      "displayname": "Конструкция самолетов (Ларионова Е.В. )",
+      "shortname": "Конструкция самолетов М9О-401Б-18",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50422,
+          "fullname": "Ларионова Елена Виталиевна"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 9871,
+      "fullname": "Устройство ЛА: конструкция самолетов",
+      "displayname": "Устройство ЛА: конструкция самолетов",
+      "shortname": "Устройство ЛА: конструкция самолетов 307Б и 309С",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50422,
+          "fullname": "Ларионова Елена Виталиевна"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 9872,
+      "fullname": "Введение в авиационную и ракетно-космическую технику",
+      "displayname": "Введение в авиационную и ракетно-космическую технику",
+      "shortname": "Введение в авиационную и ракетно-космическую технику 5 институт",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730015,
+      "summary": "<p></p><p></p><p>Курс по дисциплине \"Введение в авиационную и ракетно-космическую технику\"</p><p>Для учебных групп М5О-110Б-20, М5О-102Бк-20, М5О-104Бк-20, М5О-105Бк-20, М5О-113Бк-20, М5О-119Бк-20, М5О-124Бк-20, М5О-125Бк-20<br />Вид занятий: лекции,  лабораторные работы<br />Итог:  зачет</p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50422,
+          "fullname": "Ларионова Елена Виталиевна"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10035,
+      "fullname": "Введение в авиационную и ракетно-космическую технику (2021)",
+      "displayname": "Введение в авиационную и ракетно-космическую технику (2021)",
+      "shortname": "Введение в авиационную и ракетно-космическую технику М4В-301Б-19",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730026,
+      "summary": "<p>М4в-301Бк-20, М4З-301Бк-18</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50422,
+          "fullname": "Ларионова Елена Виталиевна"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 10292,
+      "fullname": "Курсовой проект по Конструированию деталей и узлов агрегатов самолета 409Б",
+      "displayname": "Курсовой проект по Конструированию деталей и узлов агрегатов самолета 409Б",
+      "shortname": "КП по КДУ 409Б",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14872,
+          "fullname": "Майсак Мария Викторовна"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 11462,
+      "fullname": "Курсовой проект по КДУ - бакалавры осень 2021",
+      "displayname": "Курсовой проект по КДУ - бакалавры осень 2021",
+      "shortname": "КП по КДУ ",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14872,
+          "fullname": "Майсак Мария Викторовна"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 11923,
+      "fullname": "Конструкция самолетов",
+      "displayname": "Конструкция самолетов",
+      "shortname": "Конструкция самолетов ",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50422,
+          "fullname": "Ларионова Елена Виталиевна"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 12702,
+      "fullname": "КП Конструирование деталей и узлов  агрегатов планера",
+      "displayname": "КП Конструирование деталей и узлов  агрегатов планера",
+      "shortname": "КП Конструирование деталей и узлов  агрегатов планера",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 12883,
+      "fullname": "ЛР Моделирование инженерных задач",
+      "displayname": "ЛР Моделирование инженерных задач",
+      "shortname": "ЛР Моделирование инженерных задач",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 12959,
+      "fullname": "Введение в авиационную и ракетно-космическую технику (2026)",
+      "displayname": "Введение в авиационную и ракетно-космическую технику (2026)",
+      "shortname": "Введение в авиационную и ракетно-космическую технику 101",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        },
+        {
+          "id": 75263,
+          "fullname": "Ильичёва Полина Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 13366,
+      "fullname": "Термодинамика (весна 2022)",
+      "displayname": "Термодинамика (весна 2022)",
+      "shortname": "Термодинамика для 219Бки",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43280,
+          "fullname": "Платонов Иван Михайлович"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        },
+        {
+          "id": 58687,
+          "fullname": "Антюхов Илья Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 13474,
+      "fullname": "ЛР конструирование шасси и СУ",
+      "displayname": "ЛР конструирование шасси и СУ",
+      "shortname": "ЛР конструирование шасси и СУ",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50405,
+          "fullname": "Грищенко Сергей Викторович"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 13478,
+      "fullname": "Конструирование деталей и узлов агрегатов самолета",
+      "displayname": "Конструирование деталей и узлов агрегатов самолета",
+      "shortname": "Конструирование деталей и узлов агрегатов самолета",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 13481,
+      "fullname": "Конструирование агрегатов и элементов планера",
+      "displayname": "Конструирование агрегатов и элементов планера",
+      "shortname": "Конструирование агрегатов и элементов планера ",
+      "categoryid": 393,
+      "categoryname": "Бакалавриат",
+      "sortorder": 730001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

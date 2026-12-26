@@ -1,0 +1,37 @@
+{
+  "courses": [
+    {
+      "id": 937,
+      "fullname": "Автоматизация (заготовка курса)",
+      "displayname": "Автоматизация (заготовка курса)",
+      "shortname": "АИ 4 М ИЛА",
+      "categoryid": 701,
+      "categoryname": "Автоматизация (заготовка курса)",
+      "sortorder": 4370001,
+      "summary": "<br /><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13516,
+          "fullname": "Ртищев Алексей Викторович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,1803 @@
+{
+  "courses": [
+    {
+      "id": 4870,
+      "fullname": "Физика 1 курс",
+      "displayname": "Физика 1 курс",
+      "shortname": "Физика 1 курс(Золотов О.К.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080046,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Золотов Олег Константинович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Физика 1.jpg",
+          "filepath": "/",
+          "filesize": 311085,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/186243/course/overviewfiles/%D0%A4%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0%201.jpg",
+          "timemodified": 1786879526,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70392,
+          "fullname": "Золотов Олег Константинович"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4871,
+      "fullname": "Физика 2 курс",
+      "displayname": "Физика 2 курс",
+      "shortname": "Физика 2 курс(Золотов О.К.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080045,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Золотов Олег Константинович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Физика 2.jpg",
+          "filepath": "/",
+          "filesize": 79871,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/186280/course/overviewfiles/%D0%A4%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0%202.jpg",
+          "timemodified": 1786879648,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70392,
+          "fullname": "Золотов Олег Константинович"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4879,
+      "fullname": "Безопасность жизнедеятельности",
+      "displayname": "Безопасность жизнедеятельности",
+      "shortname": "БЖ(Саакова К.М.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080018,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Саакова Каринэ Манвеловна<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 56458,
+          "fullname": "Саакова Каринэ Манвеловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4892,
+      "fullname": "Защита информации в радиосистемах передачи информации и управления",
+      "displayname": "Защита информации в радиосистемах передачи информации и управления",
+      "shortname": "ЗИРПИУ",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080044,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Федотова Юлия Геннадьевна<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ЗИРПИ.jpg",
+          "filepath": "/",
+          "filesize": 116004,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/186683/course/overviewfiles/%D0%97%D0%98%D0%A0%D0%9F%D0%98.jpg",
+          "timemodified": 1786879087,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16460,
+          "fullname": "Быков Александр Владимирович"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4893,
+      "fullname": "Радиоматериалы и радиокомпоненты",
+      "displayname": "Радиоматериалы и радиокомпоненты",
+      "shortname": "РМ(Взлет)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080043,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Яньшин Владимир Александрович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "РМ.jpg",
+          "filepath": "/",
+          "filesize": 24919,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/186696/course/overviewfiles/%D0%A0%D0%9C.jpg",
+          "timemodified": 1786878792,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4896,
+      "fullname": "Основы теории цепей",
+      "displayname": "Основы теории цепей",
+      "shortname": "ОТЦ(Нестеров С.В.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080042,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Нестеров Сергей Васильевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Нестеров Синтез Рис 4.013.jpg",
+          "filepath": "/",
+          "filesize": 232717,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/186741/course/overviewfiles/%D0%9D%D0%B5%D1%81%D1%82%D0%B5%D1%80%D0%BE%D0%B2%20%D0%A1%D0%B8%D0%BD%D1%82%D0%B5%D0%B7%20%D0%A0%D0%B8%D1%81%204.013.jpg",
+          "timemodified": 1605447004,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4897,
+      "fullname": "Электродинамика и распространение радиоволн",
+      "displayname": "Электродинамика и распространение радиоволн",
+      "shortname": "ЭРР",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080041,
+      "summary": "<p><b>Краткое название:</b> ЭРР Нестеров С.В.  <br /><b>Преподаватель:</b> Нестеров Сергей Васильевич  <br /><b>Кафедра</b> А21 филиала \"Взлет\" МАИ в г. Ахтубинске<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ЭРР Рис.jpg",
+          "filepath": "/",
+          "filesize": 52565,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/186777/course/overviewfiles/%D0%AD%D0%A0%D0%A0%20%D0%A0%D0%B8%D1%81.jpg",
+          "timemodified": 1605420786,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 51729,
+          "fullname": "Шкарупина Вероника Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4898,
+      "fullname": "Устройства СВЧ и антенны",
+      "displayname": "Устройства СВЧ и антенны",
+      "shortname": "УСВЧ(Нестеров С.В.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080040,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Нестеров Сергей Васильевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Антенна.png",
+          "filepath": "/",
+          "filesize": 131126,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/186780/course/overviewfiles/%D0%90%D0%BD%D1%82%D0%B5%D0%BD%D0%BD%D0%B0.png",
+          "timemodified": 1606151043,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4902,
+      "fullname": "Основы теории систем и комплексов радиоэлектронной борьбы",
+      "displayname": "Основы теории систем и комплексов радиоэлектронной борьбы",
+      "shortname": "ОТСРЭБ",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080039,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Нестеров Сергей Васильевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "РЭБ.jpg",
+          "filepath": "/",
+          "filesize": 73604,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/186811/course/overviewfiles/%D0%A0%D0%AD%D0%91.jpg",
+          "timemodified": 1606151882,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4903,
+      "fullname": "Основы конструирования и технологии производства РЭС",
+      "displayname": "Основы конструирования и технологии производства РЭС",
+      "shortname": "ОКТ",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080038,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Якименко Илья Николаевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ОКТ-1.jpg",
+          "filepath": "/",
+          "filesize": 187447,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/186840/course/overviewfiles/%D0%9E%D0%9A%D0%A2-1.jpg",
+          "timemodified": 1786878602,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41543,
+          "fullname": "Илова Анна Анатольевна"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4905,
+      "fullname": "Основы теории радионавигационных систем и комплексов",
+      "displayname": "Основы теории радионавигационных систем и комплексов",
+      "shortname": "ОТРНС(Нестеров С.В.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080037,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Нестеров Сергей Васильевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "РНС линии положения.png",
+          "filepath": "/",
+          "filesize": 102243,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/186858/course/overviewfiles/%D0%A0%D0%9D%D0%A1%20%D0%BB%D0%B8%D0%BD%D0%B8%D0%B8%20%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F.png",
+          "timemodified": 1606144206,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4906,
+      "fullname": "Статистическая радиотехника",
+      "displayname": "Статистическая радиотехника",
+      "shortname": "СтР(Нестеров С.В.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080036,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Нестеров Сергей Васильевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "К расчету вероятностей.jpg",
+          "filepath": "/",
+          "filesize": 16488,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/186880/course/overviewfiles/%D0%9A%20%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82%D1%83%20%D0%B2%D0%B5%D1%80%D0%BE%D1%8F%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9.jpg",
+          "timemodified": 1606128318,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4910,
+      "fullname": "Оптикоэлектронные системы передачи и извлечения информации",
+      "displayname": "Оптикоэлектронные системы передачи и извлечения информации",
+      "shortname": "ОСПИ(Нестеров С.В.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080035,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Нестеров Сергей Васильевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Оптикоэлектронный комплекс.jpg",
+          "filepath": "/",
+          "filesize": 149174,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/186913/course/overviewfiles/%D0%9E%D0%BF%D1%82%D0%B8%D0%BA%D0%BE%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81.jpg",
+          "timemodified": 1606127755,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4918,
+      "fullname": "Электроника",
+      "displayname": "Электроника",
+      "shortname": "Эл",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080034,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Яньшин Владимир Александрович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "8213-1000x830.jpg",
+          "filepath": "/",
+          "filesize": 938922,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/186985/course/overviewfiles/8213-1000x830.jpg",
+          "timemodified": 1650972096,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 51729,
+          "fullname": "Шкарупина Вероника Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4921,
+      "fullname": "Схемотехника аналоговых устройств",
+      "displayname": "Схемотехника аналоговых устройств",
+      "shortname": "САУ(Взлет)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080033,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Яньшин Владимир Александрович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "сау.png",
+          "filepath": "/",
+          "filesize": 108913,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/186998/course/overviewfiles/%D1%81%D0%B0%D1%83.png",
+          "timemodified": 1650972007,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 51729,
+          "fullname": "Шкарупина Вероника Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4923,
+      "fullname": "Устройства генерирования и формирования сигналов",
+      "displayname": "Устройства генерирования и формирования сигналов",
+      "shortname": "УФГС",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080032,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Яньшин Владимир Александрович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "угфс.png",
+          "filepath": "/",
+          "filesize": 473928,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/187027/course/overviewfiles/%D1%83%D0%B3%D1%84%D1%81.png",
+          "timemodified": 1650971828,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 51729,
+          "fullname": "Шкарупина Вероника Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4926,
+      "fullname": "Радиотехнические цепи и сигналы",
+      "displayname": "Радиотехнические цепи и сигналы",
+      "shortname": "РЦС(Гетманцев А.Ю.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080031,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Гетманцев Алексей Юрьевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "РЦС.jpg",
+          "filepath": "/",
+          "filesize": 112318,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/187107/course/overviewfiles/%D0%A0%D0%A6%D0%A1.jpg",
+          "timemodified": 1786876653,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50531,
+          "fullname": "Гетманцев Алексей Юрьевич"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4928,
+      "fullname": "Радиотехнические системы обеспечения летных испытаний",
+      "displayname": "Радиотехнические системы обеспечения летных испытаний",
+      "shortname": "РСОЛИ(Клименко А.Г.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080030,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Клименко Анатолий Григорьевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Клименко.png",
+          "filepath": "/",
+          "filesize": 63243,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/187143/course/overviewfiles/%D0%9A%D0%BB%D0%B8%D0%BC%D0%B5%D0%BD%D0%BA%D0%BE.png",
+          "timemodified": 1786877727,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16443,
+          "fullname": "Клименко Анатолий Григорьевич"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4931,
+      "fullname": "Мобильные системы передачи информации",
+      "displayname": "Мобильные системы передачи информации",
+      "shortname": "МСП(Клименко А.Г.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080029,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Клименко Анатолий Григорьевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "МСПИ.jpg",
+          "filepath": "/",
+          "filesize": 50625,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/187158/course/overviewfiles/%D0%9C%D0%A1%D0%9F%D0%98.jpg",
+          "timemodified": 1786877391,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16443,
+          "fullname": "Клименко Анатолий Григорьевич"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6549,
+      "fullname": "Метрология и радиоизмерения",
+      "displayname": "Метрология и радиоизмерения",
+      "shortname": "МРИ",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080028,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Яньшин Владимир Александрович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "мри.jpg",
+          "filepath": "/",
+          "filesize": 359125,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/239204/course/overviewfiles/%D0%BC%D1%80%D0%B8.jpg",
+          "timemodified": 1650971418,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 56458,
+          "fullname": "Саакова Каринэ Манвеловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6551,
+      "fullname": "Цифровая обработка сигнала",
+      "displayname": "Цифровая обработка сигнала",
+      "shortname": "ЦОС(Быков А,В,)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080027,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Быков Александр Владимирович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ЦОС.png",
+          "filepath": "/",
+          "filesize": 664667,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/239219/course/overviewfiles/%D0%A6%D0%9E%D0%A1.png",
+          "timemodified": 1786877004,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16460,
+          "fullname": "Быков Александр Владимирович"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6555,
+      "fullname": "Моделирование и оценка эффективности радиосистем управления",
+      "displayname": "Моделирование и оценка эффективности радиосистем управления",
+      "shortname": "МОЭР(Быков А.В.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080026,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Быков Александр Владимирович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "photo_Bykov_AV.jpg",
+          "filepath": "/",
+          "filesize": 179360,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/239274/course/overviewfiles/photo_Bykov_AV.jpg",
+          "timemodified": 1773405415,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16460,
+          "fullname": "Быков Александр Владимирович"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6557,
+      "fullname": "Цифровые устройства и микропроцессоры",
+      "displayname": "Цифровые устройства и микропроцессоры",
+      "shortname": "ЦУМ(Быков А.В.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080025,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Быков Александр Владимирович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "photo_Bykov_AV.jpg",
+          "filepath": "/",
+          "filesize": 179360,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/239283/course/overviewfiles/photo_Bykov_AV.jpg",
+          "timemodified": 1773405009,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16460,
+          "fullname": "Быков Александр Владимирович"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6560,
+      "fullname": "Цифровые системы передачи информации",
+      "displayname": "Цифровые системы передачи информации",
+      "shortname": "ЦСПИ(Гетманцев А.Ю.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080024,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Гетманцев Алексей Юрьевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ЦСПИ.jpg",
+          "filepath": "/",
+          "filesize": 77680,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/239313/course/overviewfiles/%D0%A6%D0%A1%D0%9F%D0%98.jpg",
+          "timemodified": 1786875960,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 50531,
+          "fullname": "Гетманцев Алексей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6565,
+      "fullname": "Широкополосные системы передачи информации",
+      "displayname": "Широкополосные системы передачи информации",
+      "shortname": "ШСПИ",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080023,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Романов Иван Иванович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Сложныц сигнал.gif",
+          "filepath": "/",
+          "filesize": 69730,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/239389/course/overviewfiles/%D0%A1%D0%BB%D0%BE%D0%B6%D0%BD%D1%8B%D1%86%20%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB.gif",
+          "timemodified": 1786874930,
+          "mimetype": "image/gif"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50531,
+          "fullname": "Гетманцев Алексей Юрьевич"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6572,
+      "fullname": "Основы теории радиосистем передачи информации",
+      "displayname": "Основы теории радиосистем передачи информации",
+      "shortname": "ОТРСПИ",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080022,
+      "summary": "<p><b></b><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Кисляков Александр Ильич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Схема рл.png",
+          "filepath": "/",
+          "filesize": 231601,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/239464/course/overviewfiles/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0%20%D1%80%D0%BB.png",
+          "timemodified": 1786870077,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16460,
+          "fullname": "Быков Александр Владимирович"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6576,
+      "fullname": "Методы и устройства синхронизации в радиосистемах передачи информации",
+      "displayname": "Методы и устройства синхронизации в радиосистемах передачи информации",
+      "shortname": "МУС(Быков А.В.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080021,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Романов Иван Иванович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Схема прм.png",
+          "filepath": "/",
+          "filesize": 17261,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/239473/course/overviewfiles/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0%20%D0%BF%D1%80%D0%BC.png",
+          "timemodified": 1786869889,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16460,
+          "fullname": "Быков Александр Владимирович"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8023,
+      "fullname": "Устройства приема и преобразования сигналов",
+      "displayname": "Устройства приема и преобразования сигналов",
+      "shortname": "УППС(Маслиёв А.А.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080017,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Маслиёв Алексей Анатольевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "приемник.jpg",
+          "filepath": "/",
+          "filesize": 108961,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/418337/course/overviewfiles/%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%BD%D0%B8%D0%BA.jpg",
+          "timemodified": 1610892096,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 61856,
+          "fullname": "Маслиев Алексей Анатольевич"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8390,
+      "fullname": "Теория и проектирование радиосистем передачи информации и управления",
+      "displayname": "Теория и проектирование радиосистем передачи информации и управления",
+      "shortname": "ТПРСУПИ",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080020,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Гетманцев Алексей Юрьевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "5b9a20a1e41b8572537552.jpg",
+          "filepath": "/",
+          "filesize": 953301,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/463749/course/overviewfiles/5b9a20a1e41b8572537552.jpg",
+          "timemodified": 1634653028,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50531,
+          "fullname": "Гетманцев Алексей Юрьевич"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9797,
+      "fullname": "Основы сетевых технологий",
+      "displayname": "Основы сетевых технологий",
+      "shortname": "ОСТ",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080019,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Федотова Юлия Геннадьевна<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "iLO0H32LF.jpg",
+          "filepath": "/",
+          "filesize": 645358,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/502077/course/overviewfiles/iLO0H32LF.jpg",
+          "timemodified": 1606882683,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16460,
+          "fullname": "Быков Александр Владимирович"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9965,
+      "fullname": "Основы спутниковой навигации",
+      "displayname": "Основы спутниковой навигации",
+      "shortname": "ОСНав",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080016,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Горох Артур Игоревич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "satellite-1820063_1920.jpg",
+          "filepath": "/",
+          "filesize": 205494,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/524332/course/overviewfiles/satellite-1820063_1920.jpg",
+          "timemodified": 1604312288,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 88750,
+          "fullname": "Быков Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9966,
+      "fullname": "Спутниковые системы связи",
+      "displayname": "Спутниковые системы связи",
+      "shortname": "ССС",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080015,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель: Нечаева Анна Юрьевна</b><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "InfoAge-SSR-7000-1920x1080.jpg",
+          "filepath": "/",
+          "filesize": 775118,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/524403/course/overviewfiles/InfoAge-SSR-7000-1920x1080.jpg",
+          "timemodified": 1720009302,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 51729,
+          "fullname": "Шкарупина Вероника Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9968,
+      "fullname": "Основы теории радиолокационных систем и комплексов",
+      "displayname": "Основы теории радиолокационных систем и комплексов",
+      "shortname": "ОТРЛС",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080014,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Клименко Анатолий Григорьевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Радиолокатор.jpg",
+          "filepath": "/",
+          "filesize": 119047,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/524444/course/overviewfiles/%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE%D0%BB%D0%BE%D0%BA%D0%B0%D1%82%D0%BE%D1%80.jpg",
+          "timemodified": 1786867013,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 16460,
+          "fullname": "Быков Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9969,
+      "fullname": "Основы компьютерного проектирования и моделирования радиоэлектронных средств",
+      "displayname": "Основы компьютерного проектирования и моделирования радиоэлектронных средств",
+      "shortname": "ОКПМ(Быков А.В.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080013,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Быков Александр Владимирович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "photo_Bykov_AV.jpg",
+          "filepath": "/",
+          "filesize": 179360,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/524470/course/overviewfiles/photo_Bykov_AV.jpg",
+          "timemodified": 1773153275,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16460,
+          "fullname": "Быков Александр Владимирович"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9970,
+      "fullname": "Электропреобразовательные устройства радиоэлектронных систем",
+      "displayname": "Электропреобразовательные устройства радиоэлектронных систем",
+      "shortname": "ЭПУР",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080012,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "эпур.png",
+          "filepath": "/",
+          "filesize": 285427,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/524487/course/overviewfiles/%D1%8D%D0%BF%D1%83%D1%80.png",
+          "timemodified": 1650971323,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 51729,
+          "fullname": "Шкарупина Вероника Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9971,
+      "fullname": "Радиосистемы передачи видеоинформации",
+      "displayname": "Радиосистемы передачи видеоинформации",
+      "shortname": "РСПВИ",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080011,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Яньшин Владимир Александрович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "рспви.png",
+          "filepath": "/",
+          "filesize": 64354,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/524504/course/overviewfiles/%D1%80%D1%81%D0%BF%D0%B2%D0%B8.png",
+          "timemodified": 1650970787,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 51729,
+          "fullname": "Шкарупина Вероника Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9973,
+      "fullname": "Основы телекоммуникационных и информационных систем",
+      "displayname": "Основы телекоммуникационных и информационных систем",
+      "shortname": "ОТИС(Нестеров С.В.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080010,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Нестеров Сергей Васильевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ОТИС.png",
+          "filepath": "/",
+          "filesize": 18530,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/524523/course/overviewfiles/%D0%9E%D0%A2%D0%98%D0%A1.png",
+          "timemodified": 1606152478,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9974,
+      "fullname": "Введение в специальность",
+      "displayname": "Введение в специальность",
+      "shortname": "ВС(Нестеров С.В.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080009,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Нестеров Сергей Васильевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ВС.jpg",
+          "filepath": "/",
+          "filesize": 78658,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/524529/course/overviewfiles/%D0%92%D0%A1.jpg",
+          "timemodified": 1606152444,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9975,
+      "fullname": "Учебно-исследовательская работа студентов",
+      "displayname": "Учебно-исследовательская работа студентов",
+      "shortname": "УИРС (Кисляков А.И.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080008,
+      "summary": "<p><b></b><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Кисляков Александр Ильич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "14-_1_.jpg",
+          "filepath": "/",
+          "filesize": 64006,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/524558/course/overviewfiles/14-_1_.jpg",
+          "timemodified": 1773147342,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 51729,
+          "fullname": "Шкарупина Вероника Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10654,
+      "fullname": "Основы теории радиосистем и комплексов управления",
+      "displayname": "Основы теории радиосистем и комплексов управления",
+      "shortname": "ОТРСУ",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080007,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Литвинова Анна Юрьевна<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Безымянный.png",
+          "filepath": "/",
+          "filesize": 1232216,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/579415/course/overviewfiles/%D0%91%D0%B5%D0%B7%D1%8B%D0%BC%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9.png",
+          "timemodified": 1606886572,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11813,
+      "fullname": "Функциональные устройства обработки сигналов",
+      "displayname": "Функциональные устройства обработки сигналов",
+      "shortname": "ФУОС",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "фуосс.png",
+          "filepath": "/",
+          "filesize": 73030,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/614267/course/overviewfiles/%D1%84%D1%83%D0%BE%D1%81%D1%81.png",
+          "timemodified": 1650970667,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 16460,
+          "fullname": "Быков Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12716,
+      "fullname": "Физические основы оптоэлектроники",
+      "displayname": "Физические основы оптоэлектроники",
+      "shortname": "ФОО",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080005,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Яньшин Владимир Александрович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "251590c1d1801444019ed3e69d33881f.jpg",
+          "filepath": "/",
+          "filesize": 104261,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/703930/course/overviewfiles/251590c1d1801444019ed3e69d33881f.jpg",
+          "timemodified": 1650970135,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 51729,
+          "fullname": "Шкарупина Вероника Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12717,
+      "fullname": "Физические основы позиционирования объектов с помощью спутниковых навигационных систем",
+      "displayname": "Физические основы позиционирования объектов с помощью спутниковых навигационных систем",
+      "shortname": "ФОПОС(Быков А.В.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ОСН.png",
+          "filepath": "/",
+          "filesize": 3715358,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/703934/course/overviewfiles/%D0%9E%D0%A1%D0%9D.png",
+          "timemodified": 1718628351,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16460,
+          "fullname": "Быков Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13502,
+      "fullname": "Основы электроники и электротехники",
+      "displayname": "Основы электроники и электротехники",
+      "shortname": "ОЭЭ",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080003,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Электроника.jpg",
+          "filepath": "/",
+          "filesize": 105739,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/755828/course/overviewfiles/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B0.jpg",
+          "timemodified": 1786875373,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14131,
+      "fullname": "Радиоавтоматика",
+      "displayname": "Радиоавтоматика",
+      "shortname": "Радиоавтоматика",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080002,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Кисляков Александр Ильич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "РА.jpg",
+          "filepath": "/",
+          "filesize": 16954,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/913685/course/overviewfiles/%D0%A0%D0%90.jpg",
+          "timemodified": 1773147100,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 16460,
+          "fullname": "Быков Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15558,
+      "fullname": "Спецглавы безопасности жизнедеятельности",
+      "displayname": "Спецглавы безопасности жизнедеятельности",
+      "shortname": "СпецглавыБЖД (Саакова К.М.)",
+      "categoryid": 313,
+      "categoryname": "Кафедра «Радиоэлектронные и вычислительные системы»",
+      "sortorder": 5080001,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 56458,
+          "fullname": "Саакова Каринэ Манвеловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

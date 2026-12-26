@@ -1,0 +1,877 @@
+{
+  "courses": [
+    {
+      "id": 5126,
+      "fullname": "УИРС",
+      "displayname": "УИРС",
+      "shortname": "УИРС 301",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        },
+        {
+          "id": 15124,
+          "fullname": "Чемоданов Владимир Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5127,
+      "fullname": "Системы автоматического управления воздушными летательными аппаратами (301)",
+      "displayname": "Системы автоматического управления воздушными летательными аппаратами (301)",
+      "shortname": "САУВЛА 301",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15120,
+          "fullname": "Рыбников Сергей Игорьевич"
+        },
+        {
+          "id": 57470,
+          "fullname": "Корольков Сергей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5204,
+      "fullname": "Моделирование систем",
+      "displayname": "Моделирование систем",
+      "shortname": "МС 301",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15110,
+          "fullname": "Лебедев Георгий Николаевич"
+        },
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5279,
+      "fullname": "Микропроцессорная техника в приборах, системах и комплексах",
+      "displayname": "Микропроцессорная техника в приборах, системах и комплексах",
+      "shortname": "МТвПСиК 301",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870028,
+      "summary": "<h4>Специалитет 4 и 5 курс</h4><p><span style=\"font-size:0.9375rem;\"><br /></span></p><div class=\"editor-indent\" style=\"margin-left:30px;\"><br /></div><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15113,
+          "fullname": "Можаев Виктор Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6146,
+      "fullname": "Элементы систем управления ЛА",
+      "displayname": "Элементы систем управления ЛА",
+      "shortname": " Элементы систем управления ЛА",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870027,
+      "summary": "<h4>Специалитет 3 курс</h4>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15102,
+          "fullname": "Казарьян Александр Викторович"
+        },
+        {
+          "id": 15113,
+          "fullname": "Можаев Виктор Александрович"
+        },
+        {
+          "id": 15125,
+          "fullname": "Шлеенкин Лев Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7318,
+      "fullname": "Системы автоматического управления воздушными летательными аппаратами (305)",
+      "displayname": "Системы автоматического управления воздушными летательными аппаратами (305)",
+      "shortname": "САУВЛА (305) 301 ",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15120,
+          "fullname": "Рыбников Сергей Игорьевич"
+        },
+        {
+          "id": 57470,
+          "fullname": "Корольков Сергей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7319,
+      "fullname": "Электроника (специалитет)",
+      "displayname": "Электроника (специалитет)",
+      "shortname": "Электроника С 301",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870025,
+      "summary": "<p><br /></p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "04.jpg",
+          "filepath": "/",
+          "filesize": 231223,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/303270/course/summary/04.jpg",
+          "timemodified": 1604913367,
+          "mimetype": "image/jpeg",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [
+        {
+          "filename": "04.jpg",
+          "filepath": "/",
+          "filesize": 231223,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/303270/course/overviewfiles/04.jpg",
+          "timemodified": 1604913408,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 15102,
+          "fullname": "Казарьян Александр Викторович"
+        },
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7917,
+      "fullname": "Проектирование систем автоматического управления летательных аппаратов",
+      "displayname": "Проектирование систем автоматического управления летательных аппаратов",
+      "shortname": "ПСАУЛА 301",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14853,
+          "fullname": "Березуев Александр Владимирович"
+        },
+        {
+          "id": 57470,
+          "fullname": "Корольков Сергей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8391,
+      "fullname": "Введение в аэрокосмическую технику",
+      "displayname": "Введение в аэрокосмическую технику",
+      "shortname": "Введение в аэрокосмическую технику",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8392,
+      "fullname": "Введение в специальность",
+      "displayname": "Введение в специальность",
+      "shortname": "Введение в специальность 301",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 22672,
+          "fullname": "Аревшатян Эдуард Сергеевич"
+        },
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        },
+        {
+          "id": 66259,
+          "fullname": "Коробкова Анна Вадимовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8394,
+      "fullname": "Интегрированное управление авиационными силовыми установками",
+      "displayname": "Интегрированное управление авиационными силовыми установками",
+      "shortname": "Интегрированное управление авиационными силовыми установками",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15094,
+          "fullname": "Гольберг Феликс Давидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8522,
+      "fullname": "Математические основы и вычислительные алгоритмы теории автоматического управления",
+      "displayname": "Математические основы и вычислительные алгоритмы теории автоматического управления",
+      "shortname": "Математические основы и вычислительные алгоритмы теории автоматического управления",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15090,
+          "fullname": "Белоногов Виктор Дмитриевич"
+        },
+        {
+          "id": 57859,
+          "fullname": "Симонов Михаил Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8525,
+      "fullname": "Микропроцессорные устройства систем управления летательных аппаратов",
+      "displayname": "Микропроцессорные устройства систем управления летательных аппаратов",
+      "shortname": "Микропроцессорные устройства систем управления летательных аппаратов",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19756,
+          "fullname": "Коробков Кирилл Андреевич"
+        },
+        {
+          "id": 15118,
+          "fullname": "Пашков Сергей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8534,
+      "fullname": "Основы автоматизированного проектирования",
+      "displayname": "Основы автоматизированного проектирования",
+      "shortname": "Основы автоматизированного проектирования 301",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8664,
+      "fullname": "Робастность и построение систем управления силовых установок",
+      "displayname": "Робастность и построение систем управления силовых установок",
+      "shortname": "Робастность и построение систем управления силовых установок",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14977,
+          "fullname": "Картовицкий Лев Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8666,
+      "fullname": "Системы автоматического управления космическими летательными аппаратами",
+      "displayname": "Системы автоматического управления космическими летательными аппаратами",
+      "shortname": "Системы автоматического управления космическими летательными аппаратами",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15100,
+          "fullname": "Заведеев Аркадий Иванович"
+        },
+        {
+          "id": 63551,
+          "fullname": "Фомичев Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8675,
+      "fullname": "Системы автоматического управления силовыми установками летательных аппаратов (специалитет)",
+      "displayname": "Системы автоматического управления силовыми установками летательных аппаратов (специалитет)",
+      "shortname": "Системы автоматического управления силовыми установками летательных аппаратов (специалитет)",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15124,
+          "fullname": "Чемоданов Владимир Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8680,
+      "fullname": "Основы теории управления (Степаньянц специалитет)",
+      "displayname": "Основы теории управления (Степаньянц специалитет)",
+      "shortname": "Основы теории управления (Степаньянц специалитет)",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15122,
+          "fullname": "Степаньянц Георгий Аркадьевич"
+        },
+        {
+          "id": 63551,
+          "fullname": "Фомичев Алексей Викторович"
+        },
+        {
+          "id": 15090,
+          "fullname": "Белоногов Виктор Дмитриевич"
+        },
+        {
+          "id": 15091,
+          "fullname": "Боголюбов Александр Александрович"
+        },
+        {
+          "id": 30331,
+          "fullname": "Макаренкова Надежда Алексеевна"
+        },
+        {
+          "id": 57859,
+          "fullname": "Симонов Михаил Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8681,
+      "fullname": "Системы аналитических вычислений (специалитет)",
+      "displayname": "Системы аналитических вычислений (специалитет)",
+      "shortname": "Системы аналитических вычислений (специалитет)",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8685,
+      "fullname": "Стохастические и адаптивные системы ЛА",
+      "displayname": "Стохастические и адаптивные системы ЛА",
+      "shortname": "Стохастические и адаптивные системы ЛА",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8692,
+      "fullname": "Управление авиационными газотурбинными двигателями",
+      "displayname": "Управление авиационными газотурбинными двигателями",
+      "shortname": "Управление авиационными газотурбинными двигателями",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15097,
+          "fullname": "Гуревич Оскар Соломонович"
+        },
+        {
+          "id": 14977,
+          "fullname": "Картовицкий Лев Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8694,
+      "fullname": "Управление вращением космического летательного аппарата",
+      "displayname": "Управление вращением космического летательного аппарата",
+      "shortname": "Управление вращением космического летательного аппарата",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15122,
+          "fullname": "Степаньянц Георгий Аркадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8696,
+      "fullname": "Управление стационарными силовыми установками",
+      "displayname": "Управление стационарными силовыми установками",
+      "shortname": "Управление стационарными силовыми установками",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15094,
+          "fullname": "Гольберг Феликс Давидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8700,
+      "fullname": "Цифровые системы управления силовыми установками",
+      "displayname": "Цифровые системы управления силовыми установками",
+      "shortname": "Цифровые системы управления силовыми установками",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14977,
+          "fullname": "Картовицкий Лев Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8701,
+      "fullname": "Электронные системы управления силовыми установками",
+      "displayname": "Электронные системы управления силовыми установками",
+      "shortname": "Электронные системы управления силовыми установками",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15118,
+          "fullname": "Пашков Сергей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8707,
+      "fullname": "Введение в авиационную и ракетно-космическую технику (специалитет)",
+      "displayname": "Введение в авиационную и ракетно-космическую технику (специалитет)",
+      "shortname": "Введение в авиационную и ракетно-космическую технику (специалитет)",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11708,
+      "fullname": "Динамика полета воздушных и космических летательных аппаратов",
+      "displayname": "Динамика полета воздушных и космических летательных аппаратов",
+      "shortname": "Динамика полета воздушных и космических летательных аппаратов",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11866,
+      "fullname": "Основы теории управления",
+      "displayname": "Основы теории управления",
+      "shortname": "Основы теории управления",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12214,
+      "fullname": "Проектирование систем автоматического управления летательных аппаратов",
+      "displayname": "Проектирование систем автоматического управления летательных аппаратов",
+      "shortname": "Проектирование систем автоматического управления летательных аппаратов C 301",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15115,
+          "fullname": "Мулин Павел Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15485,
+      "fullname": "Оптимальные СУ ЛА",
+      "displayname": "Оптимальные СУ ЛА",
+      "shortname": "Оптимальные СУ ЛА",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15617,
+      "fullname": "Основы теории управления, группа М9О-307БВ",
+      "displayname": "Основы теории управления, группа М9О-307БВ",
+      "shortname": "ОТУ М9О-307БВ",
+      "categoryid": 483,
+      "categoryname": "Специалитет",
+      "sortorder": 1870001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

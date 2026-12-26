@@ -1,0 +1,39 @@
+{
+  "courses": [
+    {
+      "id": 7239,
+      "fullname": "Совещание Института общеинженерной подготовки",
+      "displayname": "Совещание Института общеинженерной подготовки",
+      "shortname": "Совещание",
+      "categoryid": 265,
+      "categoryname": "Институт №9 «Институт общеинженерной подготовки»",
+      "sortorder": 3490001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "9 (1).jpg",
+          "filepath": "/",
+          "filesize": 106632,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/288093/course/overviewfiles/9%20%281%29.jpg",
+          "timemodified": 1586822445,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 26784,
+          "fullname": "Добрянский Василий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

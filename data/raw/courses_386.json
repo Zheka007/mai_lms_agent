@@ -1,0 +1,930 @@
+{
+  "courses": [
+    {
+      "id": 4962,
+      "fullname": "Оплата труда персонала",
+      "displayname": "Оплата труда персонала",
+      "shortname": "ОплТрПерс",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        },
+        {
+          "id": 6315,
+          "fullname": "Федулов Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4982,
+      "fullname": "Управление проектной деятельностью персонала",
+      "displayname": "Управление проектной деятельностью персонала",
+      "shortname": "УПДП",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15518,
+          "fullname": "Манаенкова Елена Тимофеевна"
+        },
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 15574,
+          "fullname": "Николенко Татьяна Юрьевна"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5024,
+      "fullname": "Экономика труда",
+      "displayname": "Экономика труда",
+      "shortname": "ЭкономТр",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5199,
+      "fullname": "Мотивация и стимулирование трудовой деятельности",
+      "displayname": "Мотивация и стимулирование трудовой деятельности",
+      "shortname": "МотиСтиТрД магистратура",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900022,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(238,244,251);\">Мотивация и стимулирование трудовой деятельности</span><span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(238,244,251);\">\" : </span><span style=\"font-family:'times new roman', serif;font-size:12pt;line-height:115%;text-align:justify;text-indent:27pt;\">Целью<br />\nосвоения дисциплины (модуля) заключается в формировании у студентов как устойчивых<br />\nтеоретических</span><strong style=\"font-family:'times new roman', serif;font-size:12pt;line-height:115%;text-align:justify;text-indent:27pt;\"> знаний в области мотивации и стимулирования<br />\nперсонала   организаций, так и<br />\nпрактических навыков и умений, </strong><span style=\"font-family:'times new roman', serif;font-size:12pt;line-height:115%;text-align:justify;text-indent:27pt;letter-spacing:-0.2pt;\">направленных<br />\nна решение задач предприятия </span><span style=\"font-family:'times new roman', serif;font-size:12pt;line-height:115%;text-align:justify;text-indent:27pt;\">по организации производства и предложения<br />\nна рынке товаров и </span><span style=\"font-family:'times new roman', serif;font-size:12pt;line-height:115%;text-align:justify;text-indent:27pt;letter-spacing:-0.2pt;\">услуг, в наибольшей степени<br />\nудовлетворяющих потребности потенциальных покупателей. </span><span style=\"font-family:'times new roman', serif;font-size:12pt;line-height:115%;text-align:justify;text-indent:27pt;\">Мотивация труда<br />\nперсонала</span><span style=\"font-family:'times new roman', serif;font-size:12pt;line-height:115%;text-align:justify;text-indent:27pt;letter-spacing:-0.2pt;\"> рассматривается как </span><span style=\"font-family:'times new roman', serif;font-size:12pt;line-height:115%;text-align:justify;text-indent:27pt;letter-spacing:-0.15pt;\">комплексная концепция управления, направленная на<br />\nизучение методов организации труда работников</span><span style=\"font-family:'times new roman', serif;font-size:12pt;line-height:115%;text-align:justify;text-indent:27pt;letter-spacing:-0.1pt;\">. </span><span style=\"font-family:'times new roman', serif;font-size:12pt;line-height:115%;text-align:justify;text-indent:27pt;letter-spacing:-0.05pt;\">Особое внимание уделяется<br />\nорганизации и методам обеспечения функционирования и рационального<br />\nиспользования персонала.</span><p class=\"MsoNormal\" style=\"margin:0cm 2.85pt 0.0001pt;text-align:justify;text-indent:27pt;\"><span style=\"font-size:12pt;line-height:115%;font-family:'times new roman', serif;\"><i></i></span></p><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30286,
+          "fullname": "Коновалова Валерия Германовна"
+        },
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5810,
+      "fullname": "Корпоративная социальная ответственность",
+      "displayname": "Корпоративная социальная ответственность",
+      "shortname": "КСО магистры",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "self",
+        "itk"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1584392400,
+      "enddate": 0,
+      "maxbytes": 0,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 7494,
+      "fullname": "Педагогическая практика",
+      "displayname": "Педагогическая практика",
+      "shortname": "ПедПр512 маги",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        },
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 56533,
+          "fullname": "Кущёв Николай Петрович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 30140,
+          "fullname": "Просвирина Наталья Викторовна"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7496,
+      "fullname": "Преддипломная практика",
+      "displayname": "Преддипломная практика",
+      "shortname": "преддипл 512",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900019,
+      "summary": "<p>Курс \"Преддипломная практика\". Содержание практики охватывает круг вопросов, связанных с: приобретением навыков проведения исследований в области экономики труда, разработкой структуры и содержания программы научного исследования, сбор информации для проведения экономических расчетов, обобщения, анализа и критического осмысления полученных результатов, подготовки доклада или научной статьи.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        },
+        {
+          "id": 30286,
+          "fullname": "Коновалова Валерия Германовна"
+        },
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 56533,
+          "fullname": "Кущёв Николай Петрович"
+        },
+        {
+          "id": 30140,
+          "fullname": "Просвирина Наталья Викторовна"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7497,
+      "fullname": "Производственная практика",
+      "displayname": "Производственная практика",
+      "shortname": "ПроизвПр магистратура 512",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        },
+        {
+          "id": 30286,
+          "fullname": "Коновалова Валерия Германовна"
+        },
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 30140,
+          "fullname": "Просвирина Наталья Викторовна"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 9567,
+      "fullname": "Кадровая безопасность в цифровой экономике",
+      "displayname": "Кадровая безопасность в цифровой экономике",
+      "shortname": "КБВЦЭ",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900017,
+      "summary": "<p><span style=\"font-size:11.55px;\">Содержание дисциплины охватывает круг вопросов, связанных с: изучением теоретических положений, методических разработок и их практической реализацией в области кадровой безопасности, позволяющими сформировать правильное восприятие управления кадровыми рисками и сформировать навыки по предотвращению обмана со стороны сотрудников.</span><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 30140,
+          "fullname": "Просвирина Наталья Викторовна"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9568,
+      "fullname": "Цифровые технологии на рынке труда",
+      "displayname": "Цифровые технологии на рынке труда",
+      "shortname": "ЦТРТ",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900016,
+      "summary": "<p> современных условиях развития экономики наблюдается расширение применения цифровых технологий во всех видах экономической деятельности.</p><p></p><p> В настоящее время исследования процессов цифровизации на рынок труда приобретают особую актуальность. Это связано с тем, что масштабы и темпы развития технологий при переходе к четвертой промышленной революции, имеют фундаментальные отличия от тех, которые были характерны для предыдуших промышленных революций. Рынок труда является наиболее чувствительным индикатором изменений, происходящих в рыночной экономике, и подвергается очень существенному изменению под влиянием процессов цифровизации.</p><p>Сектор информационно коммуникативных технологий (ИКТ) определяется как совокупность видов экономической деятельности, связанных с производством продукции, предназначенной для выполнения функции (или позволяющей выполнять эту функцию) обработки информации и коммуникации с использованием электронных средств, включая передачу и отображение информации<br /></p><p></p><p><a></a>Программой дисциплины предусмотрены следующие виды контроля: промежуточная аттестация в форме <u>Зачет (3 семестр)</u>.</p><p>Общая трудоемкость освоения дисциплины составляет <u>2</u> зачетных единиц, <u>72</u> часов. Программой дисциплины предусмотрены лекционные (18часов), практические 18 часов), лабораторные (<u>0</u> часов) занятия и (<u>36</u> часов) самостоятельной работы студента.</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9600,
+      "fullname": "HR-аналитика",
+      "displayname": "HR-аналитика",
+      "shortname": "HR-аналитика",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9602,
+      "fullname": "Управление трудовыми ресурсами",
+      "displayname": "Управление трудовыми ресурсами",
+      "shortname": "УТР",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900014,
+      "summary": "<p>Курс \"Управление трудовыми ресурсами\". Содержание дисциплины охватывает круг вопросов, связанных с: формированием и реализацией всеми основными функциями управления персоналом организации: привлечение, развитие и высвобождение. Управление трудовыми ресурсами рассматривается с учетом экономических задач организации, в том числе, бюджета затрат на персонал и оценки эффективности деятельности служб управления персоналом.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9603,
+      "fullname": "Методы социологических исследований в сфере труда",
+      "displayname": "Методы социологических исследований в сфере труда",
+      "shortname": "МСИСТ",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900013,
+      "summary": "<p>Курс \"Методы социологических исследований в сфере труда\". Перечень тем: виды, этапы и программа социологического исследования; опросные и методы сбора социологической информации в сфере труда; неопросные методы сбора социологической информации в сфере труда; обработка, обобщение и анализ социологической информации.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9604,
+      "fullname": "Научно-исследовательская работа в семестре",
+      "displayname": "Научно-исследовательская работа в семестре",
+      "shortname": "НИР магистратура",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900012,
+      "summary": "<p>Курс \"Научно-исследовательская работа в семестре\".  Содержание практики охватывает круг вопросов, связанных с: приобретением навыков проведения исследований и подготовкой  магистерской диссертации в области экономики труда.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 70078,
+          "fullname": "Семина Елена Игоревна"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        },
+        {
+          "id": 30286,
+          "fullname": "Коновалова Валерия Германовна"
+        },
+        {
+          "id": 56533,
+          "fullname": "Кущёв Николай Петрович"
+        },
+        {
+          "id": 30140,
+          "fullname": "Просвирина Наталья Викторовна"
+        },
+        {
+          "id": 15597,
+          "fullname": "Силантьева Екатерина Александровна"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        },
+        {
+          "id": 6315,
+          "fullname": "Федулов Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9605,
+      "fullname": "Научно-исследовательская практика",
+      "displayname": "Научно-исследовательская практика",
+      "shortname": "НИП магистратура",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900011,
+      "summary": "<p>Курс \"Научно-исследовательская практика\". Содержание практики охватывает круг вопросов, связанных с: приобретением навыков проведения исследований   в области экономики труда, разработкой структуры и содержания программы научного исследования, сбор информации для проведения экономических расчетов, обобщения, анализа и критического осмысления полученных результатов, подготовки доклада или научной статьи.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        },
+        {
+          "id": 30286,
+          "fullname": "Коновалова Валерия Германовна"
+        },
+        {
+          "id": 30140,
+          "fullname": "Просвирина Наталья Викторовна"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9801,
+      "fullname": "Рынок труда",
+      "displayname": "Рынок труда",
+      "shortname": "РТмаг",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900010,
+      "summary": "<p>Курс \"Рынок труда\". Содержание дисциплины охватывает круг вопросов, связанных с: изучением основных понятий, функций, видов, механизма рынка труда, структуры занятости населения, а также особенностей исследования и регулирования рынка труда.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9949,
+      "fullname": "Организационно-экономическая практика",
+      "displayname": "Организационно-экономическая практика",
+      "shortname": "О-Э П",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900009,
+      "summary": "<p>Курс \"Организационно-экономическая практика\". Содержание практики охватывает круг вопросов, связанных с: приобретением навыков проведения исследований   в области экономики труда, разработкой структуры и содержания программы научного исследования, сбор информации для проведения экономических расчетов, обобщения, анализа и критического осмысления полученных результатов, подготовки доклада или научной статьи.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        },
+        {
+          "id": 30286,
+          "fullname": "Коновалова Валерия Германовна"
+        },
+        {
+          "id": 30140,
+          "fullname": "Просвирина Наталья Викторовна"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10468,
+      "fullname": "Аудит и контроллинг персонала",
+      "displayname": "Аудит и контроллинг персонала",
+      "shortname": "АиКПм",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 30286,
+          "fullname": "Коновалова Валерия Германовна"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10473,
+      "fullname": "Делопроизводство в кадровой службе",
+      "displayname": "Делопроизводство в кадровой службе",
+      "shortname": "ДВКС",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10484,
+      "fullname": "Информационные технологии в трудовой сфере",
+      "displayname": "Информационные технологии в трудовой сфере",
+      "shortname": "ИТвТС",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10509,
+      "fullname": "Межкультурные коммуникации",
+      "displayname": "Межкультурные коммуникации",
+      "shortname": "МКмаг",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30286,
+          "fullname": "Коновалова Валерия Германовна"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10514,
+      "fullname": "Научный семинар по проблемам экономики",
+      "displayname": "Научный семинар по проблемам экономики",
+      "shortname": "НСпПЭ",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10523,
+      "fullname": "Трудовое право",
+      "displayname": "Трудовое право",
+      "shortname": "ТПмаг",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        },
+        {
+          "id": 15459,
+          "fullname": "Яковлева Маргарита Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10558,
+      "fullname": "ИГА 512 очно-заочн маг Экономика труда и HR-аналитика ",
+      "displayname": "ИГА 512 очно-заочн маг Экономика труда и HR-аналитика ",
+      "shortname": "ИГА HR",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15185,
+      "fullname": "Управление трудовыми ресурсами",
+      "displayname": "Управление трудовыми ресурсами",
+      "shortname": "УТР ПИШ",
+      "categoryid": 386,
+      "categoryname": "Магистратура",
+      "sortorder": 2900001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

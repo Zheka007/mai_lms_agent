@@ -1,0 +1,121 @@
+{
+  "courses": [
+    {
+      "id": 9670,
+      "fullname": "Вычислительная гидроаэродинамика",
+      "displayname": "Вычислительная гидроаэродинамика",
+      "shortname": "Вычислительная гидроаэродинамика",
+      "categoryid": 511,
+      "categoryname": "Аспирантура",
+      "sortorder": 2150004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15264,
+          "fullname": "Гладков Сергей Октябринович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9671,
+      "fullname": "Течение газа в соплах и струях",
+      "displayname": "Течение газа в соплах и струях",
+      "shortname": "Течение газа в соплах и струях",
+      "categoryid": 511,
+      "categoryname": "Аспирантура",
+      "sortorder": 2150003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15264,
+          "fullname": "Гладков Сергей Октябринович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15459,
+      "fullname": "Архитектура и технологии в современных микропроцессорах",
+      "displayname": "Архитектура и технологии в современных микропроцессорах",
+      "shortname": "АиТвСМ",
+      "categoryid": 511,
+      "categoryname": "Аспирантура",
+      "sortorder": 2150002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15261,
+          "fullname": "Богданова Софья Борисовна"
+        },
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 15264,
+          "fullname": "Гладков Сергей Октябринович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15460,
+      "fullname": "Руководство аспирантами",
+      "displayname": "Руководство аспирантами",
+      "shortname": "РА311",
+      "categoryid": 511,
+      "categoryname": "Аспирантура",
+      "sortorder": 2150001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15261,
+          "fullname": "Богданова Софья Борисовна"
+        },
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 15264,
+          "fullname": "Гладков Сергей Октябринович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

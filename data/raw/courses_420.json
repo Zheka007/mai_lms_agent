@@ -1,0 +1,387 @@
+{
+  "courses": [
+    {
+      "id": 6153,
+      "fullname": "Информационная поддержка жизненного цикла изделия",
+      "displayname": "Информационная поддержка жизненного цикла изделия",
+      "shortname": "ИПЖЦ_109",
+      "categoryid": 420,
+      "categoryname": "5 курс",
+      "sortorder": 1030015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16253,
+          "fullname": "Костюков Сергей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6156,
+      "fullname": "БЖД",
+      "displayname": "БЖД",
+      "shortname": "БЖД 109",
+      "categoryid": 420,
+      "categoryname": "5 курс",
+      "sortorder": 1030014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "БЖД п.jpg",
+          "filepath": "/",
+          "filesize": 78443,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/223492/course/overviewfiles/%D0%91%D0%96%D0%94%20%D0%BF.jpg",
+          "timemodified": 1584990091,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16268,
+          "fullname": "Скибина Ирина Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6336,
+      "fullname": "Конструирование шасси",
+      "displayname": "Конструирование шасси",
+      "shortname": "КШ",
+      "categoryid": 420,
+      "categoryname": "5 курс",
+      "sortorder": 1030013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6825,
+      "fullname": "Системы механического оборудования",
+      "displayname": "Системы механического оборудования",
+      "shortname": "СМО109",
+      "categoryid": 420,
+      "categoryname": "5 курс",
+      "sortorder": 1030012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16268,
+          "fullname": "Скибина Ирина Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6873,
+      "fullname": "Эффективность авиакомплексов",
+      "displayname": "Эффективность авиакомплексов",
+      "shortname": "ЭК10",
+      "categoryid": 420,
+      "categoryname": "5 курс",
+      "sortorder": 1030011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6875,
+      "fullname": "Системы приборного оборудования",
+      "displayname": "Системы приборного оборудования",
+      "shortname": "спо",
+      "categoryid": 420,
+      "categoryname": "5 курс",
+      "sortorder": 1030010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16251,
+          "fullname": "Ковалева Рита Николаевна"
+        },
+        {
+          "id": 16268,
+          "fullname": "Скибина Ирина Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7112,
+      "fullname": "Конструирование агрегатов планера",
+      "displayname": "Конструирование агрегатов планера",
+      "shortname": "Кап109",
+      "categoryid": 420,
+      "categoryname": "5 курс",
+      "sortorder": 1030009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16264,
+          "fullname": "Пономарев Виктор Федорович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7615,
+      "fullname": "Производственно- конструкторская практика I",
+      "displayname": "Производственно- конструкторская практика I",
+      "shortname": "Пкп1",
+      "categoryid": 420,
+      "categoryname": "5 курс",
+      "sortorder": 1030008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16268,
+          "fullname": "Скибина Ирина Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7872,
+      "fullname": "УИРС, 5 курс",
+      "displayname": "УИРС, 5 курс",
+      "shortname": "УИРС, 5 курс",
+      "categoryid": 420,
+      "categoryname": "5 курс",
+      "sortorder": 1030007,
+      "summary": "5 курс",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16262,
+          "fullname": "Пелипенко Михаил Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10229,
+      "fullname": "Социология",
+      "displayname": "Социология",
+      "shortname": "Со я",
+      "categoryid": 420,
+      "categoryname": "5 курс",
+      "sortorder": 1030006,
+      "summary": "<p></p><p>Дисциплина Социология нацелена на: формирование у будущих специалистов социологического\nмышления, понимания актуальных социальных проблем, источников их возникновения\nи возможных путей их разрешения; обучение студентов выделению, анализу\nсущественных связей и признаков социальных явлений и процессов, систематизации\nи обобщению массивов самого разнообразного материала, сведению отдельных и\nчасто разрозненных фактов и событий в стройную систему достоверных знаний, выявлению\nпричинно-следственных связей между ними, глубинных процессов, определяющих ход\nобщественного развития, его движущие силы и мотивацию; развитие у обучаемых\nспособностей: наиболее своевременно и эффективно реализовать свой:\nпрофессиональный, личностный, творческий потенциал в социальном пространстве и\nвремени; воспитание\nцелостной личности с пониманием гражданственности и патриотизма как преданности\nсвоему Отечеству, стремления своими действиями служить его интересам, в т.ч. и\nзащите национальных интересов России; воспитание нравственности, морали, толерантности.</p>\n\n<p>Общая трудоемкость освоения\nдисциплины составляет 2 зачетных единиц, 72 часов. Программой дисциплины\nпредусмотрены лекционные (18 часов), практические (18 часов) и (36 часов)\nсамостоятельной работы студента. Форма аттестации – зачет.</p><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16266,
+          "fullname": "Рачипа Андрей Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10230,
+      "fullname": "Прикладная экология",
+      "displayname": "Прикладная экология",
+      "shortname": "По эк я",
+      "categoryid": 420,
+      "categoryname": "5 курс",
+      "sortorder": 1030005,
+      "summary": "<p></p><p>Дисциплина Экология нацелена на: формирование у будущих специалистов экологического\nмышления, понимания актуальных экологических проблем, источников их\nвозникновения и возможных путей их разрешения; обучение студентов выделению,\nанализу существенных связей и признаков экологических явлений и процессов, систематизации\nи обобщению массивов самого разнообразного материала, сведению отдельных и\nчасто разрозненных фактов и событий в стройную систему достоверных знаний, выявлению\nпричинно-следственных связей между ними, глубинных процессов, определяющих состояние\nокружающей среды.</p>\n\n<p>Общая трудоемкость освоения\nдисциплины составляет 3 зачетных единиц, 108 часов. Программой дисциплины\nпредусмотрены лекционные (18 часов), практические (18 часов) и (72 часов)\nсамостоятельной работы студента.</p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16266,
+          "fullname": "Рачипа Андрей Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10232,
+      "fullname": "Эксплуатационая технологичность и надёжность",
+      "displayname": "Эксплуатационая технологичность и надёжность",
+      "shortname": "Эк те и на",
+      "categoryid": 420,
+      "categoryname": "5 курс",
+      "sortorder": 1030004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10233,
+      "fullname": "Конструирование детей и узлов",
+      "displayname": "Конструирование детей и узлов",
+      "shortname": "Ко дню и уз",
+      "categoryid": 420,
+      "categoryname": "5 курс",
+      "sortorder": 1030003,
+      "summary": "<p>9 семестр</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10234,
+      "fullname": "Конструирование  систем управления",
+      "displayname": "Конструирование  систем управления",
+      "shortname": "Ко си уп",
+      "categoryid": 420,
+      "categoryname": "5 курс",
+      "sortorder": 1030002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10235,
+      "fullname": "Основы проектирования конструкций самолёте из композиционных материалов",
+      "displayname": "Основы проектирования конструкций самолёте из композиционных материалов",
+      "shortname": "Ос по ко из км",
+      "categoryid": 420,
+      "categoryname": "5 курс",
+      "sortorder": 1030001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

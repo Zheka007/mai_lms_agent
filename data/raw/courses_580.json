@@ -1,0 +1,903 @@
+{
+  "courses": [
+    {
+      "id": 11611,
+      "fullname": "Russian Language (Marchuk) 3",
+      "displayname": "Russian Language (Marchuk) 3",
+      "shortname": "Russian Language (Marchuk) 3",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 16637,
+          "fullname": "Марчук Софья Юрьевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11612,
+      "fullname": "Physical Education (Zhigulskij) 3",
+      "displayname": "Physical Education (Zhigulskij) 3",
+      "shortname": "Physical Education (Zhigulskij) 3",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56513,
+          "fullname": "Жигульский Андрей Викторович"
+        },
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11613,
+      "fullname": "Information support or product life cycle (Gurov)",
+      "displayname": "Information support or product life cycle (Gurov)",
+      "shortname": "Information support or product life cycle (Gurov)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48720,
+          "fullname": "Гуров Виктор Александрович"
+        },
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11614,
+      "fullname": "Dynamics and Flight Control labour practical work (Mbikai)",
+      "displayname": "Dynamics and Flight Control labour practical work (Mbikai)",
+      "shortname": "Dynamics and Flight Control labour practical work (Mbikai)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50413,
+          "fullname": "Иргалеев Ильяс Хусаинович"
+        },
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        },
+        {
+          "id": 33245,
+          "fullname": "Корзун Федор Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11615,
+      "fullname": "Flight Dynamics (Mbikai)",
+      "displayname": "Flight Dynamics (Mbikai)",
+      "shortname": "Flight Dynamics (Mbikai)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50413,
+          "fullname": "Иргалеев Ильяс Хусаинович"
+        },
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11616,
+      "fullname": "Health and Safety (Yuldashev)",
+      "displayname": "Health and Safety (Yuldashev)",
+      "shortname": "Health and Safety (Yuldashev)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15486,
+          "fullname": "Кабанов Алексей Сергеевич"
+        },
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        },
+        {
+          "id": 56317,
+          "fullname": "Юлдашев Аскар Алиаскарович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11617,
+      "fullname": "Economics and organization of industry (Zhuravskij)",
+      "displayname": "Economics and organization of industry (Zhuravskij)",
+      "shortname": "Economics and organization of industry (Zhuravskij)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11618,
+      "fullname": "Structure of Airplanes (Gueresh)",
+      "displayname": "Structure of Airplanes (Gueresh)",
+      "shortname": "Structure of Airplanes (Gueresh)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43351,
+          "fullname": "Гуереш Джахид"
+        },
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11619,
+      "fullname": "Engineering of assemblies and parts (Turbin)",
+      "displayname": "Engineering of assemblies and parts (Turbin)",
+      "shortname": "Engineering of assemblies and parts (Turbin)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 34020,
+          "fullname": "Турбин Николай Васильевич"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11620,
+      "fullname": "Airplanes Production Technology (Golovin)",
+      "displayname": "Airplanes Production Technology (Golovin)",
+      "shortname": "Airplanes Production Technology (Golovin)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11621,
+      "fullname": "Processing Methods, Machines and Tools (Nigmatzyanov)",
+      "displayname": "Processing Methods, Machines and Tools (Nigmatzyanov)",
+      "shortname": "Processing Methods, Machines and Tools (Nigmatzyanov)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11571,
+          "fullname": "Денисов Леонид Владимирович"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        },
+        {
+          "id": 15056,
+          "fullname": "Ляховецкий Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11622,
+      "fullname": "Automation and Regulation of Aircraft Powerplants (Kartovitskij)",
+      "displayname": "Automation and Regulation of Aircraft Powerplants (Kartovitskij)",
+      "shortname": "Automation and Regulation of Aircraft Powerplants (Kartovitskij)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 14977,
+          "fullname": "Картовицкий Лев Леонидович"
+        },
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11623,
+      "fullname": "Theory and Calculation of Impeller Machines of Air-Breather Engines  (Kiktev)",
+      "displayname": "Theory and Calculation of Impeller Machines of Air-Breather Engines  (Kiktev)",
+      "shortname": "Theory and Calculation of Impeller Machines of Air-Breather Engines  (Kiktev)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 14978,
+          "fullname": "Киктев Сергей Игоревич"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11624,
+      "fullname": "Theory and Calculation of Aero Powerplant (Gorbunov)",
+      "displayname": "Theory and Calculation of Aero Powerplant (Gorbunov)",
+      "shortname": "Theory and Calculation of Aero Powerplant (Gorbunov)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18793,
+          "fullname": "Горбунов Артем Александрович"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11625,
+      "fullname": "Dynamics and Strength of Aircraft Powerplant (Davydov)",
+      "displayname": "Dynamics and Strength of Aircraft Powerplant (Davydov)",
+      "shortname": "Dynamics and Strength of Aircraft Powerplant (Davydov)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50713,
+          "fullname": "Давыдов Аркадий Валентинович"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11626,
+      "fullname": "Charts and Arrangements of Aircraft Powerplants (Davydov)",
+      "displayname": "Charts and Arrangements of Aircraft Powerplants (Davydov)",
+      "shortname": "Charts and Arrangements of Aircraft Powerplants (Davydov)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50713,
+          "fullname": "Давыдов Аркадий Валентинович"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11627,
+      "fullname": "Devices and methods of measurement (Busurin)",
+      "displayname": "Devices and methods of measurement (Busurin)",
+      "shortname": "Devices and methods of measurement (Busurin)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15092,
+          "fullname": "Бусурин Владимир Игоревич"
+        },
+        {
+          "id": 15222,
+          "fullname": "Вышков Юрий Дмитриевич"
+        },
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11628,
+      "fullname": "Fundamentals of Modeling Electronic Devices (Kryuchkov)",
+      "displayname": "Fundamentals of Modeling Electronic Devices (Kryuchkov)",
+      "shortname": "Fundamentals of Modeling Electronic Devices (Kryuchkov)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 15193,
+          "fullname": "Крючков Василий Васильевич"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11629,
+      "fullname": "Digital automatic control theory (Kudryavcev)",
+      "displayname": "Digital automatic control theory (Kudryavcev)",
+      "shortname": "Digital automatic control theory (Kudryavcev)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 15107,
+          "fullname": "Кудрявцев Павел Сергеевич"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11630,
+      "fullname": "Computer Technology (Titov)",
+      "displayname": "Computer Technology (Titov)",
+      "shortname": "Computer Technology (Titov)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 15637,
+          "fullname": "Титов Дмитрий Михайлович"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11631,
+      "fullname": "Structural Mechanics and Aircraft Integrity (Dudchenko)",
+      "displayname": "Structural Mechanics and Aircraft Integrity (Dudchenko)",
+      "shortname": "Structural Mechanics and Aircraft Integrity (Dudchenko)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15665,
+          "fullname": "Дудченко Александр Александрович"
+        },
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11632,
+      "fullname": "Fundamentals of Spacecraft Design (Chebakov)",
+      "displayname": "Fundamentals of Spacecraft Design (Chebakov)",
+      "shortname": "Fundamentals of Spacecraft Design (Chebakov)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11633,
+      "fullname": "Fundamentals of Space Systems (Panasenkov)",
+      "displayname": "Fundamentals of Space Systems (Panasenkov)",
+      "shortname": "Fundamentals of Space Systems (Panasenkov)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 15629,
+          "fullname": "Панасенков Валерий Петрович"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11634,
+      "fullname": "Spacecraft Thermal Design (Kurinaya)",
+      "displayname": "Spacecraft Thermal Design (Kurinaya)",
+      "shortname": "Spacecraft Thermal Design (Kurinaya)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 15625,
+          "fullname": "Ненарокомов Алексей Владимирович"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11635,
+      "fullname": "Aircraft Reliability and Efficiency (Nurullaev)",
+      "displayname": "Aircraft Reliability and Efficiency (Nurullaev)",
+      "shortname": "Aircraft Reliability and Efficiency (Nurullaev)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        },
+        {
+          "id": 54286,
+          "fullname": "Хван Александр Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11819,
+      "fullname": "Russian language (Alekseeva I.K.)",
+      "displayname": "Russian language (Alekseeva I.K.)",
+      "shortname": "Russian language (Alekseeva I.K.)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16603,
+          "fullname": "Алексеева Инна Константиновна"
+        },
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11820,
+      "fullname": "Aircraft Production Technology (Gurov)",
+      "displayname": "Aircraft Production Technology (Gurov)",
+      "shortname": "Aircraft Production Technology (Gurov)",
+      "categoryid": 580,
+      "categoryname": "3rd year groups",
+      "sortorder": 430001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48720,
+          "fullname": "Гуров Виктор Александрович"
+        },
+        {
+          "id": 57860,
+          "fullname": "Катькина Анна Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

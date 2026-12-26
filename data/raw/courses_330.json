@@ -1,0 +1,909 @@
+{
+  "courses": [
+    {
+      "id": 3401,
+      "fullname": "Информационно-аналитические системы",
+      "displayname": "Информационно-аналитические системы",
+      "shortname": "ОЭБ",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190021,
+      "summary": "<p>Дисциплина \"<span>Информационно-аналитические системы</span>\".</p>\n<p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15493,
+          "fullname": "Афанасьева Ольга Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4595,
+      "fullname": "Основы менеджмента",
+      "displayname": "Основы менеджмента",
+      "shortname": "Основы менеджмента 315",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15546,
+          "fullname": "Максимовская Ирина Геннадиевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4603,
+      "fullname": "Основы менеджмента",
+      "displayname": "Основы менеджмента",
+      "shortname": "Основы менеджмента 315_1",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15556,
+          "fullname": "Щеулина Татьяна Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4605,
+      "fullname": "Управление НИР",
+      "displayname": "Управление НИР",
+      "shortname": "Современные информационные технологии",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15493,
+          "fullname": "Афанасьева Ольга Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4608,
+      "fullname": "Итоговая аттестационная работа каф 311. Рук. Афанасьева О.А. Профобразование.",
+      "displayname": "Итоговая аттестационная работа каф 311. Рук. Афанасьева О.А. Профобразование.",
+      "shortname": "Экономика эффективности внедрения информационных систем",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15493,
+          "fullname": "Афанасьева Ольга Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4610,
+      "fullname": "Бизнес-консалтинг",
+      "displayname": "Бизнес-консалтинг",
+      "shortname": "Бизнес-консалтинг",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4617,
+      "fullname": "Операционные системы",
+      "displayname": "Операционные системы",
+      "shortname": "Операционные системы",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15528,
+          "fullname": "Бехтин Владимир Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4619,
+      "fullname": "Базы данных",
+      "displayname": "Базы данных",
+      "shortname": "Базы данных 315",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15494,
+          "fullname": "Вдовин Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4622,
+      "fullname": "Метрология, стандартизация и сертификация в инфокоммуникациях",
+      "displayname": "Метрология, стандартизация и сертификация в инфокоммуникациях",
+      "shortname": "Метрология, стандартизация и сертификация в инфокоммуникациях",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64200,
+          "fullname": "Лапушкина Елена Александровна"
+        },
+        {
+          "id": 15552,
+          "fullname": "Сергеева Ирина Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4624,
+      "fullname": "Управление разработкой ИС",
+      "displayname": "Управление разработкой ИС",
+      "shortname": "Управление разработкой ИС",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190029,
+      "summary": "<p></p><p>Курс охватывает круг вопросов, связанных с <a></a>управлением  IT проектами – проектами создания информационных систем, программных  и  информационных продуктов, веб-сайтов и других подобных объектов, включая вопросы построения  функциональной  структуры  системы управления проектами,  применения методов и моделей    управления проектами, в том числе методов  сетевого   планирование и управление (СПУ) ,  применения типовой технологии управления проектами на основе использования   вычислительной техники  и методов СПУ, организации разработки систем в области информационных технологий  в конкретных организационных формах на  специализированных и на  непрофильных предприятиях. Содержание лабораторных работ заключается в разработке  детерминированной и стохастической сетевой  модели IT проектов и их последующей оптимизации, в решении специфической задачи управления стоимостью проектов, в оптимальном отборе проектов для централизованного финансирования.  </p><p><br />\n\n</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15497,
+          "fullname": "Ковалев Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4629,
+      "fullname": "Государственное и муниципальное управление",
+      "displayname": "Государственное и муниципальное управление",
+      "shortname": "Государственное и муниципальное управление",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4631,
+      "fullname": "Веб-технологии",
+      "displayname": "Веб-технологии",
+      "shortname": "Веб-технологии",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190007,
+      "summary": "<p>Содержание\nдисциплины охватывает круг вопросов, связанных с <a></a>интеграцией\nразличных источников информации и различных \nспособов ее представления в локальные и глобальные сети, а также  с умением разрабатывать, открывать и закрывать\nдоступ к обновляемым информационным, диалоговым, справочным ресурсам\nинтернет. В дисциплине рассмотрены вопросы: HTTP - протокол взаимодействия\nбраузера и веб-сервера; Создание HTML-документа, HTML-теги, гиперссылки; Разработка сайта организации; HTTP-методы; Стеки протоколов и другие.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4633,
+      "fullname": "Моделирование информационных процессов",
+      "displayname": "Моделирование информационных процессов",
+      "shortname": "Моделирование информационных процессов",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15550,
+          "fullname": "Рыжко Андрей Леонидович"
+        },
+        {
+          "id": 15531,
+          "fullname": "Ефимова Наталья Сергеевна"
+        },
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4640,
+      "fullname": "Информационный менеджмент",
+      "displayname": "Информационный менеджмент",
+      "shortname": "Информационный менеджмент",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15550,
+          "fullname": "Рыжко Андрей Леонидович"
+        },
+        {
+          "id": 15556,
+          "fullname": "Щеулина Татьяна Валентиновна"
+        },
+        {
+          "id": 65823,
+          "fullname": "Земенков Никита Сергеевич"
+        },
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 56419,
+          "fullname": "Ратникова Елена Александровна"
+        },
+        {
+          "id": 15552,
+          "fullname": "Сергеева Ирина Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4643,
+      "fullname": "Управление рисками в информационной среде",
+      "displayname": "Управление рисками в информационной среде",
+      "shortname": "Управление рисками в информационной среде",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4644,
+      "fullname": "Технология производства программных продуктов и услуг",
+      "displayname": "Технология производства программных продуктов и услуг",
+      "shortname": "Технология производства программных продуктов и услуг",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4646,
+      "fullname": "Интеллектуальные системы",
+      "displayname": "Интеллектуальные системы",
+      "shortname": "Интеллектуальные системы",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190011,
+      "summary": "<p>Содержание\nдисциплины охватывает круг вопросов, связанных с <a></a>вопросами\nоснов инженерии знаний, методами представления знаний, вопросами создания и\nприменения продукционных баз знаний. В дисциплине рассматриваются вопросы: Понятие данных и знаний; Фактуальные и операционные знания; Базы знаний; Определение интеллектуальной  информационной  системы (интеллектуальной системы); Классификация  и архитектура\nинтеллектуальных информационных систем; Декларативная и процедурная формы представления знаний; Байесовский подход (условная вероятность) при обработке неопределенностей в\nпродукционных базах знаний; Понятие экспертной системы; Классы экспертных систем; Технологии создания экспертных систем.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 34488,
+          "fullname": "Антоненков Кирилл Игоревич"
+        },
+        {
+          "id": 15459,
+          "fullname": "Яковлева Маргарита Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4647,
+      "fullname": "Оценка экономической эффективности внедрения информационных систем",
+      "displayname": "Оценка экономической эффективности внедрения информационных систем",
+      "shortname": "Оценка экономической эффективности внедрения информационных систем",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15551,
+          "fullname": "Рыжко Наталия Андреевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4649,
+      "fullname": "Теория систем и системный анализ",
+      "displayname": "Теория систем и системный анализ",
+      "shortname": "Теория систем и системный анализ",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15493,
+          "fullname": "Афанасьева Ольга Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 7130,
+      "fullname": "Экономика отрасли",
+      "displayname": "Экономика отрасли",
+      "shortname": "Экономика отрасли 315",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7131,
+      "fullname": "Эффективность ИТ",
+      "displayname": "Эффективность ИТ",
+      "shortname": "Эффективность ИТ 315",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7132,
+      "fullname": "Экономика информационных систем",
+      "displayname": "Экономика информационных систем",
+      "shortname": "Экономика информационных систем 315",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7133,
+      "fullname": "Инновационный менеджмент",
+      "displayname": "Инновационный менеджмент",
+      "shortname": "Инновационный менеджмент 315",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7135,
+      "fullname": "Проектирование систем управления",
+      "displayname": "Проектирование систем управления",
+      "shortname": "Проектирование систем управления 315",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7136,
+      "fullname": "Надежность, эргономика и качество АСОИУ",
+      "displayname": "Надежность, эргономика и качество АСОИУ",
+      "shortname": "Надежность, эргономика и качество АСОИУ 315",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7137,
+      "fullname": "Исследование систем управления",
+      "displayname": "Исследование систем управления",
+      "shortname": "Исследование систем управления 315",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7212,
+      "fullname": "Автоматизация бухгалтерского учета и аудита",
+      "displayname": "Автоматизация бухгалтерского учета и аудита",
+      "shortname": "Курс: Автоматизация бухгалтерского учета и аудита",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15548,
+          "fullname": "Новиков Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7213,
+      "fullname": "Реинжиниринг бизнес-процессов",
+      "displayname": "Реинжиниринг бизнес-процессов",
+      "shortname": "Реинжиниринг бизнес-процессов",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190024,
+      "summary": "<p>В дисциплине рассмотрены понятие и структура бизнес-процесса, виды бизнес-процессов, сущность процессного подхода к управлению\nорганизацией и условия его применения, организационные формы компаний, основанных на\nуправлении бизнес-процессами, диаграммы структурного анализа. IDEF и DFD  и их применение в  функциональном моделировании бизнес-процессов, комплексный подход к моделированию  бизнес-процессов на основе применения\nметодологии и программного продукта ARIS.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15500,
+          "fullname": "Пятовский Сергей Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7214,
+      "fullname": "Государственное и муниципальное управление",
+      "displayname": "Государственное и муниципальное управление",
+      "shortname": "Курс: Государственное и муниципальное управление",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15554,
+          "fullname": "Ульяшин Владислав Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7297,
+      "fullname": "Теория информационных ресурсов организации",
+      "displayname": "Теория информационных ресурсов организации",
+      "shortname": "ТИРО",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15550,
+          "fullname": "Рыжко Андрей Леонидович"
+        },
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7590,
+      "fullname": "Информационное право",
+      "displayname": "Информационное право",
+      "shortname": "курс: информационное право",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "20180624_220752.jpg",
+          "filepath": "/",
+          "filesize": 5471905,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/315939/course/overviewfiles/20180624_220752.jpg",
+          "timemodified": 1710155970,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15459,
+          "fullname": "Яковлева Маргарита Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 11352,
+      "fullname": "Проектирование АСУ экономическими объектами 08.00.13",
+      "displayname": "Проектирование АСУ экономическими объектами 08.00.13",
+      "shortname": "Проектирование АСУ экономическими объектами 08.00.13",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11353,
+      "fullname": "Теория баз данных 38.03.01",
+      "displayname": "Теория баз данных 38.03.01",
+      "shortname": "Теория баз данных 38.03.01",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11354,
+      "fullname": "Математическое моделирование производственных процессов 08.00.13",
+      "displayname": "Математическое моделирование производственных процессов 08.00.13",
+      "shortname": "Математическое моделирование производственных процессов 08.00.13",
+      "categoryid": 330,
+      "categoryname": "Кафедра 315 «Управление высокотехнологичными предприятиями» ",
+      "sortorder": 2190001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15534,
+          "fullname": "Зенин Артем Игоревич"
+        },
+        {
+          "id": 15550,
+          "fullname": "Рыжко Андрей Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

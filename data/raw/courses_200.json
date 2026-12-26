@@ -1,0 +1,214 @@
+{
+  "courses": [
+    {
+      "id": 3664,
+      "fullname": "109Б \"АВИАСТРОЕНИЕ\" ",
+      "displayname": "109Б \"АВИАСТРОЕНИЕ\" ",
+      "shortname": "109Б \"АВИАСТРОЕНИЕ\" ",
+      "categoryid": 200,
+      "categoryname": "Кафедра 109Б «Проектирование специальных авиационных комплексов (на базе научной организации ОАО «ТАНТК им. Г.М. Бериева»)»",
+      "sortorder": 960007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 45655,
+          "fullname": "Сафоклов Борис Борисович"
+        },
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3665,
+      "fullname": "АВИАСТРОЕНИЕ (магистратура)",
+      "displayname": "АВИАСТРОЕНИЕ (магистратура)",
+      "shortname": "109Б_Магистратура",
+      "categoryid": 200,
+      "categoryname": "Кафедра 109Б «Проектирование специальных авиационных комплексов (на базе научной организации ОАО «ТАНТК им. Г.М. Бериева»)»",
+      "sortorder": 960008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 45655,
+          "fullname": "Сафоклов Борис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6157,
+      "fullname": "Конструирование деталей и узлов",
+      "displayname": "Конструирование деталей и узлов",
+      "shortname": "КДиУ",
+      "categoryid": 200,
+      "categoryname": "Кафедра 109Б «Проектирование специальных авиационных комплексов (на базе научной организации ОАО «ТАНТК им. Г.М. Бериева»)»",
+      "sortorder": 960006,
+      "summary": "<p>8, 9 семестр</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56507,
+          "fullname": "Волкова Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6594,
+      "fullname": "Иностранный язык",
+      "displayname": "Иностранный язык",
+      "shortname": "Инязык",
+      "categoryid": 200,
+      "categoryname": "Кафедра 109Б «Проектирование специальных авиационных комплексов (на базе научной организации ОАО «ТАНТК им. Г.М. Бериева»)»",
+      "sortorder": 960005,
+      "summary": "<p>специалитет</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56506,
+          "fullname": "Банько Ольга Николаевна"
+        },
+        {
+          "id": 56511,
+          "fullname": "Овчаренко Виктория Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6598,
+      "fullname": "Физика",
+      "displayname": "Физика",
+      "shortname": "Фи",
+      "categoryid": 200,
+      "categoryname": "Кафедра 109Б «Проектирование специальных авиационных комплексов (на базе научной организации ОАО «ТАНТК им. Г.М. Бериева»)»",
+      "sortorder": 960004,
+      "summary": "<p>2 семестр</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6599,
+      "fullname": "Детали механизмов и машин",
+      "displayname": "Детали механизмов и машин",
+      "shortname": "ДМиМ",
+      "categoryid": 200,
+      "categoryname": "Кафедра 109Б «Проектирование специальных авиационных комплексов (на базе научной организации ОАО «ТАНТК им. Г.М. Бериева»)»",
+      "sortorder": 960003,
+      "summary": "<p>6 семестр</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16269,
+          "fullname": "Сущенко Андрей Альбертович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6608,
+      "fullname": "Инженерная графика",
+      "displayname": "Инженерная графика",
+      "shortname": "иг",
+      "categoryid": 200,
+      "categoryname": "Кафедра 109Б «Проектирование специальных авиационных комплексов (на базе научной организации ОАО «ТАНТК им. Г.М. Бериева»)»",
+      "sortorder": 960002,
+      "summary": "<p> Дисциплина &lt;Инженерная графика&gt;</p><p>2 семестр</p><p>3 семестр</p><p>4 семестр</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16254,
+          "fullname": "Крымова Инна Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "itk",
+        "self",
+        "manual"
+      ]
+    },
+    {
+      "id": 6754,
+      "fullname": "Сопротивление материалов",
+      "displayname": "Сопротивление материалов",
+      "shortname": "СМ1109",
+      "categoryid": 200,
+      "categoryname": "Кафедра 109Б «Проектирование специальных авиационных комплексов (на базе научной организации ОАО «ТАНТК им. Г.М. Бериева»)»",
+      "sortorder": 960001,
+      "summary": "<p>4 семестр</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16255,
+          "fullname": "Кузьменко Ольга Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

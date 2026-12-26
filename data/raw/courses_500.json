@@ -1,0 +1,66 @@
+{
+  "courses": [
+    {
+      "id": 9037,
+      "fullname": "Поступление в магистратуру - КОНСУЛЬТАЦИЯ",
+      "displayname": "Поступление в магистратуру - КОНСУЛЬТАЦИЯ",
+      "shortname": "ПриклПО",
+      "categoryid": 500,
+      "categoryname": "ФПК курсы",
+      "sortorder": 4000001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13473,
+          "fullname": "Палтиевич Андрей Романович"
+        },
+        {
+          "id": 13454,
+          "fullname": "Соколов Алексей Викторович"
+        },
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 11572,
+          "fullname": "Беспалов Александр Владимирович"
+        },
+        {
+          "id": 63618,
+          "fullname": "Киндюкова Ирина Анатольевна"
+        },
+        {
+          "id": 17196,
+          "fullname": "Конкевич Валентин Юрьевич"
+        },
+        {
+          "id": 9400,
+          "fullname": "Моисеев Виктор Сергеевич"
+        },
+        {
+          "id": 9327,
+          "fullname": "Никитина Елена Владимировна"
+        },
+        {
+          "id": 9525,
+          "fullname": "Серов Михаил Михайлович"
+        },
+        {
+          "id": 17202,
+          "fullname": "Смыков Андрей Федорович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

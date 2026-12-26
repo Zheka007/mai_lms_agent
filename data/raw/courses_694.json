@@ -1,0 +1,1932 @@
+{
+  "courses": [
+    {
+      "id": 14138,
+      "fullname": "Архитектура информационных систем: Курсовая работа",
+      "displayname": "Архитектура информационных систем: Курсовая работа",
+      "shortname": "АИС М 806",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "курсовик.jpg",
+          "filepath": "/",
+          "filesize": 219086,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/920385/course/overviewfiles/%D0%BA%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B8%D0%BA.jpg",
+          "timemodified": 1694168123,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16047,
+          "fullname": "Дзюба Дмитрий Владимирович"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 963,
+          "fullname": "Ненахов Евгений Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14174,
+      "fullname": "Python: Продвинутый уровень",
+      "displayname": "Python: Продвинутый уровень",
+      "shortname": "Python 2 ОМ 806",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350041,
+      "summary": "<p>Курс разработан и реализуется партнером магистерской программы – ПАО \n«Сбербанк». Учебные материалы курса размещены в электронной \nобразовательной среде партнера<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Python.png",
+          "filepath": "/",
+          "filesize": 1905750,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/923651/course/overviewfiles/Python.png",
+          "timemodified": 1694167500,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14175,
+      "fullname": "Базы данных II",
+      "displayname": "Базы данных II",
+      "shortname": "Базы данных ОМ 806",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "БД.png",
+          "filepath": "/",
+          "filesize": 166593,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/923652/course/overviewfiles/%D0%91%D0%94.png",
+          "timemodified": 1694097317,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16043,
+          "fullname": "Гаврилов Евгений Сергеевич"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14176,
+      "fullname": "Системный дизайн (2023)",
+      "displayname": "Системный дизайн (2023)",
+      "shortname": "Архитектура ИС ОМ 806",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "АрхитектураИС.jpg",
+          "filepath": "/",
+          "filesize": 47766,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/923653/course/overviewfiles/%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0%D0%98%D0%A1.jpg",
+          "timemodified": 1694096670,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16047,
+          "fullname": "Дзюба Дмитрий Владимирович"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 963,
+          "fullname": "Ненахов Евгений Валентинович"
+        },
+        {
+          "id": 59998,
+          "fullname": "Кирсанов Григорий Романович"
+        },
+        {
+          "id": 19782,
+          "fullname": "Мазаев Артемий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14177,
+      "fullname": "Теория вероятностей и статистика в машинном обучении",
+      "displayname": "Теория вероятностей и статистика в машинном обучении",
+      "shortname": "Теория вероятностей и статистика ОМ 806",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ТеорВ.jpg",
+          "filepath": "/",
+          "filesize": 42718,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/923654/course/overviewfiles/%D0%A2%D0%B5%D0%BE%D1%80%D0%92.jpg",
+          "timemodified": 1694097993,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 16062,
+          "fullname": "Левинская Мария Александровна"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14178,
+      "fullname": "Развитие когнитивных навыков",
+      "displayname": "Развитие когнитивных навыков",
+      "shortname": "Когнитивные навыки ОМ 806",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350037,
+      "summary": "<p>Курс разработан и реализуется партнером магистерской программы ПАО «Сбербанк». Учебные материалы размещены в электронной образовательной среде партнера</p><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Рисунок1.png",
+          "filepath": "/",
+          "filesize": 832506,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/923655/course/overviewfiles/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA1.png",
+          "timemodified": 1694167101,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14179,
+      "fullname": "Математика для DataScience",
+      "displayname": "Математика для DataScience",
+      "shortname": "Математика для DS ОМ 806",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350035,
+      "summary": "<p>Дисциплина «Математика для Data Science» является базовой для студентов онлайн-магистратуры. Она актуализирует знания студентов в тех областях математики, без которых невозможно проводить анализ данных (в т.ч. анализ больших данных). Онлайн-формат изучения данной дисциплины требует высокой дисциплинированности от студентов, которым необходимо своевременно и в полном объеме выполнять все учебные задания. Еще одно требование – активность при изучении дисциплины. Задавайте вопросы – и правильный ответ придет к вам!<br />Удачи!<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "MathDS.jpg",
+          "filepath": "/",
+          "filesize": 63981,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/923656/course/overviewfiles/MathDS.jpg",
+          "timemodified": 1694096258,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 11521,
+          "fullname": "Романенков Александр Михайлович"
+        },
+        {
+          "id": 59985,
+          "fullname": "Воронцов Данила Артемьевич"
+        },
+        {
+          "id": 59998,
+          "fullname": "Кирсанов Григорий Романович"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 58309,
+          "fullname": "Сидоров Максим Юрьевич"
+        },
+        {
+          "id": 59791,
+          "fullname": "Тихонов Фёдор Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14451,
+      "fullname": "Философия искусственного интеллекта",
+      "displayname": "Философия искусственного интеллекта",
+      "shortname": "Философия искусственного интеллекта",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 16856,
+          "fullname": "Шевцов Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14452,
+      "fullname": "Облачные технологии",
+      "displayname": "Облачные технологии",
+      "shortname": "Облачные технологии-1 курс",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14453,
+      "fullname": "Управление IT-проектами",
+      "displayname": "Управление IT-проектами",
+      "shortname": "Управление IT проектами",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 64226,
+          "fullname": "Бахиркин Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14454,
+      "fullname": "Развитие социальных навыков",
+      "displayname": "Развитие социальных навыков",
+      "shortname": "Развитие социальных навыков",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14455,
+      "fullname": "Мониторинг проектной деятельности",
+      "displayname": "Мониторинг проектной деятельности",
+      "shortname": "Мониторинг ПД",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14456,
+      "fullname": "Машинное обучение",
+      "displayname": "Машинное обучение",
+      "shortname": "Машинное обучение",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "2024-02-20 18.24.36.jpg",
+          "filepath": "/",
+          "filesize": 19388,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/975113/course/overviewfiles/2024-02-20%2018.24.36.jpg",
+          "timemodified": 1708442811,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 59998,
+          "fullname": "Кирсанов Григорий Романович"
+        },
+        {
+          "id": 16062,
+          "fullname": "Левинская Мария Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14457,
+      "fullname": "Проектирование систем машинного обучения",
+      "displayname": "Проектирование систем машинного обучения",
+      "shortname": "Проектирование систем машинного обучения",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Frame 15.png",
+          "filepath": "/",
+          "filesize": 29111,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/975115/course/overviewfiles/Frame%2015.png",
+          "timemodified": 1709107721,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 19782,
+          "fullname": "Мазаев Артемий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14458,
+      "fullname": "Нейронные сети",
+      "displayname": "Нейронные сети",
+      "shortname": "Нейронные сети-онлайн",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 16070,
+          "fullname": "Сошников Дмитрий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14459,
+      "fullname": "Научно-исследовательская работа",
+      "displayname": "Научно-исследовательская работа",
+      "shortname": "НИР(сосред)",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14463,
+      "fullname": "Проектно-технологическая практика (2 семестр, 2024)",
+      "displayname": "Проектно-технологическая практика (2 семестр, 2024)",
+      "shortname": "Проектно-технологическая практика (сосред.)",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "2002.i513.043_cyber brain isometric.jpg",
+          "filepath": "/",
+          "filesize": 3022640,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/975121/course/overviewfiles/2002.i513.043_cyber%20brain%20isometric.jpg",
+          "timemodified": 1713603817,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14844,
+      "fullname": "Предиктивная аналитика",
+      "displayname": "Предиктивная аналитика",
+      "shortname": "Предиктивная аналитика",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 44991,
+          "fullname": "Полей-Добронравова Амелия Вадимовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14846,
+      "fullname": "Нейросетевая обработка текстов и изображений",
+      "displayname": "Нейросетевая обработка текстов и изображений",
+      "shortname": "Нейросетевая обработка текстов и изображений",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "openai.png",
+          "filepath": "/",
+          "filesize": 187101,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1008725/course/overviewfiles/openai.png",
+          "timemodified": 1729252580,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14849,
+      "fullname": "Большие данные и распределенные вычисления",
+      "displayname": "Большие данные и распределенные вычисления",
+      "shortname": "Большие данные и распределенные вычисления",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 963,
+          "fullname": "Ненахов Евгений Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14850,
+      "fullname": "Обеспечение качества ПО",
+      "displayname": "Обеспечение качества ПО",
+      "shortname": "Обеспечение качество ПО",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "digital_satellite.jpg",
+          "filepath": "/",
+          "filesize": 155447,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1008729/course/overviewfiles/digital_satellite.jpg",
+          "timemodified": 1728373039,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 69850,
+          "fullname": "Рыбалко Алексей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14873,
+      "fullname": "Базы данных II (2024)",
+      "displayname": "Базы данных II (2024)",
+      "shortname": "Базы данных II (2024)",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "5de3ea6fa3e02f17cf246d201d8d67cb-1106567224.png",
+          "filepath": "/",
+          "filesize": 142241,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1009845/course/overviewfiles/5de3ea6fa3e02f17cf246d201d8d67cb-1106567224.png",
+          "timemodified": 1726225795,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16043,
+          "fullname": "Гаврилов Евгений Сергеевич"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14874,
+      "fullname": "Теория вероятностей и статистика в машинном обучении (2024)",
+      "displayname": "Теория вероятностей и статистика в машинном обучении (2024)",
+      "shortname": "Теория вероятностей и статистика в машинном обучении (2024)",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "photo_2024-09-13_14-14-31.jpg",
+          "filepath": "/",
+          "filesize": 172950,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1009846/course/overviewfiles/photo_2024-09-13_14-14-31.jpg",
+          "timemodified": 1726226222,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 16062,
+          "fullname": "Левинская Мария Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14875,
+      "fullname": "Системный дизайн (2024)",
+      "displayname": "Системный дизайн (2024)",
+      "shortname": "Системный дизайн (2024)",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16047,
+          "fullname": "Дзюба Дмитрий Владимирович"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14876,
+      "fullname": "Математика для DataScience (2024)",
+      "displayname": "Математика для DataScience (2024)",
+      "shortname": "Математика для DataScience (2024)",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Mathematics-Conference-2018.jpg",
+          "filepath": "/",
+          "filesize": 1675349,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1009848/course/overviewfiles/Mathematics-Conference-2018.jpg",
+          "timemodified": 1728393568,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 11521,
+          "fullname": "Романенков Александр Михайлович"
+        },
+        {
+          "id": 86408,
+          "fullname": "Стречень Анна Борисовна"
+        },
+        {
+          "id": 53437,
+          "fullname": "Федоров Антон Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14877,
+      "fullname": "Практика 2024-2026 (онлайн магистратура)",
+      "displayname": "Практика 2024-2026 (онлайн магистратура)",
+      "shortname": "Практика онлайн магистратура",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 59791,
+          "fullname": "Тихонов Фёдор Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14878,
+      "fullname": "Научно-исследовательская работа (2024)",
+      "displayname": "Научно-исследовательская работа (2024)",
+      "shortname": "Научно-исследовательская работа (2024)",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14879,
+      "fullname": "Иностранный язык в профессиональной деятельности (кафедра И-14)",
+      "displayname": "Иностранный язык в профессиональной деятельности (кафедра И-14)",
+      "shortname": "Иностранный язык в профессиональной деятельности (кафедра И-14)",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 85333,
+          "fullname": "Климов Александр Антонович"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14991,
+      "fullname": "Выпускная квалификационная работа магистра",
+      "displayname": "Выпускная квалификационная работа магистра",
+      "shortname": "ВКР 210М, 211М",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350013,
+      "summary": "<p>В этом курсе все материалы по выпускной квалификационной работы магистра по профилям обучения:</p><p>Машинное обучение и анализ данных (срок обучения 2 года)</p><p>Большие данные и машинное обучение (срок обучения 1 год)</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "chto-budet-esli-ne-projti-zashchitu-diploma.png",
+          "filepath": "/",
+          "filesize": 479917,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1027798/course/overviewfiles/chto-budet-esli-ne-projti-zashchitu-diploma.png",
+          "timemodified": 1744288009,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15048,
+      "fullname": "Глубокое обучение и искусственный интеллект",
+      "displayname": "Глубокое обучение и искусственный интеллект",
+      "shortname": "Глубокое обучение и искусственный интеллект",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 16070,
+          "fullname": "Сошников Дмитрий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15049,
+      "fullname": "Алгоритмы на Python",
+      "displayname": "Алгоритмы на Python",
+      "shortname": "Алгоритмы на Python",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15050,
+      "fullname": "DevOps и MLOps",
+      "displayname": "DevOps и MLOps",
+      "shortname": "DevOps и MLOps",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15051,
+      "fullname": "Генеративные модели и Prompt Engineering",
+      "displayname": "Генеративные модели и Prompt Engineering",
+      "shortname": "Генеративные модели и Prompt Engineering",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15052,
+      "fullname": "Программная инженерия",
+      "displayname": "Программная инженерия",
+      "shortname": "Программная инженерия ( 2 курс)",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15084,
+      "fullname": "Машинное обучение ",
+      "displayname": "Машинное обучение ",
+      "shortname": "Машинное обучение 2025",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15147,
+      "fullname": "Практика 806 каф (поток)",
+      "displayname": "Практика 806 каф (поток)",
+      "shortname": "806п",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15202,
+      "fullname": "Компьютерное зрение (Распознавание образов)",
+      "displayname": "Компьютерное зрение (Распознавание образов)",
+      "shortname": "Компьютерное зрение",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15934,
+          "fullname": "Битюков Юрий Иванович"
+        },
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15265,
+      "fullname": "Выпускная квалификационная работа магистров (2026)",
+      "displayname": "Выпускная квалификационная работа магистров (2026)",
+      "shortname": "ВКР_ОНЛАЙН_26",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ДР1.JPG",
+          "filepath": "/",
+          "filesize": 34534,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1134266/course/overviewfiles/%D0%94%D0%A01.JPG",
+          "timemodified": 1761553264,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15481,
+      "fullname": "Обработка естественноязыковых текстов",
+      "displayname": "Обработка естественноязыковых текстов",
+      "shortname": "NLP2025",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15533,
+      "fullname": "Предиктивная аналитика",
+      "displayname": "Предиктивная аналитика",
+      "shortname": "Предиктивная аналитика 2026",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15644,
+      "fullname": "Пересдачи (программа Машинное обучение и анализ данных)",
+      "displayname": "Пересдачи (программа Машинное обучение и анализ данных)",
+      "shortname": "Пересдачи_MLDA",
+      "categoryid": 694,
+      "categoryname": "Онлайн-магистратура \"Машинное обучение и анализ данных\"",
+      "sortorder": 3350001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

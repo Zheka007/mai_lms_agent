@@ -1,0 +1,584 @@
+{
+  "courses": [
+    {
+      "id": 6324,
+      "fullname": "Научный семинар по авиастроению",
+      "displayname": "Научный семинар по авиастроению",
+      "shortname": "НС по авиастроению",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980021,
+      "summary": "<p>Магистратура</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6593,
+      "fullname": "Иностранный язык 3",
+      "displayname": "Иностранный язык 3",
+      "shortname": "иняз",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980022,
+      "summary": "<p>Магистратура</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56511,
+          "fullname": "Овчаренко Виктория Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6602,
+      "fullname": "Особенности конструкции маневренных самолетов",
+      "displayname": "Особенности конструкции маневренных самолетов",
+      "shortname": "ОКМС",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980023,
+      "summary": "<p>Магистратура</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56510,
+          "fullname": "Крееренко Ольга Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6826,
+      "fullname": "Проектирование конструкции элементов планера из композиционных материалов",
+      "displayname": "Проектирование конструкции элементов планера из композиционных материалов",
+      "shortname": "ПК из КМ",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980020,
+      "summary": "<p>Магистратура</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16268,
+          "fullname": "Скибина Ирина Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6827,
+      "fullname": "Проектирование конструкции элементов планера",
+      "displayname": "Проектирование конструкции элементов планера",
+      "shortname": "ПКП",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980019,
+      "summary": "<p>Магистратура</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56507,
+          "fullname": "Волкова Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6828,
+      "fullname": "Компьютерные технологии в проектировании самолетов",
+      "displayname": "Компьютерные технологии в проектировании самолетов",
+      "shortname": "КТ109",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980018,
+      "summary": "<p>Магистратура</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16268,
+          "fullname": "Скибина Ирина Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6829,
+      "fullname": "Всеобщее управление качеством",
+      "displayname": "Всеобщее управление качеством",
+      "shortname": "вук109",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980017,
+      "summary": "<p>Магистратура</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6830,
+      "fullname": "Проектирование самолетов",
+      "displayname": "Проектирование самолетов",
+      "shortname": "ПС",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980016,
+      "summary": "<p>Магистратура, кафедра 109Б</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16264,
+          "fullname": "Пономарев Виктор Федорович"
+        },
+        {
+          "id": 56507,
+          "fullname": "Волкова Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7301,
+      "fullname": "Научно-исследовательская работа ",
+      "displayname": "Научно-исследовательская работа ",
+      "shortname": "НИРвС109",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980015,
+      "summary": "Магистратура\r\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16266,
+          "fullname": "Рачипа Андрей Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7302,
+      "fullname": "Преддипломная практика  Магистратура",
+      "displayname": "Преддипломная практика  Магистратура",
+      "shortname": "ПП109",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980014,
+      "summary": "Магистратура",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16264,
+          "fullname": "Пономарев Виктор Федорович"
+        },
+        {
+          "id": 16268,
+          "fullname": "Скибина Ирина Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7903,
+      "fullname": "Научно-исследовательска практика",
+      "displayname": "Научно-исследовательска практика",
+      "shortname": "Н-ип109",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16268,
+          "fullname": "Скибина Ирина Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10186,
+      "fullname": "Педагогическая практика",
+      "displayname": "Педагогическая практика",
+      "shortname": "ПП 109",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10205,
+      "fullname": "Иностранный язык в профессиональной деятельности",
+      "displayname": "Иностранный язык в профессиональной деятельности",
+      "shortname": "Ин яз в п д",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56511,
+          "fullname": "Овчаренко Виктория Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10206,
+      "fullname": "Управление проектами",
+      "displayname": "Управление проектами",
+      "shortname": "Управление пр",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980010,
+      "summary": "<p></p><p>Дисциплина Управление проектами нацелена на формирование у студентов: навыков планирования и организации командного\nвзаимодействия в проекте; знаний современных подходов к управлению проектами; навыков\nорганизации коллективной работы; умений организовывать работу коллектива для\nдостижения поставленной цели.</p>\n\nОбщая трудоемкость освоения дисциплины составляет 2 зачетных\nединиц, 72 часов. Программой дисциплины предусмотрены лекционные (18 часов),\nпрактические (16 часов) и (38 часов) самостоятельной работы студента. Форма\nаттестации – дифференцированный зачет (зачет с оценкой).<p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16266,
+          "fullname": "Рачипа Андрей Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10207,
+      "fullname": "Современная философия и методология науки",
+      "displayname": "Современная философия и методология науки",
+      "shortname": "Мы и мн",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10208,
+      "fullname": "Психология и педагогика",
+      "displayname": "Психология и педагогика",
+      "shortname": "Пип",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980008,
+      "summary": "<p></p><p>Дисциплина Психология и педагогика нацелена\nна: формирование у будущих специалистов психолого-педагогического\nмышления, понимания актуальных психологических проблем, источников их\nвозникновения и возможных путей их разрешения; развитие умений анализировать\nпотребности современного общества и находить способы адаптации личности к\nожиданиям общества; развитие навыков групповой работы по анализу и обсуждению\nпроблем профессиональных коллективов, предлагать наиболее эффективные стили\nвзаимодействия; формирование знаний о типах социальных общностей, специфике\nпроизводственного коллектива, видах, структуре и элементах профессиональной\nгруппы, разновидностей социальных взаимодействий в коллективе, основных ролях\nучастников профессиональной группы, условиях и факторах формирования власти,\nхарактеристиках основных стилей управления коллективом, подходах к организации\nработы малых и больших производственных коллективов; развитие умений\nанализировать состояние производственного коллектива, выявлять негативные\nтенденции его развития.</p>\n\nОбщая трудоемкость освоения дисциплины составляет 2 зачетных\nединиц, 72 часов. Программой дисциплины предусмотрены лекционные (18 часов),\nпрактические (16 часов) и (38 часов) самостоятельной работы студента. Форма\nаттестации – зачет.<br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16266,
+          "fullname": "Рачипа Андрей Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10209,
+      "fullname": "Конструкция самолетов",
+      "displayname": "Конструкция самолетов",
+      "shortname": "Кс ов",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16268,
+          "fullname": "Скибина Ирина Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10210,
+      "fullname": "Системы оборудования самолётов",
+      "displayname": "Системы оборудования самолётов",
+      "shortname": "Соб",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980006,
+      "summary": "<p>магистратура</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16251,
+          "fullname": "Ковалева Рита Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10211,
+      "fullname": "Философия и методология науки и техники",
+      "displayname": "Философия и методология науки и техники",
+      "shortname": "Ф и м",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10212,
+      "fullname": "Проектирование конструкции шасси",
+      "displayname": "Проектирование конструкции шасси",
+      "shortname": "Пш",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980004,
+      "summary": "<p>магистратура</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10213,
+      "fullname": "Проектно технологическая практика",
+      "displayname": "Проектно технологическая практика",
+      "shortname": "Пип м",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980003,
+      "summary": "<p><br /></p><p>магистратура</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10770,
+      "fullname": "История развития технических решений в проектировании конструкций самолетов",
+      "displayname": "История развития технических решений в проектировании конструкций самолетов",
+      "shortname": "Ист раз ТР в ПКС",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16268,
+          "fullname": "Скибина Ирина Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10771,
+      "fullname": "Проектно-конструкторская практика",
+      "displayname": "Проектно-конструкторская практика",
+      "shortname": "Пр Ко Пр",
+      "categoryid": 415,
+      "categoryname": "Магистратура",
+      "sortorder": 980001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16268,
+          "fullname": "Скибина Ирина Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

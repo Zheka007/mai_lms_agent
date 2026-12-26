@@ -1,0 +1,364 @@
+{
+  "courses": [
+    {
+      "id": 6108,
+      "fullname": "Бакалавры",
+      "displayname": "Бакалавры",
+      "shortname": "107Б(б)",
+      "categoryid": 198,
+      "categoryname": "Кафедра 107Б «Внешнее проектирование и эффективность авиационных комплексов (на базе научной организации ГНЦ ФГУП «Гос НИИАС»)»",
+      "sortorder": 950007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14854,
+          "fullname": "Топорова Мария Илларионовна"
+        },
+        {
+          "id": 16221,
+          "fullname": "Вавилов Денис Сергеевич"
+        },
+        {
+          "id": 16222,
+          "fullname": "Горлов Валентин Михайлович"
+        },
+        {
+          "id": 16223,
+          "fullname": "Жеребин Александр Михайлович"
+        },
+        {
+          "id": 16224,
+          "fullname": "Журавлев Владимир Николаевич"
+        },
+        {
+          "id": 16225,
+          "fullname": "Журавлев Павел Владимирович"
+        },
+        {
+          "id": 64272,
+          "fullname": "Малафеев Иван Вячеславович"
+        },
+        {
+          "id": 16229,
+          "fullname": "Скрипниченко Юрий Станиславович"
+        },
+        {
+          "id": 16231,
+          "fullname": "Топоров Николай Борисович"
+        },
+        {
+          "id": 16233,
+          "fullname": "Широков Александр Иванович"
+        },
+        {
+          "id": 16234,
+          "fullname": "Шутов Владимир Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 6110,
+      "fullname": "Специалитет",
+      "displayname": "Специалитет",
+      "shortname": "107Б(с)",
+      "categoryid": 198,
+      "categoryname": "Кафедра 107Б «Внешнее проектирование и эффективность авиационных комплексов (на базе научной организации ГНЦ ФГУП «Гос НИИАС»)»",
+      "sortorder": 950006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14854,
+          "fullname": "Топорова Мария Илларионовна"
+        },
+        {
+          "id": 16221,
+          "fullname": "Вавилов Денис Сергеевич"
+        },
+        {
+          "id": 16222,
+          "fullname": "Горлов Валентин Михайлович"
+        },
+        {
+          "id": 16223,
+          "fullname": "Жеребин Александр Михайлович"
+        },
+        {
+          "id": 16224,
+          "fullname": "Журавлев Владимир Николаевич"
+        },
+        {
+          "id": 16225,
+          "fullname": "Журавлев Павел Владимирович"
+        },
+        {
+          "id": 64272,
+          "fullname": "Малафеев Иван Вячеславович"
+        },
+        {
+          "id": 16229,
+          "fullname": "Скрипниченко Юрий Станиславович"
+        },
+        {
+          "id": 16231,
+          "fullname": "Топоров Николай Борисович"
+        },
+        {
+          "id": 16233,
+          "fullname": "Широков Александр Иванович"
+        },
+        {
+          "id": 16234,
+          "fullname": "Шутов Владимир Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 6111,
+      "fullname": "МАГИСТРЫ",
+      "displayname": "МАГИСТРЫ",
+      "shortname": "107Б(М)",
+      "categoryid": 198,
+      "categoryname": "Кафедра 107Б «Внешнее проектирование и эффективность авиационных комплексов (на базе научной организации ГНЦ ФГУП «Гос НИИАС»)»",
+      "sortorder": 950005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14854,
+          "fullname": "Топорова Мария Илларионовна"
+        },
+        {
+          "id": 16221,
+          "fullname": "Вавилов Денис Сергеевич"
+        },
+        {
+          "id": 16222,
+          "fullname": "Горлов Валентин Михайлович"
+        },
+        {
+          "id": 16223,
+          "fullname": "Жеребин Александр Михайлович"
+        },
+        {
+          "id": 16224,
+          "fullname": "Журавлев Владимир Николаевич"
+        },
+        {
+          "id": 16225,
+          "fullname": "Журавлев Павел Владимирович"
+        },
+        {
+          "id": 64272,
+          "fullname": "Малафеев Иван Вячеславович"
+        },
+        {
+          "id": 16229,
+          "fullname": "Скрипниченко Юрий Станиславович"
+        },
+        {
+          "id": 16231,
+          "fullname": "Топоров Николай Борисович"
+        },
+        {
+          "id": 16233,
+          "fullname": "Широков Александр Иванович"
+        },
+        {
+          "id": 16234,
+          "fullname": "Шутов Владимир Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 6244,
+      "fullname": "Старшие курсы",
+      "displayname": "Старшие курсы",
+      "shortname": "107б- старшие курсы",
+      "categoryid": 198,
+      "categoryname": "Кафедра 107Б «Внешнее проектирование и эффективность авиационных комплексов (на базе научной организации ГНЦ ФГУП «Гос НИИАС»)»",
+      "sortorder": 950004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14854,
+          "fullname": "Топорова Мария Илларионовна"
+        },
+        {
+          "id": 16221,
+          "fullname": "Вавилов Денис Сергеевич"
+        },
+        {
+          "id": 15428,
+          "fullname": "Дмитриев Олег Николаевич"
+        },
+        {
+          "id": 16223,
+          "fullname": "Жеребин Александр Михайлович"
+        },
+        {
+          "id": 16224,
+          "fullname": "Журавлев Владимир Николаевич"
+        },
+        {
+          "id": 16225,
+          "fullname": "Журавлев Павел Владимирович"
+        },
+        {
+          "id": 64272,
+          "fullname": "Малафеев Иван Вячеславович"
+        },
+        {
+          "id": 64360,
+          "fullname": "Никифоров Николай Сергеевич"
+        },
+        {
+          "id": 16229,
+          "fullname": "Скрипниченко Юрий Станиславович"
+        },
+        {
+          "id": 16231,
+          "fullname": "Топоров Николай Борисович"
+        },
+        {
+          "id": 16233,
+          "fullname": "Широков Александр Иванович"
+        },
+        {
+          "id": 16234,
+          "fullname": "Шутов Владимир Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 12888,
+      "fullname": "Эффективность авиакомплексов",
+      "displayname": "Эффективность авиакомплексов",
+      "shortname": "ЭА ",
+      "categoryid": 198,
+      "categoryname": "Кафедра 107Б «Внешнее проектирование и эффективность авиационных комплексов (на базе научной организации ГНЦ ФГУП «Гос НИИАС»)»",
+      "sortorder": 950003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14854,
+          "fullname": "Топорова Мария Илларионовна"
+        },
+        {
+          "id": 16233,
+          "fullname": "Широков Александр Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12900,
+      "fullname": "707Б младшие курсы",
+      "displayname": "707Б младшие курсы",
+      "shortname": "МК",
+      "categoryid": 198,
+      "categoryname": "Кафедра 107Б «Внешнее проектирование и эффективность авиационных комплексов (на базе научной организации ГНЦ ФГУП «Гос НИИАС»)»",
+      "sortorder": 950002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14854,
+          "fullname": "Топорова Мария Илларионовна"
+        },
+        {
+          "id": 70137,
+          "fullname": "Комарова Ксения Алексеевна"
+        },
+        {
+          "id": 16231,
+          "fullname": "Топоров Николай Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13018,
+      "fullname": "Введение в АРКТ",
+      "displayname": "Введение в АРКТ",
+      "shortname": "iarct",
+      "categoryid": 198,
+      "categoryname": "Кафедра 107Б «Внешнее проектирование и эффективность авиационных комплексов (на базе научной организации ГНЦ ФГУП «Гос НИИАС»)»",
+      "sortorder": 950001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14854,
+          "fullname": "Топорова Мария Илларионовна"
+        },
+        {
+          "id": 16231,
+          "fullname": "Топоров Николай Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

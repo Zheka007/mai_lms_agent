@@ -1,0 +1,73 @@
+{
+  "courses": [
+    {
+      "id": 10391,
+      "fullname": "Устройство и эксплуатация ЗРС 5 семестр 042600 (офицеры запаса)",
+      "displayname": "Устройство и эксплуатация ЗРС 5 семестр 042600 (офицеры запаса)",
+      "shortname": "Устройство и эксплуатация ЗРС 5 семестр 042600 (офицеры запаса)",
+      "categoryid": 569,
+      "categoryname": "5 семестр",
+      "sortorder": 5450002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56613,
+          "fullname": "Андреев Василий Терентьевич"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 10392,
+      "fullname": "Тактика подразделений ПВО 042600 5 семестр(офицеры запаса)",
+      "displayname": "Тактика подразделений ПВО 042600 5 семестр(офицеры запаса)",
+      "shortname": "Тактика подразделений ПВО 042600 5 семестр(офицеры запаса)",
+      "categoryid": 569,
+      "categoryname": "5 семестр",
+      "sortorder": 5450001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56611,
+          "fullname": "Кабешов Андрей Владимирович"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

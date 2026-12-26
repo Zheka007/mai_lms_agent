@@ -1,0 +1,1698 @@
+{
+  "courses": [
+    {
+      "id": 316,
+      "fullname": "Анализ алгоритмов (3)",
+      "displayname": "Анализ алгоритмов (3)",
+      "shortname": "Ан_ал",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450014,
+      "summary": "Дисциплина \"Анализ алгоритмов\" (3 з.е.): Основы анализа алгоритмов. Основные стратегии алгоритмов. Основные алгоритмы<br />\nобработки информации. Общие вопросы<br />\nсложности алгоритмов. Задачи оптимизации и приближенные алгоритмы. Параллельные<br />\nалгоритмы.<p class=\"MsoNormal\"><b></b></p><p class=\"MsoNormal\"><b></b></p><p class=\"MsoNormal\"><b></b></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 317,
+      "fullname": "Вычислительная математика (2) 1 сем",
+      "displayname": "Вычислительная математика (2) 1 сем",
+      "shortname": "ВМ1С 2 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 16988,
+          "fullname": "Михайлов Игорь Ефимович"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 318,
+      "fullname": "История и методология прикладной математики и информатики   (3)",
+      "displayname": "История и методология прикладной математики и информатики   (3)",
+      "shortname": "И_М пм инф",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450022,
+      "summary": "Дисциплина \"История и методология прикладной<br />\nматематики и информатики\" (3 з.е.): Математические модели. Методология прикладных математических<br />\nисследований. Моделирование в прикладных задачах. ",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 319,
+      "fullname": "Математические основы защиты информации и информационная безопасность ",
+      "displayname": "Математические основы защиты информации и информационная безопасность ",
+      "shortname": "МОЗИиИБ 813",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9395,
+          "fullname": "Каленова Наталья Валерьевна"
+        },
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        },
+        {
+          "id": 11521,
+          "fullname": "Романенков Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 320,
+      "fullname": "Научно-методические и математические основы информационных технологий  (8)",
+      "displayname": "Научно-методические и математические основы информационных технологий  (8)",
+      "shortname": "Ос_инф.т",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        },
+        {
+          "id": 13481,
+          "fullname": "Чернова Татьяна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 321,
+      "fullname": "Объектно-ориентированные технологии (2)",
+      "displayname": "Объектно-ориентированные технологии (2)",
+      "shortname": "ООТ 2 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450034,
+      "summary": "Дисциплина \"ОО-технологии\" (2 з.е.): Разработка иерархии классов большой номенклатуры объектов; разработка<br />\nприложения с иерархией классов на языке Java, C#, C++ или Object Pascal ; разработка<br />\nGUI приложения c применением LCL, WinForms, QT или GTK+; разработка WEB сайта<br />\nна основе объектной модели данных; применение объектных расширений в<br />\nадминистрировании; разработка приложения для взаимодействия с<br />\nдокументо-ориентированной базой данных; построение информационной объектной<br />\nмодели различных бизнес-процессов; разработка приложения на VisSim, Scratch или<br />\nFBD<p class=\"MsoNormal\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 322,
+      "fullname": "Параллельные и распределенные вычисления (2)",
+      "displayname": "Параллельные и распределенные вычисления (2)",
+      "shortname": "П_Р.выч",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450036,
+      "summary": "Дисциплина \"Параллельные и распределенные вычисления\" (2 з.е.): Применение средств компилято-ра для оптимизации программы ; распараллеливание<br />\nстандартного алгоритма средствами OpenMP; распараллеливание стандартного<br />\nалгоритма средствами MPI; распараллеливание стандартного алгоритма средствами<br />\nCUDA, OpenCL или FireStream<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 323,
+      "fullname": "Современные базы данных (3)",
+      "displayname": "Современные базы данных (3)",
+      "shortname": "Совр_бд",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450041,
+      "summary": "Дисциплина \"Современные базы данных\" (3 з.е.): Классификация БД. Анализ и проектирование баз данных. Модели данных. Объектные БД. Иерархические БД. Экспертные системы и искусственный интеллект. Датамайнинг. Защита баз данных.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 324,
+      "fullname": "Современные информационные технологии (6)",
+      "displayname": "Современные информационные технологии (6)",
+      "shortname": "Совр_ит",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450042,
+      "summary": "Дисциплина \"Современные информационные технологии\" (6 з.е.): <span style=\"text-indent:-18pt;\">Возможности средств информационных технологий (ИТ)<br />\nрешения проблем в профессиональной деятельности. </span><span style=\"text-indent:-18pt;\">Технические и программные средства реализации<br />\nинформационных процессов (ИП). </span><span style=\"text-indent:-18pt;\">Компьютерные средства работы с текстовой и графической<br />\nинформацией. </span><span style=\"text-indent:-18pt;\">Средства информационных технологий структурирования и<br />\nорганизации данных. </span><span style=\"text-indent:-18pt;\">Распределенная обработка информации. Организация<br />\nкомпьютерных информационных систем научных и образовательных программ. </span><span style=\"text-indent:-18pt;\">Применение средств сетевых информационных технологий телекоммуникаций в<br />\nобразовании и науке.</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13214,
+          "fullname": "Егорова Евгения Кирилловна"
+        },
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 325,
+      "fullname": "Тензорный анализ и риманова геометрия (2)",
+      "displayname": "Тензорный анализ и риманова геометрия (2)",
+      "shortname": "Тен_ан",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450056,
+      "summary": "Дисциплина \"Тензорный анализ и риманова геометрия\" (2 з.е.): <span style=\"line-height:115%;text-align:center;\">Тензорная<br />\nалгебра. </span><span style=\"line-height:115%;text-align:center;\">Тензорный<br />\nанализ в римановых пространствах. </span><span style=\"line-height:115%;text-align:center;\">Риманова<br />\nгеометрия. </span><span style=\"line-height:115%;text-align:center;\">Геометрия<br />\nМинковского и ее свойства. </span>Пространства постоянной кривизны.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 326,
+      "fullname": "Современные проблемы прикладной математики и информатики (7)",
+      "displayname": "Современные проблемы прикладной математики и информатики (7)",
+      "shortname": "Совр_проб",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450054,
+      "summary": "Дисциплина \"Современные проблемы прикладной математики и информатики\" (7 з.е.): Основные понятия<br />\nквантовой  механики. Необходимые сведения и<br />\nалгебры и дифференциальной  геометрии. Принципы квантовой<br />\nтеории информации. Элементы  квантового компьютинга. <span style=\"text-align:center;\">Базовые сведения по Maple-языку. </span><span style=\"text-align:center;\">Средства<br />\nMaple-языка для работы с данными и структурами. </span>Базовые управляющие<br />\nструктуры  ‘’Maple’’. Элементы программирования<br />\nна  ‘’Maple’’.<p class=\"MsoNormal\" align=\"center\" style=\"text-align:center;\"><span style=\"font-size:11pt;\"> <br /></span><span style=\"font-size:11pt;\"></span></p><p class=\"21\" align=\"center\" style=\"text-align:center;\"><span style=\"font-size:11pt;\"></span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 327,
+      "fullname": "Современные методы хранения и обработки информации (3)",
+      "displayname": "Современные методы хранения и обработки информации (3)",
+      "shortname": "Сов_мет",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450052,
+      "summary": "Дисциплина \"Современные методы хранения и обработки информации\" (3 з.е.): <span style=\"text-align:justify;\">Сферы применения информационных<br />\n     технологий. Файловые системы. Форматы хранения текстовой,<br />\n     графической информации и медиа-файлов. Обработка информации.<br />\n     Формализованная модель обработки информации. Статистическая обработка<br />\n     информации. Нейронные сети. Базы и хранилища данных. Суперкомпьютеры и кластеры. Облачные хранилища.</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 328,
+      "fullname": "Современные компьютерные технологии (2) 1 сем",
+      "displayname": "Современные компьютерные технологии (2) 1 сем",
+      "shortname": "СКТ1С 2 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450047,
+      "summary": "Дисциплина \"Современные компьютерные технологии\" (6 з.е.): Возможности средств<br />\nинформационных технологий (ИТ) решения проблем в профессиональной деятельности;<br />\nтехнические и программные средства реализации информационных процессов (ИП); компьютерные<br />\nсредства работы с текстовой и графической информацией; средства информационных<br />\nтехнологий структурирования и организации данных; распределенная обработка<br />\nинформации. Организация компьютерных информационных систем научных и<br />\nобразовательных программ; применение средств сетевых информационных технологий<br />\nтелекоммуникаций в образовании и науке<p class=\"MsoNormal\" style=\"margin-left:18pt;\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 330,
+      "fullname": "Современные компьютерные сети (4)",
+      "displayname": "Современные компьютерные сети (4)",
+      "shortname": "Совр_кс",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450045,
+      "summary": "Дисциплина \"Современные компьютерные сети\" (4 з.е.): Сравнение различных технологий высокоскоростного доступа к<br />\nданным; построение сети на основе последних стандартов Ethernet; построение<br />\nсети на основе Wi-fi, Bluetooth, Zig-bee; изучение особенностей передачи данных<br />\nв сетях на основе GPRS, EDGE, 3G, LTE; создание виртуального кластера на основе<br />\nобычных компьютеров; настройка сервера потоковой передачи видео и звука;<br />\nнастройка взаимодействия между несколькими виртуальными сетями на<br />\nинтеллектуальных маршрутизаторах; настройка протокола IPSeq и создание сетей с<br />\nпомощью туннелей<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 331,
+      "fullname": "Теория информатики (5)",
+      "displayname": "Теория информатики (5)",
+      "shortname": "Т_инф",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450057,
+      "summary": "Дисциплина \"Теория информатики\" (5 з.е.): Введение. Отражение и информация. Вероятностно-статистические характеристики<br />\nисточников сообщений. Энтропия. Количество информации. Информационные характеристики источников сообщений и<br />\nканалов.Измерительная информация. Информация в системах управления. Информация и энергия.                                                 ",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 332,
+      "fullname": "Введение в численные методы решения задач математической физики  (3)",
+      "displayname": "Введение в численные методы решения задач математической физики  (3)",
+      "shortname": "Вв_чм",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450015,
+      "summary": "Дисциплина \"Введение в численные методы решения задач математической физики\" (3 з.е.): Схема Тихоновав случае линейного операторного<br />\nуравнения. Различные способы её исследования. Общая схема аппроксимации решений линейных<br />\nоператорных уравнений. Условие истокопредставимости. Принцип итеративной регуляризации.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 333,
+      "fullname": "Дополнительные главы прикладной математики (6)",
+      "displayname": "Дополнительные главы прикладной математики (6)",
+      "shortname": "ДГПМ 6 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450019,
+      "summary": "Дисциплина \"Дополнительные главы прикладной математики\" (6 з.е.): Моделирование физических<br />\nпроцессов со свободными границами. Математическое<br />\nмоделирование технологического процесса ионно-лучевого травления. Исследование задач<br />\nматематической физики с помощью теории дифференциальных операторов. Спектр дифференциального<br />\nоператора. Его основные свойства. Построение собственных<br />\nзначений и собственных функций задачи Штурма-Лиувилля. Теоремы разложимости по<br />\nспектру оператора. Задача гашения колебаний<br />\nдля волнового уравнения.<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 334,
+      "fullname": "Математическое моделирование в научных исследованиях (5)",
+      "displayname": "Математическое моделирование в научных исследованиях (5)",
+      "shortname": "Мат_мод",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450027,
+      "summary": "Дисциплина \"Математическое моделирование в научных исследованиях\" (5 з.е.): Основные понятия нелинейного функционального<br />\nанализа. Методы Ньютона <br />\nи Гаусса –Ньютона для операторного уравнения в гильбертовом пространстве<br />\nв регулярном случае. Градиентный метод в регулярном случае. Градиентный метод в нерегулярном случае. Демпфированный метод Ньютона. Схема Тихонова. Схема Тихонова в условиях помех.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1509,
+      "fullname": "Научно-исследовательская работа",
+      "displayname": "Научно-исследовательская работа",
+      "shortname": "НИР М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450031,
+      "summary": "Дисциплина \"Научно-исследовательская работа\": <span style=\"text-align:justify;text-indent:1cm;\">Целью освоения дисциплины (модуля) </span><u style=\"text-align:justify;text-indent:1cm;\">является</u><span style=\"text-align:justify;text-indent:1cm;\"> </span><span style=\"text-align:justify;text-indent:1cm;\">соответствие ФГОС ВПО.</span><span style=\"text-align:justify;text-indent:1cm;\"> </span><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\"></p><span style=\"font-size:12pt;font-family:'times new roman', serif;\">Для достижения поставленной цели при изучении дисциплины решаются<br />\nследующие задачи согласно ФГОС ВПО</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1510,
+      "fullname": "Статистические методы в управления инновациями",
+      "displayname": "Статистические методы в управления инновациями",
+      "shortname": "СМУИ 813",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1511,
+      "fullname": "Практика",
+      "displayname": "Практика",
+      "shortname": "Практика М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450037,
+      "summary": "Дисциплина \"Практика\": <span style=\"text-indent:1cm;\">Изучение<br />\nдисциплины направлено на формирование следующих общекультурных компетенций:</span><a style=\"text-indent:1cm;\"><span class=\"MsoFootnoteReference\"><span class=\"MsoFootnoteReference\"><span style=\"font-size:12pt;font-family:'times new roman', serif;\">[1]</span></span></span></a><p class=\"MsoNormal\" style=\"margin-top:2pt;text-indent:1cm;\"></p><p class=\"MsoNormal\" style=\"margin:0cm 0.5pt 0.0001pt 0cm;text-align:justify;text-indent:0cm;\">1.<span style=\"font-size:7pt;font-family:'times new roman';\"> </span><span style=\"letter-spacing:-0.1pt;\">Владение культурой<br />\nмышления, способности к обобщению, </span><span style=\"letter-spacing:-0.15pt;\">анализу,<br />\nвосприятию информации, постановке цели и выбору путей её </span><span style=\"letter-spacing:-0.05pt;\">достижения;</span></p><p class=\"MsoNormal\" style=\"margin:0cm 0.5pt 0.0001pt 0cm;text-align:justify;text-indent:0cm;\"><span style=\"letter-spacing:-0.15pt;\">2.<span style=\"font-size:7pt;font-family:'times new roman';\"> </span></span><span style=\"letter-spacing:-0.15pt;\">Стремление к<br />\nсаморазвитию, повышению своей квалификации и мастерства к устранению пробелов в<br />\nзнаниях и к обучению на протяжении всей жизни;</span></p><p class=\"MsoNormal\" style=\"margin:0cm 3.35pt 0.0001pt 0cm;text-align:justify;text-indent:0cm;\">3.<span style=\"font-size:7pt;font-family:'times new roman';\"> </span><span style=\"letter-spacing:-0.15pt;\">Готовность к<br />\nпрофессиональному росту, самостоятельно пополнять свои знания, совершенствовать<br />\nумения и навыки, самостоятельно приобретать и применять новые знания, развивать<br />\nкомпетенции;</span></p><p class=\"MsoNormal\" style=\"margin:0cm 3.35pt 0.0001pt 0cm;text-align:justify;text-indent:0cm;\"><span style=\"letter-spacing:-0.15pt;\">4.<span style=\"font-size:7pt;font-family:'times new roman';\"> </span></span><span style=\"letter-spacing:-0.15pt;\">Умение<br />\nиспользовать основные законы естественнонаучных дисциплин в профессиональной<br />\nдеятельности, применению методов математического анализа и моделирования,<br />\nтеоретического и экспериментального исследования;</span></p><p class=\"MsoNormal\" style=\"margin:0cm 3.35pt 0.0001pt 0cm;text-align:justify;text-indent:0cm;\"><span style=\"letter-spacing:-0.15pt;\">5.<span style=\"font-size:7pt;font-family:'times new roman';\"> </span></span><span style=\"letter-spacing:-0.15pt;\">Владение<br />\nосновными методами, способами и средствами получения, хранения, переработки<br />\nинформации, приобретению навыков работы с компьютером как средством управления<br />\nинформацией;</span></p><p class=\"MsoNormal\" style=\"margin:0cm 3.35pt 0.0001pt 0cm;text-align:justify;text-indent:0cm;\"><span style=\"letter-spacing:-0.15pt;\">6.<span style=\"font-size:7pt;font-family:'times new roman';\"> </span></span><span style=\"letter-spacing:-0.15pt;\">Учет<br />\nпоследствий  профессиональных решений и<br />\nдействий с позиции социальной ответственности.</span></p><p class=\"MsoNormal\" style=\"margin:0cm 3.35pt 0.0001pt 0cm;text-align:justify;text-indent:0cm;\"><span style=\"letter-spacing:-0.15pt;\">7.<span style=\"font-size:7pt;font-family:'times new roman';\"> </span></span><span style=\"letter-spacing:-0.15pt;\">Осознание<br />\nсоциальной значимости своей будущей профессии, обладать высокой мотивацией к<br />\nвыполнению профессиональной деятельности; </span></p><p class=\"MsoNormal\" style=\"margin:0cm 3.35pt 0.0001pt 0cm;text-align:justify;text-indent:0cm;\"><span style=\"letter-spacing:-0.15pt;\">8.<span style=\"font-size:7pt;font-family:'times new roman';\"> </span></span><span style=\"letter-spacing:-0.15pt;\">Обладание<br />\nготовностью использовать знания гуманитарных дисциплин в профессиональной<br />\nдеятельности</span></p><p class=\"MsoNormal\" style=\"margin-top:2pt;text-indent:1cm;\">Изучение<br />\nдисциплины направлено на формирование следующих профессиональных компетенций:<span class=\"MsoFootnoteReference\"><a><span class=\"MsoFootnoteReference\"><span style=\"font-size:12pt;font-family:'times new roman', serif;\">[2]</span></span></a></span> в<br />\nсоответствии с КОУП.</p><div><br clear=\"all\" /><hr align=\"left\" size=\"1\" width=\"33%\" /><div id=\"ftn1\"><p class=\"MsoFootnoteText\"><a><span class=\"MsoFootnoteReference\"><span class=\"MsoFootnoteReference\"><span style=\"font-size:10pt;font-family:'times new roman', serif;\">[1]</span></span></span></a> Для технических дисциплин<br />\nможно оставить несколько общекультурных компетенций</p></div><div id=\"ftn2\"><br /></div></div>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1512,
+      "fullname": "Итоговая государственная аттестация (12)",
+      "displayname": "Итоговая государственная аттестация (12)",
+      "shortname": "ИГА М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450023,
+      "summary": "Дисциплина \"Итоговая государственная аттестация\" (12 з.е.): <span style=\"text-align:justify;text-indent:1cm;\">Целью освоения дисциплины (модуля) </span><u style=\"text-align:justify;text-indent:1cm;\">является</u><span style=\"text-align:justify;text-indent:1cm;\"> </span><span style=\"text-align:justify;text-indent:1cm;\">соответствие ФГОС ВПО.</span><span style=\"text-align:justify;text-indent:1cm;\"> </span><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\"></p><span style=\"font-size:12pt;font-family:'times new roman', serif;\">Для достижения поставленной цели при изучении дисциплины решаются<br />\nследующие задачи согласно ФГОС ВПО.</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1546,
+      "fullname": "Математическое моделирование физических процессов(2)",
+      "displayname": "Математическое моделирование физических процессов(2)",
+      "shortname": "ММФП",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450029,
+      "summary": "Дисциплина \"Математическое моделирование физических процессов\"(2 з.е.): Основные математические<br />\nоператоры, используемые в теории поля. Уравнения математической<br />\nмодели электродинамики. Связь полей и потенциалов. Калибровочная инвариантность.<br />\nКалибровка Лоренца. Уравнения для потенциалов и<br />\nих решение в виде запаздывающих потенциалов. Мультипольное разложение<br />\nпотенциалов в статике. Электрический дипольный<br />\nмомент, электрический квадрдипольный момент и их свойства. Математическая модель<br />\nстатического поля. Разложение потенциалов для<br />\nзадач излучения. Условия применимости<br />\nматематической модели для излучающей системы. Энергетические и импульсные<br />\nхарактеристики электромагнитного поля. Математическое моделирование<br />\nдиаграммы направленности электромагнитного излучения. <span style=\"line-height:115%;\">Применение математической модели излучающей системы </span><span style=\"line-height:115%;\">для целей радиосвязи,</span><span style=\"line-height:115%;\"> </span><span style=\"line-height:115%;\">радиолокации и лазерной локации самолетов и космических аппаратов.</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1733,
+      "fullname": "Дополнительные главы высшей математики (4)",
+      "displayname": "Дополнительные главы высшей математики (4)",
+      "shortname": "ДГВМ 4 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450018,
+      "summary": "Дисциплина \"Дополнительные главы высшей математики\" (4 з.е.):Комплексные числа и действия с ними; геометрическое<br />\nпредставление комплексных чисел; стереографическая проекция; метрики в<br />\nпространствах с и с'; топология комплексной плоскости; понятие пути, кривой,<br />\nобласти, границы области; формулировка теоремы Жордана; однозначные и<br />\nмногозначные функции; предел функции комплексного переменного; основные теоремы<br />\nо пределах; непрерывность функции комплексного переменного; основные<br />\nэлементарные функции комплексного переменного и связь между ними; правила<br />\nдифференцирования функции комплексного переменного; производная сложной<br />\nфункции; производная обратной функции; необходимые и до-статочные условия<br />\nдифференцируемости функции во внутренней точке области; аналитическая функция;<br />\nусловия Коши - Римана в полярных координатах; геометрический смысл модуля и<br />\nаргумента производной; понятие о конформном отображении; угол с вершиной в<br />\nбесконечно удаленной точке; гармонические и сопряженные гармонические функции;<br />\nвосстановление аналитической функции комплексного переменного по ее<br />\nдействительной или мнимой части<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1734,
+      "fullname": "Дополнительные главы программирования (6)",
+      "displayname": "Дополнительные главы программирования (6)",
+      "shortname": "ДГП 6 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450020,
+      "summary": "Дисциплина \"Дополнительные главы программирования\" (6 з.е): Заполнение атрибутов локальной сети; Основные понятия<br />\nпрограммирования; ИСПОЛНИТЕЛЬ; Предписания; Вызов предписания; Исключительные<br />\nситуации: отказ, сбой; Пример исполнителя: Резчик металла; Предписания,<br />\nпрограмма; Программирование; Стэк; Описание стека и примеры; Справочные<br />\nсведения о языке программирования FORTRAN 77; Защита ИО программиста; Отладка<br />\nпрограммы вычисления арифметического выражения; Запись-чтение на DVD-RW; Отладка<br />\nпрограммы вычисления арифметического выражения; Программирование программы ПВАВ<br />\n2. 2i i=1-9; Отладка программы 2; Алгоритм; Алгоритм Евклида; Программа расчета<br />\nчисел Фибоначчи; Математические функции в Фортране и Экселе; Версии Фортрана: -<br />\n.FOR .F90 …; Программы, подпрограммы, функции; Копирование справочников на DVD<br />\n4.X GB; Системы программирования. Список в Интернете; Трансляторы систем<br />\nпрограммирования; Программирование<br />\nстандартных функций; Отладка программ стандартных функций Фортрана; БЧА МГУ –<br />\nрешение уравнений; Тестирование БЧАМГУ; Документация на программы БЧА МГУ, ЯВУ <span lang=\"en-us\" xml:lang=\"en-us\">FORTRAN</span> 77; передача управления (<span lang=\"en-us\" xml:lang=\"en-us\">IF</span>(<span lang=\"en-us\" xml:lang=\"en-us\">a</span>)<br />\n <span lang=\"en-us\" xml:lang=\"en-us\">N</span>1,<span lang=\"en-us\" xml:lang=\"en-us\">N</span>2,<span lang=\"en-us\" xml:lang=\"en-us\">N</span>3);<br />\nЦикл <span lang=\"en-us\" xml:lang=\"en-us\">DO</span>; Типы данных <span lang=\"en-us\" xml:lang=\"en-us\">CHARACTER</span><span lang=\"en-us\" xml:lang=\"en-us\"></span><span lang=\"en-us\" xml:lang=\"en-us\">B</span>*5; Распределение памяти;  Массивы; Печать символьной информации; Формат<br />\nА5; Отладка программ нахождения нулей функций<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1735,
+      "fullname": "Математический практикум (3)",
+      "displayname": "Математический практикум (3)",
+      "shortname": "МП 3 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450026,
+      "summary": "Дисциплина \"Математический практикум\" (3 з.е.): Написание программ на языках C и C++; программирование под<br />\nWindows; практика системного программирования под Linux (System V, POSIX); визуальное<br />\nпрограммирование на Qt<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1739,
+      "fullname": "Прикладные компьютерные системы (3)",
+      "displayname": "Прикладные компьютерные системы (3)",
+      "shortname": "ПКС 3 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450038,
+      "summary": "Дисциплина \"Прикладные компьютерные системы\" (3 з.е.): возможности средств<br />\nинформационных технологий (ИТ) решения проблем в профессиональной деятельности;<br />\nтехнические и программные средства реализации информационных процессов (ИП); компьютерные<br />\nсредства работы с текстовой и графической информацией; средства информационных<br />\nтехнологий структурирования и организации данных; распределенная обработка<br />\nинформации; организация компьютерных информационных систем научных и<br />\nобразовательных программ; применение средств сетевых информационных технологий<br />\nтелекоммуникаций в образовании и науке<p class=\"MsoNormal\" style=\"margin-left:18pt;\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1765,
+      "fullname": "Современные компьютерные сети (4) семестр 2",
+      "displayname": "Современные компьютерные сети (4) семестр 2",
+      "shortname": "СКС2С 2 М ПМиИТ_1",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450046,
+      "summary": "<p>Дисциплина \"Современные компьютерные сети\" (4 з.е.): Сравнение различных технологий высокоскоростного доступа к<br /> данным; построение сети на основе последних стандартов Ethernet; построение<br /> сети на основе Wi-fi, Bluetooth, Zig-bee; изучение особенностей передачи данных<br /> в сетях на основе GPRS, EDGE, 3G, LTE; создание виртуального кластера на основе<br /> обычных компьютеров; настройка сервера потоковой передачи видео и звука;<br /> настройка взаимодействия между несколькими виртуальными сетями на<br /> интеллектуальных маршрутизаторах; настройка протокола IPSeq и создание сетей с<br /> помощью туннелей</p>\n<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1784,
+      "fullname": "Вычислительная математика (2) 2 сем",
+      "displayname": "Вычислительная математика (2) 2 сем",
+      "shortname": "ВМ2С 2 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 16988,
+          "fullname": "Михайлов Игорь Ефимович"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1787,
+      "fullname": "Современные компьютерные технологии (2) 2 сем",
+      "displayname": "Современные компьютерные технологии (2) 2 сем",
+      "shortname": "СКТ2С 2 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450048,
+      "summary": "Дисциплина \"Современные компьютерные технологии\" (6 з.е.): Возможности средств<br />\nинформационных технологий (ИТ) решения проблем в профессиональной деятельности;<br />\nтехнические и программные средства реализации информационных процессов (ИП); компьютерные<br />\nсредства работы с текстовой и графической информацией; средства информационных<br />\nтехнологий структурирования и организации данных; распределенная обработка<br />\nинформации. Организация компьютерных информационных систем научных и<br />\nобразовательных программ; применение средств сетевых информационных технологий<br />\nтелекоммуникаций в образовании и науке<p class=\"MsoNormal\" style=\"margin-left:18pt;\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1788,
+      "fullname": "Современные компьютерные технологии (3) 1 сем",
+      "displayname": "Современные компьютерные технологии (3) 1 сем",
+      "shortname": "СКТ1С 3 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450049,
+      "summary": "Дисциплина \"Современные компьютерные технологии\" (6 з.е.):",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1789,
+      "fullname": "Современные компьютерные технологии (3) 2 сем",
+      "displayname": "Современные компьютерные технологии (3) 2 сем",
+      "shortname": "СКТ2С 3 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450050,
+      "summary": "Дисциплина \"Современные компьютерные технологии\" (6 з.е.):",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2424,
+      "fullname": "История и методология информатики (2)",
+      "displayname": "История и методология информатики (2)",
+      "shortname": "ИиМИ 2 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2425,
+      "fullname": "Наукоемкие информационные технологии в аэрокосмической отрасли (3)",
+      "displayname": "Наукоемкие информационные технологии в аэрокосмической отрасли (3)",
+      "shortname": "НИТвАО 3 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2426,
+      "fullname": "Открытые сетевые операционные системы (6)",
+      "displayname": "Открытые сетевые операционные системы (6)",
+      "shortname": "ОСОС 6 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2427,
+      "fullname": "Системный анализ и теория принятия решений (4) ",
+      "displayname": "Системный анализ и теория принятия решений (4) ",
+      "shortname": "САиТПР 4 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2428,
+      "fullname": "Современное сетевое оборудование (6)",
+      "displayname": "Современное сетевое оборудование (6)",
+      "shortname": "ССО 6 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2429,
+      "fullname": "Современные информационные технологии в науке и образовании",
+      "displayname": "Современные информационные технологии в науке и образовании",
+      "shortname": "СИТвНиО М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2481,
+      "fullname": "Современные наукоемкие технологии в аэрокосмической области (6)",
+      "displayname": "Современные наукоемкие технологии в аэрокосмической области (6)",
+      "shortname": "СНТвАО 6 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2482,
+      "fullname": "Техническая электродинамика (4) ",
+      "displayname": "Техническая электродинамика (4) ",
+      "shortname": "ТЭ 4 М ПМиИТ",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13483,
+          "fullname": "Любецкая Светлана Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 5592,
+      "fullname": "Облачные технологии",
+      "displayname": "Облачные технологии",
+      "shortname": "Облачные технологии",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5612,
+      "fullname": "Компьютерная математика",
+      "displayname": "Компьютерная математика",
+      "shortname": "Компьютерная математика М 813",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17001,
+          "fullname": "Эйниев Эльчин Теюб Оглы"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6504,
+      "fullname": "Современные методы разработки программного обеспечения",
+      "displayname": "Современные методы разработки программного обеспечения",
+      "shortname": "СМРПО 813",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6505,
+      "fullname": "Современные информационные технологии на английском языке",
+      "displayname": "Современные информационные технологии на английском языке",
+      "shortname": "СИТАЯ 813",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6509,
+      "fullname": "Математическое моделирование в технике",
+      "displayname": "Математическое моделирование в технике",
+      "shortname": "ММвТ 813",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50530,
+          "fullname": "Завьялов Михаил Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10902,
+      "fullname": "Интеллектуальные системы и технологии",
+      "displayname": "Интеллектуальные системы и технологии",
+      "shortname": "Интеллектуальные системы и технологии Б813",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50488,
+          "fullname": "Филимонов Александр Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10903,
+      "fullname": "Математические методы обеспечения безотказности сложных технических систем",
+      "displayname": "Математические методы обеспечения безотказности сложных технических систем",
+      "shortname": "Математические методы обеспечения безотказности сложных технических систем",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13481,
+          "fullname": "Чернова Татьяна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10904,
+      "fullname": "Математические модели физических явлений",
+      "displayname": "Математические модели физических явлений",
+      "shortname": "Математические модели физических явлений",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16990,
+          "fullname": "Муравей Леонид Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10905,
+      "fullname": "Педагогическая практика",
+      "displayname": "Педагогическая практика",
+      "shortname": "Педагогическая практика М813",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11513,
+      "fullname": "Современные методы вычислительной математики",
+      "displayname": "Современные методы вычислительной математики",
+      "shortname": "Современные методы вычислительной математики",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16988,
+          "fullname": "Михайлов Игорь Ефимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11516,
+      "fullname": "Современные компьютерные сети",
+      "displayname": "Современные компьютерные сети",
+      "shortname": "Современные компьютерные сети 813",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11517,
+      "fullname": "Итоговая гос. аттестация",
+      "displayname": "Итоговая гос. аттестация",
+      "shortname": "Итоговая гос. аттестация",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7,
+          "fullname": "Денисова Ирина Павловна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11518,
+      "fullname": "Компьютерный практикум",
+      "displayname": "Компьютерный практикум",
+      "shortname": "Компьютерный практикум",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7,
+          "fullname": "Денисова Ирина Павловна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11520,
+      "fullname": "Теория сложности алгоритмов",
+      "displayname": "Теория сложности алгоритмов",
+      "shortname": "Теория сложности алгоритмов",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11521,
+          "fullname": "Романенков Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11523,
+      "fullname": "Компьютерная геометрия",
+      "displayname": "Компьютерная геометрия",
+      "shortname": "Компьютерная геометрия",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7,
+          "fullname": "Денисова Ирина Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11526,
+      "fullname": "Профессиональная практика",
+      "displayname": "Профессиональная практика",
+      "shortname": "Профессиональная практика",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7,
+          "fullname": "Денисова Ирина Павловна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11531,
+      "fullname": "Преддипломная практика",
+      "displayname": "Преддипломная практика",
+      "shortname": "Преддипломная практика магистратура",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7,
+          "fullname": "Денисова Ирина Павловна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11532,
+      "fullname": "Научно-исследовательская практика",
+      "displayname": "Научно-исследовательская практика",
+      "shortname": "Научно-исследовательская практика магистратура",
+      "categoryid": 99,
+      "categoryname": "Магистратура",
+      "sortorder": 3450001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7,
+          "fullname": "Денисова Ирина Павловна"
+        },
+        {
+          "id": 11450,
+          "fullname": "Мокряков Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

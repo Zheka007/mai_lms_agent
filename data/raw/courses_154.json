@@ -1,0 +1,209 @@
+{
+  "courses": [
+    {
+      "id": 2478,
+      "fullname": "Преподавание философии в вузе",
+      "displayname": "Преподавание философии в вузе",
+      "shortname": "ПФвВ",
+      "categoryid": 154,
+      "categoryname": "Магистратура",
+      "sortorder": 3660003,
+      "summary": "«Преподавание философии в вузе» <br /><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13499,
+          "fullname": "Петруня Олег Эдуардович"
+        },
+        {
+          "id": 16849,
+          "fullname": "Крянев Юрий Витальевич"
+        },
+        {
+          "id": 16850,
+          "fullname": "Моторина Любовь Евстафьевна"
+        },
+        {
+          "id": 16853,
+          "fullname": "Павлова Татьяна Петровна"
+        },
+        {
+          "id": 17356,
+          "fullname": "Павлова Татьяна Петровна"
+        },
+        {
+          "id": 16855,
+          "fullname": "Цвык Ирина Вячеславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 3308,
+      "fullname": "Философские проблемы информатики",
+      "displayname": "Философские проблемы информатики",
+      "shortname": "ФПИ",
+      "categoryid": 154,
+      "categoryname": "Магистратура",
+      "sortorder": 3660002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "jurcom_ott.jpg",
+          "filepath": "/",
+          "filesize": 520564,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/85308/course/overviewfiles/jurcom_ott.jpg",
+          "timemodified": 1599125767,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13499,
+          "fullname": "Петруня Олег Эдуардович"
+        },
+        {
+          "id": 16855,
+          "fullname": "Цвык Ирина Вячеславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 3310,
+      "fullname": "Философские вопросы естествознания",
+      "displayname": "Философские вопросы естествознания",
+      "shortname": "ФВЕ М 5 ФиСК",
+      "categoryid": 154,
+      "categoryname": "Магистратура",
+      "sortorder": 3660001,
+      "summary": "<p>Философские вопросы естествознания</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3374,
+      "fullname": "Современная философия и методология науки",
+      "displayname": "Современная философия и методология науки",
+      "shortname": "СФиМН",
+      "categoryid": 154,
+      "categoryname": "Магистратура",
+      "sortorder": 3660004,
+      "summary": "<p>Данный учебно-методический кластер охватывает комплекс проблем философии и методологии науки и  призван формировать у студента магистратуры важнейшую универсальную компетенцию (УК-1) - системное мышление.</p>\n<pre class=\"sectionname\"></pre>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "HnvJtsY64jg.jpg",
+          "filepath": "/",
+          "filesize": 130246,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/95682/course/overviewfiles/HnvJtsY64jg.jpg",
+          "timemodified": 1599078648,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9409,
+          "fullname": "Колганов Сергей Витальевич"
+        },
+        {
+          "id": 13499,
+          "fullname": "Петруня Олег Эдуардович"
+        },
+        {
+          "id": 16844,
+          "fullname": "Волкова Нина Петровна"
+        },
+        {
+          "id": 16847,
+          "fullname": "Иванов Михаил Алексеевич"
+        },
+        {
+          "id": 16873,
+          "fullname": "Матыцин Александр Анатольевич"
+        },
+        {
+          "id": 16853,
+          "fullname": "Павлова Татьяна Петровна"
+        },
+        {
+          "id": 16855,
+          "fullname": "Цвык Ирина Вячеславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 3590,
+      "fullname": "Философия и методология науки и техники ",
+      "displayname": "Философия и методология науки и техники ",
+      "shortname": "ФиМНиТ",
+      "categoryid": 154,
+      "categoryname": "Магистратура",
+      "sortorder": 3660005,
+      "summary": "<p>Курс \"Философия и методология науки и техники\" представляет собой интегральную дисциплину, формирующую у слушателей комплекс фундаментальных знаний, умений и навыков (компетенций) для научно-исследовательской, производственно-технологической, организационно-управленческой и педагогической профессиональной деятельности.</p><p>Курс призван формировать у студента магистратуры важнейшую универсальную компетенцию (УК-1), соответствующую способности \"осуществлять критический анализ проблемных ситуаций на основе системного подхода, вырабатывать стратегию действий\".<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "48bd2bec.jpg",
+          "filepath": "/",
+          "filesize": 170441,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/116486/course/overviewfiles/48bd2bec.jpg",
+          "timemodified": 1599078295,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13499,
+          "fullname": "Петруня Олег Эдуардович"
+        },
+        {
+          "id": 16847,
+          "fullname": "Иванов Михаил Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    }
+  ],
+  "warnings": []
+}

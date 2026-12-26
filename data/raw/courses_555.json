@@ -1,0 +1,57 @@
+{
+  "courses": [
+    {
+      "id": 2345,
+      "fullname": "Методы искусственного интеллекта в математическом моделировании информационных систем",
+      "displayname": "Методы искусственного интеллекта в математическом моделировании информационных систем",
+      "shortname": "МИИвММИС",
+      "categoryid": 555,
+      "categoryname": "Аспирантура",
+      "sortorder": 2420002,
+      "summary": "<p>Дисциплина \"Методы искусственного интеллекта в математическом моделировании информационных систем\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56328,
+          "fullname": "Нагибин Сергей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 10803,
+      "fullname": "Математическое моделирование, численные методы и комплексы программ (Фомичев)",
+      "displayname": "Математическое моделирование, численные методы и комплексы программ (Фомичев)",
+      "shortname": "Математическое моделирование, численные методы и комплексы программ",
+      "categoryid": 555,
+      "categoryname": "Аспирантура",
+      "sortorder": 2420001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16767,
+          "fullname": "Фомичев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

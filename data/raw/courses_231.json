@@ -1,0 +1,824 @@
+{
+  "courses": [
+    {
+      "id": 5450,
+      "fullname": "УИРС",
+      "displayname": "УИРС",
+      "shortname": "УИРС(205С)",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5452,
+      "fullname": "УИРС",
+      "displayname": "УИРС",
+      "shortname": "УИРС(405С)",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5455,
+      "fullname": "УИРС",
+      "displayname": "УИРС",
+      "shortname": "УИРС(505С)",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15360,
+          "fullname": "Юдин Василий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5459,
+      "fullname": "УИРС",
+      "displayname": "УИРС",
+      "shortname": "УИРС(305С)",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        },
+        {
+          "id": 15360,
+          "fullname": "Юдин Василий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 7905,
+      "fullname": "ГосЭкзамен",
+      "displayname": "ГосЭкзамен",
+      "shortname": "ГосЭкзамен(405)",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 57450,
+          "fullname": "Бехтин Максим Александрович"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        },
+        {
+          "id": 15298,
+          "fullname": "Куприянов Александр Ильич"
+        },
+        {
+          "id": 57461,
+          "fullname": "Набока Юрий Иванович"
+        },
+        {
+          "id": 43889,
+          "fullname": "Нужнов Михаил Сергеевич"
+        },
+        {
+          "id": 57462,
+          "fullname": "Пестряков Александр Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8022,
+      "fullname": "Прикладные вопросы  статистической обработки сигналов",
+      "displayname": "Прикладные вопросы  статистической обработки сигналов",
+      "shortname": "Прикладные вопросы  статистической обработки сигналов",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8112,
+      "fullname": "Учебная практика II",
+      "displayname": "Учебная практика II",
+      "shortname": "Учебная практика II(205С)",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8113,
+      "fullname": "Производственная практика - 4й курс",
+      "displayname": "Производственная практика - 4й курс",
+      "shortname": "Производственная практика II(405С)",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8114,
+      "fullname": "Научно-исследовательская практика",
+      "displayname": "Научно-исследовательская практика",
+      "shortname": "Научно-исследовательская практика(505С)",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8425,
+      "fullname": "Введение в специальность",
+      "displayname": "Введение в специальность",
+      "shortname": "Введение в специальность(105с)",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15360,
+          "fullname": "Юдин Василий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8589,
+      "fullname": "Компьютерные средства анализа и моделирования",
+      "displayname": "Компьютерные средства анализа и моделирования",
+      "shortname": "Компьютерные средства анализа и моделирования(305С)",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8669,
+      "fullname": "Измерения в телекоммуникационных системах",
+      "displayname": "Измерения в телекоммуникационных системах",
+      "shortname": "Измерения в телекоммуникационных системах(404С, 408С)",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        },
+        {
+          "id": 15354,
+          "fullname": "Кунцевич Вячеслав Альфонсович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10052,
+      "fullname": "Преподавательская 405",
+      "displayname": "Преподавательская 405",
+      "shortname": "Преподавательская 405",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        },
+        {
+          "id": 15349,
+          "fullname": "Голованов Вадим Валентинович"
+        },
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        },
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        },
+        {
+          "id": 15386,
+          "fullname": "Коновальцева Елена Николаевна"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        },
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        },
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        },
+        {
+          "id": 15360,
+          "fullname": "Юдин Василий Николаевич"
+        },
+        {
+          "id": 54254,
+          "fullname": "Гущина Оксана Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10312,
+      "fullname": "Преддипломная практика",
+      "displayname": "Преддипломная практика",
+      "shortname": "Преддипломная практика 405",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        },
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        },
+        {
+          "id": 15360,
+          "fullname": "Юдин Василий Николаевич"
+        },
+        {
+          "id": 15485,
+          "fullname": "Дайнов Михаил Ильич"
+        },
+        {
+          "id": 15471,
+          "fullname": "Малютина Ольга Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 11348,
+      "fullname": "ГЭК-405",
+      "displayname": "ГЭК-405",
+      "shortname": "ГЭК-405",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63504,
+          "fullname": "Анненков Александр Михайлович"
+        },
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        },
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        },
+        {
+          "id": 63506,
+          "fullname": "Покровский Владимир Каллистратович"
+        },
+        {
+          "id": 63505,
+          "fullname": "Суров Евгений Алексеевич"
+        },
+        {
+          "id": 63503,
+          "fullname": "Хлопов Борис Васильевич"
+        },
+        {
+          "id": 15360,
+          "fullname": "Юдин Василий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12186,
+      "fullname": "Введение в специальность (осень 2021/2022)",
+      "displayname": "Введение в специальность (осень 2021/2022)",
+      "shortname": "Введение в спец.",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12188,
+      "fullname": "Измерения в телекоммуникационных системах (осень 2021-2022)",
+      "displayname": "Измерения в телекоммуникационных системах (осень 2021-2022)",
+      "shortname": "Измерения в ТКС",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12190,
+      "fullname": "Компьютерные средства анализа и моделирования (осень 2021/2022)",
+      "displayname": "Компьютерные средства анализа и моделирования (осень 2021/2022)",
+      "shortname": "Комп. средства ан. и мод.",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12195,
+      "fullname": "УИРС (М4О-205С-20)",
+      "displayname": "УИРС (М4О-205С-20)",
+      "shortname": "УИРС-205",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12196,
+      "fullname": "УИРС (М4О-305С-19)",
+      "displayname": "УИРС (М4О-305С-19)",
+      "shortname": "УИРС-305",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12197,
+      "fullname": "УИРС (М4О-405С-18)",
+      "displayname": "УИРС (М4О-405С-18)",
+      "shortname": "УИРС-405",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12198,
+      "fullname": "УИРС (М4О-505С-17)",
+      "displayname": "УИРС (М4О-505С-17)",
+      "shortname": "УИРС-505",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15360,
+          "fullname": "Юдин Василий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12727,
+      "fullname": "Дипломное проектирование (2021/2022)",
+      "displayname": "Дипломное проектирование (2021/2022)",
+      "shortname": "Дипломное проектирование (2021/2022)",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15165,
+      "fullname": "Методы прикладного ИИ (2026/2027, специалисты)",
+      "displayname": "Методы прикладного ИИ (2026/2027, специалисты)",
+      "shortname": "Методы прикладного ИИ (2025/2026, специалисты)",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15281,
+      "fullname": "ВКР 2025/2026",
+      "displayname": "ВКР 2025/2026",
+      "shortname": "ВКР 2025/2026",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        },
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        },
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        },
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15772,
+      "fullname": "Прикладное программирование в радиотехнических задачах",
+      "displayname": "Прикладное программирование в радиотехнических задачах",
+      "shortname": "Прикладное программирование в РТ задачах",
+      "categoryid": 231,
+      "categoryname": "Кафедра 405 «Теоретическая радиотехника»",
+      "sortorder": 2500001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

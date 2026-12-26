@@ -1,0 +1,257 @@
+{
+  "courses": [
+    {
+      "id": 15809,
+      "fullname": "Python: Продвинутый уровень ",
+      "displayname": "Python: Продвинутый уровень ",
+      "shortname": "python_1год_26",
+      "categoryid": 802,
+      "categoryname": "Большие данные и машинное обучение 2026/27",
+      "sortorder": 3400009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 44991,
+          "fullname": "Полей-Добронравова Амелия Вадимовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15810,
+      "fullname": "Математика для DataScience",
+      "displayname": "Математика для DataScience",
+      "shortname": "Математика_1год_26",
+      "categoryid": 802,
+      "categoryname": "Большие данные и машинное обучение 2026/27",
+      "sortorder": 3400008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16020,
+          "fullname": "Пегачкова Елена Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15814,
+      "fullname": "Базы данных: продвинутый уровень ",
+      "displayname": "Базы данных: продвинутый уровень ",
+      "shortname": "БД_1ГОД_26",
+      "categoryid": 802,
+      "categoryname": "Большие данные и машинное обучение 2026/27",
+      "sortorder": 3400007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59985,
+          "fullname": "Воронцов Данила Артемьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15815,
+      "fullname": "Архитектура информационных систем ",
+      "displayname": "Архитектура информационных систем ",
+      "shortname": "АИС_1ГОД_26",
+      "categoryid": 802,
+      "categoryname": "Большие данные и машинное обучение 2026/27",
+      "sortorder": 3400006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16047,
+          "fullname": "Дзюба Дмитрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15816,
+      "fullname": "Гибкие методологии разработки",
+      "displayname": "Гибкие методологии разработки",
+      "shortname": "ГИБМЕТ_1ГОД_26",
+      "categoryid": 802,
+      "categoryname": "Большие данные и машинное обучение 2026/27",
+      "sortorder": 3400005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57153,
+          "fullname": "Архипов Константин Евгеньевич"
+        },
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15817,
+      "fullname": "Продуктовый дизайн и прототипирование AI-продуктов ",
+      "displayname": "Продуктовый дизайн и прототипирование AI-продуктов ",
+      "shortname": "AI_1ГОД_26",
+      "categoryid": 802,
+      "categoryname": "Большие данные и машинное обучение 2026/27",
+      "sortorder": 3400004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15818,
+      "fullname": "Научно-исследовательская работа и ВКР",
+      "displayname": "Научно-исследовательская работа и ВКР",
+      "shortname": "НИР_ВКР_1ГОД_26",
+      "categoryid": 802,
+      "categoryname": "Большие данные и машинное обучение 2026/27",
+      "sortorder": 3400003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 86408,
+          "fullname": "Стречень Анна Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15853,
+      "fullname": "Машинное обучение",
+      "displayname": "Машинное обучение",
+      "shortname": "ML",
+      "categoryid": 802,
+      "categoryname": "Большие данные и машинное обучение 2026/27",
+      "sortorder": 3400002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15875,
+      "fullname": "Машинное обучение (базовый курс)",
+      "displayname": "Машинное обучение (базовый курс)",
+      "shortname": "ml-base",
+      "categoryid": 802,
+      "categoryname": "Большие данные и машинное обучение 2026/27",
+      "sortorder": 3400001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16070,
+          "fullname": "Сошников Дмитрий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,117 @@
+{
+  "courses": [
+    {
+      "id": 14159,
+      "fullname": "Управление рисками",
+      "displayname": "Управление рисками",
+      "shortname": "Управление рисками ППП",
+      "categoryid": 693,
+      "categoryname": "Обоснование решений в бизнес-анализе",
+      "sortorder": 6020004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15166,
+          "fullname": "Мурсенков Павел Александрович"
+        },
+        {
+          "id": 15556,
+          "fullname": "Щеулина Татьяна Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14160,
+      "fullname": "Бизнес-аналитика",
+      "displayname": "Бизнес-аналитика",
+      "shortname": "Бизнес-аналитика ППП",
+      "categoryid": 693,
+      "categoryname": "Обоснование решений в бизнес-анализе",
+      "sortorder": 6020003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        },
+        {
+          "id": 15548,
+          "fullname": "Новиков Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14752,
+      "fullname": "Проектирование бизнес-процессов",
+      "displayname": "Проектирование бизнес-процессов",
+      "shortname": "ПБП",
+      "categoryid": 693,
+      "categoryname": "Обоснование решений в бизнес-анализе",
+      "sortorder": 6020002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15008,
+      "fullname": "Выпускные квалификационные работы",
+      "displayname": "Выпускные квалификационные работы",
+      "shortname": "ВКР ДПО",
+      "categoryid": 693,
+      "categoryname": "Обоснование решений в бизнес-анализе",
+      "sortorder": 6020001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15542,
+          "fullname": "Кругляева Екатерина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

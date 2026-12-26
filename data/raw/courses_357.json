@@ -1,0 +1,50 @@
+{
+  "courses": [
+    {
+      "id": 13522,
+      "fullname": "ВКР. Технический",
+      "displayname": "ВКР. Технический",
+      "shortname": "ВКРБ/ВКРМ",
+      "categoryid": 357,
+      "categoryname": "Кафедра 319 «Системы интеллектуального мониторинга»",
+      "sortorder": 2390002,
+      "summary": "<p>Технический курс для содержания актуальных сведений по проведурам подготовки и защиты ВКР бакалавров и магистров.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13852,
+      "fullname": "Системы интеллектуального управления",
+      "displayname": "Системы интеллектуального управления",
+      "shortname": "Системы интеллектуального управления 319",
+      "categoryid": 357,
+      "categoryname": "Кафедра 319 «Системы интеллектуального мониторинга»",
+      "sortorder": 2390001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56328,
+          "fullname": "Нагибин Сергей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

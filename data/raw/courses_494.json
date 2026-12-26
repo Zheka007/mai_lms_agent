@@ -1,0 +1,45 @@
+{
+  "courses": [
+    {
+      "id": 8954,
+      "fullname": "Планирование эксперимента и обработка данных",
+      "displayname": "Планирование эксперимента и обработка данных",
+      "shortname": "Планирование эксперимента и обработка данных",
+      "categoryid": 494,
+      "categoryname": "Аспирантура",
+      "sortorder": 2020002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11914,
+      "fullname": "Математические методы обработки результатов измерений",
+      "displayname": "Математические методы обработки результатов измерений",
+      "shortname": "Курс - ММОИЗ",
+      "categoryid": 494,
+      "categoryname": "Аспирантура",
+      "sortorder": 2020001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

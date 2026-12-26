@@ -1,0 +1,332 @@
+{
+  "courses": [
+    {
+      "id": 7916,
+      "fullname": "Ознакомительная практика II",
+      "displayname": "Ознакомительная практика II",
+      "shortname": "Практика по ИТ",
+      "categoryid": 629,
+      "categoryname": "Практическая подготовка",
+      "sortorder": 5110009,
+      "summary": "<b>Площадка:</b> филиал \"Взлет\" МАИ <br />\n<b>Кафедра:</b> А31<br />\n<b>Преподаватель:</b> Жиделев А.В.<br />\n<b>Группы:</b> АО-201С-24, АО-202С-24",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48514,
+          "fullname": "Жиделев Андрей Викторович"
+        },
+        {
+          "id": 16478,
+          "fullname": "Окунева Татьяна Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8076,
+      "fullname": "Технологическая практика",
+      "displayname": "Технологическая практика",
+      "shortname": "ТП(Саакова К.М.)",
+      "categoryid": 629,
+      "categoryname": "Практическая подготовка",
+      "sortorder": 5110008,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Саакова Каринэ Манвеловна<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16478,
+          "fullname": "Окунева Татьяна Дмитриевна"
+        },
+        {
+          "id": 56458,
+          "fullname": "Саакова Каринэ Манвеловна"
+        },
+        {
+          "id": 16455,
+          "fullname": "Харитонов Владимир Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8085,
+      "fullname": "Производственная практика I",
+      "displayname": "Производственная практика I",
+      "shortname": "ПрП I (Канышев А.В.)",
+      "categoryid": 629,
+      "categoryname": "Практическая подготовка",
+      "sortorder": 5110007,
+      "summary": "<p><b></b><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Балык Олег Алексеевич<br /></p><p><b>Преподаватель:</b> Канышев Алексей Васильевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16447,
+          "fullname": "Николаев Сергей Владимирович"
+        },
+        {
+          "id": 16478,
+          "fullname": "Окунева Татьяна Дмитриевна"
+        },
+        {
+          "id": 56309,
+          "fullname": "Пенчученко Виктор Владимирович"
+        },
+        {
+          "id": 16454,
+          "fullname": "Торопов Владимир Александрович"
+        },
+        {
+          "id": 16455,
+          "fullname": "Харитонов Владимир Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8087,
+      "fullname": "Производственная практика II и научно-исследовательская работа",
+      "displayname": "Производственная практика II и научно-исследовательская работа",
+      "shortname": "Пр и НИР(Канышев А.В.)",
+      "categoryid": 629,
+      "categoryname": "Практическая подготовка",
+      "sortorder": 5110006,
+      "summary": "<p></p><p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Николаев Сергей Владимирович<br /></p><p><b>Преподаватель:</b> Николаев Сергей Владимирович</p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16447,
+          "fullname": "Николаев Сергей Владимирович"
+        },
+        {
+          "id": 16478,
+          "fullname": "Окунева Татьяна Дмитриевна"
+        },
+        {
+          "id": 56309,
+          "fullname": "Пенчученко Виктор Владимирович"
+        },
+        {
+          "id": 16454,
+          "fullname": "Торопов Владимир Александрович"
+        },
+        {
+          "id": 16455,
+          "fullname": "Харитонов Владимир Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8088,
+      "fullname": "Научно-производственная практика",
+      "displayname": "Научно-производственная практика",
+      "shortname": "НИП (Нестеров, Гетманцев)",
+      "categoryid": 629,
+      "categoryname": "Практическая подготовка",
+      "sortorder": 5110005,
+      "summary": "<p></p><p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А21<br /><b>Преподаватель:</b> Нестеров Сергей Васильевич </p><p><b>Преподаватель:</b> Гетманцев Алексей Юрьевич</p><br /><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Фото6.jpg",
+          "filepath": "/",
+          "filesize": 519024,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/431402/course/overviewfiles/%D0%A4%D0%BE%D1%82%D0%BE6.jpg",
+          "timemodified": 1653151224,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16460,
+          "fullname": "Быков Александр Владимирович"
+        },
+        {
+          "id": 50531,
+          "fullname": "Гетманцев Алексей Юрьевич"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 16478,
+          "fullname": "Окунева Татьяна Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12091,
+      "fullname": "Ознакомительная практика I",
+      "displayname": "Ознакомительная практика I",
+      "shortname": "ОзПрI",
+      "categoryid": 629,
+      "categoryname": "Практическая подготовка",
+      "sortorder": 5110004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16477,
+          "fullname": "Морозова Наталия Владимировна"
+        },
+        {
+          "id": 16478,
+          "fullname": "Окунева Татьяна Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13424,
+      "fullname": "Преддипломная практика_ИАТ",
+      "displayname": "Преддипломная практика_ИАТ",
+      "shortname": "ПрПрак(исп)",
+      "categoryid": 629,
+      "categoryname": "Практическая подготовка",
+      "sortorder": 5110003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48514,
+          "fullname": "Жиделев Андрей Викторович"
+        },
+        {
+          "id": 16447,
+          "fullname": "Николаев Сергей Владимирович"
+        },
+        {
+          "id": 16478,
+          "fullname": "Окунева Татьяна Дмитриевна"
+        },
+        {
+          "id": 56309,
+          "fullname": "Пенчученко Виктор Владимирович"
+        },
+        {
+          "id": 16454,
+          "fullname": "Торопов Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13425,
+      "fullname": "Преддипломная практика",
+      "displayname": "Преддипломная практика",
+      "shortname": "ПрПрак(рад)",
+      "categoryid": 629,
+      "categoryname": "Практическая подготовка",
+      "sortorder": 5110002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Фото7.jpg",
+          "filepath": "/",
+          "filesize": 350629,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/745160/course/overviewfiles/%D0%A4%D0%BE%D1%82%D0%BE7.jpg",
+          "timemodified": 1653151291,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        },
+        {
+          "id": 16478,
+          "fullname": "Окунева Татьяна Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15555,
+      "fullname": "Проектная практика ",
+      "displayname": "Проектная практика ",
+      "shortname": "Проек.практика (Быков)",
+      "categoryid": 629,
+      "categoryname": "Практическая подготовка",
+      "sortorder": 5110001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16460,
+          "fullname": "Быков Александр Владимирович"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

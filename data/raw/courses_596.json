@@ -1,0 +1,257 @@
+{
+  "courses": [
+    {
+      "id": 8366,
+      "fullname": "Теоретическая механика (М1О-13БВ,14БВ)",
+      "displayname": "Теоретическая механика (М1О-13БВ,14БВ)",
+      "shortname": "ТМ 1ф 13бв_14бв",
+      "categoryid": 596,
+      "categoryname": "1 институт, 2 и 3 семестр (двухсеместровые курсы)",
+      "sortorder": 3310008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8451,
+      "fullname": "Теоретическая механика (иностранные студенты, на русском языке)",
+      "displayname": "Теоретическая механика (иностранные студенты, на русском языке)",
+      "shortname": "ТМ Чуркина 1",
+      "categoryid": 596,
+      "categoryname": "1 институт, 2 и 3 семестр (двухсеместровые курсы)",
+      "sortorder": 3310002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15916,
+          "fullname": "Перепелкин Вадим Владимирович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15926,
+          "fullname": "Чеховская Татьяна Николаевна"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8452,
+      "fullname": "Теоретическая механика (М1О-31БВ-33БВ, М1О-14БВ)",
+      "displayname": "Теоретическая механика (М1О-31БВ-33БВ, М1О-14БВ)",
+      "shortname": "ф1_31_34бв_тм",
+      "categoryid": 596,
+      "categoryname": "1 институт, 2 и 3 семестр (двухсеместровые курсы)",
+      "sortorder": 3310007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 44653,
+          "fullname": "Дорофеев Сергей Валерьевич"
+        },
+        {
+          "id": 15910,
+          "fullname": "Зародов Владимир Константинович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8453,
+      "fullname": "Теоретическая механика (МУО-01БВ)",
+      "displayname": "Теоретическая механика (МУО-01БВ)",
+      "shortname": "ТМ Чуркина 3",
+      "categoryid": 596,
+      "categoryname": "1 институт, 2 и 3 семестр (двухсеместровые курсы)",
+      "sortorder": 3310006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8913,
+      "fullname": "Теоретическая механика (М1О-110Б-21, М1О-112Б-21, М9О-101Б-21,М1О-210Б-20, М1О-212Б-20, М9О-201Б-20)",
+      "displayname": "Теоретическая механика (М1О-110Б-21, М1О-112Б-21, М9О-101Б-21,М1О-210Б-20, М1О-212Б-20, М9О-201Б-20)",
+      "shortname": "ТМ 1_9фак 1о_10_12 9о_01",
+      "categoryid": 596,
+      "categoryname": "1 институт, 2 и 3 семестр (двухсеместровые курсы)",
+      "sortorder": 3310004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15910,
+          "fullname": "Зародов Владимир Константинович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10303,
+      "fullname": "Теоретическая механика (М1О-04Б,06Б,09Б,10Б,11Б,12Б,15Бки)",
+      "displayname": "Теоретическая механика (М1О-04Б,06Б,09Б,10Б,11Б,12Б,15Бки)",
+      "shortname": "ТМ 1фак бак 6_9_11",
+      "categoryid": 596,
+      "categoryname": "1 институт, 2 и 3 семестр (двухсеместровые курсы)",
+      "sortorder": 3310003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 12057,
+      "fullname": "Теоретическая механика (1О-05С,07С,08С)",
+      "displayname": "Теоретическая механика (1О-05С,07С,08С)",
+      "shortname": "ТМ_1ф_спец57",
+      "categoryid": 596,
+      "categoryname": "1 институт, 2 и 3 семестр (двухсеместровые курсы)",
+      "sortorder": 3310005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15910,
+          "fullname": "Зародов Владимир Константинович"
+        },
+        {
+          "id": 77949,
+          "fullname": "Матухина Олеся Владимировна"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14756,
+      "fullname": "Теоретическая механика (М1О-14БВ,34БВ-38БВ-25)",
+      "displayname": "Теоретическая механика (М1О-14БВ,34БВ-38БВ-25)",
+      "shortname": "ф1_35_38бв_тм",
+      "categoryid": 596,
+      "categoryname": "1 институт, 2 и 3 семестр (двухсеместровые курсы)",
+      "sortorder": 3310001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 26310,
+          "fullname": "Молотков Андрей Андреевич"
+        },
+        {
+          "id": 15919,
+          "fullname": "Савин Александр Александрович"
+        },
+        {
+          "id": 15926,
+          "fullname": "Чеховская Татьяна Николаевна"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

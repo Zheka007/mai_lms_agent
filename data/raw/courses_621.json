@@ -1,0 +1,47 @@
+{
+  "courses": [
+    {
+      "id": 12989,
+      "fullname": "Методический совет Института №3",
+      "displayname": "Методический совет Института №3",
+      "shortname": "Методический совет Института №3",
+      "categoryid": 621,
+      "categoryname": "Методический совет Института №3",
+      "sortorder": 2440001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14841,
+          "fullname": "Корнеенкова Анна Викторовна"
+        },
+        {
+          "id": 10997,
+          "fullname": "Костыкова Ольга Сергеевна"
+        },
+        {
+          "id": 15196,
+          "fullname": "Следков Юрий Германович"
+        },
+        {
+          "id": 26,
+          "fullname": "Хорошко Леонид Леонидович"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

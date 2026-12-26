@@ -1,0 +1,113 @@
+{
+  "courses": [
+    {
+      "id": 15788,
+      "fullname": "Системная инженерия (сетевая)",
+      "displayname": "Системная инженерия (сетевая)",
+      "shortname": "Системная инженерия (сетевая)",
+      "categoryid": 800,
+      "categoryname": "Комплексное проектирование и технология производства авиационной техники нового поколения",
+      "sortorder": 780004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15789,
+      "fullname": "Научный семинар по авиастроению (сетевая)",
+      "displayname": "Научный семинар по авиастроению (сетевая)",
+      "shortname": "Научный семинар по авиастроению (сетевая)",
+      "categoryid": 800,
+      "categoryname": "Комплексное проектирование и технология производства авиационной техники нового поколения",
+      "sortorder": 780003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        },
+        {
+          "id": 14916,
+          "fullname": "Бехметьев Вячеслав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15790,
+      "fullname": "Инженерный анализ в проектировании ЛА (сетевая)",
+      "displayname": "Инженерный анализ в проектировании ЛА (сетевая)",
+      "shortname": "Инженерный анализ в проектировании ЛА (сетевая)",
+      "categoryid": 800,
+      "categoryname": "Комплексное проектирование и технология производства авиационной техники нового поколения",
+      "sortorder": 780002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15791,
+      "fullname": "Расчет конструкции на прочность и топологическая оптимизация (сетевая)",
+      "displayname": "Расчет конструкции на прочность и топологическая оптимизация (сетевая)",
+      "shortname": "Расчет конструкции на прочность и топологическая оптимизация (сетевая)",
+      "categoryid": 800,
+      "categoryname": "Комплексное проектирование и технология производства авиационной техники нового поколения",
+      "sortorder": 780001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

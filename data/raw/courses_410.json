@@ -1,0 +1,713 @@
+{
+  "courses": [
+    {
+      "id": 135,
+      "fullname": "Современные проблемы авиационной науки, техники и технологии (3)",
+      "displayname": "Современные проблемы авиационной науки, техники и технологии (3)",
+      "shortname": "СПАНТиТ 3 М ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420004,
+      "summary": "Дисциплина \"Современные проблемы авиационной науки, техники и технологии\" (3 з.е.): общие сведения; современное состояние  авиационной и ракетно-космической науки,<br />\nтехники,  технологий; тенденции развития<br />\nавиационной и ракетно-космической науки, техники,  технологий.<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 139,
+      "fullname": "Технология монтажа и испытаний бортовых систем (4)",
+      "displayname": "Технология монтажа и испытаний бортовых систем (4)",
+      "shortname": "ТМиИБС 4 М ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420003,
+      "summary": "Дисциплина \"Технология монтажа и испытаний бортовых систем\" (4 з.е.): обеспечение взаимозаменяемости бортовых систем по<br />\nгеометрическим и физическим параметрам; разработка технологических процессов<br />\nмонтажа, контроля и испытаний бортовых систем (БС).",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 140,
+      "fullname": "Проектирование сборочных приспособлений (7)",
+      "displayname": "Проектирование сборочных приспособлений (7)",
+      "shortname": "ПТПСиСП 7 М ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420002,
+      "summary": "Дисциплина \"Проектирование сборочных приспособлений\" (7 з.е.): элементы сборочного приспособления; монтаж сборочного<br />\nприспособления; проектирование технологических процессов сборки",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 141,
+      "fullname": "Системы автоматизированного проектирования ракетно-космической техники (4)",
+      "displayname": "Системы автоматизированного проектирования ракетно-космической техники (4)",
+      "shortname": "САПРКТ 4 М ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420001,
+      "summary": "Дисциплина \"Системы автоматизированного проектирования ракетно-космической техники\" (4 з.е.): математические основы САПР; конструкторские САПР; технологические<br />\nСАПР<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 240,
+      "fullname": "Введение в ракетно-космическую технику (3)",
+      "displayname": "Введение в ракетно-космическую технику (3)",
+      "shortname": "ВвРКТ 3 Б ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420015,
+      "summary": "Дисциплина \"Введение в ракетно-космическую технику\" (3 з.е.): общие принципы построения РКК, основы динамики полета ракет<br />\nи космических аппаратов, ракета как основной элемент РКК, принципы построения<br />\nназемного оборудования РКК<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 247,
+      "fullname": "Компьютерная графика (5)",
+      "displayname": "Компьютерная графика (5)",
+      "shortname": "КГ 5 Б ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420024,
+      "summary": "Дисциплина \"Компьютерная графика\" (5 з.е.): математические основы машинной графике; аппаратные средства<br />\nкомпьютерной графики; основы растровой <br />\nграфики; основы построения реалистических изображений",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1050,
+      "fullname": "Математическое моделирование (5)",
+      "displayname": "Математическое моделирование (5)",
+      "shortname": "ММ 5 Б ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420019,
+      "summary": "<p>Дисциплина \"Математическое моделирование\" (5 з.е.): введение в математическое моделирование; стохастическое<br /> моделирование; детерминированное моделирование; оптимизация моделей</p>\n<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1378846800,
+      "enddate": 0,
+      "maxbytes": 5242880,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 1051,
+      "fullname": "Устройство и проектирование ракет космического назначения и космических аппаратов (6)",
+      "displayname": "Устройство и проектирование ракет космического назначения и космических аппаратов (6)",
+      "shortname": "УиПРКНиКА 6 Б ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420023,
+      "summary": "Дисциплина \"Устройство и проектирование ракет космического назначения и космических аппаратов\" (6 з.е.): общие сведения и задачи создания летательных аппаратов; проектирование<br />\nи конструкция ракет-носителей; проектирование и конструкция ракет-носителей; системы<br />\nлетательных аппаратов; проектирование и конструкция космических аппаратов",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1378857600,
+      "enddate": 0,
+      "maxbytes": 5242880,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 0,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 1325,
+      "fullname": "Практика",
+      "displayname": "Практика",
+      "shortname": "Практика Б ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420014,
+      "summary": "Дисциплина \"Практика\"",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1326,
+      "fullname": "Бортовое оборудование ЛА (2)",
+      "displayname": "Бортовое оборудование ЛА (2)",
+      "shortname": "БОЛА 2 Б ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420013,
+      "summary": "Дисциплина \"Бортовое оборудование ЛА\" (2 з.е.): бортовые системы ЛА – определения и классификация;<br />\nгидравлические системы самолета; классификация агрегатов гидросистемы;<br />\nпоршневые (плунжерные) насосы с аксиальным расположением цилиндров;<br />\nисполнительные гидроприводы; силовые гидроцилиндры; распределительные<br />\nустройства; клапаны, золотники, краны, предохранительные клапаны, редукционные<br />\nклапаны, дроссели; фильтры, гидроаккумуляторы, система поддавливания азотом;   агрегаты управления; двухпозиционный<br />\nэлектромагнитный кран ГА-184;  системы<br />\nуправления самолетом: механическая гидромеханическая, электрогидравлическая;<br />\nгидравлические следящие устройства (бустеры); органы управления в кабине<br />\nсамолета; механизмы загрузки; прокладка коммуникаций; топливная система<br />\nсамолета; общие сведения о топливной системе; порядок выработки топлива;<br />\nсистема подачи топлива к двигателям; система перекачки топлива; система<br />\nзаправки топливом; топливные насосы; система дренажа и наддува топливных баков;<br />\nтопливные баки; система слива топливных баков; газовые системы самолета (воздух,<br />\nазот); кондиционирование воздуха на пассажирском и скоростном самолете; нагрев<br />\nи охлаждение воздуха; увлажнение и осушка воздуха; основная и аварийная<br />\nвоздушные системы; назначение кислородной системы и требования к ней; система<br />\nнейтрального газа; стационарная противопожарная система самолета (ППС); система<br />\nсигнализации и агрегаты ППС;  противообледенительная<br />\nсистема самолета (ПОС); тепловые, жидкостные и механические способы защиты<br />\nсамолетов от обледенения<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1327,
+      "fullname": "Конструирование и системы летательных аппаратов (2)",
+      "displayname": "Конструирование и системы летательных аппаратов (2)",
+      "shortname": "КиСЛА 2 Б ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420012,
+      "summary": "Дисциплина \"Конструирование и системы летательных аппаратов\" (2 з.е.): <span style=\"text-align:justify;text-indent:1cm;\">Содержание дисциплины охватывает круг вопросов,<br />\nсвязанных с изучением методов и средств монтажа и испытаний бортовых систем<br />\nлетательных аппаратов.</span><p class=\"MsoNormal\" style=\"margin-bottom:0.0001pt;text-align:justify;text-indent:1cm;\"> <span style=\"text-indent:1cm;\">Содержание дисциплины охватывает круг вопросов,<br />\nсвязанных с изучением методов и средств монтажа и испытаний бортовых систем<br />\nлетательных аппаратов.</span><i><span style=\"color:#FF0000;\"></span></i></p><p class=\"MsoNormal\" style=\"margin-bottom:0.0001pt;text-align:justify;text-indent:1cm;\"> <br /><i><span style=\"color:#FF0000;\"></span></i></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1328,
+      "fullname": "Основы технологии производства летательных аппаратов (5)",
+      "displayname": "Основы технологии производства летательных аппаратов (5)",
+      "shortname": "ОТПЛА 5 Б ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420022,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;\"><font>Основы технологии производства летательных аппаратов\" (5 з.е.):</font></span>обеспечение технологичности изделий аэрокосмической отрасли;<br />\nметоды и средства обеспечения взаимозаменяемости в авиа- и ракетостроении; методы<br />\nи средства увязки заготовительной и сборочной оснастки.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1642,
+      "fullname": "Математическая теория пластичности (6)",
+      "displayname": "Математическая теория пластичности (6)",
+      "shortname": "МТП 6 Б ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420021,
+      "summary": "Дисциплина \"Математическая теория пластичности\" (6 з.е.): история развития математической теории пластичности; исходные<br />\nуравнения теории пластичности; методы решения задач",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1643,
+      "fullname": "Основы авиа- и ракетостроения (5)",
+      "displayname": "Основы авиа- и ракетостроения (5)",
+      "shortname": "ОАиРС 5 Б ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420020,
+      "summary": "Дисциплина \"Основы авиа- и ракетостроения\" (5 з.е.): обеспечение технологичности изделий аэрокосмической отрасли;<br />\nметоды и средства обеспечения взаимозаменяемости в авиа- и ракетостроении; методы<br />\nи средства увязки заготовительной и сборочной оснастки.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1644,
+      "fullname": "Технология изготовления деталей (4)",
+      "displayname": "Технология изготовления деталей (4)",
+      "shortname": "ТИД 4 Б ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420018,
+      "summary": "Дисциплина \"Технология изготовления деталей\" (4 з.е.): основные операции листовой штамповки; способы интенсификации<br />\nтрадиционных процессов; разработка технологических процессов изготовления<br />\nдеталей",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13328,
+          "fullname": "Астапов Виктор Юрьевич"
+        },
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1645,
+      "fullname": "Технология сборочных работ (3)",
+      "displayname": "Технология сборочных работ (3)",
+      "shortname": "ТСР 3 Б ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420017,
+      "summary": "Дисциплина \"Технология сборочных работ\" (3 з.е.): общие сведения о сборочных работах; методы базирования при<br />\nсборке; виды соединений, применяемые в конструкции<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 1927,
+      "fullname": "Философские вопросы естествознания, социальных и гуманитарных наук (5)",
+      "displayname": "Философские вопросы естествознания, социальных и гуманитарных наук (5)",
+      "shortname": "ФВЕСиГН 5 М ЭИИС",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420016,
+      "summary": "Дисциплина \"Философские вопросы естествознания, социальных и гуманитарных наук\" (5 з.е.): общие закономерности развития науки и техники, их<br />\nвзаимодействия друг с другом и с иными областями культуры;  основные этапы эволюции науки от античности до<br />\nсовременности; философские проблемы отдельных наук естественно-научного цикла; философские<br />\nпроблемы социальных и гуманитарных наук<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 2270,
+      "fullname": "Итоговая государственная аттестация (12) ",
+      "displayname": "Итоговая государственная аттестация (12) ",
+      "shortname": "ИГА 12 Б К",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420011,
+      "summary": "Дисциплина \"<span class=\"nolink\"><span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(238,244,251);\">Итоговая государственная аттестация\"</span> (12 з.е.)</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2297,
+      "fullname": "Базовые конструкции и технологии в ракетостроении",
+      "displayname": "Базовые конструкции и технологии в ракетостроении",
+      "shortname": "БКиТвР Б ТПЛА",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420010,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(238,244,251);\">Базовые конструкции и технологии в ракетостроении</span>\" <p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14,
+          "fullname": "Ковалевич Михаил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 4045,
+      "fullname": "Эргономика в проектировании технических систем и промышленных изделий (4) копия 1",
+      "displayname": "Эргономика в проектировании технических систем и промышленных изделий (4) копия 1",
+      "shortname": "Эрг.проек.тех.сис.пром.изд.(4)_1",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420009,
+      "summary": "<span style=\"line-height:20px;\">Дисциплина \"</span><span style=\"line-height:20px;\">Эргономика в проектировании технических систем и промышленных изделий\" (4 з.е):</span>Стадии разработки и методы эргономического<br />\nпроектирования. Общая процедура и принципы эргономического проектирования.<span style=\"text-align:justify;\">Организация СЧМ и деятельности<br />\nоператора в ней. Распределение функций в СЧМ и определение требований к<br />\nэлементам системы.</span><span style=\"text-align:justify;\">Формализованные описания<br />\nдеятельности человека-оператора. Выбор технических средств деятельности<br />\nоператора.</span><span style=\"text-align:justify;\">Задачи эргономики в процессе<br />\nвозможного реинжиниринга системы.</span><span style=\"text-align:justify;\">Эргономическое обеспечение<br />\nтехнического обслуживания, поиска неисправностей и текущего ремонта СЧМ.</span><span style=\"text-align:justify;\">Эргономическая оценка СЧМ на<br />\nстадии полунатурного моделирования и итоговых (приемочных) испытаний.</span><span style=\"text-align:justify;\">Эргономическое обеспечение<br />\nутилизации систем.</span><span style=\"text-align:justify;\">Номенклатура эргономических<br />\nпоказателей. Подходы к построению иерархической структуры показателей и их<br />\nвзаимосвязь.</span><span style=\"text-align:justify;\">Качество и напряженность,<br />\nкомфортность, безопасность и безаварийность деятельности.</span>Эффективность и надежность СЧМ с учетом<br />\nчеловеческого фактора.Нормативные документы, регламентирующие порядок и<br />\nсодержание эргономических работ в процессе проектирования.Особенности эргономических решений при<br />\nпроектировании следящей системы и транспортного средства.Особенности эргономических решений при<br />\nпроектировании робототехнического комплекса и аппаратных средств ЭВМ.Особенности эргономических решений при<br />\nпроектировании системы управления производством.<p class=\"MsoNoSpacing\" style=\"text-align:justify;\"><i></i></p><p class=\"MsoNoSpacing\" style=\"text-align:justify;\"> <br /></p><p class=\"MsoNoSpacing\" style=\"text-align:justify;\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4046,
+      "fullname": "Учебная практика копия 1",
+      "displayname": "Учебная практика копия 1",
+      "shortname": "УП 6 Б ИЛА_1",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420008,
+      "summary": "Дисциплина \"Учебная практика\" (6 з.е.): установочное  собрание<br />\nпо организации практики; ознакомительные лекции ; инструктаж по технике<br />\nбезопасности; инструктаж по должностным обязанностям; ознакомление с<br />\nнаправлением деятельности и структурой всего предприятия и конкретного<br />\nподразделения, где студент проходит практику; ознакомление с нормативной базой<br />\nи принципами организации деятельности организации; постановка задачи ; сбор и<br />\nанализ информации о методах и средствах контроля и испытаний; изучение<br />\nнеобходимой технической и методической литературы для выполнения заданий; мероприятия<br />\nпо сбору, обработке и систематизации фактического и литературного материала; определение<br />\nколичественных и качественных параметров задачи ; реализация поставленной<br />\nзадачи по обобщению информации ; оптимизация технических решений ; проверка<br />\nкорректности полученного решения ; анализ решения, оценка границ применимости; подготовка<br />\nнеобходимой документации по месту прохождения практики; подготовка необходимой<br />\nдокументации по результатам практики; итоговая конференция<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4047,
+      "fullname": "Введение в специальность(2) копия 1",
+      "displayname": "Введение в специальность(2) копия 1",
+      "shortname": "ВвС 2 Б К_1",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420007,
+      "summary": "<span style=\"font-size:12.5pt;line-height:120%;font-family:'trebuchet ms', sans-serif;\">Дисциплина \"Введение в специальность\" (2 з.е.): </span><span style=\"text-indent:1cm;\">Целью дисциплины является<br />\nознакомление студентов с вопросы управления объектами, понятия основных методов<br />\nи характеристик</span><span style=\"text-indent:1cm;\"> </span><span style=\"text-indent:1cm;\">систем управления,<br />\nрассмотрение различных математических моделей управления объектами. </span><span style=\"text-indent:1cm;\"> </span><span style=\"text-indent:1cm;\">Дисциплина также дает обзор </span><span style=\"text-indent:1cm;\"> </span><span style=\"text-indent:1cm;\">современных вычислительных систем.</span><p class=\"MsoNormal\" style=\"text-indent:1cm;\"></p><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\">Для достижения поставленной цели при изучении<br />\nдисциплины решаются следующие задачи освоения:<span style=\"font-family:'courier new';\"></span></p><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\"><span style=\"font-family:'courier new';\">- </span>понимание сложности процессов<br />\nуправления;</p><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\"><span style=\"font-family:'courier new';\">-</span> интерпретация математических<br />\nмоделей в системах управления;</p><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\"><span style=\"font-family:'courier new';\">-</span> умение проводить расчет математических<br />\nмоделей. </p><p class=\"MsoNormal\" style=\"margin-top:2pt;text-align:justify;text-indent:1cm;\">Освоение дисциплины соотносится с общими целями профиля<br />\nподготовки для бакалавров</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4048,
+      "fullname": "Теория и системы управления (6) копия 1",
+      "displayname": "Теория и системы управления (6) копия 1",
+      "shortname": "ТиСУ 6 Б К_1",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420006,
+      "summary": "Дисциплина \"Теория и системы управления\" (6 з.е.): <span style=\"font-size:12pt;font-family:'times new roman', serif;\">Целью дисциплины является расширение и углубление<br />\nстудентами знаний  в области современной<br />\nтеории управления, полученных ими при изучении дисциплины «Теория<br />\nавтоматического управления», где в качестве основного математического аппарата<br />\nпри решении задач анализа и синтеза управляемых систем использовался аппарат<br />\nинтегральных преобразований Фурье и Лапласа. <br />\nВ дисциплине «Общая теория управления» предметом изучения является<br />\nсовокупность методов анализа и синтеза управляемых систем, основанных на<br />\nметодологии пространства состояний, в рамках которой ставятся и решаются задачи<br />\nанализа условий управляемости и наблюдаемости систем, осуществляется синтез<br />\nзаконов терминального и оптимального управления, исследуется устойчивость<br />\nуправляемых систем первым и вторым методом Ляпунова, рассматриваются вопросы<br />\nидентификации систем и фильтрации измерений в пространстве состояний, в<br />\nчастности, с применением фильтра Калмана. В целом предметная область дисциплины<br />\n«Общая теория управления» охватывает практически всю проблематику современной<br />\nтеории управления и формирует у студентов теоретическую базу  решения широкого спектра практических задач<br />\nанализа и синтеза управляемых систем и построения систем автоматического<br />\nуправления.  Изложение вопросов<br />\nдисциплины базируется на знаниях, <br />\nполученных студентами при изучении дисциплины «Теория автоматического<br />\nуправления», а также дисциплин общенаучного и общетеоретического цикла: высшей<br />\nматематики, теории дифференциальных уравнений, теории матриц и линейной<br />\nалгебры, физики, механики, информатики.  </span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4049,
+      "fullname": "Основы теории управления (3) копия 1",
+      "displayname": "Основы теории управления (3) копия 1",
+      "shortname": "ОТУ 3 Б К_1",
+      "categoryid": 410,
+      "categoryname": "Удаление",
+      "sortorder": 4420005,
+      "summary": "Дисциплина \"основы теории управления\" (3 з.е.): <span style=\"font-size:12pt;font-family:'times new roman', serif;\">Целью дисциплины является расширение и углубление<br />\nстудентами знаний  в области современной<br />\nтеории управления, полученных ими при изучении дисциплины <b>“</b>Основы теории управления”, где в качестве основного<br />\nматематического аппарата при решении задач анализа и синтеза управляемых систем<br />\nиспользовался аппарат интегральных преобразований Фурье и Лапласа.  В дисциплине «Основы теории управления»<br />\nпредметом изучения является совокупность методов анализа и синтеза управляемых<br />\nсистем, основанных на методологии пространства состояний, в рамках которой<br />\nставятся и решаются задачи анализа условий управляемости и наблюдаемости<br />\nсистем, осуществляется синтез законов терминального и оптимального управления,<br />\nисследуется устойчивость управляемых систем первым и вторым методом Ляпунова,<br />\nрассматриваются вопросы идентификации систем и фильтрации измерений в<br />\nпространстве состояний, в частности, с применением фильтра Калмана. В целом<br />\nпредметная область дисциплины «Общая теория управления» охватывает практически<br />\nвсю проблематику современной теории управления и формирует у студентов<br />\nтеоретическую базу  решения широкого<br />\nспектра практических задач анализа и синтеза управляемых систем и построения<br />\nсистем автоматического управления. <br />\nИзложение вопросов дисциплины базируется на знаниях,  полученных студентами при изучении дисциплины<br />\n«Теория автоматического управления», а также дисциплин общенаучного и<br />\nобщетеоретического цикла: высшей математики, теории дифференциальных уравнений,<br />\nтеории матриц и линейной алгебры, физики, механики, информатики.  </span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

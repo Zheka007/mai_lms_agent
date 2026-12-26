@@ -1,0 +1,5904 @@
+{
+  "courses": [
+    {
+      "id": 4579,
+      "fullname": "Практикум на ЭВМ",
+      "displayname": "Практикум на ЭВМ",
+      "shortname": "Практикум на ЭВМ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340099,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16064,
+          "fullname": "Никулин Сергей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5569,
+      "fullname": "Современные операционные системы",
+      "displayname": "Современные операционные системы",
+      "shortname": "Современные операционные системы",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340125,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16039,
+          "fullname": "Аносова Наталья Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5573,
+      "fullname": "Современные методы программирования",
+      "displayname": "Современные методы программирования",
+      "shortname": "Современные методы программирования",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340121,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16049,
+          "fullname": "Зайцев Валентин Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5575,
+      "fullname": "Сетевое программирование",
+      "displayname": "Сетевое программирование",
+      "shortname": "Сетевое программирование",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340114,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16049,
+          "fullname": "Зайцев Валентин Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5579,
+      "fullname": "Современные языки программирования",
+      "displayname": "Современные языки программирования",
+      "shortname": "Современные языки программирования",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340127,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16039,
+          "fullname": "Аносова Наталья Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5588,
+      "fullname": "Современные проблемы вычислительной математики",
+      "displayname": "Современные проблемы вычислительной математики",
+      "shortname": "Современные проблемы вычислительной математики",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340126,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5590,
+      "fullname": "Информационный поиск",
+      "displayname": "Информационный поиск",
+      "shortname": "Информационный поиск",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16052,
+          "fullname": "Калинин Андрей Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5598,
+      "fullname": "Современные методы программирования",
+      "displayname": "Современные методы программирования",
+      "shortname": "Современные методы программирования(о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340122,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16039,
+          "fullname": "Аносова Наталья Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5600,
+      "fullname": "Параллельная обработка данных",
+      "displayname": "Параллельная обработка данных",
+      "shortname": "Параллельная обработка данных (806)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340094,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16042,
+          "fullname": "Беликов Сергей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6071,
+      "fullname": "Обработка естественноязыковых текстов",
+      "displayname": "Обработка естественноязыковых текстов",
+      "shortname": "Обработка естественноязыковых текстов (ПМИ)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340083,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16052,
+          "fullname": "Калинин Андрей Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6072,
+      "fullname": "Языки и методы программирования",
+      "displayname": "Языки и методы программирования",
+      "shortname": "Языки и методы программированияки программирования (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340188,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16049,
+          "fullname": "Зайцев Валентин Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6074,
+      "fullname": "Автоматизация разработки программных систем",
+      "displayname": "Автоматизация разработки программных систем",
+      "shortname": "Автоматизация разработки программных систем",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6075,
+      "fullname": "Имитационное моделирование в экономике и финансах",
+      "displayname": "Имитационное моделирование в экономике и финансах",
+      "shortname": "Имитационное моделирование в экономике и финансах",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16053,
+          "fullname": "Киндинова Виктория Валерьевна"
+        },
+        {
+          "id": 16059,
+          "fullname": "Кузнецова Елена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6076,
+      "fullname": "Дискретный анализ",
+      "displayname": "Дискретный анализ",
+      "shortname": "Дискретный анализ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16049,
+          "fullname": "Зайцев Валентин Евгеньевич"
+        },
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6077,
+      "fullname": "Системы программирования",
+      "displayname": "Системы программирования",
+      "shortname": "Системы программирования",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340115,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16049,
+          "fullname": "Зайцев Валентин Евгеньевич"
+        },
+        {
+          "id": 16067,
+          "fullname": "Семенов Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6078,
+      "fullname": "Численные методы",
+      "displayname": "Численные методы",
+      "shortname": "Численные методы (ПМ ПМИ)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340146,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16038,
+          "fullname": "Абгарян Каринэ Карленовна"
+        },
+        {
+          "id": 16050,
+          "fullname": "Иванов Игорь Эдуардович"
+        },
+        {
+          "id": 15952,
+          "fullname": "Пивоваров Дмитрий Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6079,
+      "fullname": "Искусственный интеллект",
+      "displayname": "Искусственный интеллект",
+      "shortname": "Искусственный интеллект",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340053,
+      "summary": "<p>В рамках курса \"Искусственный интеллект\" учащиеся знакомятся с основными разделами искуственного интеллекта:</p><ol><li>Классический ИИ, представление знаний, поиск, экспертные системы</li><li>Машинное обучение: основные задачи машинного обучения, линейные модели, деревья решений, бустинг</li><li>Нейронные сети: персептрон, свёрточные и реккурентные сети, автоэнкодеры и генеративно-состязательные сети.</li><li>Многоагентные системы и эмерджентный ИИ: NetLogo для задач многоагентного моделирования</li></ol><p>Связь со студентами осуществляется через телеграм-группу: <a href=\"http://ttttt.me/aimai2020\">http://ttttt.me/aimai2020</a></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16070,
+          "fullname": "Сошников Дмитрий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6080,
+      "fullname": "Уравнения математической физики",
+      "displayname": "Уравнения математической физики",
+      "shortname": "Уравнения математической физики",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340138,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16054,
+          "fullname": "Колесник Сергей Александрович"
+        },
+        {
+          "id": 16073,
+          "fullname": "Формалев Владимир Федорович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6081,
+      "fullname": "Криптография",
+      "displayname": "Криптография",
+      "shortname": "Криптография",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16049,
+          "fullname": "Зайцев Валентин Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6082,
+      "fullname": "Функциональное программирование",
+      "displayname": "Функциональное программирование",
+      "shortname": "Функциональное программирование",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340141,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16049,
+          "fullname": "Зайцев Валентин Евгеньевич"
+        },
+        {
+          "id": 16051,
+          "fullname": "Иванов Дмитрий Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6083,
+      "fullname": "Математическое моделирование и вычислительный эксперимент",
+      "displayname": "Математическое моделирование и вычислительный эксперимент",
+      "shortname": "Математическое моделирование и вычислительный эксперимент",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16049,
+          "fullname": "Зайцев Валентин Евгеньевич"
+        },
+        {
+          "id": 16071,
+          "fullname": "Тишкин Владимир Федорович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6084,
+      "fullname": "Вычислительные сети и телекоммуникации",
+      "displayname": "Вычислительные сети и телекоммуникации",
+      "shortname": "Вычислительные сети и телекоммуникации",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340041,
+      "summary": "<p>Дисциплина \"Вычислительные сети и телекоммуникации\". <br /></p><p></p><div>Данный авторский курс читается в Московском Авиационном Институте с 2000 года на основе практического опыта автора и ставит своей целью дать студентам знания и опыт в объеме, достаточном (при должном усердии) для сдачи сертификационных экзаменов уровня CCNA R&amp;S, не концентрируясь при этом на конкретном вендоре - то есть этот курс <strong>не является</strong> аналогом авторизованного курса CCNA R&amp;S. Объем и глубина излагаемых сведений соответствует треку CCNP R&amp;S, подвергнутому практическому переосмыслению автором и адаптированному для понимания неподготовленным слушателем с опытом сдачи экзаменов по правоведению, культурологии и функциональному анализу.</div><div><br />\n\n<div> </div>Курс состоит из двух \"неравных половин\" в седьмом и восьмом семестрах обучения:\n\n<div> </div>\n\n\n<ul>\n\n\t\n<li>Осенний семестр посвящен основам теории передачи данных, технологиям локальных сетей (до 100Gbe), технологиям последней мили и организации операторских сетей на их основе</li>\n\t\n<li>Весенний семестр охватывает широкий спектр тем, связанных с архитектурой современных маршрутизируемых IP-сетей (IPv6, OSPF, EIGRP, BGP, QoS, Multicast IP, SDN, etc)</li>\n</ul></div><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56482,
+          "fullname": "Филимонов Николай Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6085,
+      "fullname": "Методы, средства и технологии мультимедиа",
+      "displayname": "Методы, средства и технологии мультимедиа",
+      "shortname": "Методы, средства и технологии мультимедиа",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340067,
+      "summary": "вещание лекций на канале <a href=\"https://streamlabs.com/zanudakav\" target=\"_blank\" rel=\"noreferrer noopener\">https://streamlabs.com/zanudakav</a><br /><br />приём ЛР на скайпе kav-manager<br /><br />ответы на вопросы почтой zanuda@list.ru<br /><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16056,
+          "fullname": "Крапивенко Андрей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6086,
+      "fullname": "Программирование графических процессоров",
+      "displayname": "Программирование графических процессоров",
+      "shortname": "Программирование графических процессоров",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340100,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43652,
+          "fullname": "Морозов Александр Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6839,
+      "fullname": "Информационное обеспечение, базы данных",
+      "displayname": "Информационное обеспечение, базы данных",
+      "shortname": "ИОБД",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16060,
+          "fullname": "Кузнецова Светлана Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7393,
+      "fullname": "Объектно-ориентированное программирование",
+      "displayname": "Объектно-ориентированное программирование",
+      "shortname": "Объектно-ориентированное программирование 806",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340085,
+      "summary": "<p></p><p>Курс по объектно-ориентированному программированию на C++ позволит вам освоить основные концепции ООП на языке программирования C++. Вы узнаете, как правильно проектировать и реализовывать объектно-ориентированные приложения, работать с классами, объектами, методами и свойствами. Курс подходит как для начинающих программистов, так и для тех, кто уже имеет опыт в программировании, но хочет углубить свои знания в ООП на языке C++. После окончания курса вы сможете создавать эффективный и масштабируемый код на языке C++, который легко поддерживать и расширять.</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "cpp.png",
+          "filepath": "/",
+          "filesize": 1163702,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/308595/course/overviewfiles/cpp.png",
+          "timemodified": 1694163833,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 26288,
+          "fullname": "Ахмед Самир Халид"
+        },
+        {
+          "id": 16047,
+          "fullname": "Дзюба Дмитрий Владимирович"
+        },
+        {
+          "id": 16049,
+          "fullname": "Зайцев Валентин Евгеньевич"
+        },
+        {
+          "id": 16060,
+          "fullname": "Кузнецова Светлана Валентиновна"
+        },
+        {
+          "id": 16067,
+          "fullname": "Семенов Александр Сергеевич"
+        },
+        {
+          "id": 31878,
+          "fullname": "Татаренко Михаил Николаевич"
+        },
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7394,
+      "fullname": "Операционные системы",
+      "displayname": "Операционные системы",
+      "shortname": "Операционные системы 806",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340089,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16049,
+          "fullname": "Зайцев Валентин Евгеньевич"
+        },
+        {
+          "id": 30127,
+          "fullname": "Миронов Евгений Сергеевич"
+        },
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7465,
+      "fullname": "Моделирование покрытий авиационной техники",
+      "displayname": "Моделирование покрытий авиационной техники",
+      "shortname": "Моделирование покрытий авиационной техники 806",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30141,
+          "fullname": "Филиппов Глеб Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7467,
+      "fullname": "Обработка данных нанотехнологий",
+      "displayname": "Обработка данных нанотехнологий",
+      "shortname": "Обработка данных нанотехнологий",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340082,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30141,
+          "fullname": "Филиппов Глеб Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7525,
+      "fullname": "Инструментальные Средства Разработки Прикладных Программных Систем",
+      "displayname": "Инструментальные Средства Разработки Прикладных Программных Систем",
+      "shortname": "Инструментальные Средства Разработки Прикладных Программных Систем 806",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16067,
+          "fullname": "Семенов Александр Сергеевич"
+        },
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 9681,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "Информатика 806",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9711,
+      "fullname": "Численные методы 1 институт",
+      "displayname": "Численные методы 1 институт",
+      "shortname": "Численные методы (1 институт)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340148,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16053,
+          "fullname": "Киндинова Виктория Валерьевна"
+        },
+        {
+          "id": 56480,
+          "fullname": "Кринецкий Олег Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9778,
+      "fullname": "Численные методы",
+      "displayname": "Численные методы",
+      "shortname": "Численные методы 1",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340144,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15952,
+          "fullname": "Пивоваров Дмитрий Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9835,
+      "fullname": "Базы данных",
+      "displayname": "Базы данных",
+      "shortname": "Базы данных (806 каф)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16053,
+          "fullname": "Киндинова Виктория Валерьевна"
+        },
+        {
+          "id": 16059,
+          "fullname": "Кузнецова Елена Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9995,
+      "fullname": "Численные методы",
+      "displayname": "Численные методы",
+      "shortname": "Численные методы (Кринецкий О.Е.)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340143,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56480,
+          "fullname": "Кринецкий Олег Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10005,
+      "fullname": "Краткий курс численных методов",
+      "displayname": "Краткий курс численных методов",
+      "shortname": "Краткий курс численных методов (Черкасов )1",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16074,
+          "fullname": "Черкасов Михаил Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10139,
+      "fullname": "Компьютерная графика",
+      "displayname": "Компьютерная графика",
+      "shortname": "Компьютерная графика 1",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 30141,
+          "fullname": "Филиппов Глеб Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10140,
+      "fullname": "Численные методы",
+      "displayname": "Численные методы",
+      "shortname": "Численные методы (Сеченых П.А.)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340142,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56481,
+          "fullname": "Сеченых Полина Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10181,
+      "fullname": "Численные методы",
+      "displayname": "Численные методы",
+      "shortname": "Численные методы 2",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340147,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10195,
+      "fullname": "Современные вычислительные системы (о-з)",
+      "displayname": "Современные вычислительные системы (о-з)",
+      "shortname": "Современные вычислительные системы (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340119,
+      "summary": "<p>Кафедра 806 Направление подготовки 01.04.02  \"Прикладная математика и информатика\" Профиль подготовки \"Математическое и программное обеспечение защиты информационных систем и технологий\" Форма обучения –<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10196,
+      "fullname": "Технологии и методы обеспечения защиты информации информационных систем (о-з)",
+      "displayname": "Технологии и методы обеспечения защиты информации информационных систем (о-з)",
+      "shortname": "Технологии и методы обеспечения защиты информации информационных систем (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340130,
+      "summary": "<p>Кафедра 806 Направление подготовки 01.04.02  \"Прикладная математика и информатика\" Профиль подготовки \"Математическое и программное обеспечение защиты информационных систем и технологий\" Форма обучения –<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10197,
+      "fullname": "Современная информатика (о-з)",
+      "displayname": "Современная информатика (о-з)",
+      "shortname": "Современная информатика (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340116,
+      "summary": "<p>Кафедра 806 Направление подготовки 01.04.02  \"Прикладная математика и информатика\" Профиль подготовки \"Математическое и программное обеспечение защиты информационных систем и технологий\" Форма обучения – очно-заочная<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10198,
+      "fullname": "Защита информации (о-з)",
+      "displayname": "Защита информации (о-з)",
+      "shortname": "Защита информации (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340045,
+      "summary": "<p>Кафедра 806 Направление подготовки 01.04.02  \"Прикладная математика и информатика\" Профиль подготовки \"Математическое и программное обеспечение защиты информационных систем и технологий\" Форма обучения – очно/заочная<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10199,
+      "fullname": "Профессиональная практика (о-з)",
+      "displayname": "Профессиональная практика (о-з)",
+      "shortname": "Профессиональная практика (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340107,
+      "summary": "<p>Кафедра 806 Направление подготовки 01.04.02  \"Прикладная математика и информатика\" Профиль подготовки \"Математическое и программное обеспечение защиты информационных систем и технологий\" Форма обучения –очно/заочная.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10200,
+      "fullname": "Научно-исследовательская работа в семестре (о-з)",
+      "displayname": "Научно-исследовательская работа в семестре (о-з)",
+      "shortname": "Научно-исследовательская работа в семестре (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340077,
+      "summary": "<p>Кафедра 806 Направление подготовки 01.04.02  \"Прикладная математика и информатика\" Профиль подготовки \"Математическое и программное обеспечение защиты информационных систем и технологий\" Форма обучения –<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10284,
+      "fullname": "Вычислительные системы",
+      "displayname": "Вычислительные системы",
+      "shortname": "Вычислительные системы (1 сем)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16049,
+          "fullname": "Зайцев Валентин Евгеньевич"
+        },
+        {
+          "id": 16064,
+          "fullname": "Никулин Сергей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10341,
+      "fullname": "Гибкие методологии разработки цифровых продуктов ",
+      "displayname": "Гибкие методологии разработки цифровых продуктов ",
+      "shortname": "Гибкие методологии разработки цифровых продуктов ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10342,
+      "fullname": "Разработка ПО для высокопроизводительных систем",
+      "displayname": "Разработка ПО для высокопроизводительных систем",
+      "shortname": "Разработка ПО для высокопроизводительных систем",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340111,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10343,
+      "fullname": "Параллельные и распределенные вычисления/ Математич. методы оптимизации",
+      "displayname": "Параллельные и распределенные вычисления/ Математич. методы оптимизации",
+      "shortname": "Параллельные и распределенные вычисления/ Математич. методы оптимизации",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340096,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10344,
+      "fullname": "Архитектура суперкомпьютеров и вычислительных кластеров",
+      "displayname": "Архитектура суперкомпьютеров и вычислительных кластеров",
+      "shortname": "Архитектура суперкомпьютеров и вычислительных кластеров",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10345,
+      "fullname": "Основы методов обработки и анализа данных",
+      "displayname": "Основы методов обработки и анализа данных",
+      "shortname": "Основы методов обработки и анализа данных",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340093,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10346,
+      "fullname": "Фундаментальные концепции ИИ",
+      "displayname": "Фундаментальные концепции ИИ",
+      "shortname": "Фундаментальные концепции ИИ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340140,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10347,
+      "fullname": "Процедурная визуализация",
+      "displayname": "Процедурная визуализация",
+      "shortname": "Процедурная визуализация",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340108,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10348,
+      "fullname": "Unity",
+      "displayname": "Unity",
+      "shortname": "Unity",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340190,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10349,
+      "fullname": "Программная инженерия",
+      "displayname": "Программная инженерия",
+      "shortname": "Программная инженерия 1",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340102,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10350,
+      "fullname": "Современные информационные технологии",
+      "displayname": "Современные информационные технологии",
+      "shortname": "Современные информационные технологии 1",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340120,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10351,
+      "fullname": "Алгоритмы и алгоритмические языки высокого уровня ",
+      "displayname": "Алгоритмы и алгоритмические языки высокого уровня ",
+      "shortname": "Алгоритмы и алгоритмические языки высокого уровня ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10352,
+      "fullname": "Технологии сетевого взаимодействия",
+      "displayname": "Технологии сетевого взаимодействия",
+      "shortname": "Технологии сетевого взаимодействия",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340132,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10357,
+      "fullname": "Численные методы",
+      "displayname": "Численные методы",
+      "shortname": "Численное методы",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340145,
+      "summary": "<p>Численные методы в группах М1О-314Бки-18, М1О-315Бки-18 и М2О-311Бки-18</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16053,
+          "fullname": "Киндинова Виктория Валерьевна"
+        },
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        },
+        {
+          "id": 67368,
+          "fullname": "Денисов Максим Денисович"
+        },
+        {
+          "id": 84420,
+          "fullname": "Жариков Дмитрий Сергеевич"
+        },
+        {
+          "id": 15916,
+          "fullname": "Перепелкин Вадим Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10718,
+      "fullname": "Численные методы 6 Институт специалитет",
+      "displayname": "Численные методы 6 Институт специалитет",
+      "shortname": "Численные методы 6 Институт специалитет",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340151,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10719,
+      "fullname": "Численные методы 2 Институт бакалавриат",
+      "displayname": "Численные методы 2 Институт бакалавриат",
+      "shortname": "Численные методы 2 Институт бакалавриат",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340150,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10906,
+      "fullname": "Управление проектами",
+      "displayname": "Управление проектами",
+      "shortname": "Управление проектами 806",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340134,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10907,
+      "fullname": "Фундаментальная информатика",
+      "displayname": "Фундаментальная информатика",
+      "shortname": "Фундаментальная информатика 806",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340139,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16048,
+          "fullname": "Дубинин Алексей Владимирович"
+        },
+        {
+          "id": 16064,
+          "fullname": "Никулин Сергей Петрович"
+        },
+        {
+          "id": 10989,
+          "fullname": "Титов Вячеслав Константинович"
+        },
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10908,
+      "fullname": "Логическое программирование",
+      "displayname": "Логическое программирование",
+      "shortname": "Логическое программирование 806",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16062,
+          "fullname": "Левинская Мария Александровна"
+        },
+        {
+          "id": 16070,
+          "fullname": "Сошников Дмитрий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10909,
+      "fullname": "Нейроинформатика",
+      "displayname": "Нейроинформатика",
+      "shortname": "Нейроинформатика 806",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340080,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50443,
+          "fullname": "Тюменцев Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10910,
+      "fullname": "Информационные технологии в лингвистике",
+      "displayname": "Информационные технологии в лингвистике",
+      "shortname": "Информационные технологии в лингвистике",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 11586,
+      "fullname": "Современные методы программирования (о-з)",
+      "displayname": "Современные методы программирования (о-з)",
+      "shortname": "Современные методы программирования (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340124,
+      "summary": "<p></p><p style=\"text-align:center;\"><b>Для обучения по данной\nдисциплине перейти на сайт</b></p>\n\n<p style=\"text-align:center;\"><a href=\"http://distant-learning.ru/\"><b>УЦ\n\"Интеграция\" Система Дистанционного Обучения</b></a></p>\n\n<p></p><p style=\"text-align:center;\"><b style=\"font-size:0.9375rem;\">Логин и пароль\nполучить у преподавателя.</b></p><b></b><p style=\"text-align:center;\"><b style=\"font-size:0.9375rem;\">Для получения индивидуального доступа к учебному курсу обращаться</b><span style=\"font-size:0.9375rem;font-weight:400;\"> </span><a href=\"mailto:iluschenko.valerij@yandex.ru\" style=\"background-color:rgb(255,255,255);font-size:0.9375rem;font-weight:400;\">iluschenko.valerij@yandex.ru</a></p><p style=\"text-align:center;\"><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11587,
+      "fullname": "Математические основы защиты информации (о-з)",
+      "displayname": "Математические основы защиты информации (о-з)",
+      "shortname": "Математические основы защиты информации (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340062,
+      "summary": "<p></p><div>\n\n<p>Кафедра 806 Направление\nподготовки 01.04.02  \"Прикладная математика и информатика\"\nПрофиль подготовки \"Математическое и программное обеспечение защиты\nинформационных систем и технологий\" Форма обучения – очно-заочная</p>\n\n</div><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11588,
+      "fullname": "Современные языки программирования (о-з)",
+      "displayname": "Современные языки программирования (о-з)",
+      "shortname": "Современные языки программирования (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340129,
+      "summary": "<p></p><div>\n\n<p>Кафедра 806 Направление\nподготовки 01.04.02  \"Прикладная математика и информатика\"\nПрофиль подготовки \"Математическое и программное обеспечение защиты\nинформационных систем и технологий\" Форма обучения – очно-заочная</p>\n\n</div><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        },
+        {
+          "id": 61903,
+          "fullname": "Яшин Андрей Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11589,
+      "fullname": "Иностранный язык в профессиональной деятельности (о-з)",
+      "displayname": "Иностранный язык в профессиональной деятельности (о-з)",
+      "shortname": "Иностранный язык в профессиональной деятельности (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340047,
+      "summary": "<p></p><div>\n\n<p>Кафедра 806 Направление\nподготовки 01.04.02  \"Прикладная математика и информатика\"\nПрофиль подготовки \"Математическое и программное обеспечение защиты информационных\nсистем и технологий\" Форма обучения – очно-заочная</p>\n\n</div><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11590,
+      "fullname": "Современная философия и методология науки (о-з)",
+      "displayname": "Современная философия и методология науки (о-з)",
+      "shortname": "Современная философия и методология науки (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340117,
+      "summary": "<p></p><div>\n\n<p>Кафедра 806 Направление\nподготовки 01.04.02  \"Прикладная математика и информатика\"\nПрофиль подготовки \"Математическое и программное обеспечение защиты\nинформационных систем и технологий\" Форма обучения – очно-заочная</p>\n\n</div><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        },
+        {
+          "id": 16400,
+          "fullname": "Соловьева Людмила Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11591,
+      "fullname": "Межкультурные коммуникации (о-з)",
+      "displayname": "Межкультурные коммуникации (о-з)",
+      "shortname": "Межкультурные коммуникации (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340066,
+      "summary": "<p>Кафедра 806 Направление подготовки 01.04.02  \"Прикладная математика и информатика\" Профиль подготовки \"Математическое и программное обеспечение защиты информационных систем и технологий\" Форма обучения – очно-заочная<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11592,
+      "fullname": "Научно-исследовательская практика (о-з)",
+      "displayname": "Научно-исследовательская практика (о-з)",
+      "shortname": "Научно-исследовательская практика (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11855,
+      "fullname": "Управление IT-проектами (Проектирование высоконагруженных приложений)",
+      "displayname": "Управление IT-проектами (Проектирование высоконагруженных приложений)",
+      "shortname": "Управление IT-проектами (Проектирование высоконагруженных приложений)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340137,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Data-Center-1024x633.jpg",
+          "filepath": "/",
+          "filesize": 206114,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/615584/course/overviewfiles/Data-Center-1024x633.jpg",
+          "timemodified": 1614347314,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16047,
+          "fullname": "Дзюба Дмитрий Владимирович"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11856,
+      "fullname": "Численные методы математической физики",
+      "displayname": "Численные методы математической физики",
+      "shortname": "Численные методы математической физики",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340183,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16044,
+          "fullname": "Гидаспов Владимир Юрьевич"
+        },
+        {
+          "id": 16050,
+          "fullname": "Иванов Игорь Эдуардович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11857,
+      "fullname": "Разработка параллельных программ и тематических решателей при проектировании сложных технических систем",
+      "displayname": "Разработка параллельных программ и тематических решателей при проектировании сложных технических систем",
+      "shortname": "Разработка параллельных программ и тематических решателей при проектировании сложных тех. систем",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340110,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 43652,
+          "fullname": "Морозов Александр Юрьевич"
+        },
+        {
+          "id": 63475,
+          "fullname": "Стрижак Сергей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11858,
+      "fullname": "Мониторинг проектной деятельности (Онлайн-1)",
+      "displayname": "Мониторинг проектной деятельности (Онлайн-1)",
+      "shortname": "Мониторинг проектной  деятельности",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340071,
+      "summary": "<p><b>Мониторинг проектной деятельности</b> – дисциплина для обсуждения общих методических вопросов по проведению исследований, разработке проектных решений и подготовке на этой основе выпускной квалификационной работы (ВКР) – магистерской диссертации. Главная <b>цель</b> мониторинга проектной деятельности – обеспечение систематической работы для подготовки качественной ВКР.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "мон-г.jpg",
+          "filepath": "/",
+          "filesize": 16358,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/615603/course/overviewfiles/%D0%BC%D0%BE%D0%BD-%D0%B3.jpg",
+          "timemodified": 1703070391,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 63475,
+          "fullname": "Стрижак Сергей Владимирович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11859,
+      "fullname": "Научно-исследовательский семинар \"Современные проблемы компьютерного моделирования\" (на англ.языке)",
+      "displayname": "Научно-исследовательский семинар \"Современные проблемы компьютерного моделирования\" (на англ.языке)",
+      "shortname": "Научно-исследовательский семинар \"Современные проблемы компьютерного моделирования\" (на англ.языке)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340078,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16639,
+          "fullname": "Мец Максим Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11860,
+      "fullname": "Квантовые вычисления",
+      "displayname": "Квантовые вычисления",
+      "shortname": "Квантовые вычисления",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 56306,
+          "fullname": "Семенов Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11861,
+      "fullname": "Машинное обучение и искусственный интеллект",
+      "displayname": "Машинное обучение и искусственный интеллект",
+      "shortname": "Машинное обучение и искусственный интеллект",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11862,
+      "fullname": "Моделирование аэроупругости и сопряженные задачи",
+      "displayname": "Моделирование аэроупругости и сопряженные задачи",
+      "shortname": "Моделирование аэроупругости и сопряженные задачи",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 63555,
+          "fullname": "Февральских Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11863,
+      "fullname": "Проектирование компиляторов",
+      "displayname": "Проектирование компиляторов",
+      "shortname": "Проектирование компиляторов",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340105,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 62614,
+          "fullname": "Маркин Алексей Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11888,
+      "fullname": "Компьютерное моделирование сложных систем",
+      "displayname": "Компьютерное моделирование сложных систем",
+      "shortname": "Компьютерное моделирование сложных систем",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16053,
+          "fullname": "Киндинова Виктория Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11916,
+      "fullname": "Основы математических знаний в лингвистике",
+      "displayname": "Основы математических знаний в лингвистике",
+      "shortname": "Основы математических знаний в лингвистике",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340092,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "527.jpg",
+          "filepath": "/",
+          "filesize": 106513,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/620573/course/overviewfiles/527.jpg",
+          "timemodified": 1614433605,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16072,
+          "fullname": "Филиппова Александра Сергеевна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 39165,
+          "fullname": "Максаковская Анастасия Викторовна"
+        },
+        {
+          "id": 32785,
+          "fullname": "Симкина Анастасия Вячеславовна"
+        },
+        {
+          "id": 61325,
+          "fullname": "Суворов Герман Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12151,
+      "fullname": "Проектирование и организация защищенных информационных систем",
+      "displayname": "Проектирование и организация защищенных информационных систем",
+      "shortname": "Проектирование и организация защищенных информационных систем (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340104,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12152,
+      "fullname": "Управление IT-проектами",
+      "displayname": "Управление IT-проектами",
+      "shortname": "Управление IT-проектами (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340135,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12153,
+      "fullname": "Организация систем информационной безопасности предприятия",
+      "displayname": "Организация систем информационной безопасности предприятия",
+      "shortname": "Организация систем информационной безопасности предприятия (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340090,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12154,
+      "fullname": "Программное обеспечение защиты информационных систем",
+      "displayname": "Программное обеспечение защиты информационных систем",
+      "shortname": "Программное обеспечение защиты информационных систем (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340103,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12163,
+      "fullname": "Численные методы 2 институт 3 курс ",
+      "displayname": "Численные методы 2 институт 3 курс ",
+      "shortname": "Численные методы 2 институт 3 курс ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340149,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12164,
+      "fullname": "Численные методы М1В-302С",
+      "displayname": "Численные методы М1В-302С",
+      "shortname": "Численные методы М1В-302С",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340154,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12165,
+      "fullname": "Численные методы М2В-301Б",
+      "displayname": "Численные методы М2В-301Б",
+      "shortname": "Численные методы М2В-301Б",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340161,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12166,
+      "fullname": "Численные методы 10-301Б",
+      "displayname": "Численные методы 10-301Б",
+      "shortname": "Численные методы 10-301Б",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340152,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12167,
+      "fullname": "Численные методы Ухтомка",
+      "displayname": "Численные методы Ухтомка",
+      "shortname": "Численные методы Ухтомка",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340186,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12168,
+      "fullname": "Численные методы М10-209С",
+      "displayname": "Численные методы М10-209С",
+      "shortname": "Численные методы М10-209С",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340177,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12274,
+      "fullname": "Управление IT-проектами (магистратура)",
+      "displayname": "Управление IT-проектами (магистратура)",
+      "shortname": "Управление IT-проектами (магистратура)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340136,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12275,
+      "fullname": "Критография и криптоанализ",
+      "displayname": "Критография и криптоанализ",
+      "shortname": "Критография и криптоанализ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56479,
+          "fullname": "Борисов Август Валерьевич"
+        },
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12377,
+      "fullname": "Численные методы М10-301С практика",
+      "displayname": "Численные методы М10-301С практика",
+      "shortname": "Численные методы М10-301С практика",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340178,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12378,
+      "fullname": "Численные методы М10-302С практика",
+      "displayname": "Численные методы М10-302С практика",
+      "shortname": "Численные методы М10-302С практика",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340179,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12380,
+      "fullname": "Численные методы М10-305С практика",
+      "displayname": "Численные методы М10-305С практика",
+      "shortname": "Численные методы М10-305С практика",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340180,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12381,
+      "fullname": "Численные методы М10-307С практика",
+      "displayname": "Численные методы М10-307С практика",
+      "shortname": "Численные методы М10-307С практика",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340181,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12383,
+      "fullname": "Численные методы М3О-311Б практика",
+      "displayname": "Численные методы М3О-311Б практика",
+      "shortname": "Численные методы М3О-311Б практика",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340167,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12638,
+      "fullname": "  ООП-806 кафедра",
+      "displayname": "  ООП-806 кафедра",
+      "shortname": "  ООП-806 кафедра",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16067,
+          "fullname": "Семенов Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12868,
+      "fullname": "6 факультет. Численные методы",
+      "displayname": "6 факультет. Численные методы",
+      "shortname": "6 факультет. Численные методы",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16053,
+          "fullname": "Киндинова Виктория Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13190,
+      "fullname": "Математические основы защиты информации (о/з 2семестр)",
+      "displayname": "Математические основы защиты информации (о/з 2семестр)",
+      "shortname": "Математические основы защиты информации (о/з 2семестр)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13191,
+      "fullname": "Современные методы программирования  (о/з 2семестр)",
+      "displayname": "Современные методы программирования  (о/з 2семестр)",
+      "shortname": "Современные методы программирования  (о/з 2семестр)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340123,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13192,
+      "fullname": "Современные языки программирования  (о/з 2семестр)",
+      "displayname": "Современные языки программирования  (о/з 2семестр)",
+      "shortname": "Современные языки программирования  (о/з 2семестр)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340128,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13193,
+      "fullname": "Современные базы и хранилища данных  (о/з 4семестр) ",
+      "displayname": "Современные базы и хранилища данных  (о/з 4семестр) ",
+      "shortname": "Современные базы и хранилища данных  (о/з 4семестр) ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340118,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56481,
+          "fullname": "Сеченых Полина Алексеевна"
+        },
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13194,
+      "fullname": "Объектно-ориентированные распределенные технологии защиты информации  (о/з 4семестр) ",
+      "displayname": "Объектно-ориентированные распределенные технологии защиты информации  (о/з 4семестр) ",
+      "shortname": "Объектно-ориентированные распределенные технологии защиты информации  (о/з 4семестр) ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340086,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13195,
+      "fullname": "Научная визуализация  (о/з 4семестр) ",
+      "displayname": "Научная визуализация  (о/з 4семестр) ",
+      "shortname": "Научная визуализация  (о/з 4семестр) ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13196,
+      "fullname": "Компьютерное моделирование сложных систем  (о/з 4семестр) ",
+      "displayname": "Компьютерное моделирование сложных систем  (о/з 4семестр) ",
+      "shortname": "Компьютерное моделирование сложных систем  (о/з 4семестр) ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13347,
+      "fullname": "Численные методы М8О-305Б-19, Лабораторные работы",
+      "displayname": "Численные методы М8О-305Б-19, Лабораторные работы",
+      "shortname": "Численные методы М8О-305Б-19, Лабораторные работы",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340172,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13348,
+      "fullname": "Численные методы М8О-312Б-19, М8О-304Б-19 Лабораторные работы",
+      "displayname": "Численные методы М8О-312Б-19, М8О-304Б-19 Лабораторные работы",
+      "shortname": "Численные методы М8О-312Б-19, М8О-304Б-19 Лабораторные работы",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340175,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13349,
+      "fullname": "Численные методы М10-201Б-20, Лекции и практика",
+      "displayname": "Численные методы М10-201Б-20, Лекции и практика",
+      "shortname": "Численные методы М10-201Б-20, Лекции и практика",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340176,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13350,
+      "fullname": "Численные методы М60-201С-20,Лекции и практика",
+      "displayname": "Численные методы М60-201С-20,Лекции и практика",
+      "shortname": "Численные методы М60-201С-20,Лекции и практика",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340182,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13599,
+      "fullname": "Технологии искусственного интеллекта (о-з)",
+      "displayname": "Технологии искусственного интеллекта (о-з)",
+      "shortname": "Технологии искусственного интеллекта (о-з)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340131,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16391,
+          "fullname": "Илющенко Валерий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13693,
+      "fullname": "Численные методы М1В-302С-19",
+      "displayname": "Численные методы М1В-302С-19",
+      "shortname": "Численные методы М1В-302С-19",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340155,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13694,
+      "fullname": "Численные методы М1О-301Б-20",
+      "displayname": "Численные методы М1О-301Б-20",
+      "shortname": "Численные методы М1О-301Б-20",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340157,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13695,
+      "fullname": "Численные методы М1О-301С-20",
+      "displayname": "Численные методы М1О-301С-20",
+      "shortname": "Численные методы М1О-301С-20",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340158,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13696,
+      "fullname": "Численные методы М1О-306С-20",
+      "displayname": "Численные методы М1О-306С-20",
+      "shortname": "Численные методы М1О-306С-20",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340159,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13697,
+      "fullname": "Численные методы М1О-307С-20",
+      "displayname": "Численные методы М1О-307С-20",
+      "shortname": "Численные методы М1О-307С-20",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340160,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13698,
+      "fullname": "Численные методы МУО-301С-20",
+      "displayname": "Численные методы МУО-301С-20",
+      "shortname": "Численные методы МУО-301С-20",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340185,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13699,
+      "fullname": "Численные методы М2О-401Б-19",
+      "displayname": "Численные методы М2О-401Б-19",
+      "shortname": "Численные методы М2О-401Б-19",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340163,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13700,
+      "fullname": "Численные методы М2О-407Б-19",
+      "displayname": "Численные методы М2О-407Б-19",
+      "shortname": "Численные методы М2О-407Б-19",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340164,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13701,
+      "fullname": "Численные методы М2О-409Б-19",
+      "displayname": "Численные методы М2О-409Б-19",
+      "shortname": "Численные методы М2О-409Б-19",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340165,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13707,
+      "fullname": "Численные методы М2О-410Б-19",
+      "displayname": "Численные методы М2О-410Б-19",
+      "shortname": "Численные методы М2О-410Б-19",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340166,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13708,
+      "fullname": "Численные методы М2В-301С-20",
+      "displayname": "Численные методы М2В-301С-20",
+      "shortname": "Численные методы М2В-301С-20",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340162,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13710,
+      "fullname": "Численные методы М6О-201С-21",
+      "displayname": "Численные методы М6О-201С-21",
+      "shortname": "Численные методы М6О-201С-21",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340168,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13761,
+      "fullname": "Численные методы М7О-211С-21",
+      "displayname": "Численные методы М7О-211С-21",
+      "shortname": "Численные методы М7О-211С-21",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340169,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13762,
+      "fullname": "ОС и арх комп Семенов А.С.",
+      "displayname": "ОС и арх комп Семенов А.С.",
+      "shortname": "ОС и арх комп Семенов А.С.",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340091,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16067,
+          "fullname": "Семенов Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13832,
+      "fullname": "Численные методы Киндинова В.В.",
+      "displayname": "Численные методы Киндинова В.В.",
+      "shortname": "Численные методы Киндинова В.В.",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340153,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16053,
+          "fullname": "Киндинова Виктория Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13838,
+      "fullname": "Численные методы Москаленко О.А.",
+      "displayname": "Численные методы Москаленко О.А.",
+      "shortname": "Численные методы Москаленко О.А.",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340184,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 65937,
+          "fullname": "Москаленко Ольга Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13928,
+      "fullname": "Численные методы М1О-201Б-21",
+      "displayname": "Численные методы М1О-201Б-21",
+      "shortname": "Численные методы М1О-201Б-21",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340156,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13963,
+      "fullname": "Unity 3D и XR разработка",
+      "displayname": "Unity 3D и XR разработка",
+      "shortname": "Unity 3D и XR разработка",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340191,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 77865,
+          "fullname": "Орлова Полина Геннадьевна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 39366,
+          "fullname": "Мчедлишвили Давид Гелович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13964,
+      "fullname": "Blender и основы VFX",
+      "displayname": "Blender и основы VFX",
+      "shortname": "Blender и основы VFX",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340189,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 56429,
+          "fullname": "Постников Павел Игоревич"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13973,
+      "fullname": "Архитектура ПО Дзюба Д.В.",
+      "displayname": "Архитектура ПО Дзюба Д.В.",
+      "shortname": "Архитектура ПО Дзюба Д.В.",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "software-architect-career-path.jpg",
+          "filepath": "/",
+          "filesize": 182573,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/864359/course/overviewfiles/software-architect-career-path.jpg",
+          "timemodified": 1676449167,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16047,
+          "fullname": "Дзюба Дмитрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13994,
+      "fullname": "Разработка IT-проектов",
+      "displayname": "Разработка IT-проектов",
+      "shortname": "Разработка IT-проектов",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340112,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14002,
+      "fullname": "Практика 3 курс 2022/23",
+      "displayname": "Практика 3 курс 2022/23",
+      "shortname": "Практика 3 курс 2022/23",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340097,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14064,
+      "fullname": "Численные методы М8О-308Б-20",
+      "displayname": "Численные методы М8О-308Б-20",
+      "shortname": "Численные методы М8О-308Б-20",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340174,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14065,
+      "fullname": "Численные методы М8О-304Б-20",
+      "displayname": "Численные методы М8О-304Б-20",
+      "shortname": "Численные методы М8О-304Б-20",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340171,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14066,
+      "fullname": "Численные методы М8О-305Б-20",
+      "displayname": "Численные методы М8О-305Б-20",
+      "shortname": "Численные методы М8О-305Б-20",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340173,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14067,
+      "fullname": "Численные методы М8О-302Б-20",
+      "displayname": "Численные методы М8О-302Б-20",
+      "shortname": "Численные методы М8О-302Б-20",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340170,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14335,
+      "fullname": "Программирование на языке Python (1 курс)",
+      "displayname": "Программирование на языке Python (1 курс)",
+      "shortname": "Программирование на языке Python 1 курс",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340101,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 16039,
+          "fullname": "Аносова Наталья Павловна"
+        },
+        {
+          "id": 72546,
+          "fullname": "Анциборко Леонид Витальевич"
+        },
+        {
+          "id": 74174,
+          "fullname": "Гусейнова Тамаша Мазаировна"
+        },
+        {
+          "id": 67368,
+          "fullname": "Денисов Максим Денисович"
+        },
+        {
+          "id": 39366,
+          "fullname": "Мчедлишвили Давид Гелович"
+        },
+        {
+          "id": 44991,
+          "fullname": "Полей-Добронравова Амелия Вадимовна"
+        },
+        {
+          "id": 67358,
+          "fullname": "Ползикова Алина Владимировна"
+        },
+        {
+          "id": 63201,
+          "fullname": "Стенин Константин Алексеевич"
+        },
+        {
+          "id": 73963,
+          "fullname": "Ступина Мария Алексеевна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 53437,
+          "fullname": "Федоров Антон Сергеевич"
+        },
+        {
+          "id": 56482,
+          "fullname": "Филимонов Николай Сергеевич"
+        },
+        {
+          "id": 75014,
+          "fullname": "Ширяев Никита Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14336,
+      "fullname": "Эксплуатационная практика Label Studio",
+      "displayname": "Эксплуатационная практика Label Studio",
+      "shortname": "Эксплуатационная практика",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340187,
+      "summary": "<p><b>Эксплуатационная практика Label Studio</b>:<br />\nПосле прохождения практики вы сможете самостоятельно:\n<br />- разворачивать систему разметки Label Studio,\n<br />- загружать в неё уже размеченные данные и внешние датасеты,\n<br />- разрабатывать ML Backend для системы Label Studio,\n<br />- использовать сервисы для автоматической разметки данных в своих проектах.</p><p>Для успешного прохождения практики нужно владеть инструментами контейнеризации - Docker и Docker Compose.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Label.png",
+          "filepath": "/",
+          "filesize": 499623,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/962429/course/overviewfiles/Label.png",
+          "timemodified": 1701931663,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14337,
+      "fullname": "Научно-исследовательская работа (сосред), Онлайн-1",
+      "displayname": "Научно-исследовательская работа (сосред), Онлайн-1",
+      "shortname": "Научно-исследовательская работа  (сосред)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340076,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "картинка.jpg",
+          "filepath": "/",
+          "filesize": 656121,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/962430/course/overviewfiles/%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B0.jpg",
+          "timemodified": 1702113000,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 72847,
+          "fullname": "Ажаурова Александра Константиновна"
+        },
+        {
+          "id": 16079,
+          "fullname": "Андреев Александр Константинович"
+        },
+        {
+          "id": 16039,
+          "fullname": "Аносова Наталья Павловна"
+        },
+        {
+          "id": 64226,
+          "fullname": "Бахиркин Михаил Васильевич"
+        },
+        {
+          "id": 56479,
+          "fullname": "Борисов Август Валерьевич"
+        },
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 57257,
+          "fullname": "Вишняков Борис Ваисович"
+        },
+        {
+          "id": 16043,
+          "fullname": "Гаврилов Евгений Сергеевич"
+        },
+        {
+          "id": 15280,
+          "fullname": "Гаврилов Константин Юрьевич"
+        },
+        {
+          "id": 16044,
+          "fullname": "Гидаспов Владимир Юрьевич"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16046,
+          "fullname": "Демидова Ольга Львовна"
+        },
+        {
+          "id": 16047,
+          "fullname": "Дзюба Дмитрий Владимирович"
+        },
+        {
+          "id": 57535,
+          "fullname": "Дружков Александр Александрович"
+        },
+        {
+          "id": 16049,
+          "fullname": "Зайцев Валентин Евгеньевич"
+        },
+        {
+          "id": 16050,
+          "fullname": "Иванов Игорь Эдуардович"
+        },
+        {
+          "id": 45492,
+          "fullname": "Игитова Александра Андреевна"
+        },
+        {
+          "id": 51769,
+          "fullname": "Инютин Максим Андреевич"
+        },
+        {
+          "id": 64213,
+          "fullname": "Карташов Эдуард Михайлович"
+        },
+        {
+          "id": 16053,
+          "fullname": "Киндинова Виктория Валерьевна"
+        },
+        {
+          "id": 16054,
+          "fullname": "Колесник Сергей Александрович"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 43220,
+          "fullname": "Кононов Дмитрий Сергеевич"
+        },
+        {
+          "id": 16056,
+          "fullname": "Крапивенко Андрей Викторович"
+        },
+        {
+          "id": 77952,
+          "fullname": "Кубраков Дмитрий Владимирович"
+        },
+        {
+          "id": 16060,
+          "fullname": "Кузнецова Светлана Валентиновна"
+        },
+        {
+          "id": 64199,
+          "fullname": "Кухтичев Антон Алексеевич"
+        },
+        {
+          "id": 16062,
+          "fullname": "Левинская Мария Александровна"
+        },
+        {
+          "id": 50532,
+          "fullname": "Лемтюжникова Дарья Владимировна"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 19782,
+          "fullname": "Мазаев Артемий Сергеевич"
+        },
+        {
+          "id": 39165,
+          "fullname": "Максаковская Анастасия Викторовна"
+        },
+        {
+          "id": 62614,
+          "fullname": "Маркин Алексей Леонидович"
+        },
+        {
+          "id": 30127,
+          "fullname": "Миронов Евгений Сергеевич"
+        },
+        {
+          "id": 43652,
+          "fullname": "Морозов Александр Юрьевич"
+        },
+        {
+          "id": 65937,
+          "fullname": "Москаленко Ольга Александровна"
+        },
+        {
+          "id": 16990,
+          "fullname": "Муравей Леонид Андреевич"
+        },
+        {
+          "id": 963,
+          "fullname": "Ненахов Евгений Валентинович"
+        },
+        {
+          "id": 16064,
+          "fullname": "Никулин Сергей Петрович"
+        },
+        {
+          "id": 15916,
+          "fullname": "Перепелкин Вадим Владимирович"
+        },
+        {
+          "id": 69852,
+          "fullname": "Перов Василий Анатольевич"
+        },
+        {
+          "id": 15952,
+          "fullname": "Пивоваров Дмитрий Евгеньевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 44991,
+          "fullname": "Полей-Добронравова Амелия Вадимовна"
+        },
+        {
+          "id": 56372,
+          "fullname": "Поповкин Александр Викторович"
+        },
+        {
+          "id": 56415,
+          "fullname": "Правоторова Алина Андреевна"
+        },
+        {
+          "id": 11521,
+          "fullname": "Романенков Александр Михайлович"
+        },
+        {
+          "id": 26050,
+          "fullname": "Селиванова Ольга Сергеевна"
+        },
+        {
+          "id": 56481,
+          "fullname": "Сеченых Полина Алексеевна"
+        },
+        {
+          "id": 16399,
+          "fullname": "Смирнов Дмитрий Вячеславович"
+        },
+        {
+          "id": 16070,
+          "fullname": "Сошников Дмитрий Валерьевич"
+        },
+        {
+          "id": 63475,
+          "fullname": "Стрижак Сергей Владимирович"
+        },
+        {
+          "id": 15136,
+          "fullname": "Судаков Владимир Анатольевич"
+        },
+        {
+          "id": 15893,
+          "fullname": "Тимохин Максим Юрьевич"
+        },
+        {
+          "id": 16071,
+          "fullname": "Тишкин Владимир Федорович"
+        },
+        {
+          "id": 50443,
+          "fullname": "Тюменцев Юрий Владимирович"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 63555,
+          "fullname": "Февральских Андрей Владимирович"
+        },
+        {
+          "id": 50488,
+          "fullname": "Филимонов Александр Борисович"
+        },
+        {
+          "id": 56482,
+          "fullname": "Филимонов Николай Сергеевич"
+        },
+        {
+          "id": 30141,
+          "fullname": "Филиппов Глеб Сергеевич"
+        },
+        {
+          "id": 16073,
+          "fullname": "Формалев Владимир Федорович"
+        },
+        {
+          "id": 70914,
+          "fullname": "Харченко Николай Анатольевич"
+        },
+        {
+          "id": 75581,
+          "fullname": "Хромова Евгения Андреевна"
+        },
+        {
+          "id": 16074,
+          "fullname": "Черкасов Михаил Анатольевич"
+        },
+        {
+          "id": 13481,
+          "fullname": "Чернова Татьяна Александровна"
+        },
+        {
+          "id": 69849,
+          "fullname": "Чугунков Сергей Александрович"
+        },
+        {
+          "id": 32823,
+          "fullname": "Шабунина Анна Александровна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14346,
+      "fullname": "Научно-иследовательская работа (2 курс, 2023/2024, магистры)",
+      "displayname": "Научно-иследовательская работа (2 курс, 2023/2024, магистры)",
+      "shortname": "Научно-иследовательская работа 2 курс магистры",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "НИР2.jpg",
+          "filepath": "/",
+          "filesize": 147115,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/963294/course/overviewfiles/%D0%9D%D0%98%D0%A02.jpg",
+          "timemodified": 1702999392,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14347,
+      "fullname": "Технологическая практика магистры 2 курс",
+      "displayname": "Технологическая практика магистры 2 курс",
+      "shortname": "Технологическая практика магистры 2 курс",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340133,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14348,
+      "fullname": "Мониторинг проектной деятельности (2 курс 2023/2024 магистры)",
+      "displayname": "Мониторинг проектной деятельности (2 курс 2023/2024 магистры)",
+      "shortname": "Мониторинг проектной деятельности (2 курс магистры)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Мониторинг.jpg",
+          "filepath": "/",
+          "filesize": 103769,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/963605/course/overviewfiles/%D0%9C%D0%BE%D0%BD%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%BD%D0%B3.jpg",
+          "timemodified": 1702999581,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14349,
+      "fullname": "Разработка IT-проектов (2 курс бакалавриат)",
+      "displayname": "Разработка IT-проектов (2 курс бакалавриат)",
+      "shortname": "Разработка IT-проектов (2 курс бакалавриат)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340113,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 67368,
+          "fullname": "Денисов Максим Денисович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 59791,
+          "fullname": "Тихонов Фёдор Андреевич"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14357,
+      "fullname": "Введение в авиационную и ракетно-космическую технику",
+      "displayname": "Введение в авиационную и ракетно-космическую технику",
+      "shortname": "введение ВАРКТ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 15893,
+          "fullname": "Тимохин Максим Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14361,
+      "fullname": "Научно исследовательская работа (магистры 2023/24)",
+      "displayname": "Научно исследовательская работа (магистры 2023/24)",
+      "shortname": "Научно исследовательская работа ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340073,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 86408,
+          "fullname": "Стречень Анна Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14362,
+      "fullname": "Практика магистры 1 курс 2023/24",
+      "displayname": "Практика магистры 1 курс 2023/24",
+      "shortname": "Практика магистры 1 курс 2023/24",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340098,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14539,
+      "fullname": "ВКР магистратура 2 курс",
+      "displayname": "ВКР магистратура 2 курс",
+      "shortname": "ВКРМ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 75581,
+          "fullname": "Хромова Евгения Андреевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14554,
+      "fullname": "ВКР бакалавриат",
+      "displayname": "ВКР бакалавриат",
+      "shortname": "ВКРБ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 75581,
+          "fullname": "Хромова Евгения Андреевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14555,
+      "fullname": "научный доклад аспиранта",
+      "displayname": "научный доклад аспиранта",
+      "shortname": "научный доклад аспиранта",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340079,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 75581,
+          "fullname": "Хромова Евгения Андреевна"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14806,
+      "fullname": "Ознакомительная практика (учебная)",
+      "displayname": "Ознакомительная практика (учебная)",
+      "shortname": "Ознакомительная практика (учебная)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340087,
+      "summary": "<p>Требуется загрузить скан журнала практики с всеми необходимыми подписями.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14807,
+      "fullname": "Проектно-технологическая практика",
+      "displayname": "Проектно-технологическая практика",
+      "shortname": "Проектно-технологическая практика 2 курс",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340106,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14808,
+      "fullname": "НИР(получение первичных навыков) 3 курс",
+      "displayname": "НИР(получение первичных навыков) 3 курс",
+      "shortname": "НИР(получение первичных навыков) 3 курс",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340081,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14843,
+      "fullname": "Олимпиадное программирование",
+      "displayname": "Олимпиадное программирование",
+      "shortname": "Олимпиадное программирование",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340088,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16049,
+          "fullname": "Зайцев Валентин Евгеньевич"
+        },
+        {
+          "id": 51769,
+          "fullname": "Инютин Максим Андреевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 74233,
+          "fullname": "Маношин Виталий Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14845,
+      "fullname": "Развитие эмоциональных навыков",
+      "displayname": "Развитие эмоциональных навыков",
+      "shortname": "Развитие эмоциональных навыков",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340109,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14847,
+      "fullname": "Обучение с подкреплением",
+      "displayname": "Обучение с подкреплением",
+      "shortname": "Обучение с подкреплением",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340084,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14848,
+      "fullname": "Параллельные и распределенные вычисления",
+      "displayname": "Параллельные и распределенные вычисления",
+      "shortname": "Параллельные и распределенные вычисления",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340095,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 43652,
+          "fullname": "Морозов Александр Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14981,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "Информатика (Чернова)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13481,
+          "fullname": "Чернова Татьяна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14985,
+      "fullname": "ВКР бакалавры 2025",
+      "displayname": "ВКР бакалавры 2025",
+      "shortname": "ВКР бакалавры 2025",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 64226,
+          "fullname": "Бахиркин Михаил Васильевич"
+        },
+        {
+          "id": 67231,
+          "fullname": "Воробьева Карина Николаевна"
+        },
+        {
+          "id": 16047,
+          "fullname": "Дзюба Дмитрий Владимирович"
+        },
+        {
+          "id": 16053,
+          "fullname": "Киндинова Виктория Валерьевна"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 16062,
+          "fullname": "Левинская Мария Александровна"
+        },
+        {
+          "id": 69850,
+          "fullname": "Рыбалко Алексей Алексеевич"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 56482,
+          "fullname": "Филимонов Николай Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14993,
+      "fullname": "ВКР  магистры выпуск 2025",
+      "displayname": "ВКР  магистры выпуск 2025",
+      "shortname": "ВКР  магистры выпуск 2025",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15000,
+      "fullname": "Нейросетевые технологии искусственного интеллекта ",
+      "displayname": "Нейросетевые технологии искусственного интеллекта ",
+      "shortname": "806_НТИИ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340027,
+      "summary": "Курс \"Нейросетевые технологии искусственного интеллекта\": Введение в искусственный интеллект, Natural Language Processing, Генеративные системы, Рекомендательные системы, Агентные системы<p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Искусственный-интеллект.jpg",
+          "filepath": "/",
+          "filesize": 53668,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1031327/course/overviewfiles/%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82.jpg",
+          "timemodified": 1733731725,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 69330,
+          "fullname": "Камбаров Алтынбек Манапбаевич"
+        },
+        {
+          "id": 56316,
+          "fullname": "Кондаратцев Вадим Леонидович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 19782,
+          "fullname": "Мазаев Артемий Сергеевич"
+        },
+        {
+          "id": 16070,
+          "fullname": "Сошников Дмитрий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15001,
+      "fullname": "Дополнительная квалификация 2025",
+      "displayname": "Дополнительная квалификация 2025",
+      "shortname": "806_ДК2025",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 86408,
+          "fullname": "Стречень Анна Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15004,
+      "fullname": "Базы данных",
+      "displayname": "Базы данных",
+      "shortname": "Базы данных 3 курс",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 91935,
+          "fullname": "Малахов Александр Владимирович"
+        },
+        {
+          "id": 11521,
+          "fullname": "Романенков Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15020,
+      "fullname": "Мониторинг проектной деятельности магистры 2024-2026",
+      "displayname": "Мониторинг проектной деятельности магистры 2024-2026",
+      "shortname": "Мониторинг 2024-2025",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15021,
+      "fullname": "НИР магистры 2024-2026",
+      "displayname": "НИР магистры 2024-2026",
+      "shortname": "НИР 2024-2025",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15022,
+      "fullname": "Практика магистры 2024-2026",
+      "displayname": "Практика магистры 2024-2026",
+      "shortname": "Практика 2024-2025",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15053,
+      "fullname": "Практика построения высокопроизводительных и отказоустойчивый решений",
+      "displayname": "Практика построения высокопроизводительных и отказоустойчивый решений",
+      "shortname": "Практика построения высокопроизводительных и отказоустойчивый решений",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 96162,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1047046/course/overviewfiles/1.jpg",
+          "timemodified": 1740396799,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 93949,
+          "fullname": "Вашнарович Анна Павловна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15129,
+      "fullname": "Базы данных 2025",
+      "displayname": "Базы данных 2025",
+      "shortname": "БД2025",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16053,
+          "fullname": "Киндинова Виктория Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15130,
+      "fullname": "Численные методы 2025",
+      "displayname": "Численные методы 2025",
+      "shortname": "ЧМ2025",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16053,
+          "fullname": "Киндинова Виктория Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15157,
+      "fullname": "Программная инженерия систем машинного обучения",
+      "displayname": "Программная инженерия систем машинного обучения",
+      "shortname": "806_01.03.02-ПМИ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 59791,
+          "fullname": "Тихонов Фёдор Андреевич"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15158,
+      "fullname": "Программирование и технологии разработки программных систем",
+      "displayname": "Программирование и технологии разработки программных систем",
+      "shortname": "806_02.03.02_ФИИТ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59596,
+          "fullname": "Грубенко Максим Дмитриевич"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 59791,
+          "fullname": "Тихонов Фёдор Андреевич"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15186,
+      "fullname": "Облачные технологии",
+      "displayname": "Облачные технологии",
+      "shortname": "Облачные технологии -210СВ, 211СВ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 69850,
+          "fullname": "Рыбалко Алексей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15203,
+      "fullname": "ВКР (образовательный центр) выпуск 2026",
+      "displayname": "ВКР (образовательный центр) выпуск 2026",
+      "shortname": "ВКР (образовательный центр)",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 67368,
+          "fullname": "Денисов Максим Денисович"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        },
+        {
+          "id": 16015,
+          "fullname": "Лунева Светлана Юрьевна"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 20322,
+          "fullname": "Плотникова Наталья Олеговна"
+        },
+        {
+          "id": 42923,
+          "fullname": "Юшкова Ирина Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15234,
+      "fullname": " Цифровое искусство и дизайн",
+      "displayname": " Цифровое искусство и дизайн",
+      "shortname": " Цифровое искусство и дизайн",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 100118,
+          "fullname": "Варакина Маргарита Вадимовна"
+        },
+        {
+          "id": 73963,
+          "fullname": "Ступина Мария Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15283,
+      "fullname": "ВКРМ магисты 2024-2026",
+      "displayname": "ВКРМ магисты 2024-2026",
+      "shortname": "ВКРМ_2026",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 67368,
+          "fullname": "Денисов Максим Денисович"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15305,
+      "fullname": "Концепции машинного обучения (3 курс, ФИИТ, 2025)",
+      "displayname": "Концепции машинного обучения (3 курс, ФИИТ, 2025)",
+      "shortname": "КМО-2025",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "r58G1.png",
+          "filepath": "/",
+          "filesize": 18099,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1140743/course/overviewfiles/r58G1.png",
+          "timemodified": 1763120544,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 59791,
+          "fullname": "Тихонов Фёдор Андреевич"
+        },
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 59423,
+          "fullname": "Зайцев Кирилл Владимирович"
+        },
+        {
+          "id": 16058,
+          "fullname": "Крылов Сергей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15463,
+      "fullname": "Архитектура суперкомпьютеров и  вычислительных кластеров",
+      "displayname": "Архитектура суперкомпьютеров и  вычислительных кластеров",
+      "shortname": "АСКТ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63475,
+          "fullname": "Стрижак Сергей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15464,
+      "fullname": "Моделирование и оптимизация технических систем",
+      "displayname": "Моделирование и оптимизация технических систем",
+      "shortname": "МиОТС",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63475,
+          "fullname": "Стрижак Сергей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15466,
+      "fullname": "Машинное обучение в задачах обработки данных полезных нагрузок (7 институт)",
+      "displayname": "Машинное обучение в задачах обработки данных полезных нагрузок (7 институт)",
+      "shortname": "MLPL",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 53437,
+          "fullname": "Федоров Антон Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15475,
+      "fullname": "Предуниверсарий МАИ (Искусственный интеллект)",
+      "displayname": "Предуниверсарий МАИ (Искусственный интеллект)",
+      "shortname": "ИИвМАИ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15477,
+      "fullname": "НИР, практика, мониторинг",
+      "displayname": "НИР, практика, мониторинг",
+      "shortname": "25-27",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 86408,
+          "fullname": "Стречень Анна Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15516,
+      "fullname": "Программная инженерия",
+      "displayname": "Программная инженерия",
+      "shortname": "ПИ-2025",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 77952,
+          "fullname": "Кубраков Дмитрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15576,
+      "fullname": "2025/26 Практика (распр.) 3 курс 01.03.02, 02.03.02",
+      "displayname": "2025/26 Практика (распр.) 3 курс 01.03.02, 02.03.02",
+      "shortname": "Практика_3_курс_2026",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 59791,
+          "fullname": "Тихонов Фёдор Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15636,
+      "fullname": "Физически информированное машинное обучение",
+      "displayname": "Физически информированное машинное обучение",
+      "shortname": "ФИМО",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63475,
+          "fullname": "Стрижак Сергей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15643,
+      "fullname": "НИР, мониторинг, практика (магистры 2025-2027)",
+      "displayname": "НИР, мониторинг, практика (магистры 2025-2027)",
+      "shortname": "маги25-27",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15760,
+      "fullname": "Компьютерные технологии и информатика",
+      "displayname": "Компьютерные технологии и информатика",
+      "shortname": "КТиИ",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340002,
+      "summary": "Практический курс для будущих лингвистов и переводчиков для авиакосмической индустрии<p dir=\"ltr\" style=\"text-align:left;\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "комп самолеты.jpg",
+          "filepath": "/",
+          "filesize": 72495,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1208756/course/overviewfiles/%D0%BA%D0%BE%D0%BC%D0%BF%20%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B5%D1%82%D1%8B.jpg",
+          "timemodified": 1788526231,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15859,
+      "fullname": "ВКР бакалавры выпуск 2027",
+      "displayname": "ВКР бакалавры выпуск 2027",
+      "shortname": "вкр2027",
+      "categoryid": 262,
+      "categoryname": "Образовательный центр Института №8",
+      "sortorder": 3340001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 86408,
+          "fullname": "Стречень Анна Борисовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

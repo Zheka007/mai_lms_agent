@@ -1,0 +1,67 @@
+{
+  "courses": [
+    {
+      "id": 13380,
+      "fullname": "Методы и средства контроля качества окружающей среды и экологический мониторинг",
+      "displayname": "Методы и средства контроля качества окружающей среды и экологический мониторинг",
+      "shortname": "Экологический_мониторинг",
+      "categoryid": 662,
+      "categoryname": "Кафедра 202 «Ракетные двигатели»",
+      "sortorder": 1130002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50715,
+          "fullname": "Клименко Дмитрий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13567,
+      "fullname": "Спецглавы прикладной механики жидкости в системах питания двигательных установок",
+      "displayname": "Спецглавы прикладной механики жидкости в системах питания двигательных установок",
+      "shortname": "СПМЖ",
+      "categoryid": 662,
+      "categoryname": "Кафедра 202 «Ракетные двигатели»",
+      "sortorder": 1130001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50715,
+          "fullname": "Клименко Дмитрий Викторович"
+        },
+        {
+          "id": 15005,
+          "fullname": "Тимушев Сергей Федорович"
+        },
+        {
+          "id": 15006,
+          "fullname": "Федосеев Сергей Юрьевич"
+        },
+        {
+          "id": 40267,
+          "fullname": "Чапурина Олеся Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

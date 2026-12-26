@@ -1,0 +1,286 @@
+{
+  "courses": [
+    {
+      "id": 7274,
+      "fullname": "ДИПЛОМ!!!",
+      "displayname": "ДИПЛОМ!!!",
+      "shortname": "ДП",
+      "categoryid": 429,
+      "categoryname": "6 курс",
+      "sortorder": 1040011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56510,
+          "fullname": "Крееренко Ольга Дмитриевна"
+        },
+        {
+          "id": 16264,
+          "fullname": "Пономарев Виктор Федорович"
+        },
+        {
+          "id": 16268,
+          "fullname": "Скибина Ирина Валентиновна"
+        },
+        {
+          "id": 16262,
+          "fullname": "Пелипенко Михаил Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7616,
+      "fullname": "Преддипломная практика",
+      "displayname": "Преддипломная практика",
+      "shortname": "План сп",
+      "categoryid": 429,
+      "categoryname": "6 курс",
+      "sortorder": 1040010,
+      "summary": "<p>Специалисты</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16264,
+          "fullname": "Пономарев Виктор Федорович"
+        },
+        {
+          "id": 16268,
+          "fullname": "Скибина Ирина Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10236,
+      "fullname": "Экономика отрасли",
+      "displayname": "Экономика отрасли",
+      "shortname": "Эк от",
+      "categoryid": 429,
+      "categoryname": "6 курс",
+      "sortorder": 1040009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16263,
+          "fullname": "Полиенко Алексей Викторович"
+        },
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10237,
+      "fullname": "Информационная поддержка жизненного цикла изделия",
+      "displayname": "Информационная поддержка жизненного цикла изделия",
+      "shortname": "Ин по жц",
+      "categoryid": 429,
+      "categoryname": "6 курс",
+      "sortorder": 1040008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10238,
+      "fullname": "Управление качеством",
+      "displayname": "Управление качеством",
+      "shortname": "Управление ка",
+      "categoryid": 429,
+      "categoryname": "6 курс",
+      "sortorder": 1040007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10239,
+      "fullname": "Сертификация авиационной техники",
+      "displayname": "Сертификация авиационной техники",
+      "shortname": "Сегодня вы те",
+      "categoryid": 429,
+      "categoryname": "6 курс",
+      "sortorder": 1040006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10240,
+      "fullname": "Проектирование специальных авиационных комплексов",
+      "displayname": "Проектирование специальных авиационных комплексов",
+      "shortname": "По срокам авико",
+      "categoryid": 429,
+      "categoryname": "6 курс",
+      "sortorder": 1040005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56507,
+          "fullname": "Волкова Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10241,
+      "fullname": "Системы снаряжения",
+      "displayname": "Системы снаряжения",
+      "shortname": "Си сн",
+      "categoryid": 429,
+      "categoryname": "6 курс",
+      "sortorder": 1040004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16251,
+          "fullname": "Ковалева Рита Николаевна"
+        },
+        {
+          "id": 16268,
+          "fullname": "Скибина Ирина Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10242,
+      "fullname": "Системы механического оборудования",
+      "displayname": "Системы механического оборудования",
+      "shortname": "Си ме об",
+      "categoryid": 429,
+      "categoryname": "6 курс",
+      "sortorder": 1040003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10243,
+      "fullname": "Производственно- конструкторская практика II",
+      "displayname": "Производственно- конструкторская практика II",
+      "shortname": "ПкПП 2",
+      "categoryid": 429,
+      "categoryname": "6 курс",
+      "sortorder": 1040002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10244,
+      "fullname": "Производственно- конструкторская практика II",
+      "displayname": "Производственно- конструкторская практика II",
+      "shortname": "ПкПр 2",
+      "categoryid": 429,
+      "categoryname": "6 курс",
+      "sortorder": 1040001,
+      "summary": "<p>6 курс</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

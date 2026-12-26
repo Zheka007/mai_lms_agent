@@ -1,0 +1,816 @@
+{
+  "courses": [
+    {
+      "id": 5389,
+      "fullname": "Прикладная гидромеханика",
+      "displayname": "Прикладная гидромеханика",
+      "shortname": "Прикладная гидромеханика 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15732,
+          "fullname": "Акимов Евгений Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5390,
+      "fullname": "Численное моделирование в аэрогидромеханике",
+      "displayname": "Численное моделирование в аэрогидромеханике",
+      "shortname": "Численное моделирование в аэрогидромеханике 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15732,
+          "fullname": "Акимов Евгений Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5391,
+      "fullname": "УИРС 4-й семестр",
+      "displayname": "УИРС 4-й семестр",
+      "shortname": "УИРС 4-й семестр 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5392,
+      "fullname": "Прикладная информатика",
+      "displayname": "Прикладная информатика",
+      "shortname": "Прикладная информатика 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15732,
+          "fullname": "Акимов Евгений Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5393,
+      "fullname": "Основы физики жидкости и газа",
+      "displayname": "Основы физики жидкости и газа",
+      "shortname": "Основы физики жидкости и газа 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15738,
+          "fullname": "Майкова Наталья Всеволодовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5395,
+      "fullname": "Гидрогазоаэродинамика",
+      "displayname": "Гидрогазоаэродинамика",
+      "shortname": "Гидрогазоаэродинамика 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15732,
+          "fullname": "Акимов Евгений Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5396,
+      "fullname": "Эффективность функционирования летательных аппаратов",
+      "displayname": "Эффективность функционирования летательных аппаратов",
+      "shortname": "Эффективность функционирования летательных аппаратов 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15733,
+          "fullname": "Балык Владимир Митрофанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5397,
+      "fullname": "Проектирование, конструкция и производство летательных аппаратов",
+      "displayname": "Проектирование, конструкция и производство летательных аппаратов",
+      "shortname": "Теория и методы автоматизированного проектирования 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15733,
+          "fullname": "Балык Владимир Митрофанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5398,
+      "fullname": "Общее проектирование двухсредных летательных аппаратов",
+      "displayname": "Общее проектирование двухсредных летательных аппаратов",
+      "shortname": "Общее проектирование двухсредных летательных аппаратов 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15733,
+          "fullname": "Балык Владимир Митрофанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5399,
+      "fullname": "Основы автоматизированного проектирования",
+      "displayname": "Основы автоматизированного проектирования",
+      "shortname": "Технология принятия решений интеллектуальными средствами 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15733,
+          "fullname": "Балык Владимир Митрофанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5400,
+      "fullname": "УИРС 7-й семестр",
+      "displayname": "УИРС 7-й семестр",
+      "shortname": "УИРС 8-й семестр 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15733,
+          "fullname": "Балык Владимир Митрофанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5401,
+      "fullname": "Общее проектирование двухсредных летательных аппаратов(В)",
+      "displayname": "Общее проектирование двухсредных летательных аппаратов(В)",
+      "shortname": "Надежность аэрокосмических систем 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15733,
+          "fullname": "Балык Владимир Митрофанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5402,
+      "fullname": "Теория и методы автоматизированного проектирования",
+      "displayname": "Теория и методы автоматизированного проектирования",
+      "shortname": "Теория поиска и принятия решений 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15733,
+          "fullname": "Балык Владимир Митрофанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5403,
+      "fullname": "Баллистика ракет",
+      "displayname": "Баллистика ракет",
+      "shortname": "Математические модели функционирования ракетно-космических систем 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15735,
+          "fullname": "Кобко Геннадий Гаврилович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5404,
+      "fullname": "Основы устройства ракет",
+      "displayname": "Основы устройства ракет",
+      "shortname": "Основы устройства ракет 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15735,
+          "fullname": "Кобко Геннадий Гаврилович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5405,
+      "fullname": "Аэрогидробаллистическое проектирование",
+      "displayname": "Аэрогидробаллистическое проектирование",
+      "shortname": "Аэрогидробаллистическое проектирование 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15735,
+          "fullname": "Кобко Геннадий Гаврилович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5406,
+      "fullname": "Математические модели функционирования ракетно-космических систем",
+      "displayname": "Математические модели функционирования ракетно-космических систем",
+      "shortname": "Теория поведения интеллектуальных аппаратов 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15735,
+          "fullname": "Кобко Геннадий Гаврилович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5407,
+      "fullname": "Введение в специальность",
+      "displayname": "Введение в специальность",
+      "shortname": "Введение в специальность 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15735,
+          "fullname": "Кобко Геннадий Гаврилович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5408,
+      "fullname": "УИРС 10-й семестр 608 кафедра",
+      "displayname": "УИРС 10-й семестр 608 кафедра",
+      "shortname": "УИРС 10-й семестр 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15735,
+          "fullname": "Кобко Геннадий Гаврилович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 5409,
+      "fullname": "Автоматические системы двухсредных летательных аппаратов",
+      "displayname": "Автоматические системы двухсредных летательных аппаратов",
+      "shortname": "Автоматические системы двухсредных летательных аппаратов 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5410,
+      "fullname": "Ракетные двигатели",
+      "displayname": "Ракетные двигатели",
+      "shortname": "Ракетные двигатели 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15738,
+          "fullname": "Майкова Наталья Всеволодовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5411,
+      "fullname": "Двигательные установки и энергосистемы",
+      "displayname": "Двигательные установки и энергосистемы",
+      "shortname": "Двигательные установки и энергосистемы 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15738,
+          "fullname": "Майкова Наталья Всеволодовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5412,
+      "fullname": "Конструирование двухсредных летательных аппаратов и их агрегатов",
+      "displayname": "Конструирование двухсредных летательных аппаратов и их агрегатов",
+      "shortname": "Конструирование двухсредных летательных аппаратов и их агрегатов 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5413,
+      "fullname": "УИРС 6-й семестр",
+      "displayname": "УИРС 6-й семестр",
+      "shortname": "УИРС 6-й семестр 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5414,
+      "fullname": "Основы менеджмента",
+      "displayname": "Основы менеджмента",
+      "shortname": "Основы менеджмента 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15745,
+          "fullname": "Юрьев Александр Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5415,
+      "fullname": "Твердотельное компьютерное моделирование",
+      "displayname": "Твердотельное компьютерное моделирование",
+      "shortname": "Твердотельное компьютерное моделирование 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15745,
+          "fullname": "Юрьев Александр Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5416,
+      "fullname": "Экспериментальные методы отработки двухсредных летательных аппаратов",
+      "displayname": "Экспериментальные методы отработки двухсредных летательных аппаратов",
+      "shortname": "Экспериментальные методы отработки двухсредных летательных аппаратов 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15745,
+          "fullname": "Юрьев Александр Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5638,
+      "fullname": "Автоматические системы интеллектуальных аппаратов",
+      "displayname": "Автоматические системы интеллектуальных аппаратов",
+      "shortname": "Автоматические системы интеллектуальных аппаратов 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8162,
+      "fullname": "Менеджмент исследований и разработок ракетно-космических систем",
+      "displayname": "Менеджмент исследований и разработок ракетно-космических систем",
+      "shortname": "Практика 2й курс",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15735,
+          "fullname": "Кобко Геннадий Гаврилович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8163,
+      "fullname": "Практика 3й курс",
+      "displayname": "Практика 3й курс",
+      "shortname": "Практика 3й курс",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15735,
+          "fullname": "Кобко Геннадий Гаврилович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8164,
+      "fullname": "Практика 4й курс",
+      "displayname": "Практика 4й курс",
+      "shortname": "Практика 4й курс",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15735,
+          "fullname": "Кобко Геннадий Гаврилович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8165,
+      "fullname": "Практика 5й курс",
+      "displayname": "Практика 5й курс",
+      "shortname": "Практика 5й курс",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15735,
+          "fullname": "Кобко Геннадий Гаврилович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 13041,
+      "fullname": "Защита 27.01",
+      "displayname": "Защита 27.01",
+      "shortname": "Защита 27.01 608",
+      "categoryid": 245,
+      "categoryname": "Кафедра 608 «Проектирование аэрогидрокосмических систем»",
+      "sortorder": 3150001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15735,
+          "fullname": "Кобко Геннадий Гаврилович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

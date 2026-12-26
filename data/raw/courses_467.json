@@ -1,0 +1,354 @@
+{
+  "courses": [
+    {
+      "id": 6387,
+      "fullname": "Авиационные приборы и ИВК (весна)",
+      "displayname": "Авиационные приборы и ИВК (весна)",
+      "shortname": "Авиационные приборы и ИВК",
+      "categoryid": 467,
+      "categoryname": "Специалитет",
+      "sortorder": 1950014,
+      "summary": "<p>весенний семестр - Выполнение заданий по лабораторным работам, по курсовому проектированию и экзамен по курсу<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6408,
+      "fullname": "Информационно-статистическая теория измерений",
+      "displayname": "Информационно-статистическая теория измерений",
+      "shortname": "Информационно-статистическая теория измерений",
+      "categoryid": 467,
+      "categoryname": "Специалитет",
+      "sortorder": 1950013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15182,
+          "fullname": "Веремеенко Константин Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6410,
+      "fullname": "Испытания приборов и систем",
+      "displayname": "Испытания приборов и систем",
+      "shortname": "Испытания приборов и систем Веремеенко",
+      "categoryid": 467,
+      "categoryname": "Специалитет",
+      "sortorder": 1950012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15182,
+          "fullname": "Веремеенко Константин Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6433,
+      "fullname": "Надёжность измерительно-вычислительных комплексов (весна)",
+      "displayname": "Надёжность измерительно-вычислительных комплексов (весна)",
+      "shortname": "Надёжность измерительно-вычислительных комплексов",
+      "categoryid": 467,
+      "categoryname": "Специалитет",
+      "sortorder": 1950011,
+      "summary": "<p>весенний семестр - Выполнение заданий по лабораторным работам и зачёт по курсу<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15068,
+          "fullname": "Бурова Аделия Юрьевна"
+        },
+        {
+          "id": 19867,
+          "fullname": "Калинина Ольга Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6467,
+      "fullname": "Физические методы получения информации",
+      "displayname": "Физические методы получения информации",
+      "shortname": "Физические методы получения информации",
+      "categoryid": 467,
+      "categoryname": "Специалитет",
+      "sortorder": 1950010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15144,
+          "fullname": "Захарян Рамаз Рафаэлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8318,
+      "fullname": "Приборы и измерительно-вычислительные комплексы систем управления летательных аппаратов",
+      "displayname": "Приборы и измерительно-вычислительные комплексы систем управления летательных аппаратов",
+      "shortname": "Приборы и измерительно-вычислительные комплексы систем управления летательных аппаратов",
+      "categoryid": 467,
+      "categoryname": "Специалитет",
+      "sortorder": 1950009,
+      "summary": "<p>осенний семестр - группа М3О-505С<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19867,
+          "fullname": "Калинина Ольга Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8322,
+      "fullname": "Пилотажно-навигационные комплексы летательных аппаратов",
+      "displayname": "Пилотажно-навигационные комплексы летательных аппаратов",
+      "shortname": "Пилотажно-навигационные комплексы летательных аппаратов",
+      "categoryid": 467,
+      "categoryname": "Специалитет",
+      "sortorder": 1950008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15182,
+          "fullname": "Веремеенко Константин Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8323,
+      "fullname": "Программно-алгоритмическое обеспечение пилотажно-навигационных комплексов летательных аппаратов",
+      "displayname": "Программно-алгоритмическое обеспечение пилотажно-навигационных комплексов летательных аппаратов",
+      "shortname": "Программно-алгоритмическое обеспечение пилотажно-навигационных комплексов летательных аппаратов",
+      "categoryid": 467,
+      "categoryname": "Специалитет",
+      "sortorder": 1950007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8324,
+      "fullname": "Спутниковые и радиотехнические навигационные системы",
+      "displayname": "Спутниковые и радиотехнические навигационные системы",
+      "shortname": "Спутниковые и радиотехнические навигационные системы",
+      "categoryid": 467,
+      "categoryname": "Специалитет",
+      "sortorder": 1950006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15182,
+          "fullname": "Веремеенко Константин Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8325,
+      "fullname": "УИРС ",
+      "displayname": "УИРС ",
+      "shortname": "УИРС Веремеенко",
+      "categoryid": 467,
+      "categoryname": "Специалитет",
+      "sortorder": 1950005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15182,
+          "fullname": "Веремеенко Константин Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 12532,
+      "fullname": "Системы автоматического управления космическими летательными аппаратами",
+      "displayname": "Системы автоматического управления космическими летательными аппаратами",
+      "shortname": "Системы автоматического управления космическими летательными аппаратами 305",
+      "categoryid": 467,
+      "categoryname": "Специалитет",
+      "sortorder": 1950004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15146,
+          "fullname": "Костюков Вячеслав Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13845,
+      "fullname": "Пилотажно-навигационные датчики, приборы и системы",
+      "displayname": "Пилотажно-навигационные датчики, приборы и системы",
+      "shortname": "ПНДПиС",
+      "categoryid": 467,
+      "categoryname": "Специалитет",
+      "sortorder": 1950003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15239,
+      "fullname": "Алгоритмические и математические основы функционирования систем управления и навигации",
+      "displayname": "Алгоритмические и математические основы функционирования систем управления и навигации",
+      "shortname": "АиМОФСУиН",
+      "categoryid": 467,
+      "categoryname": "Специалитет",
+      "sortorder": 1950002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50768,
+          "fullname": "Хорев Тимофей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15258,
+      "fullname": "Методы оптимального управления в беспилотных аппаратах",
+      "displayname": "Методы оптимального управления в беспилотных аппаратах",
+      "shortname": "МОУвБА",
+      "categoryid": 467,
+      "categoryname": "Специалитет",
+      "sortorder": 1950001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50768,
+          "fullname": "Хорев Тимофей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

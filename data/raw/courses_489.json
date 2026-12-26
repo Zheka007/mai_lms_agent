@@ -1,0 +1,64 @@
+{
+  "courses": [
+    {
+      "id": 8921,
+      "fullname": "Информатика (специалитет)",
+      "displayname": "Информатика (специалитет)",
+      "shortname": "Информатика (специалитет)",
+      "categoryid": 489,
+      "categoryname": "Специалитет",
+      "sortorder": 1900002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15128,
+          "fullname": "Давыдкина Елена Александровна"
+        },
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        },
+        {
+          "id": 15171,
+          "fullname": "Силаева Татьяна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 12735,
+      "fullname": "Информатика (2021/2022, Новиков П.В.)",
+      "displayname": "Информатика (2021/2022, Новиков П.В.)",
+      "shortname": "Информатика (2021/2022, Новиков П.В.)",
+      "categoryid": 489,
+      "categoryname": "Специалитет",
+      "sortorder": 1900001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15167,
+          "fullname": "Новиков Павел Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

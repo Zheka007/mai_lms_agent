@@ -1,0 +1,113 @@
+{
+  "courses": [
+    {
+      "id": 7278,
+      "fullname": "Иностранный язык",
+      "displayname": "Иностранный язык",
+      "shortname": "Иностранный язык ДП1",
+      "categoryid": 294,
+      "categoryname": "Кафедра «Русский язык»",
+      "sortorder": 4740003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 22584,
+          "fullname": "Гривко Анастасия Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 12260,
+      "fullname": "Русский язык и культура речи",
+      "displayname": "Русский язык и культура речи",
+      "shortname": "Русский язык и культура речи ДП1",
+      "categoryid": 294,
+      "categoryname": "Кафедра «Русский язык»",
+      "sortorder": 4740002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16608,
+          "fullname": "Грязнова Ирина Юрьевна"
+        },
+        {
+          "id": 16614,
+          "fullname": "Лутин Сергей Алексеевич"
+        },
+        {
+          "id": 16623,
+          "fullname": "Широкова Ирина Олеговна"
+        },
+        {
+          "id": 16637,
+          "fullname": "Марчук Софья Юрьевна"
+        },
+        {
+          "id": 15983,
+          "fullname": "Осокин Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12261,
+      "fullname": "Иностранный язык (русский)",
+      "displayname": "Иностранный язык (русский)",
+      "shortname": "Иностранный язык (русский)",
+      "categoryid": 294,
+      "categoryname": "Кафедра «Русский язык»",
+      "sortorder": 4740001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16614,
+          "fullname": "Лутин Сергей Алексеевич"
+        },
+        {
+          "id": 22584,
+          "fullname": "Гривко Анастасия Петровна"
+        },
+        {
+          "id": 70815,
+          "fullname": "Кочергина Валерия Витальевна"
+        },
+        {
+          "id": 70775,
+          "fullname": "Кочергина Ирина Анатольевна"
+        },
+        {
+          "id": 57156,
+          "fullname": "Чёботова Анна Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

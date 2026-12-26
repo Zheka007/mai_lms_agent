@@ -1,0 +1,354 @@
+{
+  "courses": [
+    {
+      "id": 12239,
+      "fullname": "Введение в авиационную и ракетно-космическую технику",
+      "displayname": "Введение в авиационную и ракетно-космическую технику",
+      "shortname": "ВВеден",
+      "categoryid": 600,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1060015,
+      "summary": "<p>Бакалавриат <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16268,
+          "fullname": "Скибина Ирина Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12240,
+      "fullname": "История",
+      "displayname": "История",
+      "shortname": "Ист Таг",
+      "categoryid": 600,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1060014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16266,
+          "fullname": "Рачипа Андрей Валерьевич"
+        },
+        {
+          "id": 16268,
+          "fullname": "Скибина Ирина Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12241,
+      "fullname": "Иностранный язык",
+      "displayname": "Иностранный язык",
+      "shortname": "Ин Таг",
+      "categoryid": 600,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1060013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56511,
+          "fullname": "Овчаренко Виктория Павловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12242,
+      "fullname": "Алгоритмические языки и программирование",
+      "displayname": "Алгоритмические языки и программирование",
+      "shortname": "АЯП  Таг",
+      "categoryid": 600,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1060012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16258,
+          "fullname": "Ледовских Ирина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12244,
+      "fullname": "Линейная алгебра и аналитическая геометрия",
+      "displayname": "Линейная алгебра и аналитическая геометрия",
+      "shortname": "Лин алг Таг",
+      "categoryid": 600,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1060011,
+      "summary": "<p>Часть 1. Линейная алгебра. Основные определения. Действия над матрицами. Понятие определителя матрицы, ранга матрицы. Элементарные преобразования. Линейная зависимость. Матричные уравнения. Решение типовых задач.<br /></p><p>Часть 2. Аналитическая геометрия. Координатный метод. Векторная алгебра. Определение геометрических объектов на плоскости и в пространстве. Взаимное расположения геометрических объектов. Решение типовых задач.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16258,
+          "fullname": "Ледовских Ирина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12245,
+      "fullname": "Математический анализ",
+      "displayname": "Математический анализ",
+      "shortname": "Мат Анализ Таг",
+      "categoryid": 600,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1060010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12246,
+      "fullname": "Начертательная геометрия",
+      "displayname": "Начертательная геометрия",
+      "shortname": "Нач Геом Таг",
+      "categoryid": 600,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1060009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12247,
+      "fullname": "Физика",
+      "displayname": "Физика",
+      "shortname": "Физ Таг",
+      "categoryid": 600,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1060008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12249,
+      "fullname": "Культурология",
+      "displayname": "Культурология",
+      "shortname": "Кул Таг",
+      "categoryid": 600,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1060007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16266,
+          "fullname": "Рачипа Андрей Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12250,
+      "fullname": "Правоведение",
+      "displayname": "Правоведение",
+      "shortname": "Прав",
+      "categoryid": 600,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1060006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12251,
+      "fullname": "Теоретическая механика",
+      "displayname": "Теоретическая механика",
+      "shortname": "ТМ Таг",
+      "categoryid": 600,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1060005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16269,
+          "fullname": "Сущенко Андрей Альбертович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12253,
+      "fullname": "Химия",
+      "displayname": "Химия",
+      "shortname": "Хим Таг",
+      "categoryid": 600,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1060004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12254,
+      "fullname": "Материаловедение",
+      "displayname": "Материаловедение",
+      "shortname": "Мат Таг",
+      "categoryid": 600,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1060003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12255,
+      "fullname": "Инженерная графика",
+      "displayname": "Инженерная графика",
+      "shortname": "ИГ Таг",
+      "categoryid": 600,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1060002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12256,
+      "fullname": "Вычислительная практика",
+      "displayname": "Вычислительная практика",
+      "shortname": "ВП Таг",
+      "categoryid": 600,
+      "categoryname": "Бакалавриат",
+      "sortorder": 1060001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16272,
+          "fullname": "Чурочкина Елена Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

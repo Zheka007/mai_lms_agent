@@ -1,0 +1,1665 @@
+{
+  "courses": [
+    {
+      "id": 725,
+      "fullname": "Бухгалтерское дело (3)",
+      "displayname": "Бухгалтерское дело (3)",
+      "shortname": "Бух.дело",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740023,
+      "summary": "<p>Дисциплина \"Бухгалтерское дело\" (3 з.е.): <span style=\"font-family:calibri, sans-serif;font-size:11pt;line-height:115%;\">Система<br />\nнормативного регулирования бухгалтерского учета в РФ. Основы организации<br />\nбухгалтерского учета на предприятии. Организационные структуры бухгалтерской<br />\nслужбы. Порядок составления документооборота на предприятии. Порядок<br />\nсоставления должностных инструкций работников учета предприятия.<br />\nФундаментальные принципы Кодекса Этики профессиональных бухгалтеров России.<br />\nПорядок составления Положения об учетной политике предприятия. Основные<br />\nнаправления развития бухгалтерского учета и отчетности.</span></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1743,
+      "fullname": "Практика",
+      "displayname": "Практика",
+      "shortname": "Практика М УАА",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 4557,
+      "fullname": "Управление затратами и контроллинг",
+      "displayname": "Управление затратами и контроллинг",
+      "shortname": "УЗиК",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4559,
+      "fullname": "Система оплаты и стимулирование труда",
+      "displayname": "Система оплаты и стимулирование труда",
+      "shortname": "СОиСТ",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "guest",
+        "itk",
+        "self",
+        "category"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1584392400,
+      "enddate": 1616101200,
+      "maxbytes": 134217728,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 4561,
+      "fullname": "Основы менеджмента и маркетинга наукоёмких производств",
+      "displayname": "Основы менеджмента и маркетинга наукоёмких производств",
+      "shortname": "ОСНМенНаук",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4563,
+      "fullname": "Внутренний контроль финансово-хозяйственной деятельности",
+      "displayname": "Внутренний контроль финансово-хозяйственной деятельности",
+      "shortname": "ВКФХД",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Картинка курсав ЛМС.jpg",
+          "filepath": "/",
+          "filesize": 75272,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/178599/course/overviewfiles/%D0%9A%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B0%20%D0%BA%D1%83%D1%80%D1%81%D0%B0%D0%B2%20%D0%9B%D0%9C%D0%A1.jpg",
+          "timemodified": 1766401186,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 92924,
+          "fullname": "Нетреба Элина Анатольевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4566,
+      "fullname": "Организация исследовательских и проектных работ",
+      "displayname": "Организация исследовательских и проектных работ",
+      "shortname": "ОИиПР",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4739,
+      "fullname": "Ценообразование на продукцию оборонного назначения",
+      "displayname": "Ценообразование на продукцию оборонного назначения",
+      "shortname": "ЦнПОН",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4741,
+      "fullname": "Научный семинар по проблемам менеджмента",
+      "displayname": "Научный семинар по проблемам менеджмента",
+      "shortname": "НСПМ",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4744,
+      "fullname": "Научный семинар по проблемам экономики",
+      "displayname": "Научный семинар по проблемам экономики",
+      "shortname": "НПЭ",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4745,
+      "fullname": "Управление финансовым оздоровлением",
+      "displayname": "Управление финансовым оздоровлением",
+      "shortname": "УФО",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4750,
+      "fullname": "Экономический анализ и диагностика финансово-хозяйственной деятельности предприятия",
+      "displayname": "Экономический анализ и диагностика финансово-хозяйственной деятельности предприятия",
+      "shortname": "ЭАДФ",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4753,
+      "fullname": "Мониторинг фондовой сети корпорации",
+      "displayname": "Мониторинг фондовой сети корпорации",
+      "shortname": "МФСК",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740030,
+      "summary": "<p>Консультацию по курсовой работе Вы можете получить в режиме видеоконференции 18.11.2021 в 19 часов</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 55489,
+          "fullname": "Грибкова Елена Николаевна"
+        },
+        {
+          "id": 15469,
+          "fullname": "Лапенков Владимир Иванович"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4755,
+      "fullname": "Анализ и практика применения МСФО на предприятии Нетреба Э. А. ",
+      "displayname": "Анализ и практика применения МСФО на предприятии Нетреба Э. А. ",
+      "shortname": "АиП МСФО",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "мсфо.jpg",
+          "filepath": "/",
+          "filesize": 75383,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/183418/course/overviewfiles/%D0%BC%D1%81%D1%84%D0%BE.jpg",
+          "timemodified": 1793359183,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 92924,
+          "fullname": "Нетреба Элина Анатольевна"
+        },
+        {
+          "id": 17272,
+          "fullname": "Углова Лидия Алексеевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4757,
+      "fullname": "Экономический анализ оценки стоимости предприятия",
+      "displayname": "Экономический анализ оценки стоимости предприятия",
+      "shortname": "ЭАОСП",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56341,
+          "fullname": "Крутькова Светлана Анатольевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4758,
+      "fullname": "Сделки с недвижимым имуществом",
+      "displayname": "Сделки с недвижимым имуществом",
+      "shortname": "СсНИ",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56341,
+          "fullname": "Крутькова Светлана Анатольевна"
+        },
+        {
+          "id": 15478,
+          "fullname": "Суркова Екатерина Валерьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 4759,
+      "fullname": "Бюджетирование предприятия",
+      "displayname": "Бюджетирование предприятия",
+      "shortname": "БюджетПредприят",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56341,
+          "fullname": "Крутькова Светлана Анатольевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7533,
+      "fullname": "Анализ и практика применения МСФО на предприятии",
+      "displayname": "Анализ и практика применения МСФО на предприятии",
+      "shortname": "Анализ и практика применения МСФО",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17272,
+          "fullname": "Углова Лидия Алексеевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9195,
+      "fullname": "Оценка реальной доходности технологически сложной продукции для ее производителя",
+      "displayname": "Оценка реальной доходности технологически сложной продукции для ее производителя",
+      "shortname": "Оценка реальной доходности технологически сложной продукции для ее производителя",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 15472,
+          "fullname": "Михайловская Наталья Михайловна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9196,
+      "fullname": "Экономическое обоснование проектных решений",
+      "displayname": "Экономическое обоснование проектных решений",
+      "shortname": "Экономическое обоснование проектных решений",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 15472,
+          "fullname": "Михайловская Наталья Михайловна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9203,
+      "fullname": "Ценообразование НИОКР",
+      "displayname": "Ценообразование НИОКР",
+      "shortname": "Ценообразование НИОКР",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 15467,
+          "fullname": "Иванисов Владимир Юрьевич"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9204,
+      "fullname": "Управленческая кризис-диагностика",
+      "displayname": "Управленческая кризис-диагностика",
+      "shortname": "Управленческая кризис-диагностика",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15463,
+          "fullname": "Генова Анна Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9208,
+      "fullname": "Методы антикризисного управления на предприятии",
+      "displayname": "Методы антикризисного управления на предприятии",
+      "shortname": "Методы антикризисного управления на предприятии",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15477,
+          "fullname": "Старкова Мария Михайловна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9212,
+      "fullname": "Методы анализа бизнес-процессов и современные коммуникационные технологии",
+      "displayname": "Методы анализа бизнес-процессов и современные коммуникационные технологии",
+      "shortname": "Методы анализа бизнес-процессов и современные коммуникационные технологии",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9213,
+      "fullname": "Реструктуризация предприятия",
+      "displayname": "Реструктуризация предприятия",
+      "shortname": "Реструктуризация предприятия",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56340,
+          "fullname": "Тиньков Сергей Анатольевич"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 9355,
+      "fullname": "Корпоративная экономика",
+      "displayname": "Корпоративная экономика",
+      "shortname": "Корпоративная экономика",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 55489,
+          "fullname": "Грибкова Елена Николаевна"
+        },
+        {
+          "id": 15469,
+          "fullname": "Лапенков Владимир Иванович"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "category"
+      ]
+    },
+    {
+      "id": 9752,
+      "fullname": "Арбитражно-процессуальное регулирование деятельности арбитражного управляющего",
+      "displayname": "Арбитражно-процессуальное регулирование деятельности арбитражного управляющего",
+      "shortname": "Арбитражно-процессуальное регулирование деятельности арбитражного управляющего",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15477,
+          "fullname": "Старкова Мария Михайловна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 11008,
+      "fullname": "Педагогическая практика",
+      "displayname": "Педагогическая практика",
+      "shortname": "Педагогическая практика М502",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 11009,
+      "fullname": "Преддипломная практика",
+      "displayname": "Преддипломная практика",
+      "shortname": "Преддипломная практика М502",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        },
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 11010,
+      "fullname": "Научно-производственная практика",
+      "displayname": "Научно-производственная практика",
+      "shortname": "Научно-производственная практика М502",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 11011,
+      "fullname": "Научно-исследовательская практика",
+      "displayname": "Научно-исследовательская практика",
+      "shortname": "Научно-исследовательская практика М502",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70241,
+          "fullname": "Болдычева Алла Григорьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 11012,
+      "fullname": "Организационно-управленческая практика",
+      "displayname": "Организационно-управленческая практика",
+      "shortname": "Организационно-управленческая практика М502",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 11013,
+      "fullname": "Организационно-экономическая практика",
+      "displayname": "Организационно-экономическая практика",
+      "shortname": "Организационно-экономическая практика М502",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12036,
+      "fullname": "Межкультурные коммуникации",
+      "displayname": "Межкультурные коммуникации",
+      "shortname": "Межкультурные коммуникации магистратура",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64181,
+          "fullname": "Катарина Шперль"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        },
+        {
+          "id": 23397,
+          "fullname": "Лошакова Анастасия Андреевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12799,
+      "fullname": "Мировая экономика",
+      "displayname": "Мировая экономика",
+      "shortname": "МирЭк",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63480,
+          "fullname": "Анохин Сергей Александрович"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 12844,
+      "fullname": "Цифровая экономика",
+      "displayname": "Цифровая экономика",
+      "shortname": "Цифровая экономика",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "пиксабей-digitization-6497133_1920.jpg",
+          "filepath": "/",
+          "filesize": 441248,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/713093/course/overviewfiles/%D0%BF%D0%B8%D0%BA%D1%81%D0%B0%D0%B1%D0%B5%D0%B9-digitization-6497133_1920.jpg",
+          "timemodified": 1698060247,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70241,
+          "fullname": "Болдычева Алла Григорьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 13409,
+      "fullname": "Управление IT проектами",
+      "displayname": "Управление IT проектами",
+      "shortname": "УправлениеITПроектами",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 13536,
+      "fullname": "Межкультурные коммуникации",
+      "displayname": "Межкультурные коммуникации",
+      "shortname": "Межкультурные коммуникации (2022)",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30286,
+          "fullname": "Коновалова Валерия Германовна"
+        },
+        {
+          "id": 23397,
+          "fullname": "Лошакова Анастасия Андреевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 13774,
+      "fullname": "Методология научного исследования Чайка Н.К.",
+      "displayname": "Методология научного исследования Чайка Н.К.",
+      "shortname": "Методология научного исследования",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "magistr.jpg",
+          "filepath": "/",
+          "filesize": 624940,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/788145/course/overviewfiles/magistr.jpg",
+          "timemodified": 1764415455,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 14206,
+      "fullname": "Экономический анализ и диагностика финансово-хозяйственной деятельности предприятия Болдычева А.Г.",
+      "displayname": "Экономический анализ и диагностика финансово-хозяйственной деятельности предприятия Болдычева А.Г.",
+      "shortname": "ЭАД ФХД предприятия",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740008,
+      "summary": "<p>М5О-101МК-23, М5О-125Мк-23, М5В-103Мк-23</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "fh-deyatelnost.jpg",
+          "filepath": "/",
+          "filesize": 374998,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/925568/course/overviewfiles/fh-deyatelnost.jpg",
+          "timemodified": 1702821700,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70241,
+          "fullname": "Болдычева Алла Григорьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14207,
+      "fullname": ".",
+      "displayname": ".",
+      "shortname": ".",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 14400,
+      "fullname": "Управление затратами Магистры 1 курс Генова А.Н.",
+      "displayname": "Управление затратами Магистры 1 курс Генова А.Н.",
+      "shortname": "затраты и контроллинг",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "planirovanie-i-kontrol-zatrat_500.jpg",
+          "filepath": "/",
+          "filesize": 18883,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/973463/course/overviewfiles/planirovanie-i-kontrol-zatrat_500.jpg",
+          "timemodified": 1706342520,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15463,
+          "fullname": "Генова Анна Николаевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15012,
+      "fullname": "Управление лизинговыми операциями",
+      "displayname": "Управление лизинговыми операциями",
+      "shortname": "УЛО",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "03-kak-vzyat-spectekhniku-v-lizing-min.jpg",
+          "filepath": "/",
+          "filesize": 97888,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1037179/course/overviewfiles/03-kak-vzyat-spectekhniku-v-lizing-min.jpg",
+          "timemodified": 1734165217,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41163,
+          "fullname": "Мацковская Арина Олеговна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15118,
+      "fullname": "Страхование и управление страховой деятельностью",
+      "displayname": "Страхование и управление страховой деятельностью",
+      "shortname": "страхование",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "8aa0c0b9f2877fa7c07542f7d45a062f (1).jpg",
+          "filepath": "/",
+          "filesize": 33254,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1070860/course/overviewfiles/8aa0c0b9f2877fa7c07542f7d45a062f%20%281%29.jpg",
+          "timemodified": 1743503327,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41163,
+          "fullname": "Мацковская Арина Олеговна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15483,
+      "fullname": "Управление рисками на высокотехнологичном предприятии ",
+      "displayname": "Управление рисками на высокотехнологичном предприятии ",
+      "shortname": "УРНВП",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "риски.jpg",
+          "filepath": "/",
+          "filesize": 125123,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1163210/course/overviewfiles/%D1%80%D0%B8%D1%81%D0%BA%D0%B8.jpg",
+          "timemodified": 1775144661,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41163,
+          "fullname": "Мацковская Арина Олеговна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15484,
+      "fullname": "Управление интеллектуальной собственностью Иванисов В.Ю.",
+      "displayname": "Управление интеллектуальной собственностью Иванисов В.Ю.",
+      "shortname": "УинтС_СПЕЦ_ВО_502",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ip.jpg",
+          "filepath": "/",
+          "filesize": 49272,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1163211/course/overviewfiles/ip.jpg",
+          "timemodified": 1767543282,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15467,
+          "fullname": "Иванисов Владимир Юрьевич"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15571,
+      "fullname": "Налоговая безопасность (СПЕЦ ВО)",
+      "displayname": "Налоговая безопасность (СПЕЦ ВО)",
+      "shortname": "НБ",
+      "categoryid": 138,
+      "categoryname": "Магистратура",
+      "sortorder": 2740001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "НБ.jpg",
+          "filepath": "/",
+          "filesize": 54436,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1180172/course/overviewfiles/%D0%9D%D0%91.jpg",
+          "timemodified": 1775034572,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70241,
+          "fullname": "Болдычева Алла Григорьевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

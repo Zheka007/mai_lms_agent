@@ -1,0 +1,2693 @@
+{
+  "courses": [
+    {
+      "id": 3314,
+      "fullname": "Вычислительная практика 2025",
+      "displayname": "Вычислительная практика 2025",
+      "shortname": "Практика 307",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "11111.png",
+          "filepath": "/",
+          "filesize": 787888,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/85619/course/overviewfiles/11111.png",
+          "timemodified": 1575282906,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        },
+        {
+          "id": 15217,
+          "fullname": "Осипчук Ольга Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest",
+        "self"
+      ],
+      "format": "topics",
+      "showgrades": 1,
+      "newsitems": 0,
+      "startdate": 1751230800,
+      "enddate": 0,
+      "maxbytes": 0,
+      "showreports": 1,
+      "visible": 1,
+      "groupmode": 0,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "hiddensections",
+          "value": 1
+        },
+        {
+          "name": "coursedisplay",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": 4088,
+      "fullname": "Испытание информационно-вычислительной техники",
+      "displayname": "Испытание информационно-вычислительной техники",
+      "shortname": "Испытания ИВТ",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19826,
+          "fullname": "Бараковский Федор Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4253,
+      "fullname": "Гибкие системы производства ИВТ",
+      "displayname": "Гибкие системы производства ИВТ",
+      "shortname": "Гибкие системы производства ИВТ",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010025,
+      "summary": "<p>Гибкие системы производства ИВТ<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4254,
+      "fullname": "Методы планирования эксперимента и обработки данных",
+      "displayname": "Методы планирования эксперимента и обработки данных",
+      "shortname": "Методы планирования эксперимента и обработки данных",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010038,
+      "summary": "<p>Методы планирования эксперимента и обработки данных<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        },
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4255,
+      "fullname": "Общая технология",
+      "displayname": "Общая технология",
+      "shortname": "Общая технология",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010046,
+      "summary": "<p>Общая технология<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15205,
+          "fullname": "Пчельникова-Гротова Ольга Николаевна"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        },
+        {
+          "id": 20133,
+          "fullname": "Коробков Максим Андреевич"
+        },
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4256,
+      "fullname": "Робототехнические системы в производстве ИВТ",
+      "displayname": "Робототехнические системы в производстве ИВТ",
+      "shortname": "Робототехнические системы в производстве ИВТ",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010056,
+      "summary": "<p>Робототехнические системы в производстве ИВТ<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 4273,
+      "fullname": "Конструирование средств информационно-вычислительной техники",
+      "displayname": "Конструирование средств информационно-вычислительной техники",
+      "shortname": "Конструирование средств информационно-вычислительной техники",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010032,
+      "summary": "<p>Конструирование средств информационно-вычислительной техники<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 20133,
+          "fullname": "Коробков Максим Андреевич"
+        },
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        },
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4289,
+      "fullname": "Общие вопросы технологии",
+      "displayname": "Общие вопросы технологии",
+      "shortname": "Общие вопросы технологии",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010047,
+      "summary": "<p>Общие вопросы технологии<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        },
+        {
+          "id": 54233,
+          "fullname": "Брыкин Вениамин Андреевич"
+        },
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        },
+        {
+          "id": 15207,
+          "fullname": "Сокольский Михаил Львович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4291,
+      "fullname": "Материалы микро- и нанотехнологий",
+      "displayname": "Материалы микро- и нанотехнологий",
+      "shortname": "Материалы микро- и нанотехнологий",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010035,
+      "summary": "<p>Материалы микро- и нанотехнологий<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        },
+        {
+          "id": 15203,
+          "fullname": "Медведев Аркадий Максимович"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4292,
+      "fullname": "Микро- и нанотехнологии",
+      "displayname": "Микро- и нанотехнологии",
+      "shortname": "Микро- и нанотехнологии",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010039,
+      "summary": "<p>Микро- и нанотехнологии<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 15203,
+          "fullname": "Медведев Аркадий Максимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4300,
+      "fullname": "Организация производства",
+      "displayname": "Организация производства",
+      "shortname": "Организация производства",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010048,
+      "summary": "<p>Организация производства<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15203,
+          "fullname": "Медведев Аркадий Максимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4305,
+      "fullname": "Моделирование конструкций и технологических процессов производства авиационных приборов",
+      "displayname": "Моделирование конструкций и технологических процессов производства авиационных приборов",
+      "shortname": "Моделирование конструкций и технологических процессов производства авиационных приборов",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010040,
+      "summary": "<p>Моделирование конструкций и технологических процессов производства авиационных приборов<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 4306,
+      "fullname": "Моделирование конструкций и технологических процессов производства электронных средств",
+      "displayname": "Моделирование конструкций и технологических процессов производства электронных средств",
+      "shortname": "Моделирование конструкций и технологических процессов производства электронных средств",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010041,
+      "summary": "<p>Моделирование конструкций и технологических процессов производства электронных средств<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4310,
+      "fullname": "Диджитал-маркетинг",
+      "displayname": "Диджитал-маркетинг",
+      "shortname": "Диджитал-маркетинг",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010034,
+      "summary": "<p>Маркетинг средств информационно-вычислительной техники<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70763,
+          "fullname": "Васильев Александр Федорович"
+        },
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4315,
+      "fullname": "Технология испытаний и сертификация систем летательных аппаратов",
+      "displayname": "Технология испытаний и сертификация систем летательных аппаратов",
+      "shortname": "Технология испытаний и сертификация систем летательных аппаратов",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010060,
+      "summary": "<p>Технология испытаний и сертификация систем летательных аппаратов<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30326,
+          "fullname": "Соколов Владимир Александрович"
+        },
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4422,
+      "fullname": "Технология изготовления приборов и систем",
+      "displayname": "Технология изготовления приборов и систем",
+      "shortname": "Технология изготовления приборов и систем",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4425,
+      "fullname": "Автоматизация производства авиационных приборов",
+      "displayname": "Автоматизация производства авиационных приборов",
+      "shortname": "Автоматизация производства авиационных приборов",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15207,
+          "fullname": "Сокольский Михаил Львович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4426,
+      "fullname": "Автоматизация технологических процессов",
+      "displayname": "Автоматизация технологических процессов",
+      "shortname": "Автоматизация технологических процессов",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        },
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        },
+        {
+          "id": 15207,
+          "fullname": "Сокольский Михаил Львович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4428,
+      "fullname": "Научный семинар по конструированию и технологии электронных средств",
+      "displayname": "Научный семинар по конструированию и технологии электронных средств",
+      "shortname": "Научный семинар по конструированию и технологии электронных средств",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        },
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 15203,
+          "fullname": "Медведев Аркадий Максимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4430,
+      "fullname": "Научный семинар по технологии приборостроения",
+      "displayname": "Научный семинар по технологии приборостроения",
+      "shortname": "Научный семинар по технологии приборостроения",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4432,
+      "fullname": "Основы сетевых технологий",
+      "displayname": "Основы сетевых технологий",
+      "shortname": "Основы сетевых технологий",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 20133,
+          "fullname": "Коробков Максим Андреевич"
+        },
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        },
+        {
+          "id": 15208,
+          "fullname": "Таскин Роман Игоревич"
+        },
+        {
+          "id": 32178,
+          "fullname": "Сапронов Даниил Глебович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4434,
+      "fullname": "Программирование ПЛИС",
+      "displayname": "Программирование ПЛИС",
+      "shortname": "Программирование ПЛИС",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20133,
+          "fullname": "Коробков Максим Андреевич"
+        },
+        {
+          "id": 15207,
+          "fullname": "Сокольский Михаил Львович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4436,
+      "fullname": "Технология приборостроения 2",
+      "displayname": "Технология приборостроения 2",
+      "shortname": "Технология приборостроения 2",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        },
+        {
+          "id": 20133,
+          "fullname": "Коробков Максим Андреевич"
+        },
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 4522,
+      "fullname": "Управление проектами при разработке информационных систем",
+      "displayname": "Управление проектами при разработке информационных систем",
+      "shortname": "Управление проектами при разработке информационных систем",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010062,
+      "summary": "<p>Управление проектами при разработке информационных систем<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15208,
+          "fullname": "Таскин Роман Игоревич"
+        },
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4658,
+      "fullname": "Дискретная математика",
+      "displayname": "Дискретная математика",
+      "shortname": "Дискретная математика",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010082,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15211,
+          "fullname": "Гридин Александр Николаевич"
+        },
+        {
+          "id": 54244,
+          "fullname": "Минасян Виталий Борисович"
+        },
+        {
+          "id": 15208,
+          "fullname": "Таскин Роман Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4660,
+      "fullname": "Архитектура информационных систем",
+      "displayname": "Архитектура информационных систем",
+      "shortname": "Архитектура информационных систем",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010081,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        },
+        {
+          "id": 93841,
+          "fullname": "Тылевич Наталия Максимовна"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4663,
+      "fullname": "Матричные методы анализа ИС",
+      "displayname": "Матричные методы анализа ИС",
+      "shortname": "Матричные методы анализа ИС",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010080,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4665,
+      "fullname": "Администрирование В ИС",
+      "displayname": "Администрирование В ИС",
+      "shortname": "Администрирование В ИС",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010079,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15219,
+          "fullname": "Склеймин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4670,
+      "fullname": "Технологии обработки информации",
+      "displayname": "Технологии обработки информации",
+      "shortname": "Технологии обработки информации",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010078,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50461,
+          "fullname": "Маркарян Анна Оганесовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4672,
+      "fullname": "Основы патентоведения",
+      "displayname": "Основы патентоведения",
+      "shortname": "Основы патентоведения",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010077,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15215,
+          "fullname": "Максимов Николай Анатольевич"
+        },
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4673,
+      "fullname": "Основы космической техники",
+      "displayname": "Основы космической техники",
+      "shortname": "Основы космической техники",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010076,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15211,
+          "fullname": "Гридин Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4674,
+      "fullname": "Основы моделирования и испытаний приборов и систем",
+      "displayname": "Основы моделирования и испытаний приборов и систем",
+      "shortname": "Основы моделирования и испытаний приборов и систем",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15211,
+          "fullname": "Гридин Александр Николаевич"
+        },
+        {
+          "id": 15218,
+          "fullname": "Протасов Владислав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4675,
+      "fullname": "Информационные системы аэрокосмических комплексов",
+      "displayname": "Информационные системы аэрокосмических комплексов",
+      "shortname": "Информационные системы аэрокосмических комплексов",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50461,
+          "fullname": "Маркарян Анна Оганесовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4676,
+      "fullname": "Интеллектуальные системы и технологии",
+      "displayname": "Интеллектуальные системы и технологии",
+      "shortname": "Интеллектуальные системы и технологии",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010073,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15218,
+          "fullname": "Протасов Владислав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4678,
+      "fullname": "Системы наблюдения и мониторинга",
+      "displayname": "Системы наблюдения и мониторинга",
+      "shortname": "Системы наблюдения и мониторинга",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15218,
+          "fullname": "Протасов Владислав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4679,
+      "fullname": "Информационные  системы Испытаний КЛА",
+      "displayname": "Информационные  системы Испытаний КЛА",
+      "shortname": "Информационные  системы Испытаний КЛА",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15218,
+          "fullname": "Протасов Владислав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4681,
+      "fullname": "Методы  оптимального планирования испытаний КЛА",
+      "displayname": "Методы  оптимального планирования испытаний КЛА",
+      "shortname": "Методы  оптимального планирования испытаний КЛА",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15218,
+          "fullname": "Протасов Владислав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4683,
+      "fullname": "Мультимедиа технологии",
+      "displayname": "Мультимедиа технологии",
+      "shortname": "Мультимедиа технологии",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010084,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15215,
+          "fullname": "Максимов Николай Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 4688,
+      "fullname": "Основы UNIX",
+      "displayname": "Основы UNIX",
+      "shortname": "Основы UNIX",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4691,
+      "fullname": "Испытания  и надежность электросистем",
+      "displayname": "Испытания  и надежность электросистем",
+      "shortname": "Испытания  и надежность электросистем",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15219,
+          "fullname": "Склеймин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6094,
+      "fullname": "Научный семинар 1 курс",
+      "displayname": "Научный семинар 1 курс",
+      "shortname": "Научный семинар 1 курс",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6096,
+      "fullname": "Мониторинг проектной деятельности 307",
+      "displayname": "Мониторинг проектной деятельности 307",
+      "shortname": "Мониторинг ПД. 1 курс",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 15215,
+          "fullname": "Максимов Николай Анатольевич"
+        },
+        {
+          "id": 15208,
+          "fullname": "Таскин Роман Игоревич"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        },
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 15211,
+          "fullname": "Гридин Александр Николаевич"
+        },
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        },
+        {
+          "id": 15218,
+          "fullname": "Протасов Владислав Иванович"
+        },
+        {
+          "id": 15219,
+          "fullname": "Склеймин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6519,
+      "fullname": "Заседание кафедры 307+308",
+      "displayname": "Заседание кафедры 307+308",
+      "shortname": "Заседание каф 307+308",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6667,
+      "fullname": "Консультации с С.В. Ванцовым",
+      "displayname": "Консультации с С.В. Ванцовым",
+      "shortname": "Конс с С.В. Ванцовым",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7093,
+      "fullname": "Интернет вещей (УЦП)",
+      "displayname": "Интернет вещей (УЦП)",
+      "shortname": "Интернет вещей (УЦП)",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 56605,
+          "fullname": "Камардин Андрей Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7238,
+      "fullname": "САПР систем информационно-вычислительной техники",
+      "displayname": "САПР систем информационно-вычислительной техники",
+      "shortname": "САПР СИВТ",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7241,
+      "fullname": "Предзащиты дипломов 307 2021",
+      "displayname": "Предзащиты дипломов 307 2021",
+      "shortname": "Предзащиты 307",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        },
+        {
+          "id": 20133,
+          "fullname": "Коробков Максим Андреевич"
+        },
+        {
+          "id": 15203,
+          "fullname": "Медведев Аркадий Максимович"
+        },
+        {
+          "id": 15205,
+          "fullname": "Пчельникова-Гротова Ольга Николаевна"
+        },
+        {
+          "id": 30326,
+          "fullname": "Соколов Владимир Александрович"
+        },
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        },
+        {
+          "id": 15207,
+          "fullname": "Сокольский Михаил Львович"
+        },
+        {
+          "id": 15208,
+          "fullname": "Таскин Роман Игоревич"
+        },
+        {
+          "id": 57358,
+          "fullname": "Ханыгин Алексей Николаевич"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        },
+        {
+          "id": 15204,
+          "fullname": "Можаров Владимир Александрович"
+        },
+        {
+          "id": 15217,
+          "fullname": "Осипчук Ольга Константиновна"
+        },
+        {
+          "id": 15219,
+          "fullname": "Склеймин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7634,
+      "fullname": "Пересдача Спецтехнология",
+      "displayname": "Пересдача Спецтехнология",
+      "shortname": "Пересдача Спецтех",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7635,
+      "fullname": "Пересдача Спецтехнология",
+      "displayname": "Пересдача Спецтехнология",
+      "shortname": "ПересдачаСпецтех",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 15205,
+          "fullname": "Пчельникова-Гротова Ольга Николаевна"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7636,
+      "fullname": "Пересдача Экология",
+      "displayname": "Пересдача Экология",
+      "shortname": "ПересдачаЭкология",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 15205,
+          "fullname": "Пчельникова-Гротова Ольга Николаевна"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7919,
+      "fullname": "Защиты 307 2021",
+      "displayname": "Защиты 307 2021",
+      "shortname": "Защиты 307",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 57523,
+          "fullname": "Иванников Александр Дмитриевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 57357,
+          "fullname": "Подсобляев Денис Станиславович"
+        },
+        {
+          "id": 15208,
+          "fullname": "Таскин Роман Игоревич"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        },
+        {
+          "id": 57355,
+          "fullname": "Измайлов Евгений Аркадьевич"
+        },
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        },
+        {
+          "id": 15215,
+          "fullname": "Максимов Николай Анатольевич"
+        },
+        {
+          "id": 15203,
+          "fullname": "Медведев Аркадий Максимович"
+        },
+        {
+          "id": 57522,
+          "fullname": "Нисан Антон Вячеславович"
+        },
+        {
+          "id": 57521,
+          "fullname": "Павлов Николай Иванович"
+        },
+        {
+          "id": 15205,
+          "fullname": "Пчельникова-Гротова Ольга Николаевна"
+        },
+        {
+          "id": 15207,
+          "fullname": "Сокольский Михаил Львович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8003,
+      "fullname": "ГИА по каф. 308",
+      "displayname": "ГИА по каф. 308",
+      "shortname": "ГИА-308",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57463,
+          "fullname": "Голован Андрей Андреевич"
+        },
+        {
+          "id": 15210,
+          "fullname": "Горбачев Юрий Васильевич"
+        },
+        {
+          "id": 15211,
+          "fullname": "Гридин Александр Николаевич"
+        },
+        {
+          "id": 57451,
+          "fullname": "Гусев Александр Валерьевич"
+        },
+        {
+          "id": 57465,
+          "fullname": "Ефимов Сергей Николаевич"
+        },
+        {
+          "id": 57466,
+          "fullname": "Кривцова Екатерина Андреевна"
+        },
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        },
+        {
+          "id": 15215,
+          "fullname": "Максимов Николай Анатольевич"
+        },
+        {
+          "id": 50461,
+          "fullname": "Маркарян Анна Оганесовна"
+        },
+        {
+          "id": 57467,
+          "fullname": "Морковская Татьяна Андреевна"
+        },
+        {
+          "id": 57464,
+          "fullname": "Наумов Петр Николаевич"
+        },
+        {
+          "id": 15217,
+          "fullname": "Осипчук Ольга Константиновна"
+        },
+        {
+          "id": 15218,
+          "fullname": "Протасов Владислав Иванович"
+        },
+        {
+          "id": 15219,
+          "fullname": "Склеймин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8004,
+      "fullname": "Заседание кафедры 308",
+      "displayname": "Заседание кафедры 308",
+      "shortname": "ЗК-308",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15210,
+          "fullname": "Горбачев Юрий Васильевич"
+        },
+        {
+          "id": 15211,
+          "fullname": "Гридин Александр Николаевич"
+        },
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        },
+        {
+          "id": 15215,
+          "fullname": "Максимов Николай Анатольевич"
+        },
+        {
+          "id": 50461,
+          "fullname": "Маркарян Анна Оганесовна"
+        },
+        {
+          "id": 15217,
+          "fullname": "Осипчук Ольга Константиновна"
+        },
+        {
+          "id": 15218,
+          "fullname": "Протасов Владислав Иванович"
+        },
+        {
+          "id": 15219,
+          "fullname": "Склеймин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8139,
+      "fullname": "Вычислительная практика",
+      "displayname": "Вычислительная практика",
+      "shortname": "ВП-308",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010083,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15217,
+          "fullname": "Осипчук Ольга Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8140,
+      "fullname": "Учебная практика",
+      "displayname": "Учебная практика",
+      "shortname": "УП-308",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8141,
+      "fullname": "Учебно-производственная практика",
+      "displayname": "Учебно-производственная практика",
+      "shortname": "УПП-308",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        },
+        {
+          "id": 15215,
+          "fullname": "Максимов Николай Анатольевич"
+        },
+        {
+          "id": 15219,
+          "fullname": "Склеймин Юрий Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8169,
+      "fullname": "Учебная практика 2020",
+      "displayname": "Учебная практика 2020",
+      "shortname": "Учебная практика 2020",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        },
+        {
+          "id": 20133,
+          "fullname": "Коробков Максим Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8329,
+      "fullname": "Методы и средства проектирования информационных систем и технолгий",
+      "displayname": "Методы и средства проектирования информационных систем и технолгий",
+      "shortname": "Методы и средства проектирования информационных систем и технолгий",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15215,
+          "fullname": "Максимов Николай Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8330,
+      "fullname": "Программирование на PHP",
+      "displayname": "Программирование на PHP",
+      "shortname": "Программирование на PHP",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15218,
+          "fullname": "Протасов Владислав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8331,
+      "fullname": "Информационные системы испытаний",
+      "displayname": "Информационные системы испытаний",
+      "shortname": "Информационные системы испытаний",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15218,
+          "fullname": "Протасов Владислав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8332,
+      "fullname": "Теория экспертных систем",
+      "displayname": "Теория экспертных систем",
+      "shortname": "Теория экспертных систем",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15218,
+          "fullname": "Протасов Владислав Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8333,
+      "fullname": "Матричные методы анализа информационных систем",
+      "displayname": "Матричные методы анализа информационных систем",
+      "shortname": "Матричные методы анализа информационных систем",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50461,
+          "fullname": "Маркарян Анна Оганесовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8334,
+      "fullname": "Информационная теория оценок",
+      "displayname": "Информационная теория оценок",
+      "shortname": "Информационная теория оценок",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50461,
+          "fullname": "Маркарян Анна Оганесовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10381,
+      "fullname": "Пересдача с Исаевым В.В. и Васильевым Ф.В.",
+      "displayname": "Пересдача с Исаевым В.В. и Васильевым Ф.В.",
+      "shortname": "Пересдача ИВВ ВФВ",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 50460,
+          "fullname": "Исаев Владимир Владимирович"
+        },
+        {
+          "id": 20133,
+          "fullname": "Коробков Максим Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10382,
+      "fullname": "Пересдача с Медведевым А.М.",
+      "displayname": "Пересдача с Медведевым А.М.",
+      "shortname": "Пересдача с МАМ",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15203,
+          "fullname": "Медведев Аркадий Максимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 11155,
+      "fullname": "Пересдачи с Осипчук О.К.",
+      "displayname": "Пересдачи с Осипчук О.К.",
+      "shortname": "Пересдачи с Осипчук О.К.",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15217,
+          "fullname": "Осипчук Ольга Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 11464,
+      "fullname": "Пересдачи 307",
+      "displayname": "Пересдачи 307",
+      "shortname": "Пересдачи 307",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11915,
+      "fullname": "Пересдачи Таскин",
+      "displayname": "Пересдачи Таскин",
+      "shortname": "ПересдачиТаскин",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15208,
+          "fullname": "Таскин Роман Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11963,
+      "fullname": "Проектная деятельность со школьниками 1515",
+      "displayname": "Проектная деятельность со школьниками 1515",
+      "shortname": "Проекты1515",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15205,
+          "fullname": "Пчельникова-Гротова Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12459,
+      "fullname": "СИСТЕМНЫЙ АНАЛИЗ, УПРАВЛЕНИЕ И ОБРАБОТКА ИНФОРМАЦИИ",
+      "displayname": "СИСТЕМНЫЙ АНАЛИЗ, УПРАВЛЕНИЕ И ОБРАБОТКА ИНФОРМАЦИИ",
+      "shortname": "СА307",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15211,
+          "fullname": "Гридин Александр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13358,
+      "fullname": "Аддитивные технологии 307",
+      "displayname": "Аддитивные технологии 307",
+      "shortname": "АТ307",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16176,
+          "fullname": "Рипецкий Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13359,
+      "fullname": "Программируемая элементная база",
+      "displayname": "Программируемая элементная база",
+      "shortname": "Пр База",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20133,
+          "fullname": "Коробков Максим Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13501,
+      "fullname": "Лаборатория Касперского",
+      "displayname": "Лаборатория Касперского",
+      "shortname": "Лаборатория Касперского",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010012,
+      "summary": "<p>Мастер-классы от Лаборатории Касперского</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 70762,
+          "fullname": "Клочкова Екатерина Николаевна"
+        },
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        },
+        {
+          "id": 70915,
+          "fullname": "Малыгин Владимир Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 13768,
+      "fullname": "Интеллектуальные технические системы",
+      "displayname": "Интеллектуальные технические системы",
+      "shortname": "ИТС",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        },
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 15215,
+          "fullname": "Максимов Николай Анатольевич"
+        },
+        {
+          "id": 15116,
+          "fullname": "Неретин Евгений Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13815,
+      "fullname": "Blockchain",
+      "displayname": "Blockchain",
+      "shortname": "blockchain",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14330,
+      "fullname": "Построение траектории",
+      "displayname": "Построение траектории",
+      "shortname": "Построение траектории",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010009,
+      "summary": "<p>Курс направлен на построение индивидуальной образовательной и карьерной траектории для участников Топ-100</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "топ-100 3.0 ава участники-3.jpg",
+          "filepath": "/",
+          "filesize": 558445,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/955510/course/overviewfiles/%D1%82%D0%BE%D0%BF-100%203.0%20%D0%B0%D0%B2%D0%B0%20%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA%D0%B8-3.jpg",
+          "timemodified": 1701097253,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 39007,
+          "fullname": "Кулагина София Алексеевна"
+        },
+        {
+          "id": 82962,
+          "fullname": "Маслова Алина Олеговна"
+        },
+        {
+          "id": 53364,
+          "fullname": "Хабичева Алёна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "itk",
+        "manual",
+        "self"
+      ]
+    },
+    {
+      "id": 14647,
+      "fullname": "Дипломы 307 2024",
+      "displayname": "Дипломы 307 2024",
+      "shortname": "Дип307_2024",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15201,
+          "fullname": "Васильев Федор Владимирович"
+        },
+        {
+          "id": 39083,
+          "fullname": "Лийн Евгения Анатольевна"
+        },
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        },
+        {
+          "id": 43335,
+          "fullname": "Хомутская Ольга Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 14791,
+      "fullname": "Конкурс ОМП",
+      "displayname": "Конкурс ОМП",
+      "shortname": "Конкурс ОМП",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15214,
+          "fullname": "Максимов Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15156,
+      "fullname": "Тестовый курс СП2",
+      "displayname": "Тестовый курс СП2",
+      "shortname": "ТК СП2",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 59217,
+          "fullname": "Буренкова Айнур Рашадовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 15189,
+      "fullname": "Цепочка DevOps",
+      "displayname": "Цепочка DevOps",
+      "shortname": "DevOps",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 52123,
+          "fullname": "Боровской Кирилл Иванович"
+        },
+        {
+          "id": 39083,
+          "fullname": "Лийн Евгения Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 15345,
+      "fullname": "Прикладной анализ данных",
+      "displayname": "Прикладной анализ данных",
+      "shortname": "ПАД",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13741,
+          "fullname": "Павлов Олег Владимирович"
+        },
+        {
+          "id": 93841,
+          "fullname": "Тылевич Наталия Максимовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 15495,
+      "fullname": "Тепловое моделирование электронных устройств в ANSYS Icepak",
+      "displayname": "Тепловое моделирование электронных устройств в ANSYS Icepak",
+      "shortname": "ТМЭС в ANSYS Icepak",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15496,
+      "fullname": "Тепловое моделирование электронных устройств в ANSYS Icepak",
+      "displayname": "Тепловое моделирование электронных устройств в ANSYS Icepak",
+      "shortname": "ТМЭС в ANSYSIcepak",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 20133,
+          "fullname": "Коробков Максим Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 15550,
+      "fullname": "Мониторинг и наблюдаемость",
+      "displayname": "Мониторинг и наблюдаемость",
+      "shortname": "МиН",
+      "categoryid": 219,
+      "categoryname": "Кафедра 307 «Цифровые технологии и информационные системы»",
+      "sortorder": 2010001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56605,
+          "fullname": "Камардин Андрей Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

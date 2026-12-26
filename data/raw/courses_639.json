@@ -1,0 +1,31 @@
+{
+  "courses": [
+    {
+      "id": 13321,
+      "fullname": "222",
+      "displayname": "222",
+      "shortname": "222",
+      "categoryid": 639,
+      "categoryname": "ВУС 111111",
+      "sortorder": 5690001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

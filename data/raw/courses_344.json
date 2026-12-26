@@ -1,0 +1,57 @@
+{
+  "courses": [
+    {
+      "id": 7069,
+      "fullname": "Основы теории управления",
+      "displayname": "Основы теории управления",
+      "shortname": "Основы теории управления С19",
+      "categoryid": 344,
+      "categoryname": "Кафедра С-19 «Технологии производства бортовых информационных систем летательных аппаратов»",
+      "sortorder": 5020002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17228,
+          "fullname": "Бурмистров Владимир Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7070,
+      "fullname": "Приборы и автоматизированные системы обработки информации летательных аппаратов",
+      "displayname": "Приборы и автоматизированные системы обработки информации летательных аппаратов",
+      "shortname": "ПАСОИЛА С19",
+      "categoryid": 344,
+      "categoryname": "Кафедра С-19 «Технологии производства бортовых информационных систем летательных аппаратов»",
+      "sortorder": 5020001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17228,
+          "fullname": "Бурмистров Владимир Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,5547 @@
+{
+  "courses": [
+    {
+      "id": 1603,
+      "fullname": "Приоритет 2030 \"Эргономика\"",
+      "displayname": "Приоритет 2030 \"Эргономика\"",
+      "shortname": "Эргономика П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50119,
+      "summary": "\"Эргономика ДПО\": вопросы комфортного пребывания человека в среде обитания; антропометрические требования в эргономике; эргономический расчет параметров рабочего места; задачи эргодизайна в средовом проектировании; оборудование жилой среды; оборудование интерьеров общественных зданий; эргономические аспекты восприятия и проектирования среды; проблема образного восприятия; значение когнитивной психологии для эргодизайна среды; эргономика и учебное системно-средовое проектирование. <br />\n<br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 53804,
+          "fullname": "Баннов Артем Алексеевич"
+        },
+        {
+          "id": 13516,
+          "fullname": "Ртищев Алексей Викторович"
+        },
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 40641,
+          "fullname": "Фурсик Мария Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest"
+      ]
+    },
+    {
+      "id": 12544,
+      "fullname": "Приоритет 2030 \"Основы Python\"",
+      "displayname": "Приоритет 2030 \"Основы Python\"",
+      "shortname": "ОP П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50155,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11423,
+          "fullname": "Николаев Павел Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12814,
+      "fullname": "Приоритет 2030 \"Биоматериалы и технологии\"",
+      "displayname": "Приоритет 2030 \"Биоматериалы и технологии\"",
+      "shortname": "Биоматериалы и технологии П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50133,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "БиоМатериалы.jpg",
+          "filepath": "/",
+          "filesize": 150894,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/712011/course/overviewfiles/%D0%91%D0%B8%D0%BE%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B.jpg",
+          "timemodified": 1635424275,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11615,
+          "fullname": "Гвоздева Ольга Николаевна"
+        },
+        {
+          "id": 9,
+          "fullname": "Федорова Лариса Владимировна"
+        },
+        {
+          "id": 11617,
+          "fullname": "Лукина Елена Александровна"
+        },
+        {
+          "id": 11619,
+          "fullname": "Чернышова Юлия Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12815,
+      "fullname": "Приоритет 2030 \"Оформление технической документации в соответствии с требованиями ЕСКД и ЕСТД\"",
+      "displayname": "Приоритет 2030 \"Оформление технической документации в соответствии с требованиями ЕСКД и ЕСТД\"",
+      "shortname": "Оформление технической документации в соответствии с требованиями ЕСКД и ЕСТД П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50158,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12816,
+      "fullname": "Приоритет 2030 \"Контроль структуры биоматериалов на примере титановых сплавов\"",
+      "displayname": "Приоритет 2030 \"Контроль структуры биоматериалов на примере титановых сплавов\"",
+      "shortname": "Контроль структуры биоматериалов на примере титановых сплавов П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50141,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Контрль качества.jpg",
+          "filepath": "/",
+          "filesize": 214848,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/712015/course/overviewfiles/%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BB%D1%8C%20%D0%BA%D0%B0%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%B0.jpg",
+          "timemodified": 1635424254,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11615,
+          "fullname": "Гвоздева Ольга Николаевна"
+        },
+        {
+          "id": 9,
+          "fullname": "Федорова Лариса Владимировна"
+        },
+        {
+          "id": 38,
+          "fullname": "Трусова Евгения Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12817,
+      "fullname": "Приоритет 2030 \"Особенности проектирования и конструирования биотехнических систем\"",
+      "displayname": "Приоритет 2030 \"Особенности проектирования и конструирования биотехнических систем\"",
+      "shortname": "Особенности проектирования и конструирования биотехнических систем П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50156,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Проектирование БТС.jpg",
+          "filepath": "/",
+          "filesize": 328217,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/712016/course/overviewfiles/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%91%D0%A2%D0%A1.jpg",
+          "timemodified": 1635424232,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11615,
+          "fullname": "Гвоздева Ольга Николаевна"
+        },
+        {
+          "id": 9,
+          "fullname": "Федорова Лариса Владимировна"
+        },
+        {
+          "id": 16819,
+          "fullname": "Нейман Александр Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12818,
+      "fullname": "Приоритет 2030 \"Управление биотехническими системами\"",
+      "displayname": "Приоритет 2030 \"Управление биотехническими системами\"",
+      "shortname": "Управление биотехническими системами П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50170,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Управление БТС_изм.jpg",
+          "filepath": "/",
+          "filesize": 650250,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/712030/course/overviewfiles/%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%91%D0%A2%D0%A1_%D0%B8%D0%B7%D0%BC.jpg",
+          "timemodified": 1635424512,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11615,
+          "fullname": "Гвоздева Ольга Николаевна"
+        },
+        {
+          "id": 9,
+          "fullname": "Федорова Лариса Владимировна"
+        },
+        {
+          "id": 11528,
+          "fullname": "Кусакина Юлия Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12819,
+      "fullname": "Приоритет 2030 \"Оптическая микроскопия металлических материалов\"",
+      "displayname": "Приоритет 2030 \"Оптическая микроскопия металлических материалов\"",
+      "shortname": "Оптическая микроскопия металлических материалов П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50151,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Микроскоп-2.jpg",
+          "filepath": "/",
+          "filesize": 233454,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/712031/course/overviewfiles/%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D1%81%D0%BA%D0%BE%D0%BF-2.jpg",
+          "timemodified": 1635355269,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11615,
+          "fullname": "Гвоздева Ольга Николаевна"
+        },
+        {
+          "id": 9,
+          "fullname": "Федорова Лариса Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12820,
+      "fullname": "Приоритет 2030 \"Рентгеноструктурный метод исследования металлических материалов\"",
+      "displayname": "Приоритет 2030 \"Рентгеноструктурный метод исследования металлических материалов\"",
+      "shortname": "Рентгеноструктурный метод исследования металлических материалов П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50163,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Рентген.jpg",
+          "filepath": "/",
+          "filesize": 307789,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/712043/course/overviewfiles/%D0%A0%D0%B5%D0%BD%D1%82%D0%B3%D0%B5%D0%BD.jpg",
+          "timemodified": 1635355247,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11615,
+          "fullname": "Гвоздева Ольга Николаевна"
+        },
+        {
+          "id": 16816,
+          "fullname": "Коллеров Михаил Юрьевич"
+        },
+        {
+          "id": 9,
+          "fullname": "Федорова Лариса Владимировна"
+        },
+        {
+          "id": 11616,
+          "fullname": "Шалин Алексей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12821,
+      "fullname": "Приоритет 2030 \"Механические свойства металлических материалов\"",
+      "displayname": "Приоритет 2030 \"Механические свойства металлических материалов\"",
+      "shortname": "Механические свойства металлических материалов П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50146,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Пластическая_МЕТАЛЛ_изм.jpg",
+          "filepath": "/",
+          "filesize": 186547,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/712046/course/overviewfiles/%D0%9F%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%9C%D0%95%D0%A2%D0%90%D0%9B%D0%9B_%D0%B8%D0%B7%D0%BC.jpg",
+          "timemodified": 1635353799,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11615,
+          "fullname": "Гвоздева Ольга Николаевна"
+        },
+        {
+          "id": 9,
+          "fullname": "Федорова Лариса Владимировна"
+        },
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 11618,
+          "fullname": "Гусев Дмитрий Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12822,
+      "fullname": "Приоритет 2030 \"Неразрушающие методы контроля\"",
+      "displayname": "Приоритет 2030 \"Неразрушающие методы контроля\"",
+      "shortname": "Неразрушающие методы контроля П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50148,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Нразрушающие.jpg",
+          "filepath": "/",
+          "filesize": 257462,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/712060/course/overviewfiles/%D0%9D%D1%80%D0%B0%D0%B7%D1%80%D1%83%D1%88%D0%B0%D1%8E%D1%89%D0%B8%D0%B5.jpg",
+          "timemodified": 1635353778,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9387,
+          "fullname": "Агаркова Елена Олеговна"
+        },
+        {
+          "id": 11615,
+          "fullname": "Гвоздева Ольга Николаевна"
+        },
+        {
+          "id": 9,
+          "fullname": "Федорова Лариса Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12823,
+      "fullname": "Приоритет 2030 \"Стандартизация и оценка соответствия\"",
+      "displayname": "Приоритет 2030 \"Стандартизация и оценка соответствия\"",
+      "shortname": "Стандартизация и оценка соответствия П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50167,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17285,
+          "fullname": "Борзов Виталий Игоревич"
+        },
+        {
+          "id": 12952,
+          "fullname": "Гришаева Светлана Андреевна"
+        },
+        {
+          "id": 14802,
+          "fullname": "Одиноков Сергей Анатольевич"
+        },
+        {
+          "id": 9,
+          "fullname": "Федорова Лариса Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12824,
+      "fullname": "Приоритет 2030 \"Внутренний аудит и система менеджмента качества\"",
+      "displayname": "Приоритет 2030 \"Внутренний аудит и система менеджмента качества\"",
+      "shortname": "Внутренний аудит и система менеджмента качества П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50134,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17285,
+          "fullname": "Борзов Виталий Игоревич"
+        },
+        {
+          "id": 12952,
+          "fullname": "Гришаева Светлана Андреевна"
+        },
+        {
+          "id": 14802,
+          "fullname": "Одиноков Сергей Анатольевич"
+        },
+        {
+          "id": 9,
+          "fullname": "Федорова Лариса Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12825,
+      "fullname": "Приоритет 2030 \"Цифровое производство в металлургии. Организация работы предприятия в едином информационном пространстве\"",
+      "displayname": "Приоритет 2030 \"Цифровое производство в металлургии. Организация работы предприятия в едином информационном пространстве\"",
+      "shortname": "Организация работы предприятия в едином информационном пространстве П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50172,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 9642,
+          "fullname": "Галкин Виктор Иванович"
+        },
+        {
+          "id": 9,
+          "fullname": "Федорова Лариса Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12830,
+      "fullname": "Приоритет 2030 \"Основы Python\"",
+      "displayname": "Приоритет 2030 \"Основы Python\"",
+      "shortname": "Основы Python ДПО П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50154,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11423,
+          "fullname": "Николаев Павел Леонидович"
+        },
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12831,
+      "fullname": "Приоритет 2030 \"Python: продвинутый курс\"",
+      "displayname": "Приоритет 2030 \"Python: продвинутый курс\"",
+      "shortname": "Продвинутый Python ДПО П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50173,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11423,
+          "fullname": "Николаев Павел Леонидович"
+        },
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12872,
+      "fullname": "Приоритет 2030 \"Нормоконтроль. Единая система конструкторской документации.\"",
+      "displayname": "Приоритет 2030 \"Нормоконтроль. Единая система конструкторской документации.\"",
+      "shortname": "ЕСКД2021 П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50150,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "5f575be128b99802861964.jpg",
+          "filepath": "/",
+          "filesize": 128527,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/715830/course/summary/5f575be128b99802861964.jpg",
+          "timemodified": 1636368770,
+          "mimetype": "image/jpeg",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [
+        {
+          "filename": "vector-free-engineering-icons.jpg",
+          "filepath": "/",
+          "filesize": 82786,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/715830/course/overviewfiles/vector-free-engineering-icons.jpg",
+          "timemodified": 1636369754,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 46683,
+          "fullname": "Блохина Ирина Алексеевна"
+        },
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12873,
+      "fullname": "Приоритет 2030 \"Единая система технологической документации. Нормоконтроль и современные требования.\"",
+      "displayname": "Приоритет 2030 \"Единая система технологической документации. Нормоконтроль и современные требования.\"",
+      "shortname": "ЕСТД2021 П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50136,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "depositphotos_2759781-stock-photo-mechanical-scheme-and-calipers.jpg",
+          "filepath": "/",
+          "filesize": 259624,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/715831/course/overviewfiles/depositphotos_2759781-stock-photo-mechanical-scheme-and-calipers.jpg",
+          "timemodified": 1636368656,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 46683,
+          "fullname": "Блохина Ирина Алексеевна"
+        },
+        {
+          "id": 69551,
+          "fullname": "Болдышева Марина Викторовна"
+        },
+        {
+          "id": 17869,
+          "fullname": "Терешонков Владимир Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12956,
+      "fullname": "Приоритет 2030: \"Перспективные направления развития радиолокации и радионавигации. Краткий курс\"",
+      "displayname": "Приоритет 2030: \"Перспективные направления развития радиолокации и радионавигации. Краткий курс\"",
+      "shortname": "Перспективные направления развития радиолокации и радионавигации. Краткий курс П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50102,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        },
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        },
+        {
+          "id": 38,
+          "fullname": "Трусова Евгения Юрьевна"
+        },
+        {
+          "id": 56335,
+          "fullname": "Грубрин Игорь Валериевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12986,
+      "fullname": "Приоритет 2030: \"Разработка конструкции печатных модулей средствами САПР Altium Designer\"",
+      "displayname": "Приоритет 2030: \"Разработка конструкции печатных модулей средствами САПР Altium Designer\"",
+      "shortname": "Разработка конструкции печатных модулей средствами САПР Altium Designer П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50099,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13506,
+      "fullname": "Приоритет 2030 \"Основы работы с операционной системой Linux (16 ч.)\"",
+      "displayname": "Приоритет 2030 \"Основы работы с операционной системой Linux (16 ч.)\"",
+      "shortname": "Основы работы с операционной системой Linux П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50152,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "3.jpg",
+          "filepath": "/",
+          "filesize": 282160,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/756778/course/overviewfiles/3.jpg",
+          "timemodified": 1651249267,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 17203,
+          "fullname": "Степанов Владимир Валерьевич"
+        },
+        {
+          "id": 9,
+          "fullname": "Федорова Лариса Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13507,
+      "fullname": "Приоритет 2030 \"Кадровая безопасность\"",
+      "displayname": "Приоритет 2030 \"Кадровая безопасность\"",
+      "shortname": "КБ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50139,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "kadrovaia-bezopasnost1-1024x660.jpg",
+          "filepath": "/",
+          "filesize": 38702,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/756785/course/overviewfiles/kadrovaia-bezopasnost1-1024x660.jpg",
+          "timemodified": 1667939780,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15035,
+          "fullname": "Краев Вячеслав Михайлович"
+        },
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 30140,
+          "fullname": "Просвирина Наталья Викторовна"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13514,
+      "fullname": "Приоритет 2030 \"Лидерство как социальная технология\"",
+      "displayname": "Приоритет 2030 \"Лидерство как социальная технология\"",
+      "shortname": "Лидерство П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50144,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 30140,
+          "fullname": "Просвирина Наталья Викторовна"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13520,
+      "fullname": "Приоритет 2030 \"Профессиональное ориентирование и планирование карьеры студентов в условиях современного рынка труда\"",
+      "displayname": "Приоритет 2030 \"Профессиональное ориентирование и планирование карьеры студентов в условиях современного рынка труда\"",
+      "shortname": "Профессиональное ориентирование и планирование карьеры студентов П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50161,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 35,
+          "fullname": "Михайлов Адриан Алексеевич"
+        },
+        {
+          "id": 30140,
+          "fullname": "Просвирина Наталья Викторовна"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        },
+        {
+          "id": 15599,
+          "fullname": "Федотова Марина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13521,
+      "fullname": "Приоритет 2030 \"Технологии самоменеджмента в деятельности преподавателей образовательной организации\"",
+      "displayname": "Приоритет 2030 \"Технологии самоменеджмента в деятельности преподавателей образовательной организации\"",
+      "shortname": "Технологии самоменеджмента в деятельности преподавателей ОО П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50169,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 30140,
+          "fullname": "Просвирина Наталья Викторовна"
+        },
+        {
+          "id": 15598,
+          "fullname": "Тихонов Алексей Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13523,
+      "fullname": "Приоритет 2030 \"Интеллектуальный мониторинг промышленной безопасности опасных производственных объектов\"",
+      "displayname": "Приоритет 2030 \"Интеллектуальный мониторинг промышленной безопасности опасных производственных объектов\"",
+      "shortname": "Интеллектуальный мониторинг промышленной безопасности опасных производственных объектов П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50138,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 13479,
+          "fullname": "Коновалов Кирилл Андреевич"
+        },
+        {
+          "id": 56328,
+          "fullname": "Нагибин Сергей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13531,
+      "fullname": "Приоритет 2030 \"Основы управления проектами\"",
+      "displayname": "Приоритет 2030 \"Основы управления проектами\"",
+      "shortname": "Основы УП П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50153,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15506,
+          "fullname": "Горелов Борис Алексеевич"
+        },
+        {
+          "id": 16942,
+          "fullname": "Гязова Марина Мухарбиевна"
+        },
+        {
+          "id": 15509,
+          "fullname": "Дианова Екатерина Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13532,
+      "fullname": "Приоритет 2030 \"Особенности разработки и оценка эффективности проектов\"",
+      "displayname": "Приоритет 2030 \"Особенности разработки и оценка эффективности проектов\"",
+      "shortname": "Особенности разработки и оценка эффективности проектов П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50157,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15506,
+          "fullname": "Горелов Борис Алексеевич"
+        },
+        {
+          "id": 15509,
+          "fullname": "Дианова Екатерина Владимировна"
+        },
+        {
+          "id": 15510,
+          "fullname": "Ермакова Ольга Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13533,
+      "fullname": "Приоритет 2030 \"Учет рисков в проектном управлении\"",
+      "displayname": "Приоритет 2030 \"Учет рисков в проектном управлении\"",
+      "shortname": "Учет рисков в проектном управлении П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50171,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15506,
+          "fullname": "Горелов Борис Алексеевич"
+        },
+        {
+          "id": 15509,
+          "fullname": "Дианова Екатерина Владимировна"
+        },
+        {
+          "id": 15511,
+          "fullname": "Зуева Татьяна Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13534,
+      "fullname": "Приоритет 2030 \"Актуальные экономико-математические методы и модели в задачах управления проектами\"",
+      "displayname": "Приоритет 2030 \"Актуальные экономико-математические методы и модели в задачах управления проектами\"",
+      "shortname": "Актуальные экономико-математические методы и модели в задачах управления проектами П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50131,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15506,
+          "fullname": "Горелов Борис Алексеевич"
+        },
+        {
+          "id": 15508,
+          "fullname": "Давыдов Алексей Дмитриевич"
+        },
+        {
+          "id": 15509,
+          "fullname": "Дианова Екатерина Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13539,
+      "fullname": "Приоритет 2030 \"Психология конфликта\"",
+      "displayname": "Приоритет 2030 \"Психология конфликта\"",
+      "shortname": "Психология конфликта П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50124,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13540,
+      "fullname": "Приоритет 2030 \"Психология командной работы\"",
+      "displayname": "Приоритет 2030 \"Психология командной работы\"",
+      "shortname": "Психология_командной_работы П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50125,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13541,
+      "fullname": "Приоритет 2030 \"Коммуникативные техники в профессиональном общении\"",
+      "displayname": "Приоритет 2030 \"Коммуникативные техники в профессиональном общении\"",
+      "shortname": "Коммуникативн_техники П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50126,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13542,
+      "fullname": "Приоритет 2030 \"Психология межкультурных коммуникаций\"",
+      "displayname": "Приоритет 2030 \"Психология межкультурных коммуникаций\"",
+      "shortname": "Межкультурные_коммуникации_ДПО П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50127,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13543,
+      "fullname": "Приоритет 2030 \"Управление профессиональным \"выгоранием\" (стрессом)\"",
+      "displayname": "Приоритет 2030 \"Управление профессиональным \"выгоранием\" (стрессом)\"",
+      "shortname": "Управление_проф_выгоранием П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50128,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13789,
+      "fullname": "Приоритет 2030 \"Нормативная база и организация НИОКР\"",
+      "displayname": "Приоритет 2030 \"Нормативная база и организация НИОКР\"",
+      "shortname": "НБиО НИОКР П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50149,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "study-the-halls-of-biology-digital-illustrations.jpg",
+          "filepath": "/",
+          "filesize": 3766554,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/791272/course/overviewfiles/study-the-halls-of-biology-digital-illustrations.jpg",
+          "timemodified": 1664970657,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16150,
+          "fullname": "Анамова Рушана Ришатовна"
+        },
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13795,
+      "fullname": "Приоритет 2030 \"Системная инженерия\"",
+      "displayname": "Приоритет 2030 \"Системная инженерия\"",
+      "shortname": "Системная Инженерия П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50165,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "science-fiction-scene.jpg",
+          "filepath": "/",
+          "filesize": 6335926,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/792831/course/summary/science-fiction-scene.jpg",
+          "timemodified": 1665409430,
+          "mimetype": "image/jpeg",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [
+        {
+          "filename": "science-fiction-scene.jpg",
+          "filepath": "/",
+          "filesize": 6335926,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/792831/course/overviewfiles/science-fiction-scene.jpg",
+          "timemodified": 1665409430,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16150,
+          "fullname": "Анамова Рушана Ришатовна"
+        },
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14047,
+      "fullname": "Приоритет 2030 \"Модельно-ориентированное проектирование инфокоммуникационных систем\"",
+      "displayname": "Приоритет 2030 \"Модельно-ориентированное проектирование инфокоммуникационных систем\"",
+      "shortname": "МОП ИКС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50147,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15406,
+          "fullname": "Казачков Виталий Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14075,
+      "fullname": "Приоритет 2030 \"Проверка контрагентов: аналитические методы и информационные ресурсы\"",
+      "displayname": "Приоритет 2030 \"Проверка контрагентов: аналитические методы и информационные ресурсы\"",
+      "shortname": "ДПО Проверка контрагентов П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50159,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15567,
+          "fullname": "Бурдина Анна Анатольевна"
+        },
+        {
+          "id": 15573,
+          "fullname": "Москвичева Наталья Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14085,
+      "fullname": "Приоритет 2030 \"Психология делового общения\"",
+      "displayname": "Приоритет 2030 \"Психология делового общения\"",
+      "shortname": "ПДО_ППК П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50162,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14086,
+      "fullname": "Приоритет 2030 \"Конструктивное разрешение конфликтов\"",
+      "displayname": "Приоритет 2030 \"Конструктивное разрешение конфликтов\"",
+      "shortname": "КРК_ППК П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50140,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14087,
+      "fullname": "Приоритет 2030 \"Лидерство и работа в команде\"",
+      "displayname": "Приоритет 2030 \"Лидерство и работа в команде\"",
+      "shortname": "ЛиРК_ППК П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50143,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14088,
+      "fullname": "Приоритет 2030 \"Кросс-культурные коммуникации\"",
+      "displayname": "Приоритет 2030 \"Кросс-культурные коммуникации\"",
+      "shortname": "ККК_ППК П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50142,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14089,
+      "fullname": "Приоритет 2030 \"Диагностика и нейтрализация факторов профессионального «выгорания» персонала\"",
+      "displayname": "Приоритет 2030 \"Диагностика и нейтрализация факторов профессионального «выгорания» персонала\"",
+      "shortname": "ДиНФПВ_ППК П203011",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50135,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14090,
+      "fullname": "Приоритет 2030 \"Математические методы в управлении экономикой\"",
+      "displayname": "Приоритет 2030 \"Математические методы в управлении экономикой\"",
+      "shortname": "ММУЭ_ППК П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50145,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14091,
+      "fullname": "Приоритет 2030 \"Риски и экономическая безопасность\"",
+      "displayname": "Приоритет 2030 \"Риски и экономическая безопасность\"",
+      "shortname": "РиЭБ_ППК П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50164,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14092,
+      "fullname": "Приоритет 2030 \"Технико-экономическое обоснование и оценка эффективности проектов\"",
+      "displayname": "Приоритет 2030 \"Технико-экономическое обоснование и оценка эффективности проектов\"",
+      "shortname": "ТЭОиОЭП_ППК П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50168,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14093,
+      "fullname": "Приоритет 2030 \"Системный подход в управлении проектами\"",
+      "displayname": "Приоритет 2030 \"Системный подход в управлении проектами\"",
+      "shortname": "СПУП_ППК П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50166,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14111,
+      "fullname": "Приоритет 2030 \"Игровые технологии в образовании\"",
+      "displayname": "Приоритет 2030 \"Игровые технологии в образовании\"",
+      "shortname": "Игровые технологии в образовании П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50174,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16363,
+          "fullname": "Сивоплясова Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14112,
+      "fullname": "Приоритет 2030 \"Игровые технологии в менеджменте\"",
+      "displayname": "Приоритет 2030 \"Игровые технологии в менеджменте\"",
+      "shortname": "Игровые технологии в менеджменте П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50137,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16363,
+          "fullname": "Сивоплясова Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14192,
+      "fullname": "Приоритет 2030 \"Аэрокосмическое моделирование в ВУЗе как способ формирования креативной инженерной личности\"",
+      "displayname": "Приоритет 2030 \"Аэрокосмическое моделирование в ВУЗе как способ формирования креативной инженерной личности\"",
+      "shortname": "Аэрокосмическое моделирование в ВУЗе как способ формирования креативной инженерной личности П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50132,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14193,
+      "fullname": "Приоритет 2030 \"Проектирование и изготовление малогабаритной модели ракеты в рамках проектного обучения\"",
+      "displayname": "Приоритет 2030 \"Проектирование и изготовление малогабаритной модели ракеты в рамках проектного обучения\"",
+      "shortname": "Проектирование и изготовление малогабаритной модели ракеты в рамках проектного обучения П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50160,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14304,
+      "fullname": "Приоритет 2030 \"Актуальные вопросы преподавания курса высшей математики в техническом вузе: современные подходы и методы.\"",
+      "displayname": "Приоритет 2030 \"Актуальные вопросы преподавания курса высшей математики в техническом вузе: современные подходы и методы.\"",
+      "shortname": "Вопросы преподавания ВМ во ВТУЗе П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50129,
+      "summary": "<p></p><p>Данная программа\nповышения квалификации предназначена для преподавателей высших учебных\nзаведений.</p><p>Программа курса.</p><p></p><p></p><p>Раздел\n1: Особенности современного курса высшей математики в техническом вузе. </p>\n\n<p>Темы:\nМногоуровневость изложения материала (повышенный, универсальный),\nдополнительные занятия для повышения эффективности усвоения материала,\nфакультативные занятия для углубленного изучения курса. Связь с современными\nприменениями в науке и технике с учетом специализации вуза.  Информационные технологии в обучении\n(виртуальные лаборатории, практикумы и пр.)  </p>\n\n<p>Раздел 2: Дифференциальное\nисчисление.</p>\n\n<p>Темы:\nКлассификация задач дифференциального исчисления (нахождение скоростей,\nускорений). Проектирование задач дифференциального исчисления с учетом\nспецифики вуза. Мастеркласс по решению и проектированию задач по разделу «Дифференциальное\nисчисление.»  </p>\n\n<p>Раздел\n3: Интегральное исчисление. </p>\n\n<p>Темы:\nКлассификация задач интегрального исчисления (нахождение площадей поверхностей,\nобъемов, длин дуг).  Проектирование задач\nинтегрального исчисления с учетом специфики вуза.  Мастеркласс по решению и проектированию задач\nпо разделу «Интегральное исчисление.»  </p>\n\n<p>Раздел\n4: Элементы линейной алгебры и аналитической геометрии.</p>\n\n<p>Темы:\nПрименение векторного метода к\nрешению физических задач, задач геометрической оптики (градиент, ротор,\nдивергенция векторного поля, нормали). Проектирование алгебраических и\nгеометрических задач с учетом специфики вуза. Мастер-класс по решению и\nпроектированию алгебраических и геометрических задач.</p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "apple-on-books-pile-near-chalkboard.jpg",
+          "filepath": "/",
+          "filesize": 11883428,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/940116/course/overviewfiles/apple-on-books-pile-near-chalkboard.jpg",
+          "timemodified": 1699383139,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 13538,
+          "fullname": "Данилина Ирина Александровна"
+        },
+        {
+          "id": 11497,
+          "fullname": "Костиков Юрий Александрович"
+        },
+        {
+          "id": 76601,
+          "fullname": "Парёнкина Виктория Игоревна"
+        },
+        {
+          "id": 50776,
+          "fullname": "Ткачева Ирина Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14305,
+      "fullname": "Приоритет 2030 \"Актуальные вопросы преподавания общего курса физики в техническом вузе: современные подходы и методы.  Раздел «Механика»\"",
+      "displayname": "Приоритет 2030 \"Актуальные вопросы преподавания общего курса физики в техническом вузе: современные подходы и методы.  Раздел «Механика»\"",
+      "shortname": "Вопросы преподавания физики во ВТУЗе. «Механика» П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50130,
+      "summary": "<p>Курс предназначен для преподавателей высших учебных заведений.</p><p>Программа курса.</p><p></p><p>Раздел\n1: Особенности современного курса физики в техническом вузе. </p>\n\n<p>Темы:\nМногоуровневость изложения материала (повышенный, универсальный),\nдополнительные занятия для повышения эффективности усвоения материала,\nфакультативные занятия для углубленного изучения курса. Связь с современными\nприменениями в науке и технике с учетом специализации вуза.  Информационные технологии в обучении\n(виртуальные лаборатории, практикумы и пр.)  </p>\n\n<p>Раздел 2: Кинематика. </p>\n\n<p>Темы:\nПрименение векторного\nметода к решению кинематических задач. Проектирование задач на движение\nс учетом специфики вуза. Мастер-класс по решению и проектированию задач по\nразделу «Кинематика»  </p>\n\n<p>Раздел\n3: Динамика. </p>\n\n<p>Темы:\nКлассификация задач динамики (вращательное движение, движение тела с переменной\nмассой и т.д.) Проектирование задач динамики с учетом специфики вуза.\nМастер-класс по решению и проектированию задач по разделу «Динамика»  </p>\n\n<p>Раздел\n4: Статика. Законы сохранения.</p>\n\n<p>Темы:\nРешение расчетных задач (нахождение длины разбега, высоты подъема и пр. в\nавиационной технике).  Мастер-класс по\nрешению и проектированию задач по разделу «Статика. Законы сохранения»  </p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Физика.jpg",
+          "filepath": "/",
+          "filesize": 361342,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/940117/course/overviewfiles/%D0%A4%D0%B8%D0%B7%D0%B8%D0%BA%D0%B0.jpg",
+          "timemodified": 1697481857,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 13538,
+          "fullname": "Данилина Ирина Александровна"
+        },
+        {
+          "id": 11497,
+          "fullname": "Костиков Юрий Александрович"
+        },
+        {
+          "id": 11592,
+          "fullname": "Павлов Виталий Юрьевич"
+        },
+        {
+          "id": 76601,
+          "fullname": "Парёнкина Виктория Игоревна"
+        },
+        {
+          "id": 56473,
+          "fullname": "Степанов Владимир Николаевич"
+        },
+        {
+          "id": 50776,
+          "fullname": "Ткачева Ирина Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14500,
+      "fullname": "Приоритет 2030 \"Проблемы проектирования беспилотных летательных аппаратов\"",
+      "displayname": "Приоритет 2030 \"Проблемы проектирования беспилотных летательных аппаратов\"",
+      "shortname": "Проблемы_проектирования_БЛА П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50123,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15654,
+          "fullname": "Парафесь Сергей Гаврилович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14501,
+      "fullname": "Приоритет 2030 \"Методика преподавания инженерной и компьютерной графики на базе КОМПАС-3D\"",
+      "displayname": "Приоритет 2030 \"Методика преподавания инженерной и компьютерной графики на базе КОМПАС-3D\"",
+      "shortname": "Методика преподавания инженерной и компьютерной графики на базе КОМПАС-3D П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50122,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16150,
+          "fullname": "Анамова Рушана Ришатовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14502,
+      "fullname": "Приоритет 2030 \"Методика преподавания технического рисунка в курсе дисциплины «Инженерная графика»\"",
+      "displayname": "Приоритет 2030 \"Методика преподавания технического рисунка в курсе дисциплины «Инженерная графика»\"",
+      "shortname": "Методика преподавания технического рисунка в курсе дисциплины «Инженерная графика» П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50121,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16150,
+          "fullname": "Анамова Рушана Ришатовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14503,
+      "fullname": "Приоритет 2030 \"Методика преподавания начертательной геометрии в техническом вузе\"",
+      "displayname": "Приоритет 2030 \"Методика преподавания начертательной геометрии в техническом вузе\"",
+      "shortname": "Методика преподавания начертательной геометрии в техническом вузе П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50120,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16150,
+          "fullname": "Анамова Рушана Ришатовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14504,
+      "fullname": "Приоритет 2030 \"Применение  аддитивных технологий в педагогической деятельности\"",
+      "displayname": "Приоритет 2030 \"Применение  аддитивных технологий в педагогической деятельности\"",
+      "shortname": "Применение  аддитивных технологий в педагогической деятельности П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50118,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16150,
+          "fullname": "Анамова Рушана Ришатовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14527,
+      "fullname": "Приоритет 2030 \"Основы устройств ракетно-космических комплексов\"",
+      "displayname": "Приоритет 2030 \"Основы устройств ракетно-космических комплексов\"",
+      "shortname": "ОУРКК П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50117,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24984,
+          "fullname": "Пронина Полина Федоровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14528,
+      "fullname": "Приоритет 2030 \"Объекты наземной космической инфраструктуры\"",
+      "displayname": "Приоритет 2030 \"Объекты наземной космической инфраструктуры\"",
+      "shortname": "ОНКИ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50116,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24984,
+          "fullname": "Пронина Полина Федоровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14598,
+      "fullname": "Приоритет 2030 \"М1-Основы электронных таблиц: эффективная работа с базовыми инструментами\"",
+      "displayname": "Приоритет 2030 \"М1-Основы электронных таблиц: эффективная работа с базовыми инструментами\"",
+      "shortname": "М1-Основы электронных таблиц",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50109,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "5.jpg",
+          "filepath": "/",
+          "filesize": 99830,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/979454/course/overviewfiles/5.jpg",
+          "timemodified": 1710385820,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10614,
+          "fullname": "Воронин Павел Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14599,
+      "fullname": "Приоритет 2030 \"М2-Методы обработки взаимосвязанных данных: формулы, сравнения и фильтрация\"",
+      "displayname": "Приоритет 2030 \"М2-Методы обработки взаимосвязанных данных: формулы, сравнения и фильтрация\"",
+      "shortname": "М2-Методы обработки взаимосвязанных данных",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50100,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "p13036.jpg",
+          "filepath": "/",
+          "filesize": 159936,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/979455/course/overviewfiles/p13036.jpg",
+          "timemodified": 1710385798,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10614,
+          "fullname": "Воронин Павел Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14600,
+      "fullname": "Приоритет 2030 \"М3-Инструменты для анализа и визуализации данных в электронных таблицах\"",
+      "displayname": "Приоритет 2030 \"М3-Инструменты для анализа и визуализации данных в электронных таблицах\"",
+      "shortname": "М3-Инструменты для анализа и визуализации данных в электронных таблицах",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50106,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "89e5df149587573.62ea3cd830743.jpg",
+          "filepath": "/",
+          "filesize": 133079,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/979458/course/overviewfiles/89e5df149587573.62ea3cd830743.jpg",
+          "timemodified": 1710385766,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10614,
+          "fullname": "Воронин Павел Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14601,
+      "fullname": "Приоритет 2030 \"М4-Инструменты проверки данных и автоматизация рутинных задач в электронных таблицах\"",
+      "displayname": "Приоритет 2030 \"М4-Инструменты проверки данных и автоматизация рутинных задач в электронных таблицах\"",
+      "shortname": "М4 - Инструменты проверки данных и автоматизация рутинных задач в электронных таблицах",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50104,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "oLgZ1RPll4M.jpg",
+          "filepath": "/",
+          "filesize": 105089,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/979459/course/overviewfiles/oLgZ1RPll4M.jpg",
+          "timemodified": 1710385723,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10614,
+          "fullname": "Воронин Павел Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14615,
+      "fullname": "Приоритет 2030 \"М5-Основы онлайн-табличных инструментов: работа в облачных электронных таблицах для управления данными\"",
+      "displayname": "Приоритет 2030 \"М5-Основы онлайн-табличных инструментов: работа в облачных электронных таблицах для управления данными\"",
+      "shortname": "М5-Основы онлайн-табличных инструментов",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50101,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "19803139-1647362240.jpg",
+          "filepath": "/",
+          "filesize": 92677,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/981120/course/overviewfiles/19803139-1647362240.jpg",
+          "timemodified": 1710385694,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10614,
+          "fullname": "Воронин Павел Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14619,
+      "fullname": "Приоритет 2030 \"Основы педагогики и андрагогики\"",
+      "displayname": "Приоритет 2030 \"Основы педагогики и андрагогики\"",
+      "shortname": "ОПиА П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50115,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16688,
+          "fullname": "Ткаченко Татьяна Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14620,
+      "fullname": "Приоритет 2030 \"Эмоциональный интеллект педагога высшей школы\"",
+      "displayname": "Приоритет 2030 \"Эмоциональный интеллект педагога высшей школы\"",
+      "shortname": "ЭИПВШ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50114,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14621,
+      "fullname": "Приоритет 2030 \"Тайм-менеджмент и предупреждение профессионального «выгорания» педагога\"",
+      "displayname": "Приоритет 2030 \"Тайм-менеджмент и предупреждение профессионального «выгорания» педагога\"",
+      "shortname": "ТМиППВП П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50113,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14622,
+      "fullname": "Приоритет 2030 \"Методическое обеспечение учебного процесса\"",
+      "displayname": "Приоритет 2030 \"Методическое обеспечение учебного процесса\"",
+      "shortname": "МОУП П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50112,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70773,
+          "fullname": "Ластовенко Дарья Викторовна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14623,
+      "fullname": "Приоритет 2030 \"Педагогическая риторика и этика\"",
+      "displayname": "Приоритет 2030 \"Педагогическая риторика и этика\"",
+      "shortname": "ПРиЭ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50111,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16948,
+          "fullname": "Коломоец Елена Николаевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14624,
+      "fullname": "Приоритет 2030 \"Психология обучения и развития\"",
+      "displayname": "Приоритет 2030 \"Психология обучения и развития\"",
+      "shortname": "ПОиР П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50110,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 56342,
+          "fullname": "Лысакова Елена Николаевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14625,
+      "fullname": "Приоритет 2030 \"Интеллектуальные полимерные композиционные материалы и конструкции\"",
+      "displayname": "Приоритет 2030 \"Интеллектуальные полимерные композиционные материалы и конструкции\"",
+      "shortname": "Интеллектуальные ПКМ и К П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50108,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "kompozicionnye_materiali.jpg",
+          "filepath": "/",
+          "filesize": 445344,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/982189/course/overviewfiles/kompozicionnye_materiali.jpg",
+          "timemodified": 1710848353,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18,
+          "fullname": "Бабаевский Петр Гордеевич"
+        },
+        {
+          "id": 38,
+          "fullname": "Трусова Евгения Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14626,
+      "fullname": "Приоритет 2030 \"Электро- и магнитоактивные материалы и структуры\"",
+      "displayname": "Приоритет 2030 \"Электро- и магнитоактивные материалы и структуры\"",
+      "shortname": "ЭММ и С П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50107,
+      "summary": "<p><img src=\"https://lms.mai.ru/webservice/pluginfile.php/982208/course/summary/futuristic-holographic-threedimensional-abstract-object-with-vivid-vibrant-colors.jpg\" alt=\"\" /><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "futuristic-holographic-threedimensional-abstract-object-with-vivid-vibrant-colors.jpg",
+          "filepath": "/",
+          "filesize": 10973700,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/982208/course/summary/futuristic-holographic-threedimensional-abstract-object-with-vivid-vibrant-colors.jpg",
+          "timemodified": 1710854714,
+          "mimetype": "image/jpeg",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [
+        {
+          "filename": "futuristic-holographic-threedimensional-abstract-object-with-vivid-vibrant-colors.jpg",
+          "filepath": "/",
+          "filesize": 10973700,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/982208/course/overviewfiles/futuristic-holographic-threedimensional-abstract-object-with-vivid-vibrant-colors.jpg",
+          "timemodified": 1710854714,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18,
+          "fullname": "Бабаевский Петр Гордеевич"
+        },
+        {
+          "id": 38,
+          "fullname": "Трусова Евгения Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14627,
+      "fullname": "Приоритет 2030 \"Термомеханические эффекты и термоактивные материалы и структуры\"",
+      "displayname": "Приоритет 2030 \"Термомеханические эффекты и термоактивные материалы и структуры\"",
+      "shortname": "ТЭ и ТМ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50105,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "body-heat-polymer-1-750x450.webp",
+          "filepath": "/",
+          "filesize": 20352,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/982211/course/summary/body-heat-polymer-1-750x450.webp",
+          "timemodified": 1710856875,
+          "mimetype": "document/unknown",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [
+        {
+          "filename": "close-up-ferromagnetic-liquid-blue-metal.jpg",
+          "filepath": "/",
+          "filesize": 9783263,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/982211/course/overviewfiles/close-up-ferromagnetic-liquid-blue-metal.jpg",
+          "timemodified": 1710856875,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18,
+          "fullname": "Бабаевский Петр Гордеевич"
+        },
+        {
+          "id": 38,
+          "fullname": "Трусова Евгения Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14628,
+      "fullname": "Приоритет 2030 \"Биоимитирующие  композиционные материалы  и структуры\"",
+      "displayname": "Приоритет 2030 \"Биоимитирующие  композиционные материалы  и структуры\"",
+      "shortname": "БИКМ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50103,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Бабочка.png",
+          "filepath": "/",
+          "filesize": 889997,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/982213/course/overviewfiles/%D0%91%D0%B0%D0%B1%D0%BE%D1%87%D0%BA%D0%B0.png",
+          "timemodified": 1710924219,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18,
+          "fullname": "Бабаевский Петр Гордеевич"
+        },
+        {
+          "id": 38,
+          "fullname": "Трусова Евгения Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14629,
+      "fullname": "Приоритет 2030 \"Метаматериалы\"",
+      "displayname": "Приоритет 2030 \"Метаматериалы\"",
+      "shortname": "ММ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50098,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Плащ-невидимка.jpg",
+          "filepath": "/",
+          "filesize": 131036,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/982323/course/overviewfiles/%D0%9F%D0%BB%D0%B0%D1%89-%D0%BD%D0%B5%D0%B2%D0%B8%D0%B4%D0%B8%D0%BC%D0%BA%D0%B0.jpg",
+          "timemodified": 1710924370,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 18,
+          "fullname": "Бабаевский Петр Гордеевич"
+        },
+        {
+          "id": 38,
+          "fullname": "Трусова Евгения Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14820,
+      "fullname": "Приоритет 2030 \"Основы проектирования беспилотных летательных аппаратов самолетного типа в рамках проектного обучения\"",
+      "displayname": "Приоритет 2030 \"Основы проектирования беспилотных летательных аппаратов самолетного типа в рамках проектного обучения\"",
+      "shortname": "ОПБПЛАСТ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50097,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14821,
+      "fullname": "Приоритет 2030 \"Основы изготовления беспилотных летательных аппаратов самолетного типа\"",
+      "displayname": "Приоритет 2030 \"Основы изготовления беспилотных летательных аппаратов самолетного типа\"",
+      "shortname": "ОИБЛАСТ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50096,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14822,
+      "fullname": "Приоритет 2030 \"Двигательные установки и системы обеспечения питания беспилотных летательных аппаратов\"",
+      "displayname": "Приоритет 2030 \"Двигательные установки и системы обеспечения питания беспилотных летательных аппаратов\"",
+      "shortname": "ДУиСОПБЛА П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50095,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14824,
+      "fullname": "Приоритет 2030 \"Радиолокационные системы с цифровой обработкой сигналов\"",
+      "displayname": "Приоритет 2030 \"Радиолокационные системы с цифровой обработкой сигналов\"",
+      "shortname": "Радиолокационные системы с цифровой обработкой сигналов П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50094,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15023,
+      "fullname": "Приоритет 2030 \"Современные методы искусственного интеллекта в системах проектирования электронных средств автоматики\"",
+      "displayname": "Приоритет 2030 \"Современные методы искусственного интеллекта в системах проектирования электронных средств автоматики\"",
+      "shortname": "СМИИвСПЭСА П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50093,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76324,
+          "fullname": "Сторчевой Владимир Федорович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15024,
+      "fullname": "Приоритет 2030 \"Электроинсталляции зданий и сооружений\"",
+      "displayname": "Приоритет 2030 \"Электроинсталляции зданий и сооружений\"",
+      "shortname": "ЭЗиС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50092,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76324,
+          "fullname": "Сторчевой Владимир Федорович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15025,
+      "fullname": "Приоритет 2030 \"Инновационные методы расчета в светотехнике\"",
+      "displayname": "Приоритет 2030 \"Инновационные методы расчета в светотехнике\"",
+      "shortname": "ИМРвС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50091,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76324,
+          "fullname": "Сторчевой Владимир Федорович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15026,
+      "fullname": "Приоритет 2030 \"Инновационные направления развития электротехники и электроники\"",
+      "displayname": "Приоритет 2030 \"Инновационные направления развития электротехники и электроники\"",
+      "shortname": "ИНРЭиЭ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50090,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76324,
+          "fullname": "Сторчевой Владимир Федорович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15027,
+      "fullname": "Приоритет 2030 \"Монтаж электрооборудования\"",
+      "displayname": "Приоритет 2030 \"Монтаж электрооборудования\"",
+      "shortname": "Монтаж электрооборудования П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50089,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76324,
+          "fullname": "Сторчевой Владимир Федорович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15104,
+      "fullname": "Приоритет 2030 \"Введение в исскуственный интеллект\"",
+      "displayname": "Приоритет 2030 \"Введение в исскуственный интеллект\"",
+      "shortname": "ВвИИ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50088,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56468,
+          "fullname": "Машинистова Ольга Сергеевна"
+        },
+        {
+          "id": 46451,
+          "fullname": "Сааков Даниил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15105,
+      "fullname": "Приоритет 2030 \"Основы машинного обучения\"",
+      "displayname": "Приоритет 2030 \"Основы машинного обучения\"",
+      "shortname": "ОМО П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50087,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56468,
+          "fullname": "Машинистова Ольга Сергеевна"
+        },
+        {
+          "id": 46451,
+          "fullname": "Сааков Даниил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15106,
+      "fullname": "Приоритет 2030 \"Глубокое обучение: нейросети\"",
+      "displayname": "Приоритет 2030 \"Глубокое обучение: нейросети\"",
+      "shortname": "ГОН П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50086,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56468,
+          "fullname": "Машинистова Ольга Сергеевна"
+        },
+        {
+          "id": 46451,
+          "fullname": "Сааков Даниил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15107,
+      "fullname": "Приоритет 2030 \"Нейросетевые методы обработки текстов (NLP)\"",
+      "displayname": "Приоритет 2030 \"Нейросетевые методы обработки текстов (NLP)\"",
+      "shortname": "НМОТ NLP П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50085,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56468,
+          "fullname": "Машинистова Ольга Сергеевна"
+        },
+        {
+          "id": 46451,
+          "fullname": "Сааков Даниил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15108,
+      "fullname": "Приоритет 2030 \"Нейросетевые методы компьютерного зрения (CV)\"",
+      "displayname": "Приоритет 2030 \"Нейросетевые методы компьютерного зрения (CV)\"",
+      "shortname": "НМКЗ CV П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50084,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56468,
+          "fullname": "Машинистова Ольга Сергеевна"
+        },
+        {
+          "id": 46451,
+          "fullname": "Сааков Даниил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15244,
+      "fullname": "Приоритет 2030 М1 \"Основы проектной деятельности\"",
+      "displayname": "Приоритет 2030 М1 \"Основы проектной деятельности\"",
+      "shortname": "ОПрД П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50083,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.png",
+          "filepath": "/",
+          "filesize": 2027731,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1124117/course/overviewfiles/1.png",
+          "timemodified": 1762037321,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 4,
+          "fullname": "Борисова Екатерина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15245,
+      "fullname": "Приоритет 2030 М2 \"Автоматизация бизнес-процессов как элемент проектной деятельности\"",
+      "displayname": "Приоритет 2030 М2 \"Автоматизация бизнес-процессов как элемент проектной деятельности\"",
+      "shortname": "АБПКЭПД П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50082,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "2 рили.png",
+          "filepath": "/",
+          "filesize": 2778399,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1124118/course/overviewfiles/2%20%D1%80%D0%B8%D0%BB%D0%B8.png",
+          "timemodified": 1762037672,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 4,
+          "fullname": "Борисова Екатерина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15246,
+      "fullname": "Приоритет 2030 М3 \"Применение специального программного обеспечения в проектной деятельности\"",
+      "displayname": "Приоритет 2030 М3 \"Применение специального программного обеспечения в проектной деятельности\"",
+      "shortname": "ПСПОвПД П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50081,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "3.png",
+          "filepath": "/",
+          "filesize": 3318939,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1124119/course/overviewfiles/3.png",
+          "timemodified": 1762038186,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 4,
+          "fullname": "Борисова Екатерина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15247,
+      "fullname": "Приоритет 2030 М4 \"Проектная деятельность в студенческих стартапах\"",
+      "displayname": "Приоритет 2030 М4 \"Проектная деятельность в студенческих стартапах\"",
+      "shortname": "ПДвСС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50079,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "4.png",
+          "filepath": "/",
+          "filesize": 3394418,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1124120/course/overviewfiles/4.png",
+          "timemodified": 1762038746,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 4,
+          "fullname": "Борисова Екатерина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15248,
+      "fullname": "Приоритет 2030 М5 \"Управление проектами в проектной деятельности студента\"",
+      "displayname": "Приоритет 2030 М5 \"Управление проектами в проектной деятельности студента\"",
+      "shortname": "УПвПДС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50077,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "5.png",
+          "filepath": "/",
+          "filesize": 3624050,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1124121/course/overviewfiles/5.png",
+          "timemodified": 1762038879,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        },
+        {
+          "id": 4,
+          "fullname": "Борисова Екатерина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15250,
+      "fullname": "Приоритет 2030 \"Телекоммуникационные системы и сети\"",
+      "displayname": "Приоритет 2030 \"Телекоммуникационные системы и сети\"",
+      "shortname": "ТКСиС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50073,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15406,
+          "fullname": "Казачков Виталий Олегович"
+        },
+        {
+          "id": 15412,
+          "fullname": "Шевцов Вячеслав Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 15267,
+      "fullname": "Приоритет 2030 \"Технологии 5G сетей\"",
+      "displayname": "Приоритет 2030 \"Технологии 5G сетей\"",
+      "shortname": "Т5GС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50080,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15406,
+          "fullname": "Казачков Виталий Олегович"
+        },
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        },
+        {
+          "id": 38791,
+          "fullname": "Ковалкина Наталья Геннадьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15268,
+      "fullname": "Приоритет 2030 \"Разработка цифровых двойников приемопередающего оборудования систем связи\"",
+      "displayname": "Приоритет 2030 \"Разработка цифровых двойников приемопередающего оборудования систем связи\"",
+      "shortname": "РЦДПОСС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50078,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15406,
+          "fullname": "Казачков Виталий Олегович"
+        },
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        },
+        {
+          "id": 38791,
+          "fullname": "Ковалкина Наталья Геннадьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15269,
+      "fullname": "Приоритет 2030 \"Космические информационные системы\"",
+      "displayname": "Приоритет 2030 \"Космические информационные системы\"",
+      "shortname": "КИС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50076,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 21931,
+          "fullname": "Джум Владимир Сергеевич"
+        },
+        {
+          "id": 14842,
+          "fullname": "Карпухин Евгений Олегович"
+        },
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15270,
+      "fullname": "Приоритет 2030 \"Геометрическое моделирование деталей беспилотных авиационных систем\"",
+      "displayname": "Приоритет 2030 \"Геометрическое моделирование деталей беспилотных авиационных систем\"",
+      "shortname": "ГМД_БАС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 39083,
+          "fullname": "Лийн Евгения Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15271,
+      "fullname": "Приоритет 2030 \"Основы системного проектирования и разработки беспилотного летательного аппарата\"",
+      "displayname": "Приоритет 2030 \"Основы системного проектирования и разработки беспилотного летательного аппарата\"",
+      "shortname": "ОСПирБЛА П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 39083,
+          "fullname": "Лийн Евгения Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15272,
+      "fullname": "Приоритет 2030 \"Основы программирования систем управления беспилотных летательных аппаратов\"",
+      "displayname": "Приоритет 2030 \"Основы программирования систем управления беспилотных летательных аппаратов\"",
+      "shortname": "ОПСУБЛА П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 39083,
+          "fullname": "Лийн Евгения Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15273,
+      "fullname": "Приоритет 2030 \"Теоретические основы программирования контроллеров беспилотных летательных аппаратов\"",
+      "displayname": "Приоритет 2030 \"Теоретические основы программирования контроллеров беспилотных летательных аппаратов\"",
+      "shortname": "ТОПКБЛА П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 39083,
+          "fullname": "Лийн Евгения Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15276,
+      "fullname": "Приоритет 2030 \"Основы подготовки квалифицированного заказчика в сфере беспилотных авиационных систем\"",
+      "displayname": "Приоритет 2030 \"Основы подготовки квалифицированного заказчика в сфере беспилотных авиационных систем\"",
+      "shortname": "ОПКЗ_БАС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 39083,
+          "fullname": "Лийн Евгения Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15429,
+      "fullname": "Приоритет 2030 \"Патриотическое воспитание в высшем учебном заведении\"",
+      "displayname": "Приоритет 2030 \"Патриотическое воспитание в высшем учебном заведении\"",
+      "shortname": "ПатриотическоеВоспитание_1",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15431,
+      "fullname": "Приоритет 2030 \"Организация добровольческой (волонтёрской) деятельности студентов\"",
+      "displayname": "Приоритет 2030 \"Организация добровольческой (волонтёрской) деятельности студентов\"",
+      "shortname": "ОДД П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15433,
+      "fullname": "Приоритет 2030 \"Организация научно-исследовательской и проектной деятельности студентов\"",
+      "displayname": "Приоритет 2030 \"Организация научно-исследовательской и проектной деятельности студентов\"",
+      "shortname": "ОНИиПДС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15434,
+      "fullname": "Приоритет 2030 \"Институциональная поддержка добровольческой (волонтёрской) деятельности\"",
+      "displayname": "Приоритет 2030 \"Институциональная поддержка добровольческой (волонтёрской) деятельности\"",
+      "shortname": "ИПДД П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15583,
+      "fullname": "Приоритет 2030 \"Интеллектуальные платформы и автоматизация принятия решений\"",
+      "displayname": "Приоритет 2030 \"Интеллектуальные платформы и автоматизация принятия решений\"",
+      "shortname": "ИПАПР П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 46451,
+          "fullname": "Сааков Даниил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15584,
+      "fullname": "Приоритет 2030 \"Методы машинного обучения в реальных проектах\"",
+      "displayname": "Приоритет 2030 \"Методы машинного обучения в реальных проектах\"",
+      "shortname": "ММОРП П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 46451,
+          "fullname": "Сааков Даниил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15585,
+      "fullname": "Приоритет 2030 \"Практическая инженерия глубоких моделей\"",
+      "displayname": "Приоритет 2030 \"Практическая инженерия глубоких моделей\"",
+      "shortname": "ПИГМ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 46451,
+          "fullname": "Сааков Даниил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15586,
+      "fullname": "Приоритет 2030 \"Генеративный AI и интеллектуальные текстовые системы\"",
+      "displayname": "Приоритет 2030 \"Генеративный AI и интеллектуальные текстовые системы\"",
+      "shortname": "ГAIИТС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 46451,
+          "fullname": "Сааков Даниил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15587,
+      "fullname": "Приоритет 2030 \"Генеративные модели изображений и мультимодальный AI\"",
+      "displayname": "Приоритет 2030 \"Генеративные модели изображений и мультимодальный AI\"",
+      "shortname": "ГМИМAI П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 46451,
+          "fullname": "Сааков Даниил Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15588,
+      "fullname": "Приоритет-2030 \"Прогнозирование и поиск аномалий во временных рядах\"",
+      "displayname": "Приоритет-2030 \"Прогнозирование и поиск аномалий во временных рядах\"",
+      "shortname": "ППАВВР П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "anomaly.jpg",
+          "filepath": "/",
+          "filesize": 27845,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1182712/course/overviewfiles/anomaly.jpg",
+          "timemodified": 1781617790,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15589,
+      "fullname": "Приоритет 2030 \"Архитектура и функциональные возможности системного программного обеспечения суперкомпьютеров\"",
+      "displayname": "Приоритет 2030 \"Архитектура и функциональные возможности системного программного обеспечения суперкомпьютеров\"",
+      "shortname": "АФВСПОС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "вычкла.png",
+          "filepath": "/",
+          "filesize": 86155,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1182713/course/overviewfiles/%D0%B2%D1%8B%D1%87%D0%BA%D0%BB%D0%B0.png",
+          "timemodified": 1781777373,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15590,
+      "fullname": "Приоритет 2030 \"Современные CAD/CAE/CAM системы\"",
+      "displayname": "Приоритет 2030 \"Современные CAD/CAE/CAM системы\"",
+      "shortname": "СС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50045,
+      "summary": "<p>Курс по современным CAD/CAE/CAM системам и подходам к их построению</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "CAD-CAE-CAM-Nuovamacut-1200x565.jpg",
+          "filepath": "/",
+          "filesize": 76443,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1182714/course/overviewfiles/CAD-CAE-CAM-Nuovamacut-1200x565.jpg",
+          "timemodified": 1781783689,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15592,
+      "fullname": "Приоритет 2030 \"Анализ и диагностика финансово-экономического состояния предприятия\"",
+      "displayname": "Приоритет 2030 \"Анализ и диагностика финансово-экономического состояния предприятия\"",
+      "shortname": "АДФЭСП П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70241,
+          "fullname": "Болдычева Алла Григорьевна"
+        },
+        {
+          "id": 41013,
+          "fullname": "Костина Алина Сергеевна"
+        },
+        {
+          "id": 92924,
+          "fullname": "Нетреба Элина Анатольевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15593,
+      "fullname": "Приоритет 2030 \"Методы финансового оздоровления\"",
+      "displayname": "Приоритет 2030 \"Методы финансового оздоровления\"",
+      "shortname": "МФО П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41013,
+          "fullname": "Костина Алина Сергеевна"
+        },
+        {
+          "id": 92924,
+          "fullname": "Нетреба Элина Анатольевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15594,
+      "fullname": "Приоритет 2030 \"Инструменты антикризисного управления\"",
+      "displayname": "Приоритет 2030 \"Инструменты антикризисного управления\"",
+      "shortname": "ИАУ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15463,
+          "fullname": "Генова Анна Николаевна"
+        },
+        {
+          "id": 41013,
+          "fullname": "Костина Алина Сергеевна"
+        },
+        {
+          "id": 92924,
+          "fullname": "Нетреба Элина Анатольевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15595,
+      "fullname": "Приоритет 2030 \"Процедуры несостоятельности (банкротства) и их роль в антикризисном управлении\"",
+      "displayname": "Приоритет 2030 \"Процедуры несостоятельности (банкротства) и их роль в антикризисном управлении\"",
+      "shortname": "ПНБРАУ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41013,
+          "fullname": "Костина Алина Сергеевна"
+        },
+        {
+          "id": 92924,
+          "fullname": "Нетреба Элина Анатольевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15596,
+      "fullname": "Приоритет 2030 \"Оценка эффективности антикризисного управления\"",
+      "displayname": "Приоритет 2030 \"Оценка эффективности антикризисного управления\"",
+      "shortname": "ОЭАУ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41013,
+          "fullname": "Костина Алина Сергеевна"
+        },
+        {
+          "id": 92924,
+          "fullname": "Нетреба Элина Анатольевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15597,
+      "fullname": "Приоритет 2030 \"Экономика и управление на предприятии\"",
+      "displayname": "Приоритет 2030 \"Экономика и управление на предприятии\"",
+      "shortname": "ЭУНП П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41013,
+          "fullname": "Костина Алина Сергеевна"
+        },
+        {
+          "id": 92924,
+          "fullname": "Нетреба Элина Анатольевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15598,
+      "fullname": "Приоритет 2030 \"Организация и планирование производства\"",
+      "displayname": "Приоритет 2030 \"Организация и планирование производства\"",
+      "shortname": "ОПП П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 41013,
+          "fullname": "Костина Алина Сергеевна"
+        },
+        {
+          "id": 92924,
+          "fullname": "Нетреба Элина Анатольевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15599,
+      "fullname": "Приоритет 2030 \"Организация, нормирование и оплата труда\"",
+      "displayname": "Приоритет 2030 \"Организация, нормирование и оплата труда\"",
+      "shortname": "ОНОТ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 41013,
+          "fullname": "Костина Алина Сергеевна"
+        },
+        {
+          "id": 92924,
+          "fullname": "Нетреба Элина Анатольевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15600,
+      "fullname": "Приоритет 2030 \"Особенности организации непоточного, поточного и автоматизированного производства\"",
+      "displayname": "Приоритет 2030 \"Особенности организации непоточного, поточного и автоматизированного производства\"",
+      "shortname": "ООНПАП П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 41013,
+          "fullname": "Костина Алина Сергеевна"
+        },
+        {
+          "id": 92924,
+          "fullname": "Нетреба Элина Анатольевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15601,
+      "fullname": "Приоритет 2030 \"Управление качеством продукции и технический контроль\"",
+      "displayname": "Приоритет 2030 \"Управление качеством продукции и технический контроль\"",
+      "shortname": "УКПТК П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41013,
+          "fullname": "Костина Алина Сергеевна"
+        },
+        {
+          "id": 92924,
+          "fullname": "Нетреба Элина Анатольевна"
+        },
+        {
+          "id": 70130,
+          "fullname": "Фигурина Елена Анатольевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15602,
+      "fullname": "Приоритет 2030 \"Методы машинного обучения\"",
+      "displayname": "Приоритет 2030 \"Методы машинного обучения\"",
+      "shortname": "ММО П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 43924,
+          "fullname": "Рублева Даяна Бахтияровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15603,
+      "fullname": "Приоритет 2030 \"Анализ методов распознавания и классификации образов\"",
+      "displayname": "Приоритет 2030 \"Анализ методов распознавания и классификации образов\"",
+      "shortname": "АМРКО П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 43924,
+          "fullname": "Рублева Даяна Бахтияровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15604,
+      "fullname": "Приоритет 2030 \"Математические основы представления изображений\"",
+      "displayname": "Приоритет 2030 \"Математические основы представления изображений\"",
+      "shortname": "МОПИ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 43924,
+          "fullname": "Рублева Даяна Бахтияровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15605,
+      "fullname": "Приоритет 2030 \"Оптимальный метод нахождения ключевых точек\"",
+      "displayname": "Приоритет 2030 \"Оптимальный метод нахождения ключевых точек\"",
+      "shortname": "ОМНКТ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 43924,
+          "fullname": "Рублева Даяна Бахтияровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15606,
+      "fullname": "Приоритет 2030 \"Реализация и тестирование алгоритма\"",
+      "displayname": "Приоритет 2030 \"Реализация и тестирование алгоритма\"",
+      "shortname": "РТА П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 43924,
+          "fullname": "Рублева Даяна Бахтияровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15607,
+      "fullname": "Приоритет 2030 \"Содержание кураторской деятельности и психологическая поддержка студентов\"",
+      "displayname": "Приоритет 2030 \"Содержание кураторской деятельности и психологическая поддержка студентов\"",
+      "shortname": "СКДППС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "IMG_1577.JPG",
+          "filepath": "/",
+          "filesize": 365057,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1182940/course/overviewfiles/IMG_1577.JPG",
+          "timemodified": 1778242865,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56342,
+          "fullname": "Лысакова Елена Николаевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16688,
+          "fullname": "Ткаченко Татьяна Владиславовна"
+        },
+        {
+          "id": 16952,
+          "fullname": "Лысаков Николай Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15608,
+      "fullname": "Приоритет 2030 \"Эмоциональный интеллект, поддерживающая коммуникация и сторителлинг\"",
+      "displayname": "Приоритет 2030 \"Эмоциональный интеллект, поддерживающая коммуникация и сторителлинг\"",
+      "shortname": "ЭИПКС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "8a7bdc394ad111f1a93ca21dcdc72d63_1.jpg",
+          "filepath": "/",
+          "filesize": 295827,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1182941/course/overviewfiles/8a7bdc394ad111f1a93ca21dcdc72d63_1.jpg",
+          "timemodified": 1778241530,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15609,
+      "fullname": "Приоритет 2030 \"Проектирование индивидуальных траекторий обучения и развития студентов\"",
+      "displayname": "Приоритет 2030 \"Проектирование индивидуальных траекторий обучения и развития студентов\"",
+      "shortname": "ПИТОРС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "61eeec8b4aee11f192a53e3650b2b7f8_3.jpg",
+          "filepath": "/",
+          "filesize": 220641,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1182942/course/overviewfiles/61eeec8b4aee11f192a53e3650b2b7f8_3.jpg",
+          "timemodified": 1778254337,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15610,
+      "fullname": "Приоритет 2030 \"Организация групповой работы, командообразование и профилактика конфликтов в кураторской деятельности\"",
+      "displayname": "Приоритет 2030 \"Организация групповой работы, командообразование и профилактика конфликтов в кураторской деятельности\"",
+      "shortname": "ОГРКПККД П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ed81711f4ae811f19178565314a16c06_2.jpg",
+          "filepath": "/",
+          "filesize": 195514,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1182943/course/overviewfiles/ed81711f4ae811f19178565314a16c06_2.jpg",
+          "timemodified": 1778252176,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76314,
+          "fullname": "Ковальчук Ирина Андреевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15611,
+      "fullname": "Приоритет 2030 \"Психология творчества и проектная деятельность студентов\"",
+      "displayname": "Приоритет 2030 \"Психология творчества и проектная деятельность студентов\"",
+      "shortname": "ПТПДС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "7dd706424add11f1be81cae54b8f537c_3.jpg",
+          "filepath": "/",
+          "filesize": 207779,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1182944/course/overviewfiles/7dd706424add11f1be81cae54b8f537c_3.jpg",
+          "timemodified": 1778252227,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70773,
+          "fullname": "Ластовенко Дарья Викторовна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15612,
+      "fullname": "Приоритет-2030 \"Измерения для задач машинного обучения\"",
+      "displayname": "Приоритет-2030 \"Измерения для задач машинного обучения\"",
+      "shortname": "ИдЗМО П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "измер.jpg",
+          "filepath": "/",
+          "filesize": 35777,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1183064/course/overviewfiles/%D0%B8%D0%B7%D0%BC%D0%B5%D1%80.jpg",
+          "timemodified": 1781783087,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15614,
+      "fullname": "Приоритет-2030 \"Архитектура и функциональные возможности системного программного обеспечения суперкомпьютеров\"",
+      "displayname": "Приоритет-2030 \"Архитектура и функциональные возможности системного программного обеспечения суперкомпьютеров\"",
+      "shortname": "АФВСПОС2 П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50037,
+      "summary": "<p>Повышение квалификации «Архитектура и функциональные возможности системного программного обеспечения суперкомпьютеров» в объеме 48 часов:</p><p></p><ol><li>Основные понятия и принципы построения суперкомпьютерных систем</li><li>Архитектура и функциональные возможности системного программного обеспечения суперкомпьютеров</li><li>Методы конфигурирования системного программного обеспечения</li><li>Взаимодействие основных компонент и их влияние на работу суперкомпьютера</li></ol><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "superkomp1.jpg",
+          "filepath": "/",
+          "filesize": 236293,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1183171/course/overviewfiles/superkomp1.jpg",
+          "timemodified": 1602619093,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15616,
+      "fullname": "Приоритет-2030 \"Системы дистанционного зондирования Земли\"",
+      "displayname": "Приоритет-2030 \"Системы дистанционного зондирования Земли\"",
+      "shortname": "СдзЗ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50036,
+      "summary": "<p>ДПО Системы дистанционного зондирования Земли<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ДЗЗ_2023.jpg",
+          "filepath": "/",
+          "filesize": 95069,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1183326/course/overviewfiles/%D0%94%D0%97%D0%97_2023.jpg",
+          "timemodified": 1695809871,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15618,
+      "fullname": "Приоритет 2030 \"Создание анимаций механизмов в КОМПАС-3D\"",
+      "displayname": "Приоритет 2030 \"Создание анимаций механизмов в КОМПАС-3D\"",
+      "shortname": "САМК П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16150,
+          "fullname": "Анамова Рушана Ришатовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15619,
+      "fullname": "Приоритет 2030 \"Поверхностное моделирование в КОМПАС-3D\"",
+      "displayname": "Приоритет 2030 \"Поверхностное моделирование в КОМПАС-3D\"",
+      "shortname": "ПМК П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16150,
+          "fullname": "Анамова Рушана Ришатовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15620,
+      "fullname": "Приоритет 2030 \"Трехмерное моделирование зубчатых передач приводов в КОМПАС-3D\"",
+      "displayname": "Приоритет 2030 \"Трехмерное моделирование зубчатых передач приводов в КОМПАС-3D\"",
+      "shortname": "ТМЗППК П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16150,
+          "fullname": "Анамова Рушана Ришатовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15621,
+      "fullname": "Приоритет 2030 \"Оформление конструкторской документации для зубчатых передач приводов в КОМПАС-3D\"",
+      "displayname": "Приоритет 2030 \"Оформление конструкторской документации для зубчатых передач приводов в КОМПАС-3D\"",
+      "shortname": "ОКДЗППК П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16150,
+          "fullname": "Анамова Рушана Ришатовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15622,
+      "fullname": "Приоритет 2030 \"Методика применения интеллектуальных карт в преподавании технических дисциплин\"",
+      "displayname": "Приоритет 2030 \"Методика применения интеллектуальных карт в преподавании технических дисциплин\"",
+      "shortname": "МПИКПТД П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16150,
+          "fullname": "Анамова Рушана Ришатовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15623,
+      "fullname": "Приоритет 2030 \"Концептуальные основы преподавания финансовой грамотности в ВУЗе\"",
+      "displayname": "Приоритет 2030 \"Концептуальные основы преподавания финансовой грамотности в ВУЗе\"",
+      "shortname": "КОПФГВ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69402,
+          "fullname": "Помулева Наталья Сергеевна"
+        },
+        {
+          "id": 16363,
+          "fullname": "Сивоплясова Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15624,
+      "fullname": "Приоритет 2030 \"Конструирование учебного контента для курса «Финансовая грамотность» в ВУЗе\"",
+      "displayname": "Приоритет 2030 \"Конструирование учебного контента для курса «Финансовая грамотность» в ВУЗе\"",
+      "shortname": "КУККФГВ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69402,
+          "fullname": "Помулева Наталья Сергеевна"
+        },
+        {
+          "id": 16363,
+          "fullname": "Сивоплясова Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15625,
+      "fullname": "Приоритет 2030 \"Интерактивные и цифровые технологии обучения финансовой грамотности студентов ВУЗа\"",
+      "displayname": "Приоритет 2030 \"Интерактивные и цифровые технологии обучения финансовой грамотности студентов ВУЗа\"",
+      "shortname": "ИЦТОФГСВ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69402,
+          "fullname": "Помулева Наталья Сергеевна"
+        },
+        {
+          "id": 16363,
+          "fullname": "Сивоплясова Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15626,
+      "fullname": "Приоритет 2030 \"Методики воздействия на экономические установки студентов\"",
+      "displayname": "Приоритет 2030 \"Методики воздействия на экономические установки студентов\"",
+      "shortname": "МВЭУС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69402,
+          "fullname": "Помулева Наталья Сергеевна"
+        },
+        {
+          "id": 16363,
+          "fullname": "Сивоплясова Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15627,
+      "fullname": "Приоритет 2030 \"Оценивание и контроль в курсе «Финансовая грамотность» в ВУзе\"",
+      "displayname": "Приоритет 2030 \"Оценивание и контроль в курсе «Финансовая грамотность» в ВУзе\"",
+      "shortname": "ОККФГВ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69402,
+          "fullname": "Помулева Наталья Сергеевна"
+        },
+        {
+          "id": 16363,
+          "fullname": "Сивоплясова Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15665,
+      "fullname": "Приоритет 2030 \"Трехмерное компьютерное зрение. Инструменты работы с трехмерными данными\"",
+      "displayname": "Приоритет 2030 \"Трехмерное компьютерное зрение. Инструменты работы с трехмерными данными\"",
+      "shortname": "ТКЗ.ИРТД П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64291,
+          "fullname": "Шеломанов Дмитрий Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15666,
+      "fullname": "Приоритет 2030 \"Классические алгоритмы трехмерного компьютерного зрения. Классификация, детекция и сегментация\"",
+      "displayname": "Приоритет 2030 \"Классические алгоритмы трехмерного компьютерного зрения. Классификация, детекция и сегментация\"",
+      "shortname": "КАТКЗ.КДС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64291,
+          "fullname": "Шеломанов Дмитрий Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15667,
+      "fullname": "Приоритет 2030 \"Трехмерное компьютерное зрение. Классические и нейросетевые методы реконструкции сцены\"",
+      "displayname": "Приоритет 2030 \"Трехмерное компьютерное зрение. Классические и нейросетевые методы реконструкции сцены\"",
+      "shortname": "ТКЗ.КНМРС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64291,
+          "fullname": "Шеломанов Дмитрий Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15668,
+      "fullname": "Приоритет 2030 \"Применение нейронных сетей в задачах трехмерного компьютерного зрения\"",
+      "displayname": "Приоритет 2030 \"Применение нейронных сетей в задачах трехмерного компьютерного зрения\"",
+      "shortname": "ПНСЗТКЗ П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64291,
+          "fullname": "Шеломанов Дмитрий Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15669,
+      "fullname": "Приоритет 2030 \"Трехмерное компьютерное зрение. Методы отслеживания объектов и оценка глубины сцены\"",
+      "displayname": "Приоритет 2030 \"Трехмерное компьютерное зрение. Методы отслеживания объектов и оценка глубины сцены\"",
+      "shortname": "ТКЗ.МОООГС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64291,
+          "fullname": "Шеломанов Дмитрий Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15729,
+      "fullname": "Приоритет 2030 \"Модуль 1. 2026. Основы ТРИЗ и развитие инженерного мышления\"",
+      "displayname": "Приоритет 2030 \"Модуль 1. 2026. Основы ТРИЗ и развитие инженерного мышления\"",
+      "shortname": "П2030 Модуль 1. 2026. Основы ТРИЗ ",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "88206c09-03f2-4b38-a6bd-affd5e867cce.png",
+          "filepath": "/",
+          "filesize": 1945158,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1203603/course/overviewfiles/88206c09-03f2-4b38-a6bd-affd5e867cce.png",
+          "timemodified": 1786020549,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15730,
+      "fullname": "Приоритет 2030 \"Модуль 2. 2026. Методы анализа и постановки исследовательских задач\"",
+      "displayname": "Приоритет 2030 \"Модуль 2. 2026. Методы анализа и постановки исследовательских задач\"",
+      "shortname": "П2030 Модуль 2. 2026. Методы анализа",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "5b1c42e3-bc40-4670-aed8-460b83ba119d.png",
+          "filepath": "/",
+          "filesize": 1872991,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1203604/course/overviewfiles/5b1c42e3-bc40-4670-aed8-460b83ba119d.png",
+          "timemodified": 1786020740,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15731,
+      "fullname": "Приоритет 2030 \"Модуль 3. 2026. Основы планирования эксперимента\"",
+      "displayname": "Приоритет 2030 \"Модуль 3. 2026. Основы планирования эксперимента\"",
+      "shortname": "П2030 Модуль 3. 2026. Основы планирования ",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "4588030d-89ac-4d8c-ab1c-314680400abc.png",
+          "filepath": "/",
+          "filesize": 1681554,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1203605/course/overviewfiles/4588030d-89ac-4d8c-ab1c-314680400abc.png",
+          "timemodified": 1786020824,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15732,
+      "fullname": "Приоритет 2030 \"Модуль 4. 2026. Обработка и интерпретация результатов исследования\"",
+      "displayname": "Приоритет 2030 \"Модуль 4. 2026. Обработка и интерпретация результатов исследования\"",
+      "shortname": "П2030 Модуль 4. 2026. Обработка и интерпретация ",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "3a4f6f9d-56b8-4adb-bd1d-bfc8a87a7201.png",
+          "filepath": "/",
+          "filesize": 1761803,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1203606/course/overviewfiles/3a4f6f9d-56b8-4adb-bd1d-bfc8a87a7201.png",
+          "timemodified": 1786020911,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15733,
+      "fullname": "Приоритет 2030 \"Модуль 5. 2026. Применение ТРИЗ и экспериментальных методов в образовательной практике\"",
+      "displayname": "Приоритет 2030 \"Модуль 5. 2026. Применение ТРИЗ и экспериментальных методов в образовательной практике\"",
+      "shortname": "П2030 Модуль 5. 2026. Применение ТРИЗ",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "5f4efcb2-04a8-4f72-9550-4cd429ea97e2.png",
+          "filepath": "/",
+          "filesize": 1863575,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1203607/course/overviewfiles/5f4efcb2-04a8-4f72-9550-4cd429ea97e2.png",
+          "timemodified": 1786021017,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9422,
+          "fullname": "Александрова Светлана Сергеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15739,
+      "fullname": "Приоритет 2030 \"Цифровые изображения и методы их обработки\"",
+      "displayname": "Приоритет 2030 \"Цифровые изображения и методы их обработки\"",
+      "shortname": "ЦИМО П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49290,
+          "fullname": "Доброславский Александр Владимирович"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15740,
+      "fullname": "Приоритет 2030 \"Анализ изображений, детекторы и дескрипторы\"",
+      "displayname": "Приоритет 2030 \"Анализ изображений, детекторы и дескрипторы\"",
+      "shortname": "АИДД П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49290,
+          "fullname": "Доброславский Александр Владимирович"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15741,
+      "fullname": "Приоритет 2030 \"Классификация объектов, нейронные сети\"",
+      "displayname": "Приоритет 2030 \"Классификация объектов, нейронные сети\"",
+      "shortname": "КОНС П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49290,
+          "fullname": "Доброславский Александр Владимирович"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15742,
+      "fullname": "Приоритет 2030 \"Видеоаналитика, классический подход\"",
+      "displayname": "Приоритет 2030 \"Видеоаналитика, классический подход\"",
+      "shortname": "ВКП П2030",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49290,
+          "fullname": "Доброславский Александр Владимирович"
+        },
+        {
+          "id": 15928,
+          "fullname": "Чуркина Татьяна Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15833,
+      "fullname": "Приоритет 2030 \"Аддитивные биметаллические структуры: физико-химическая совместимость и технологические подходы\"",
+      "displayname": "Приоритет 2030 \"Аддитивные биметаллические структуры: физико-химическая совместимость и технологические подходы\"",
+      "shortname": "П2030 АБС_ФХСиТП",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15834,
+      "fullname": "Приоритет 2030 \"Моделирование направленного теплопереноса и межфазных эффектов в аддитивных биметаллах\"",
+      "displayname": "Приоритет 2030 \"Моделирование направленного теплопереноса и межфазных эффектов в аддитивных биметаллах\"",
+      "shortname": "П2030 МНТиМЭвАБ",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15835,
+      "fullname": "Приоритет 2030 \"Тепловая топологическая оптимизация аддитивных биметаллических конструкций: от математической постановки к программной реализации\"",
+      "displayname": "Приоритет 2030 \"Тепловая топологическая оптимизация аддитивных биметаллических конструкций: от математической постановки к программной реализации\"",
+      "shortname": "П2030 ТТОАБК_МПкПР",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15836,
+      "fullname": "Приоритет 2030 \"Технологические особенности производства пространственных биметаллических структур\"",
+      "displayname": "Приоритет 2030 \"Технологические особенности производства пространственных биметаллических структур\"",
+      "shortname": "П2030 ТОППБС",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15837,
+      "fullname": "Приоритет 2030 \"Экспериментальные исследования теплофизических свойств пространственных биметаллических структур\"",
+      "displayname": "Приоритет 2030 \"Экспериментальные исследования теплофизических свойств пространственных биметаллических структур\"",
+      "shortname": "П2030 ЭИТСПБС",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15838,
+      "fullname": "Приоритет 2030 \"Основы CAE-моделирования тепломассообмена в программном комплексе ANSYS\"",
+      "displayname": "Приоритет 2030 \"Основы CAE-моделирования тепломассообмена в программном комплексе ANSYS\"",
+      "shortname": "П2030 ОМТвПК",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15839,
+      "fullname": "Приоритет 2030 \"Современные методы проектирования тепловых энергоустановок в Simcenter Amesim\"",
+      "displayname": "Приоритет 2030 \"Современные методы проектирования тепловых энергоустановок в Simcenter Amesim\"",
+      "shortname": "П2030 СМПТЭ",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15840,
+      "fullname": "Приоритет 2030 \"Проектирование энергоустановок в программных комплексах графического проектирования NI LabVIEW и REPEAT VISION\"",
+      "displayname": "Приоритет 2030 \"Проектирование энергоустановок в программных комплексах графического проектирования NI LabVIEW и REPEAT VISION\"",
+      "shortname": "П2030 ПЭвПКГП",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15841,
+      "fullname": "Приоритет 2030 \"Нейросетевые технологии в теплотехнике\"",
+      "displayname": "Приоритет 2030 \"Нейросетевые технологии в теплотехнике\"",
+      "shortname": "П2030 НТвТ",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15843,
+      "fullname": "Приоритет 2030 \"Основы теплового проектирования в отечественных программных комплексах Logos и SimInTech\"",
+      "displayname": "Приоритет 2030 \"Основы теплового проектирования в отечественных программных комплексах Logos и SimInTech\"",
+      "shortname": "П2030 ОТПвОПК",
+      "categoryid": 709,
+      "categoryname": "Приоритет 2030",
+      "sortorder": 50001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15031,
+          "fullname": "Быков Леонид Владимирович"
+        },
+        {
+          "id": 15034,
+          "fullname": "Ежов Алексей Дмитриевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

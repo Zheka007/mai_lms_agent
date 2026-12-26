@@ -1,0 +1,35 @@
+{
+  "courses": [
+    {
+      "id": 10733,
+      "fullname": "Общая тактика 4 семестр  (Офицеры кадра)",
+      "displayname": "Общая тактика 4 семестр  (Офицеры кадра)",
+      "shortname": "ОТ 4с 042600",
+      "categoryid": 545,
+      "categoryname": "4 семестр",
+      "sortorder": 5610001,
+      "summary": "<p></p><p><br /></p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,717 @@
+{
+  "courses": [
+    {
+      "id": 11191,
+      "fullname": "Введение в военную специальность",
+      "displayname": "Введение в военную специальность",
+      "shortname": "Введение в военную специальность",
+      "categoryid": 565,
+      "categoryname": "Кафедра «Космических войск»",
+      "sortorder": 5730015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63496,
+          "fullname": "Буторин Владислав Владимирович"
+        },
+        {
+          "id": 16559,
+          "fullname": "Гуменюк Игорь Владимирович"
+        },
+        {
+          "id": 63500,
+          "fullname": "Евенко Александр Валериевич"
+        },
+        {
+          "id": 15776,
+          "fullname": "Коробовский Александр Валентинович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 56080,
+          "fullname": "Тихонов Павел Геннадьевич"
+        },
+        {
+          "id": 62607,
+          "fullname": "Фролов Дмитрий Валерьевич"
+        },
+        {
+          "id": 63499,
+          "fullname": "Шамсутдинов Сергей Рамилович"
+        },
+        {
+          "id": 56424,
+          "fullname": "Ювченко Максим Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11192,
+      "fullname": "Теоретические основы функционирования систем НАКУ",
+      "displayname": "Теоретические основы функционирования систем НАКУ",
+      "shortname": "ТОФС НАКУ",
+      "categoryid": 565,
+      "categoryname": "Кафедра «Космических войск»",
+      "sortorder": 5730014,
+      "summary": "<p>Лекция 1</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63496,
+          "fullname": "Буторин Владислав Владимирович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 56424,
+          "fullname": "Ювченко Максим Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11193,
+      "fullname": "Эксплуатация и ремонт космических средств",
+      "displayname": "Эксплуатация и ремонт космических средств",
+      "shortname": "ЭиРКС",
+      "categoryid": 565,
+      "categoryname": "Кафедра «Космических войск»",
+      "sortorder": 5730013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "VKS-4oct-Kosmo_12.jpg",
+          "filepath": "/",
+          "filesize": 198013,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/595270/course/overviewfiles/VKS-4oct-Kosmo_12.jpg",
+          "timemodified": 1635321770,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63496,
+          "fullname": "Буторин Владислав Владимирович"
+        },
+        {
+          "id": 16559,
+          "fullname": "Гуменюк Игорь Владимирович"
+        },
+        {
+          "id": 15776,
+          "fullname": "Коробовский Александр Валентинович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 56080,
+          "fullname": "Тихонов Павел Геннадьевич"
+        },
+        {
+          "id": 56424,
+          "fullname": "Ювченко Максим Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11194,
+      "fullname": "Радиотехнические комплексы специального назначения",
+      "displayname": "Радиотехнические комплексы специального назначения",
+      "shortname": "РКСН",
+      "categoryid": 565,
+      "categoryname": "Кафедра «Космических войск»",
+      "sortorder": 5730012,
+      "summary": "Курс предназначен для изучения радиотехнических средств, используемых в системе управления отечественными космическим аппаратами в интересах Вооруженных сил РФ",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "антенна.jpg",
+          "filepath": "/",
+          "filesize": 104150,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/595274/course/overviewfiles/%D0%B0%D0%BD%D1%82%D0%B5%D0%BD%D0%BD%D0%B0.jpg",
+          "timemodified": 1623775277,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 63496,
+          "fullname": "Буторин Владислав Владимирович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 56080,
+          "fullname": "Тихонов Павел Геннадьевич"
+        },
+        {
+          "id": 63499,
+          "fullname": "Шамсутдинов Сергей Рамилович"
+        },
+        {
+          "id": 56424,
+          "fullname": "Ювченко Максим Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11195,
+      "fullname": "Боевое применение частей запуска и управления космическими аппаратами",
+      "displayname": "Боевое применение частей запуска и управления космическими аппаратами",
+      "shortname": "БПЧЗиУКА",
+      "categoryid": 565,
+      "categoryname": "Кафедра «Космических войск»",
+      "sortorder": 5730011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Angara-A5-second-lancement_35.jpg",
+          "filepath": "/",
+          "filesize": 307622,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/595285/course/overviewfiles/Angara-A5-second-lancement_35.jpg",
+          "timemodified": 1635334379,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 56080,
+          "fullname": "Тихонов Павел Геннадьевич"
+        },
+        {
+          "id": 56424,
+          "fullname": "Ювченко Максим Сергеевич"
+        },
+        {
+          "id": 16559,
+          "fullname": "Гуменюк Игорь Владимирович"
+        },
+        {
+          "id": 64143,
+          "fullname": "Коржев Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11196,
+      "fullname": "Основы построения и техническое обеспечение АСУ СН",
+      "displayname": "Основы построения и техническое обеспечение АСУ СН",
+      "shortname": "ОПиТО АСУ СН",
+      "categoryid": 565,
+      "categoryname": "Кафедра «Космических войск»",
+      "sortorder": 5730010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63496,
+          "fullname": "Буторин Владислав Владимирович"
+        },
+        {
+          "id": 63500,
+          "fullname": "Евенко Александр Валериевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 62607,
+          "fullname": "Фролов Дмитрий Валерьевич"
+        },
+        {
+          "id": 56424,
+          "fullname": "Ювченко Максим Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11197,
+      "fullname": "МЕТОДЫ И СРЕДСТВА ИЗМЕРЕНИЙ,  ИСПЫТАНИЙ И КОНТРОЛЯ",
+      "displayname": "МЕТОДЫ И СРЕДСТВА ИЗМЕРЕНИЙ,  ИСПЫТАНИЙ И КОНТРОЛЯ",
+      "shortname": "МСИИК",
+      "categoryid": 565,
+      "categoryname": "Кафедра «Космических войск»",
+      "sortorder": 5730009,
+      "summary": "<p>Содержит основные сведения о видах и методах измерений, контроля и испытаний, классификации средств измерения.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "МиСИИК 2.jpg",
+          "filepath": "/",
+          "filesize": 83881,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/595291/course/overviewfiles/%D0%9C%D0%B8%D0%A1%D0%98%D0%98%D0%9A%202.jpg",
+          "timemodified": 1695649134,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16559,
+          "fullname": "Гуменюк Игорь Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11198,
+      "fullname": "Технологическое оборудование технических и стартовых комплексов (офицеры кадра)",
+      "displayname": "Технологическое оборудование технических и стартовых комплексов (офицеры кадра)",
+      "shortname": "ТОТиСК",
+      "categoryid": 565,
+      "categoryname": "Кафедра «Космических войск»",
+      "sortorder": 5730008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "pliseck-kosmodrom-raketa-startovaya-ploshhadka.jpg",
+          "filepath": "/",
+          "filesize": 531905,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/595295/course/overviewfiles/pliseck-kosmodrom-raketa-startovaya-ploshhadka.jpg",
+          "timemodified": 1635333588,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63496,
+          "fullname": "Буторин Владислав Владимирович"
+        },
+        {
+          "id": 16559,
+          "fullname": "Гуменюк Игорь Владимирович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 56424,
+          "fullname": "Ювченко Максим Сергеевич"
+        },
+        {
+          "id": 64143,
+          "fullname": "Коржев Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11761,
+      "fullname": "Общая тактика",
+      "displayname": "Общая тактика",
+      "shortname": "О Тактика",
+      "categoryid": 565,
+      "categoryname": "Кафедра «Космических войск»",
+      "sortorder": 5730007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Eo4-DlfXMAAYlmQ.jpg",
+          "filepath": "/",
+          "filesize": 206590,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/613033/course/overviewfiles/Eo4-DlfXMAAYlmQ.jpg",
+          "timemodified": 1635334205,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 63499,
+          "fullname": "Шамсутдинов Сергей Рамилович"
+        },
+        {
+          "id": 56424,
+          "fullname": "Ювченко Максим Сергеевич"
+        },
+        {
+          "id": 16559,
+          "fullname": "Гуменюк Игорь Владимирович"
+        },
+        {
+          "id": 56080,
+          "fullname": "Тихонов Павел Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11851,
+      "fullname": "КВ  История Культурология",
+      "displayname": "КВ  История Культурология",
+      "shortname": "КВ. Ист.",
+      "categoryid": 565,
+      "categoryname": "Кафедра «Космических войск»",
+      "sortorder": 5730006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16587,
+          "fullname": "Шляхтунов Михаил Андреевич"
+        },
+        {
+          "id": 56424,
+          "fullname": "Ювченко Максим Сергеевич"
+        },
+        {
+          "id": 16858,
+          "fullname": "Вельможко Ирина Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12806,
+      "fullname": "Радиотехнические средства измерительных комплексов",
+      "displayname": "Радиотехнические средства измерительных комплексов",
+      "shortname": "РТС ИК",
+      "categoryid": 565,
+      "categoryname": "Кафедра «Космических войск»",
+      "sortorder": 5730016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63496,
+          "fullname": "Буторин Владислав Владимирович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 56080,
+          "fullname": "Тихонов Павел Геннадьевич"
+        },
+        {
+          "id": 56424,
+          "fullname": "Ювченко Максим Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12810,
+      "fullname": "Технологическое оборудование технических и стартовых комплексов (офицеры запаса)",
+      "displayname": "Технологическое оборудование технических и стартовых комплексов (офицеры запаса)",
+      "shortname": "ТО ТКиСК (офицеры запаса)",
+      "categoryid": 565,
+      "categoryname": "Кафедра «Космических войск»",
+      "sortorder": 5730005,
+      "summary": "<p><i><u>Технологическое оборудование технических и стартовых комплексов</u></i><br /></p><p><i><u>по  ВУС-<i><u>481000 Эксплуатация и ремонт ракет-носителей, космических аппаратов и\nназемного технологического оборудования технических и стартовых комплексов</u></i><u> (офицеры запаса)</u></u></i></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "5801.jpg",
+          "filepath": "/",
+          "filesize": 169873,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/711889/course/overviewfiles/5801.jpg",
+          "timemodified": 1635333401,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63496,
+          "fullname": "Буторин Владислав Владимирович"
+        },
+        {
+          "id": 16559,
+          "fullname": "Гуменюк Игорь Владимирович"
+        },
+        {
+          "id": 63500,
+          "fullname": "Евенко Александр Валериевич"
+        },
+        {
+          "id": 64143,
+          "fullname": "Коржев Сергей Васильевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 56424,
+          "fullname": "Ювченко Максим Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12854,
+      "fullname": "Эксплуатация ВВиСТ",
+      "displayname": "Эксплуатация ВВиСТ",
+      "shortname": "Э ВВиСТ",
+      "categoryid": 565,
+      "categoryname": "Кафедра «Космических войск»",
+      "sortorder": 5730004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63496,
+          "fullname": "Буторин Владислав Владимирович"
+        },
+        {
+          "id": 63500,
+          "fullname": "Евенко Александр Валериевич"
+        },
+        {
+          "id": 15776,
+          "fullname": "Коробовский Александр Валентинович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 56080,
+          "fullname": "Тихонов Павел Геннадьевич"
+        },
+        {
+          "id": 62607,
+          "fullname": "Фролов Дмитрий Валерьевич"
+        },
+        {
+          "id": 56424,
+          "fullname": "Ювченко Максим Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12855,
+      "fullname": "Общевоенная подготовка",
+      "displayname": "Общевоенная подготовка",
+      "shortname": "ОВП",
+      "categoryid": 565,
+      "categoryname": "Кафедра «Космических войск»",
+      "sortorder": 5730003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63496,
+          "fullname": "Буторин Владислав Владимирович"
+        },
+        {
+          "id": 64143,
+          "fullname": "Коржев Сергей Васильевич"
+        },
+        {
+          "id": 56080,
+          "fullname": "Тихонов Павел Геннадьевич"
+        },
+        {
+          "id": 63499,
+          "fullname": "Шамсутдинов Сергей Рамилович"
+        },
+        {
+          "id": 56424,
+          "fullname": "Ювченко Максим Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12859,
+      "fullname": "Техническое обеспечение АСУ КА",
+      "displayname": "Техническое обеспечение АСУ КА",
+      "shortname": "ТО АСУ КА",
+      "categoryid": 565,
+      "categoryname": "Кафедра «Космических войск»",
+      "sortorder": 5730002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63496,
+          "fullname": "Буторин Владислав Владимирович"
+        },
+        {
+          "id": 63500,
+          "fullname": "Евенко Александр Валериевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 62607,
+          "fullname": "Фролов Дмитрий Валерьевич"
+        },
+        {
+          "id": 56424,
+          "fullname": "Ювченко Максим Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13428,
+      "fullname": "Методы и средства измерений, испытаний и контроля",
+      "displayname": "Методы и средства измерений, испытаний и контроля",
+      "shortname": "МиСИИК",
+      "categoryid": 565,
+      "categoryname": "Кафедра «Космических войск»",
+      "sortorder": 5730001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "0-150.jpg",
+          "filepath": "/",
+          "filesize": 65643,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/745448/course/overviewfiles/0-150.jpg",
+          "timemodified": 1645084500,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16559,
+          "fullname": "Гуменюк Игорь Владимирович"
+        },
+        {
+          "id": 15776,
+          "fullname": "Коробовский Александр Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,4633 @@
+{
+  "courses": [
+    {
+      "id": 5248,
+      "fullname": "Проектирование радиотехнических устройств и систем",
+      "displayname": "Проектирование радиотехнических устройств и систем",
+      "shortname": "Проектирование радиотехнических устройств и систем(102М, 106М)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470169,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56401,
+          "fullname": "Матвеев Алексей Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5249,
+      "fullname": "Методология и нормативная база разработки и производства РС 2019/20",
+      "displayname": "Методология и нормативная база разработки и производства РС 2019/20",
+      "shortname": "Методология и нормативная база разработки и производства РС",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470168,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "МиНБ_РиП_РЭС.jpg",
+          "filepath": "/",
+          "filesize": 293426,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/196929/course/overviewfiles/%D0%9C%D0%B8%D0%9D%D0%91_%D0%A0%D0%B8%D0%9F_%D0%A0%D0%AD%D0%A1.jpg",
+          "timemodified": 1586267600,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5250,
+      "fullname": "Схемотехническое проектирование цифровых устройств",
+      "displayname": "Схемотехническое проектирование цифровых устройств",
+      "shortname": "Схемотехническое проектирование цифровых устройств",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470167,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15317,
+          "fullname": "Брюханова Елена Николаевна"
+        },
+        {
+          "id": 15327,
+          "fullname": "Орлов Валерий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5251,
+      "fullname": "Цифровая обработка сигналов (М4О-102М, М4О-106М)",
+      "displayname": "Цифровая обработка сигналов (М4О-102М, М4О-106М)",
+      "shortname": "ЦОС (102М, 106М)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470166,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5252,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "Информатика (101С-106С)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470165,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15317,
+          "fullname": "Брюханова Елена Николаевна"
+        },
+        {
+          "id": 15322,
+          "fullname": "Кошелькова Лариса Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5255,
+      "fullname": "Радиоматериалы и радиокомпоненты (Весна 2023 )",
+      "displayname": "Радиоматериалы и радиокомпоненты (Весна 2023 )",
+      "shortname": "Радиоматериалы и радиокомпоненты (101С-106С)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470164,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15340,
+          "fullname": "Кузнецов Сергей Николаевич"
+        },
+        {
+          "id": 47755,
+          "fullname": "Поляков Сергей Викторович"
+        },
+        {
+          "id": 10673,
+          "fullname": "Каленов Вячеслав Николаевич"
+        },
+        {
+          "id": 15341,
+          "fullname": "Постникова Вера Николаевна"
+        },
+        {
+          "id": 15342,
+          "fullname": "Репнева Анастасия Игоревна"
+        },
+        {
+          "id": 15344,
+          "fullname": "Ушкар Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5263,
+      "fullname": "Информатика(Очная форма) ",
+      "displayname": "Информатика(Очная форма) ",
+      "shortname": "Информатика(101б-102б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470163,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15317,
+          "fullname": "Брюханова Елена Николаевна"
+        },
+        {
+          "id": 15322,
+          "fullname": "Кошелькова Лариса Владимировна"
+        },
+        {
+          "id": 15337,
+          "fullname": "Дембицкий Николай Леонидович"
+        },
+        {
+          "id": 15327,
+          "fullname": "Орлов Валерий Павлович"
+        },
+        {
+          "id": 15333,
+          "fullname": "Щеглов Александр Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5266,
+      "fullname": "Материалы и компоненты электронных средств",
+      "displayname": "Материалы и компоненты электронных средств",
+      "shortname": "Материалы и компоненты электронных средств(201Б-202Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470162,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15341,
+          "fullname": "Постникова Вера Николаевна"
+        },
+        {
+          "id": 15339,
+          "fullname": "Корниенко Юрий Николаевич"
+        },
+        {
+          "id": 15340,
+          "fullname": "Кузнецов Сергей Николаевич"
+        },
+        {
+          "id": 15342,
+          "fullname": "Репнева Анастасия Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5275,
+      "fullname": "Компьютерная графика",
+      "displayname": "Компьютерная графика",
+      "shortname": "Компьютерная графика(101Б-102Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470161,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15336,
+          "fullname": "Васильева Татьяна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5282,
+      "fullname": "Радиоматериалы и радиокомпоненты",
+      "displayname": "Радиоматериалы и радиокомпоненты",
+      "shortname": "Радиоматериалы и радиокомпоненты(106Б-107Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470160,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15339,
+          "fullname": "Корниенко Юрий Николаевич"
+        },
+        {
+          "id": 15342,
+          "fullname": "Репнева Анастасия Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5289,
+      "fullname": "Материалы и компоненты электронных средств",
+      "displayname": "Материалы и компоненты электронных средств",
+      "shortname": "Материалы и компоненты электронных средств(108Б-114Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470159,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15341,
+          "fullname": "Постникова Вера Николаевна"
+        },
+        {
+          "id": 15342,
+          "fullname": "Репнева Анастасия Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5304,
+      "fullname": "САПР радиотехнических устройств и систем (весна 2023)",
+      "displayname": "САПР радиотехнических устройств и систем (весна 2023)",
+      "shortname": "САПР радиотехнических устройств и систем (202М, 206М)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470158,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15338,
+          "fullname": "Коновальцев Антон Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5312,
+      "fullname": "Системы контроля радиотехнических устройств",
+      "displayname": "Системы контроля радиотехнических устройств",
+      "shortname": "Системы контроля радиотехнических устройств(202М, 206М)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470157,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56401,
+          "fullname": "Матвеев Алексей Михайлович"
+        },
+        {
+          "id": 38059,
+          "fullname": "Боцкалев Николай Андреевич"
+        },
+        {
+          "id": 15344,
+          "fullname": "Ушкар Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5316,
+      "fullname": "Физико-химические основы технологии электронных средств",
+      "displayname": "Физико-химические основы технологии электронных средств",
+      "shortname": "Физико-химические основы технологии электронных средств(301Б, 302Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470156,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15339,
+          "fullname": "Корниенко Юрий Николаевич"
+        },
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5320,
+      "fullname": " Информационные технологии 2021/22",
+      "displayname": " Информационные технологии 2021/22",
+      "shortname": " Информационные технологии",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470155,
+      "summary": "Информационные технологии для 2-го курса бакалавры",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5323,
+      "fullname": "Схемотехника цифровых устройств",
+      "displayname": "Схемотехника цифровых устройств",
+      "shortname": "Схемотехника цифровых устройств(201Б-202Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470154,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15328,
+          "fullname": "Попов Лев Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5329,
+      "fullname": "Теоретические основы конструирования, точности и надежности электронных средств",
+      "displayname": "Теоретические основы конструирования, точности и надежности электронных средств",
+      "shortname": "Теоретические основы конструирования, точности и надежности электронных средств(301Б, 302Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470153,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16343,
+          "fullname": "Енгалычев Александр Нинельевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5338,
+      "fullname": "Основы конструирования электронных средств ",
+      "displayname": "Основы конструирования электронных средств ",
+      "shortname": "Основы конструирования электронных средств(301б, 302б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470152,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15344,
+          "fullname": "Ушкар Михаил Николаевич"
+        },
+        {
+          "id": 80788,
+          "fullname": "Миронова Анна Геннадьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5344,
+      "fullname": "Проектирование устройств на программируемой элементной базе",
+      "displayname": "Проектирование устройств на программируемой элементной базе",
+      "shortname": "Проектирование устройств на программируемой элементной базе(301Б, 302Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470151,
+      "summary": "<p></p><p>Первый семестр посвящен изучению  <em><strong>микропроцессоров</strong></em> (МП), <em><strong>микроконтроллеров</strong></em> (МК) , <em><strong>цифровых сигнальных процессоров </strong></em>(ЦСП) и элементной базе, связанной с ними ( ПЗУ, ОЗУ и тп)...</p><p><br /></p><p><span style=\"font-size:0.9375rem;\">Второй семестр посвящен изучению </span><strong style=\"font-size:0.9375rem;\">программируемых логических интегральных схем</strong><span style=\"font-size:0.9375rem;\"> (ПЛИС).</span></p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "stmicro-stm32f0discovery-40.jpg",
+          "filepath": "/",
+          "filesize": 206087,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/198519/course/overviewfiles/stmicro-stm32f0discovery-40.jpg",
+          "timemodified": 1600854968,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15346,
+          "fullname": "Шишков Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5348,
+      "fullname": "ИРЭУ (очн. бкл)",
+      "displayname": "ИРЭУ (очн. бкл)",
+      "shortname": "Интегральные радиоэлектронные устройства(301Б, 302Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470150,
+      "summary": "<p>2022/23 осень-весна - 4о-301б</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Title-1.jpg",
+          "filepath": "/",
+          "filesize": 80669,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/198583/course/overviewfiles/Title-1.jpg",
+          "timemodified": 1681883091,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16343,
+          "fullname": "Енгалычев Александр Нинельевич"
+        },
+        {
+          "id": 15339,
+          "fullname": "Корниенко Юрий Николаевич"
+        },
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5351,
+      "fullname": "Автоматизация конструирования и технологической подготовки производства радиоэлектронных средств (весна 2020/2021)",
+      "displayname": "Автоматизация конструирования и технологической подготовки производства радиоэлектронных средств (весна 2020/2021)",
+      "shortname": "Автоматизация конструирования и технологической подготовки производства радиоэлектронных средств ",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470149,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5358,
+      "fullname": "Основы конструирования и технологии производства РЭС  (специалитет)",
+      "displayname": "Основы конструирования и технологии производства РЭС  (специалитет)",
+      "shortname": "Основы конструирования и технологии производства радиоэлектронных средств (401с-407с)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470148,
+      "summary": "<p>Односеместровый курс для квалификации \"специалист\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ГПП.png",
+          "filepath": "/",
+          "filesize": 415120,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/198712/course/overviewfiles/%D0%93%D0%9F%D0%9F.png",
+          "timemodified": 1600857547,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15346,
+          "fullname": "Шишков Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5362,
+      "fullname": "Радиоавтоматика (весна 2020/2021)",
+      "displayname": "Радиоавтоматика (весна 2020/2021)",
+      "shortname": "Радиоавтоматика (401С-407С)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470147,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5366,
+      "fullname": "Технология производства ЭС 2021/22",
+      "displayname": "Технология производства ЭС 2021/22",
+      "shortname": "Технология производства электронных средств(401Б, 402Б, 403Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470146,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15336,
+          "fullname": "Васильева Татьяна Юрьевна"
+        },
+        {
+          "id": 75838,
+          "fullname": "Климова Светлана Александровна"
+        },
+        {
+          "id": 15342,
+          "fullname": "Репнева Анастасия Игоревна"
+        },
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5368,
+      "fullname": "Управление качеством электронных средств (весна 2020/2021)",
+      "displayname": "Управление качеством электронных средств (весна 2020/2021)",
+      "shortname": "Управление качеством электронных средств (401б, 402б, 403б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470145,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15317,
+          "fullname": "Брюханова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5369,
+      "fullname": "Испытания электронных средств",
+      "displayname": "Испытания электронных средств",
+      "shortname": "Испытания электронных средств",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470144,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56401,
+          "fullname": "Матвеев Алексей Михайлович"
+        },
+        {
+          "id": 15344,
+          "fullname": "Ушкар Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5370,
+      "fullname": "Цифровая обработка изображений",
+      "displayname": "Цифровая обработка изображений",
+      "shortname": "Цифровая обработка изображений",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470143,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15327,
+          "fullname": "Орлов Валерий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5373,
+      "fullname": "Проектирование цифровых систем обработки данных",
+      "displayname": "Проектирование цифровых систем обработки данных",
+      "shortname": "Проектирование цифровых систем обработки данных",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470142,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15333,
+          "fullname": "Щеглов Александр Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5374,
+      "fullname": "Информационное обеспечение цикла жизни электронных средств (CALS)",
+      "displayname": "Информационное обеспечение цикла жизни электронных средств (CALS)",
+      "shortname": "Информационное обеспечение цикла жизни электронных средств (CALS) (401Б-402Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470141,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15332,
+          "fullname": "Хачикян Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5375,
+      "fullname": "Программное обеспечение автоматизации разработки и анализа конструкций электронных средств",
+      "displayname": "Программное обеспечение автоматизации разработки и анализа конструкций электронных средств",
+      "shortname": "ПОАРиАКЭС",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470140,
+      "summary": "<p><span style=\"font-size:15px;\">Содержание дисциплины охватывает круг вопросов, связанных с проектированием деталей и сборок несущих конструкций электронных средств, оформление конструкторской документации в соответствие с ЕСКД, выполнение прочностного и теплового анализа конструкций электронных средств </span><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43893,
+          "fullname": "Старенченко Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5376,
+      "fullname": "Электромагнитная совместимость РЭС (каф.404)",
+      "displayname": "Электромагнитная совместимость РЭС (каф.404)",
+      "shortname": "Электромагнитная совместимость РЭС (401б, 402б, 403б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470139,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Рисунок3.jpg",
+          "filepath": "/",
+          "filesize": 30112,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/199229/course/overviewfiles/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA3.jpg",
+          "timemodified": 1609338316,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15378,
+          "fullname": "Терехин Олег Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5378,
+      "fullname": "Системы подготовки производства электронных средств (весна 2020/2021)",
+      "displayname": "Системы подготовки производства электронных средств (весна 2020/2021)",
+      "shortname": "Системы подготовки производства электронных средств (401Б-403Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470138,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ТабличкаСППЭС.png",
+          "filepath": "/",
+          "filesize": 1175925,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/199250/course/overviewfiles/%D0%A2%D0%B0%D0%B1%D0%BB%D0%B8%D1%87%D0%BA%D0%B0%D0%A1%D0%9F%D0%9F%D0%AD%D0%A1.png",
+          "timemodified": 1586262043,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        },
+        {
+          "id": 43893,
+          "fullname": "Старенченко Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5379,
+      "fullname": "Инф. обеспечение цикла жизни ЭС (CALS) (М4о-40хБ,весна)",
+      "displayname": "Инф. обеспечение цикла жизни ЭС (CALS) (М4о-40хБ,весна)",
+      "shortname": "Информационное обеспечение цикла жизни электронных средств (CALS) (401Б-403Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470137,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5380,
+      "fullname": "Современные методы проектирования РЭА",
+      "displayname": "Современные методы проектирования РЭА",
+      "shortname": "Современные методы проектирования РЭА(505С)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470136,
+      "summary": "<p>Современные методы проектирования РЭА<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "electromagneticcompatibilitymultilayerpcbdesigningpart2.png",
+          "filepath": "/",
+          "filesize": 1024069,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/199414/course/overviewfiles/electromagneticcompatibilitymultilayerpcbdesigningpart2.png",
+          "timemodified": 1606537122,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6036,
+      "fullname": "Радиоавтоматика (весна 2020/2021, вечернее отделение)",
+      "displayname": "Радиоавтоматика (весна 2020/2021, вечернее отделение)",
+      "shortname": "Радиоавтоматика(М4В-301Б, М4В-302Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470135,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15332,
+          "fullname": "Хачикян Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6042,
+      "fullname": "ОКТ РЭС",
+      "displayname": "ОКТ РЭС",
+      "shortname": "Пересдача РМиРК",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15344,
+          "fullname": "Ушкар Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6698,
+      "fullname": "Основы конструирования и технологии производства радиоэлектронных средств",
+      "displayname": "Основы конструирования и технологии производства радиоэлектронных средств",
+      "shortname": "Основы конструирования и технологии производства радиоэлектронных средств(4-МРО-402С-16)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470134,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16343,
+          "fullname": "Енгалычев Александр Нинельевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6699,
+      "fullname": "Радиоавтоматика",
+      "displayname": "Радиоавтоматика",
+      "shortname": "Радиоавтоматика(4-МРО-402С-16)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470133,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6704,
+      "fullname": "Испытание радиоэлектронных средств",
+      "displayname": "Испытание радиоэлектронных средств",
+      "shortname": "Испытание радиоэлектронных средств(4-МРО-402С-16)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470132,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16343,
+          "fullname": "Енгалычев Александр Нинельевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7113,
+      "fullname": "Схемотехника цифровых вычислительных средств",
+      "displayname": "Схемотехника цифровых вычислительных средств",
+      "shortname": "Схемотехника цифровых вычислительных средств(MPo-404б-16)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470131,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15328,
+          "fullname": "Попов Лев Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7114,
+      "fullname": "Технология и оборудование автоматизированных производств РЭА",
+      "displayname": "Технология и оборудование автоматизированных производств РЭА",
+      "shortname": "Технология и оборудование автоматизированных производств РЭА(MPo-404б-16)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470130,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Сб.jpg",
+          "filepath": "/",
+          "filesize": 40131,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/271064/course/overviewfiles/%D0%A1%D0%B1.jpg",
+          "timemodified": 1586438014,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7115,
+      "fullname": "Основы управления технологическими процессами производства электронных средств",
+      "displayname": "Основы управления технологическими процессами производства электронных средств",
+      "shortname": "Основы управления технологическими процессами производства электронных средств(MPo-404б-16)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470129,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7116,
+      "fullname": "Испытание электронных средств",
+      "displayname": "Испытание электронных средств",
+      "shortname": "Испытание электронных средств(MPo-404б-16)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470128,
+      "summary": "<p>Институт №4</p><p>Кафедра 404</p><p>Для группы MPo-404б-16 <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16343,
+          "fullname": "Енгалычев Александр Нинельевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7724,
+      "fullname": "Испытание РЭС",
+      "displayname": "Испытание РЭС",
+      "shortname": "Испытание РЭС(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470127,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16343,
+          "fullname": "Енгалычев Александр Нинельевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7725,
+      "fullname": "Технология  и оборудование для  производства композитных элементов ЛА",
+      "displayname": "Технология  и оборудование для  производства композитных элементов ЛА",
+      "shortname": "Технология  и оборудование для  производства композитных элементов ЛА(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470126,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15339,
+          "fullname": "Корниенко Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7728,
+      "fullname": "Информатика(Заочная форма)",
+      "displayname": "Информатика(Заочная форма)",
+      "shortname": "Информатика(Заочная форма 102Бк)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470125,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15322,
+          "fullname": "Кошелькова Лариса Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7735,
+      "fullname": "Информационные технологии",
+      "displayname": "Информационные технологии",
+      "shortname": "Информационные технологии(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470124,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7736,
+      "fullname": "Радиоматериалы и радиокомпоненты 2026/27уч.год",
+      "displayname": "Радиоматериалы и радиокомпоненты 2026/27уч.год",
+      "shortname": "РМ и РК ",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470123,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7738,
+      "fullname": "Схемотехника цифровых устройств",
+      "displayname": "Схемотехника цифровых устройств",
+      "shortname": "Схемотехника цифровых устройств(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470122,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15332,
+          "fullname": "Хачикян Владимир Александрович"
+        },
+        {
+          "id": 15318,
+          "fullname": "Жуков Анатолий Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7743,
+      "fullname": "Физико-химические основы технологии электронных средств",
+      "displayname": "Физико-химические основы технологии электронных средств",
+      "shortname": "Физико-химические основы технологии электронных средств(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470121,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15339,
+          "fullname": "Корниенко Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7744,
+      "fullname": "Теоретические основы конструирования, точности и надежности электронных средств",
+      "displayname": "Теоретические основы конструирования, точности и надежности электронных средств",
+      "shortname": "Теоретические основы конструирования, точности и надежности электронных средств(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470120,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16343,
+          "fullname": "Енгалычев Александр Нинельевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7745,
+      "fullname": "Компьютерное моделирование конструкций и технологических процессов электронных средств",
+      "displayname": "Компьютерное моделирование конструкций и технологических процессов электронных средств",
+      "shortname": "Компьютерное моделирование конструкций и технологических процессов электронных средств(Заочная форма",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470119,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7747,
+      "fullname": "Проектирование устройств на программируемой элементной базе",
+      "displayname": "Проектирование устройств на программируемой элементной базе",
+      "shortname": "Проектирование устройств на программируемой элементной базе(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470118,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15333,
+          "fullname": "Щеглов Александр Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7764,
+      "fullname": "Математическое моделирование технических объектов электронных средств",
+      "displayname": "Математическое моделирование технических объектов электронных средств",
+      "shortname": "Математическое моделирование технических объектов электронных средств(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470117,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7770,
+      "fullname": "Основы автоматики и систем автоматического управления",
+      "displayname": "Основы автоматики и систем автоматического управления",
+      "shortname": "Основы автоматики и систем автоматического управления(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470116,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7771,
+      "fullname": "Автоматизация конструирования и технологической подготовки производства радиоэлектронных средств",
+      "displayname": "Автоматизация конструирования и технологической подготовки производства радиоэлектронных средств",
+      "shortname": "Автоматизация конструирования и технологической подготовки производства РЭС (4-МРО-502С-16)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470115,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7773,
+      "fullname": "Управление качеством электронных средств",
+      "displayname": "Управление качеством электронных средств",
+      "shortname": "Управление качеством электронных средств(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470114,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16343,
+          "fullname": "Енгалычев Александр Нинельевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7997,
+      "fullname": "ГИА-404-11.03.03 (Химич А.Г., М4О-401Б-16, М4О-402Б-16)",
+      "displayname": "ГИА-404-11.03.03 (Химич А.Г., М4О-401Б-16, М4О-402Б-16)",
+      "shortname": "ГИА-404-11.03.03 (Химич А.Г., М4О-401Б-16, М4О-402Б-16)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470113,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15335,
+          "fullname": "Борисов Валентин Федорович"
+        },
+        {
+          "id": 57422,
+          "fullname": "Волков Андрей Валентинович"
+        },
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        },
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        },
+        {
+          "id": 48590,
+          "fullname": "Смирнов Константин Константинович"
+        },
+        {
+          "id": 15344,
+          "fullname": "Ушкар Михаил Николаевич"
+        },
+        {
+          "id": 57421,
+          "fullname": "Химич Александр Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7998,
+      "fullname": "ГИА404 бакалавры 11.03.03(М4о-[401-402]б-18)защита  06.2023                          06.2022",
+      "displayname": "ГИА404 бакалавры 11.03.03(М4о-[401-402]б-18)защита  06.2023                          06.2022",
+      "shortname": "ГИА-404-11.03.03 (Химич А.Г., М4О-403Б-16, М4О-404Б-16)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470112,
+      "summary": "<p>защита июнь 2023<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15340,
+          "fullname": "Кузнецов Сергей Николаевич"
+        },
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        },
+        {
+          "id": 56401,
+          "fullname": "Матвеев Алексей Михайлович"
+        },
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        },
+        {
+          "id": 48590,
+          "fullname": "Смирнов Константин Константинович"
+        },
+        {
+          "id": 15344,
+          "fullname": "Ушкар Михаил Николаевич"
+        },
+        {
+          "id": 16343,
+          "fullname": "Енгалычев Александр Нинельевич"
+        },
+        {
+          "id": 15327,
+          "fullname": "Орлов Валерий Павлович"
+        },
+        {
+          "id": 43893,
+          "fullname": "Старенченко Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7999,
+      "fullname": "ГИА-404-11.03.03 ",
+      "displayname": "ГИА-404-11.03.03 ",
+      "shortname": "ГИА-404-11.03.03 (Химич А.Г., МРО-404Б-16, 4-РЗ-504Бк-15)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470111,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57422,
+          "fullname": "Волков Андрей Валентинович"
+        },
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        },
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        },
+        {
+          "id": 15344,
+          "fullname": "Ушкар Михаил Николаевич"
+        },
+        {
+          "id": 56401,
+          "fullname": "Матвеев Алексей Михайлович"
+        },
+        {
+          "id": 43893,
+          "fullname": "Старенченко Александр Владимирович"
+        },
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        },
+        {
+          "id": 15346,
+          "fullname": "Шишков Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8001,
+      "fullname": "ГИА 404  11.04.03 ",
+      "displayname": "ГИА 404  11.04.03 ",
+      "shortname": "ГИА-404-11.04.03 (Химич А.Г., М4О-202М-18, М4О-206М-18)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470110,
+      "summary": "<p>Защита  магистерских диссертаций <br /></p><h5>Выпуск июнь 2024 года</h5><h5>Выпуск июнь 2025 года</h5><h5>Выпуск июнь 2026 года<br /></h5>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57422,
+          "fullname": "Волков Андрей Валентинович"
+        },
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        },
+        {
+          "id": 56401,
+          "fullname": "Матвеев Алексей Михайлович"
+        },
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        },
+        {
+          "id": 48590,
+          "fullname": "Смирнов Константин Константинович"
+        },
+        {
+          "id": 15344,
+          "fullname": "Ушкар Михаил Николаевич"
+        },
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        },
+        {
+          "id": 43893,
+          "fullname": "Старенченко Александр Владимирович"
+        },
+        {
+          "id": 15346,
+          "fullname": "Шишков Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8014,
+      "fullname": "Основы управления техническими системами",
+      "displayname": "Основы управления техническими системами",
+      "shortname": "Основы управления техническими системами(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470109,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8034,
+      "fullname": "Радиоматериалы и радиокомпоненты",
+      "displayname": "Радиоматериалы и радиокомпоненты",
+      "shortname": "Радиоматериалы и радиокомпоненты(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470108,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8035,
+      "fullname": "Материалы и компоненты ЭС",
+      "displayname": "Материалы и компоненты ЭС",
+      "shortname": "Материалы и компоненты ЭС( Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470107,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8037,
+      "fullname": "Компьютерная графика",
+      "displayname": "Компьютерная графика",
+      "shortname": "Компьютерная графика(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470106,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15336,
+          "fullname": "Васильева Татьяна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8039,
+      "fullname": "Математическая логика и теория алгориитмов",
+      "displayname": "Математическая логика и теория алгориитмов",
+      "shortname": "Математическая логика и теория алгориитмов(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470105,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15332,
+          "fullname": "Хачикян Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8043,
+      "fullname": "Теоретические основы конструирования, точности и надежности электронных ",
+      "displayname": "Теоретические основы конструирования, точности и надежности электронных ",
+      "shortname": "Теоретические основы конструирования, точности и надежности электронных (Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470104,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16343,
+          "fullname": "Енгалычев Александр Нинельевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8044,
+      "fullname": "Цифровые устройства и микропроцессоры ",
+      "displayname": "Цифровые устройства и микропроцессоры ",
+      "shortname": "Цифровые устройства и микропроцессоры(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470103,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15332,
+          "fullname": "Хачикян Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8047,
+      "fullname": "Основы конструирования электронных средств ",
+      "displayname": "Основы конструирования электронных средств ",
+      "shortname": "Основы конструирования электронных средств (4З-402Бк)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470102,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16343,
+          "fullname": "Енгалычев Александр Нинельевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8048,
+      "fullname": "Программное обеспечение автоматизации разработки и анализа конструкций электронных средств",
+      "displayname": "Программное обеспечение автоматизации разработки и анализа конструкций электронных средств",
+      "shortname": "Программное обеспечение автоматизации разработки и анализа конструкций электронных средств(Заочная)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470101,
+      "summary": "<p>Содержание дисциплины охватывает круг вопросов, связанных с проектированием деталей и сборок несущих конструкций электронных средств, оформление конструкторской документации в соответствие с ЕСКД, выполнение прочностного и теплового анализа конструкций электронных средств <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        },
+        {
+          "id": 43893,
+          "fullname": "Старенченко Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8050,
+      "fullname": "Переборные задачи дискретной математики",
+      "displayname": "Переборные задачи дискретной математики",
+      "shortname": "Переборные задачи дискретной математики(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470100,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8057,
+      "fullname": "Испытание радиоэлектронных средств",
+      "displayname": "Испытание радиоэлектронных средств",
+      "shortname": "Испытание радиоэлектронных средств(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470099,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8058,
+      "fullname": "Учебная исследовательская работа студента",
+      "displayname": "Учебная исследовательская работа студента",
+      "shortname": "УИРС БВО",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470098,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49332,
+          "fullname": "Золотенкова Мария Константиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8059,
+      "fullname": "ИРЭУ (заоч. 5 курс Бкл)",
+      "displayname": "ИРЭУ (заоч. 5 курс Бкл)",
+      "shortname": "Интегральные радиоэлектронные устройства(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470097,
+      "summary": "<p>Интегральные радиоэлектронные устройства (заоч. 5 курс Бкл)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8060,
+      "fullname": "Автоматизация конструирования и технологической подготовки производства радиоэлектронных средств",
+      "displayname": "Автоматизация конструирования и технологической подготовки производства радиоэлектронных средств",
+      "shortname": "Автоматизация конструирования и технологической подготовки производства радиоэлектронных средств(З)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470096,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8061,
+      "fullname": "Микропроцессоры и микроконтроллеры",
+      "displayname": "Микропроцессоры и микроконтроллеры",
+      "shortname": "Микропроцессоры и микроконтроллеры(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470095,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8062,
+      "fullname": "Теоретические основы информационной техники",
+      "displayname": "Теоретические основы информационной техники",
+      "shortname": "Теоретические основы информационной техники(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470094,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8067,
+      "fullname": "Основы конструирования и технологии производства радиоэлектронных средств",
+      "displayname": "Основы конструирования и технологии производства радиоэлектронных средств",
+      "shortname": "Основы конструирования и технологии производства радиоэлектронных средств(401Бк)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470093,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16343,
+          "fullname": "Енгалычев Александр Нинельевич"
+        },
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8109,
+      "fullname": "Учебная практика II",
+      "displayname": "Учебная практика II",
+      "shortname": "Учебная практика II(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470092,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8110,
+      "fullname": "Производственная практика",
+      "displayname": "Производственная практика",
+      "shortname": "Производственная практика(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470091,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8111,
+      "fullname": "Учебная практика I",
+      "displayname": "Учебная практика I",
+      "shortname": "Учебная практика I(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470090,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15336,
+          "fullname": "Васильева Татьяна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8124,
+      "fullname": "Производственная практика",
+      "displayname": "Производственная практика",
+      "shortname": "Производственная практика(301,302)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470089,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15341,
+          "fullname": "Постникова Вера Николаевна"
+        },
+        {
+          "id": 15340,
+          "fullname": "Кузнецов Сергей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8125,
+      "fullname": "Производственная практика",
+      "displayname": "Производственная практика",
+      "shortname": "Производственная практика(303С)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470088,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56401,
+          "fullname": "Матвеев Алексей Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8126,
+      "fullname": "Производственная практика",
+      "displayname": "Производственная практика",
+      "shortname": "Производственная практика(305С)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470087,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 47755,
+          "fullname": "Поляков Сергей Викторович"
+        },
+        {
+          "id": 15340,
+          "fullname": "Кузнецов Сергей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8127,
+      "fullname": "Производственная практика",
+      "displayname": "Производственная практика",
+      "shortname": "Производственная практика(306,307)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470086,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15340,
+          "fullname": "Кузнецов Сергей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8128,
+      "fullname": "Учебная практика I",
+      "displayname": "Учебная практика I",
+      "shortname": "Учебная практика I(101Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470085,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15336,
+          "fullname": "Васильева Татьяна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8129,
+      "fullname": "Учебная практика I",
+      "displayname": "Учебная практика I",
+      "shortname": "Учебная практика I(102Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470084,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15342,
+          "fullname": "Репнева Анастасия Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8170,
+      "fullname": "Ознакомительная практика",
+      "displayname": "Ознакомительная практика",
+      "shortname": "Учебная практика I(201Б. 202Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470083,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43893,
+          "fullname": "Старенченко Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8172,
+      "fullname": "Ознакомительная практика (Заочная форма)",
+      "displayname": "Ознакомительная практика (Заочная форма)",
+      "shortname": "Ознакомительная практика(Заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470082,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8173,
+      "fullname": "Производственная практика I",
+      "displayname": "Производственная практика I",
+      "shortname": "Производственная практика I(301Б, 302Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470081,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15327,
+          "fullname": "Орлов Валерий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8174,
+      "fullname": "Производственная практика I",
+      "displayname": "Производственная практика I",
+      "shortname": "Производственная практика I(303Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470080,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15337,
+          "fullname": "Дембицкий Николай Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8278,
+      "fullname": "Системы автоматизации проектирования(по отраслям)",
+      "displayname": "Системы автоматизации проектирования(по отраслям)",
+      "shortname": "Системы автоматизации проектирования(по отраслям) (404 А)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470079,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8421,
+      "fullname": "Документоведение ",
+      "displayname": "Документоведение ",
+      "shortname": "Документоведение(109б, 112б, 113Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470078,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8435,
+      "fullname": "Бортовые радиолокационные комплексы",
+      "displayname": "Бортовые радиолокационные комплексы",
+      "shortname": "Бортовые радиолокационные комплексы(102м, 106м)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470077,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56401,
+          "fullname": "Матвеев Алексей Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8454,
+      "fullname": "Нормативная база -и орг-ия НИОКР /- Разработки и пр-ва РЭС(2023/24)",
+      "displayname": "Нормативная база -и орг-ия НИОКР /- Разработки и пр-ва РЭС(2023/24)",
+      "shortname": "Нормативная база и организация НИОКР(102м, 106м)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470076,
+      "summary": "<p>Нормативная база и организация НИОКР 4о-102м<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8462,
+      "fullname": "Информационные технологии",
+      "displayname": "Информационные технологии",
+      "shortname": "Информационные технологии(201Б, 202Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8473,
+      "fullname": "Радиоматериалы и радиокомпоненты",
+      "displayname": "Радиоматериалы и радиокомпоненты",
+      "shortname": "Радиоматериалы и радиокомпоненты(очно-заочная)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8477,
+      "fullname": "Основы конструирования и технологии производства РЭС",
+      "displayname": "Основы конструирования и технологии производства РЭС",
+      "shortname": "Основы конструирования и технологии производства РЭС(очно-заочная)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470073,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15334,
+          "fullname": "Авдеев Николай Иванович"
+        },
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8478,
+      "fullname": "Цифровые устройства и микропроцессоры",
+      "displayname": "Цифровые устройства и микропроцессоры",
+      "shortname": "Цифровые устройства и микропроцессоры(М4В-401Б-17)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15332,
+          "fullname": "Хачикян Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8490,
+      "fullname": "Цифровые устройства и микропроцессоры",
+      "displayname": "Цифровые устройства и микропроцессоры",
+      "shortname": "Цифровые устройства и микропроцессоры(М4В-501Б-16)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15332,
+          "fullname": "Хачикян Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8491,
+      "fullname": "Радиоавтоматика",
+      "displayname": "Радиоавтоматика",
+      "shortname": "Радиоавтоматика(очно-заочная)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8493,
+      "fullname": "Компьютерное моделирование конструкций и технологических процессов электтронных средств",
+      "displayname": "Компьютерное моделирование конструкций и технологических процессов электтронных средств",
+      "shortname": "Компьютерное моделирование конструкций и технологических процессов электтронных средств(301Б,302Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15337,
+          "fullname": "Дембицкий Николай Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8494,
+      "fullname": "Основы управления техническими системами ",
+      "displayname": "Основы управления техническими системами ",
+      "shortname": "Основы управления техническими системами(301Б, 302Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15318,
+          "fullname": "Жуков Анатолий Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8498,
+      "fullname": "Радиоавтоматика",
+      "displayname": "Радиоавтоматика",
+      "shortname": "Радиоавтоматика(306Б, 307Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8512,
+      "fullname": "Основы конструирования электронных средств",
+      "displayname": "Основы конструирования электронных средств",
+      "shortname": "Основы конструирования электронных средств(310Б, 311Б, 314Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15336,
+          "fullname": "Васильева Татьяна Юрьевна"
+        },
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        },
+        {
+          "id": 15342,
+          "fullname": "Репнева Анастасия Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8568,
+      "fullname": "Цифровые устройства и микропроцессоры",
+      "displayname": "Цифровые устройства и микропроцессоры",
+      "shortname": "Цифровые устройства и микропроцессоры (301С-306С)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470065,
+      "summary": "<p>Односеместровый курс \"Цифровые устройства и микропроцессоры\" (ЦУиМП) включает 34 часа лекций, 8 практических занятий, 5 лабораторных работ и курсовую работу.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15338,
+          "fullname": "Коновальцев Антон Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8636,
+      "fullname": "ПОАРиАКЭС",
+      "displayname": "ПОАРиАКЭС",
+      "shortname": "Программное обеспечение автоматизации разработки и анализа конструкций электронных средств(401Б-403Б",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470064,
+      "summary": "<p>Содержание дисциплины охватывает круг вопросов, связанных с проектированием деталей и сборок несущих конструкций электронных средств, оформление конструкторской документации в соответствие с ЕСКД, выполнение прочностного и теплового анализа конструкций электронных средств <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        },
+        {
+          "id": 43893,
+          "fullname": "Старенченко Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8638,
+      "fullname": "Инноватика и патентоведение",
+      "displayname": "Инноватика и патентоведение",
+      "shortname": "Инноватика и патентоведение(401Б, 402Б, 403Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15317,
+          "fullname": "Брюханова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8639,
+      "fullname": "Автоматизация конструирования и технологической подготовки производства радиоэлектронных средств",
+      "displayname": "Автоматизация конструирования и технологической подготовки производства радиоэлектронных средств",
+      "shortname": "Автоматизация конструирования и технологической подготовки производства РЭС (401Б-403Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8643,
+      "fullname": "Основы конструирования и технологии производства РЭС (бакалавриат)[Шишков]",
+      "displayname": "Основы конструирования и технологии производства РЭС (бакалавриат)[Шишков]",
+      "shortname": "Основы конструирования и технологии производства РЭС(406Б, 407Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470061,
+      "summary": "<p>Односеместровый курс для квалификации \"Бакалавр\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "PCB1.jpg",
+          "filepath": "/",
+          "filesize": 199099,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/465380/course/overviewfiles/PCB1.jpg",
+          "timemodified": 1600854642,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        },
+        {
+          "id": 15346,
+          "fullname": "Шишков Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8644,
+      "fullname": "Цифровые устройства и микропроцессоры ",
+      "displayname": "Цифровые устройства и микропроцессоры ",
+      "shortname": "Цифровые устройства и микропроцессоры (406Б, 407Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15317,
+          "fullname": "Брюханова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8748,
+      "fullname": "Информационное обеспечение САПР",
+      "displayname": "Информационное обеспечение САПР",
+      "shortname": "Информационное обеспечение САПР(202М,206М)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 54239,
+          "fullname": "Кузнецов Андрей Сергеевич"
+        },
+        {
+          "id": 15340,
+          "fullname": "Кузнецов Сергей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8749,
+      "fullname": "Проектирование радиоэлектронных устройств на ПЛИС",
+      "displayname": "Проектирование радиоэлектронных устройств на ПЛИС",
+      "shortname": "Проектирование радиоэлектронных устройств на ПЛИС(202М, 206М)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15317,
+          "fullname": "Брюханова Елена Николаевна"
+        },
+        {
+          "id": 15327,
+          "fullname": "Орлов Валерий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8750,
+      "fullname": "Конструирование СВЧ-устройств",
+      "displayname": "Конструирование СВЧ-устройств",
+      "shortname": "Конструирование СВЧ-устройств(202М, 206М)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8751,
+      "fullname": "Программные средства автоматизации конструкторско-технологического проектирования РЭС",
+      "displayname": "Программные средства автоматизации конструкторско-технологического проектирования РЭС",
+      "shortname": "Программные средства автоматизации конструкторско-технологического проектирования РЭС(202М,206М)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43893,
+          "fullname": "Старенченко Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9710,
+      "fullname": "Консультация технологического раздела",
+      "displayname": "Консультация технологического раздела",
+      "shortname": "Консультация технологического раздела",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16343,
+          "fullname": "Енгалычев Александр Нинельевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10041,
+      "fullname": "Преподавательская 404",
+      "displayname": "Преподавательская 404",
+      "shortname": "Преподавательская 404",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15335,
+          "fullname": "Борисов Валентин Федорович"
+        },
+        {
+          "id": 15317,
+          "fullname": "Брюханова Елена Николаевна"
+        },
+        {
+          "id": 15340,
+          "fullname": "Кузнецов Сергей Николаевич"
+        },
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        },
+        {
+          "id": 56401,
+          "fullname": "Матвеев Алексей Михайлович"
+        },
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        },
+        {
+          "id": 15341,
+          "fullname": "Постникова Вера Николаевна"
+        },
+        {
+          "id": 43893,
+          "fullname": "Старенченко Александр Владимирович"
+        },
+        {
+          "id": 15344,
+          "fullname": "Ушкар Михаил Николаевич"
+        },
+        {
+          "id": 15332,
+          "fullname": "Хачикян Владимир Александрович"
+        },
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        },
+        {
+          "id": 15346,
+          "fullname": "Шишков Алексей Николаевич"
+        },
+        {
+          "id": 49332,
+          "fullname": "Золотенкова Мария Константиновна"
+        },
+        {
+          "id": 75838,
+          "fullname": "Климова Светлана Александровна"
+        },
+        {
+          "id": 54239,
+          "fullname": "Кузнецов Андрей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10090,
+      "fullname": "Ознакомительная практика (Пересдача)",
+      "displayname": "Ознакомительная практика (Пересдача)",
+      "shortname": "Ознакомительная практика (Пересдача)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10091,
+      "fullname": "Программирование на языке С",
+      "displayname": "Программирование на языке С",
+      "shortname": "Программирование на языке С",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15337,
+          "fullname": "Дембицкий Николай Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10092,
+      "fullname": "Информатика (Заочная форма, Пересдача)",
+      "displayname": "Информатика (Заочная форма, Пересдача)",
+      "shortname": "Информатика (Заочная форма, Пересдача)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10720,
+      "fullname": "Консультация по технологической части",
+      "displayname": "Консультация по технологической части",
+      "shortname": "Консультация по технологической части 605С-606С",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15339,
+          "fullname": "Корниенко Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10721,
+      "fullname": "Пересдача по Материалам и компонентам ЭС",
+      "displayname": "Пересдача по Материалам и компонентам ЭС",
+      "shortname": "Пересдача по Материалам и компонентам ЭС",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15341,
+          "fullname": "Постникова Вера Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11301,
+      "fullname": "Системы подготовки производства электронных средств",
+      "displayname": "Системы подготовки производства электронных средств",
+      "shortname": "Системы подготовки производства электронных средств(заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11342,
+      "fullname": "Технология производства электронных средств",
+      "displayname": "Технология производства электронных средств",
+      "shortname": "Технология производства электронных средств(заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 75838,
+          "fullname": "Климова Светлана Александровна"
+        },
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11343,
+      "fullname": "Информационное обеспечение цикла жизни ЭС (CALS)",
+      "displayname": "Информационное обеспечение цикла жизни ЭС (CALS)",
+      "shortname": "Информационное обеспечение цикла жизни ЭС (CALS) (заочная форма)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11473,
+      "fullname": "Исследовательская деятельность",
+      "displayname": "Исследовательская деятельность",
+      "shortname": "Исследовательская деятельность 1 курс",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 54239,
+          "fullname": "Кузнецов Андрей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11537,
+      "fullname": "Компьютерная графика (весна 2020/2021)",
+      "displayname": "Компьютерная графика (весна 2020/2021)",
+      "shortname": "Компьютерная графика (101Б, 102Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11538,
+      "fullname": "Материалы и компоненты электронных средств (весна 2020/2021)",
+      "displayname": "Материалы и компоненты электронных средств (весна 2020/2021)",
+      "shortname": "Материалы и компоненты электронных средств (101Б, 102Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15341,
+          "fullname": "Постникова Вера Николаевна"
+        },
+        {
+          "id": 15342,
+          "fullname": "Репнева Анастасия Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11539,
+      "fullname": "Радиоматериалы и радиокомпоненты (весна 2020/2021)",
+      "displayname": "Радиоматериалы и радиокомпоненты (весна 2020/2021)",
+      "shortname": "Радиоматериалы и радиокомпоненты (106Б, 107Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15339,
+          "fullname": "Корниенко Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11540,
+      "fullname": "Материалы и компоненты электронных средств (весна 2020/2021)",
+      "displayname": "Материалы и компоненты электронных средств (весна 2020/2021)",
+      "shortname": "Материалы и компоненты электронных средств (108б, 110б, 111б, 114б))",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11545,
+      "fullname": "Радиоматериалы и радиокомпоненты (весна 2020/2021)",
+      "displayname": "Радиоматериалы и радиокомпоненты (весна 2020/2021)",
+      "shortname": "Радиоматериалы и радиокомпоненты (101с-103с)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15340,
+          "fullname": "Кузнецов Сергей Николаевич"
+        },
+        {
+          "id": 15344,
+          "fullname": "Ушкар Михаил Николаевич"
+        },
+        {
+          "id": 15341,
+          "fullname": "Постникова Вера Николаевна"
+        },
+        {
+          "id": 15342,
+          "fullname": "Репнева Анастасия Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11549,
+      "fullname": "Проектируемая элементная база (весна 2020/2021)",
+      "displayname": "Проектируемая элементная база (весна 2020/2021)",
+      "shortname": "Проектируемая элементная база (102м, 106м 108м, 109м)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470038,
+      "summary": "<p>лекция<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11550,
+      "fullname": "Перспективные технологии сквозного проектирования РЭС",
+      "displayname": "Перспективные технологии сквозного проектирования РЭС",
+      "shortname": "Перспективные технологии ",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56401,
+          "fullname": "Матвеев Алексей Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11551,
+      "fullname": "Цифровая обработка сигналов (весна 2020/2021)",
+      "displayname": "Цифровая обработка сигналов (весна 2020/2021)",
+      "shortname": "Цифровая обработка сигналов (102м, 106м)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15278,
+          "fullname": "Бруханский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11561,
+      "fullname": "Схемотехника цифровых устройств (весна 2020/2021)",
+      "displayname": "Схемотехника цифровых устройств (весна 2020/2021)",
+      "shortname": "Схемотехника цифровых устройств (201Б, 202Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15332,
+          "fullname": "Хачикян Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11563,
+      "fullname": "Физико-химические основы технологии электронных средств (весна 2020/2021)",
+      "displayname": "Физико-химические основы технологии электронных средств (весна 2020/2021)",
+      "shortname": "Физико-химические основы технологии электронных средств (201б, 202б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11653,
+      "fullname": "Методы планирования эксперимента (весна 2020/2021)",
+      "displayname": "Методы планирования эксперимента (весна 2020/2021)",
+      "shortname": "Методы планирования эксперимента (202м, 206м)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11696,
+      "fullname": "Испытание электронных средств (весна 2020/2021)",
+      "displayname": "Испытание электронных средств (весна 2020/2021)",
+      "shortname": "Испытание электронных средств (401Б-403Б)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56401,
+          "fullname": "Матвеев Алексей Михайлович"
+        },
+        {
+          "id": 16343,
+          "fullname": "Енгалычев Александр Нинельевич"
+        },
+        {
+          "id": 15344,
+          "fullname": "Ушкар Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11885,
+      "fullname": "Консультирование (Консультации) ВКР",
+      "displayname": "Консультирование (Консультации) ВКР",
+      "shortname": "Консультации",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11988,
+      "fullname": "Технологический раздел ВКР",
+      "displayname": "Технологический раздел ВКР",
+      "shortname": "Практика производственно-технологическая ",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15344,
+          "fullname": "Ушкар Михаил Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12004,
+      "fullname": "Радиоматерилы и радиокомпонены (заочная форма обучения, осень 21/22)",
+      "displayname": "Радиоматерилы и радиокомпонены (заочная форма обучения, осень 21/22)",
+      "shortname": "Радиоматерилы и радиокомпонены (заочная форма обучения, осень 21/22)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12005,
+      "fullname": "Материалы и компоненты электронных средств(заочная форма обучения, осень 21/22)",
+      "displayname": "Материалы и компоненты электронных средств(заочная форма обучения, осень 21/22)",
+      "shortname": "Материалы и компоненты электронных средств(заочная форма обучения, осень 21/22)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12006,
+      "fullname": "Методы математического моделирования",
+      "displayname": "Методы математического моделирования",
+      "shortname": " Методы мат.моделирования",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15337,
+          "fullname": "Дембицкий Николай Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12007,
+      "fullname": "Компьтерная графика (заочная форма обучения, осень 21/22)",
+      "displayname": "Компьтерная графика (заочная форма обучения, осень 21/22)",
+      "shortname": "Компьтерная графика (заочная форма обучения, осень 21/22)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15336,
+          "fullname": "Васильева Татьяна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12009,
+      "fullname": "Исследовательская деятельность",
+      "displayname": "Исследовательская деятельность",
+      "shortname": "Исследовательская  деятельность М4О-204СВ-24",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56401,
+          "fullname": "Матвеев Алексей Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12011,
+      "fullname": "Схемотехника цифровых устройств (заочная форма обучения, осень 21/22)",
+      "displayname": "Схемотехника цифровых устройств (заочная форма обучения, осень 21/22)",
+      "shortname": "Схемотехника цифровых устройств (заочная форма обучения, осень 21/22)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12012,
+      "fullname": "Физико-химические основы технологии электронных средств(заочная форма обучения, осень 21/22)",
+      "displayname": "Физико-химические основы технологии электронных средств(заочная форма обучения, осень 21/22)",
+      "shortname": "Физико-химические основы технологии электронных средств(заочная форма обучения, осень 21/22)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15339,
+          "fullname": "Корниенко Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12014,
+      "fullname": "Основы конструирования и технологии производства РЭС (заочная форма обучения, Весна 22/23)",
+      "displayname": "Основы конструирования и технологии производства РЭС (заочная форма обучения, Весна 22/23)",
+      "shortname": "Основы конструирования и технологии производства РЭС (заочная форма обучения, осень 21/22)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16343,
+          "fullname": "Енгалычев Александр Нинельевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12015,
+      "fullname": "Цифровые устройства и микропроцессоры (заочная форма обучения осень 21/22)",
+      "displayname": "Цифровые устройства и микропроцессоры (заочная форма обучения осень 21/22)",
+      "shortname": "Цифровые устройства и микропроцессоры (заочная форма обучения осень 21/22)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12016,
+      "fullname": "Основы управления техническими системами (заочная форма обучения осень 23/24)",
+      "displayname": "Основы управления техническими системами (заочная форма обучения осень 23/24)",
+      "shortname": "Основы управления техническими системами (заочная форма обучения осень 21/22)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12017,
+      "fullname": "Оcновы конструирования и технологии производства РЭС КР",
+      "displayname": "Оcновы конструирования и технологии производства РЭС КР",
+      "shortname": "ОКТПРЭС Курсовая работа  гр. М4О-401С-22, 403С-22)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 80788,
+          "fullname": "Миронова Анна Геннадьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12019,
+      "fullname": "Проектирование устройств на программируемой элементной базе (заочная форма обучения осень 21/22)",
+      "displayname": "Проектирование устройств на программируемой элементной базе (заочная форма обучения осень 21/22)",
+      "shortname": "Проектирование устройств на программируемой элементной базе (заочная форма обучения осень 21/22)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12020,
+      "fullname": "ПО автоматизации разработки и анализа конструкций ЭС (заочная форма обучения осень 21/22)",
+      "displayname": "ПО автоматизации разработки и анализа конструкций ЭС (заочная форма обучения осень 21/22)",
+      "shortname": "ПО автоматизации разработки и анализа конструкций ЭС (заочная форма обучения осень 21/22)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12023,
+      "fullname": "Технология производства ЭС (заочная форма обучения осень 21/22)",
+      "displayname": "Технология производства ЭС (заочная форма обучения осень 21/22)",
+      "shortname": "Технология производства ЭС (заочная форма обучения осень 21/22)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12024,
+      "fullname": "Нормативно-техническая документация в профессиональной деятельности",
+      "displayname": "Нормативно-техническая документация в профессиональной деятельности",
+      "shortname": "Нормативно-техническая документация",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12025,
+      "fullname": "Управление качеством электронных средств (заочная форма обучения осень 21/22)",
+      "displayname": "Управление качеством электронных средств (заочная форма обучения осень 21/22)",
+      "shortname": "Управление качеством электронных средств (заочная форма обучения осень 21/22)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16343,
+          "fullname": "Енгалычев Александр Нинельевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12026,
+      "fullname": "ИРЭУ (заочная форма обучения)",
+      "displayname": "ИРЭУ (заочная форма обучения)",
+      "shortname": "Интегральные радиоэлектронные устройства (заочная форма обучения осень 21/22)",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470013,
+      "summary": "<p>Интегральные радиоэлектронные устройства<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12027,
+      "fullname": "Автоматизация конструирования и технологической подготовки производства РЭС (заочная форма обучения осень 21/22)",
+      "displayname": "Автоматизация конструирования и технологической подготовки производства РЭС (заочная форма обучения осень 21/22)",
+      "shortname": "Автоматизация конструирования и технологической подготовки производства РЭС (заочная форма обучения ",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        },
+        {
+          "id": 15345,
+          "fullname": "Чайка Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13093,
+      "fullname": "Производственная практика  М4З-402Бк-19",
+      "displayname": "Производственная практика  М4З-402Бк-19",
+      "shortname": "Производственная практика  М4З-402Бк-18",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470011,
+      "summary": "<p>Производственная практика  М4З-402Бк-18<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13303,
+      "fullname": "Радиоматериалы и  радиокомпоненты (Весна 21-22)",
+      "displayname": "Радиоматериалы и  радиокомпоненты (Весна 21-22)",
+      "shortname": "Радиоматериалы и  радиокомпоненты",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15341,
+          "fullname": "Постникова Вера Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13305,
+      "fullname": "Проектно-технологическая практика М4З-302БК-20",
+      "displayname": "Проектно-технологическая практика М4З-302БК-20",
+      "shortname": "Проектно-технологическая практика М4З-302БК-19",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470009,
+      "summary": "<p>Проектно-технологическая практика М4З-302БК-19<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13413,
+      "fullname": "Электромагнитная совместимость",
+      "displayname": "Электромагнитная совместимость",
+      "shortname": "Электромагнитная совместимость 401Б 402Б",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470008,
+      "summary": "<p>Электромагнитная совместимость 401Б 402Б<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56401,
+          "fullname": "Матвеев Алексей Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13415,
+      "fullname": "Материалы и компоненты ЭС 101Б 102Б",
+      "displayname": "Материалы и компоненты ЭС 101Б 102Б",
+      "shortname": "Материалы и компоненты ЭС 101Б 102Б",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470007,
+      "summary": "<p>Материалы и компоненты ЭС 101Б 102Б<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15341,
+          "fullname": "Постникова Вера Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13976,
+      "fullname": "ГИА 11.04.03 - 2026",
+      "displayname": "ГИА 11.04.03 - 2026",
+      "shortname": "ГИА 11.04.03 - 2026",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470006,
+      "summary": "<p>ГИА 11.04.03 - 2023<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14053,
+      "fullname": "Радиоавтоматика (весна 2025/2026)",
+      "displayname": "Радиоавтоматика (весна 2025/2026)",
+      "shortname": "Радиоавтоматика 4 курс",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56335,
+          "fullname": "Грубрин Игорь Валериевич"
+        },
+        {
+          "id": 16345,
+          "fullname": "Лыгина Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14312,
+      "fullname": "Технологический раздел ВКР ",
+      "displayname": "Технологический раздел ВКР ",
+      "shortname": "Технологический раздел ВКР",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470004,
+      "summary": "<p>Консультации и методические материалы по технологическому разделу ВКР</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14345,
+      "fullname": "НИР (получение первичных навыков)",
+      "displayname": "НИР (получение первичных навыков)",
+      "shortname": "Введение в профессию_404 каф",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470003,
+      "summary": "НИР (получение первичных навыков)",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15344,
+          "fullname": "Ушкар Михаил Николаевич"
+        },
+        {
+          "id": 56401,
+          "fullname": "Матвеев Алексей Михайлович"
+        },
+        {
+          "id": 16348,
+          "fullname": "Назаров Александр Викторович"
+        },
+        {
+          "id": 43893,
+          "fullname": "Старенченко Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15299,
+      "fullname": "Искусственный интеллект в конструкторско-технологическом проектировании ЭС",
+      "displayname": "Искусственный интеллект в конструкторско-технологическом проектировании ЭС",
+      "shortname": "ИИ",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 54239,
+          "fullname": "Кузнецов Андрей Сергеевич"
+        },
+        {
+          "id": 15340,
+          "fullname": "Кузнецов Сергей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15878,
+      "fullname": "Основы проектной деятельности",
+      "displayname": "Основы проектной деятельности",
+      "shortname": "Основы проектной деят-ти",
+      "categoryid": 230,
+      "categoryname": "Кафедра 404 «Конструирование, технология и производство радиоэлектронных средств»",
+      "sortorder": 2470001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15346,
+          "fullname": "Шишков Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

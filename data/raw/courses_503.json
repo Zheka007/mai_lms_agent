@@ -1,0 +1,39 @@
+{
+  "courses": [
+    {
+      "id": 5053,
+      "fullname": "Ценные бумаги (архив)",
+      "displayname": "Ценные бумаги (архив)",
+      "shortname": "ЦенныеБум",
+      "categoryid": 503,
+      "categoryname": "Архив",
+      "sortorder": 2780001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ценные бумаги.png",
+          "filepath": "/",
+          "filesize": 1310992,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/190899/course/overviewfiles/%D1%86%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%B1%D1%83%D0%BC%D0%B0%D0%B3%D0%B8.png",
+          "timemodified": 1602592403,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15573,
+          "fullname": "Москвичева Наталья Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

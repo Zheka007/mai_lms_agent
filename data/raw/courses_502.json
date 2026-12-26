@@ -1,0 +1,755 @@
+{
+  "courses": [
+    {
+      "id": 777,
+      "fullname": "Организация распределенных систем и компьютерных сетей",
+      "displayname": "Организация распределенных систем и компьютерных сетей",
+      "shortname": "ОРСиКС 319",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410030,
+      "summary": "<p>Дисциплина \"Организация распределенных систем и компьютерных сетей\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 786,
+      "fullname": "Вычислительные системы",
+      "displayname": "Вычислительные системы",
+      "shortname": "Вычислительные системы 319",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410029,
+      "summary": "<p>Дисциплина \"Вычислительные системы\":</p>\n<ul>\n<li>структурно-функциональная организация вычислительных систем, ЭВМ;</li>\n<li>уровни представления информации в компьютере;</li>\n<li>теоретические основы структур данных;</li>\n<li>структурная организация и модели вычислительных процессов;</li>\n<li>структура компьютерной модели фон Неймана и её недостатки;</li>\n<li>арифметико-логические основы вычислительных систем;</li>\n<li>компьютерная позиционная система счисления;</li>\n<li>связь функциональной организации и систем счисления в вычислительной технике;</li>\n<li>структура модели компьютерных модулярных форматов типов данных</li>\n</ul>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10988,
+          "fullname": "Инютин Сергей Арнольдович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest"
+      ]
+    },
+    {
+      "id": 787,
+      "fullname": "Системы искусственного интеллекта",
+      "displayname": "Системы искусственного интеллекта",
+      "shortname": "Системы искусственного интеллекта 319",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410028,
+      "summary": "<p>Дисциплина \"Системы искусственного интеллекта\": понятие интеллектуальных систем; представление знаний в ИС; языки программирования задач искусственного интеллекта; генетические алгоритмы (ГА) в ИС ; бионический подход к организации ИС; специализированные распределенные интеллектуальные системы; примеры экспертных систем</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16767,
+          "fullname": "Фомичев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 788,
+      "fullname": "Методы оптимизации и принятия решений",
+      "displayname": "Методы оптимизации и принятия решений",
+      "shortname": "МОиПР 319",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410027,
+      "summary": "<p>Дисциплина \"Методы оптимизации и принятия решений\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56328,
+          "fullname": "Нагибин Сергей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest"
+      ]
+    },
+    {
+      "id": 789,
+      "fullname": "Надежность проектных решений (4) 1 семестр",
+      "displayname": "Надежность проектных решений (4) 1 семестр",
+      "shortname": "НПР1С 4 М ПВК",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410026,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(238,244,251);\">Надежность проектных решений</span>\" (4 з.е.) 1 семестр: основы теории надежности систем; оценка надежности систем с<br />\nприводимой структурой; оценка надежности систем с неприводимой структурой;   характеристика методов повышения надежности<br />\nсистем;  тестовое диагностирование<br />\nлогических устройств систем<p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41,
+          "fullname": "Зеленова Марина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 790,
+      "fullname": "Проектирование человекоориентированных интерфейсов (4) 1 семестр",
+      "displayname": "Проектирование человекоориентированных интерфейсов (4) 1 семестр",
+      "shortname": "ПЧИ1С 4 М ПВК",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410025,
+      "summary": "<font face=\"Arial, Helvetica, sans-serif\">Дисциплина \"</font><span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(238,244,251);\">Проектирование человекоориентированных интерфейсов</span><font face=\"Arial, Helvetica, sans-serif\">\" (4 з.е.) 1 семестр: </font>интерфейс; важность разработки «правильного» интерфейса;<br />\nпринципы построения; эргономика и когнетика; значения, режимы, монотонность<p class=\"MsoNormal\"> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41,
+          "fullname": "Зеленова Марина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 792,
+      "fullname": "Технология разработки программного обеспечения",
+      "displayname": "Технология разработки программного обеспечения",
+      "shortname": "ТРПО 319",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410024,
+      "summary": "<p>Дисциплина \"Технология разработки программного обеспечения\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10994,
+          "fullname": "Полицына Екатерина Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest"
+      ]
+    },
+    {
+      "id": 1529,
+      "fullname": "Практика",
+      "displayname": "Практика",
+      "shortname": "Практика М ПВК",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1690,
+      "fullname": "Web-дизайн (3)",
+      "displayname": "Web-дизайн (3)",
+      "shortname": "Web-дизайн 3 М И ПВК",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410022,
+      "summary": "Дисциплина \"Web-дизайн\" (3 з.е.): Основные понятия языка разметки гипертекста (HTML); Форматирование текста (шрифтовое оформление); Разметка структуры HTML-документа; Графические элементы в документах HTML; Создание гиперссылок. Разработка Web-сайта; Разметка таблиц; Использование таблиц для создания системы навигации сайта.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41,
+          "fullname": "Зеленова Марина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1810,
+      "fullname": "Надежность проектных решений",
+      "displayname": "Надежность проектных решений",
+      "shortname": "НПР2С 4 М ПВК",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410021,
+      "summary": "<p>Дисциплина \"Надежность проектных решений\": динамическое резервирование в многопроцессорных системах; реконфигурация мультипроцессорных систем (MIMD архитектур); живучесть многопроцессорных систем; отказоустойчивая маршрутизация сообщений в сетевых структурах</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41,
+          "fullname": "Зеленова Марина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 1811,
+      "fullname": "Проектирование человекоориентированных интерфейсов (4) 2 семестр",
+      "displayname": "Проектирование человекоориентированных интерфейсов (4) 2 семестр",
+      "shortname": "ПЧИ2С 4 М ПВК",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410020,
+      "summary": "<font face=\"Arial, Helvetica, sans-serif\">Дисциплина \"</font><span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(238,244,251);\">Проектирование человекоориентированных интерфейсов</span><font face=\"Arial, Helvetica, sans-serif\">\" (4 з.е.) 2 семестр: </font>квантификация интерфейса; унификация интерфейса; основные<br />\nаспекты человекоориентированных интерфейсов<p class=\"MsoNormal\"> <br /></p><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 41,
+          "fullname": "Зеленова Марина Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2340,
+      "fullname": "Итоговая государственная аттестация (12) ",
+      "displayname": "Итоговая государственная аттестация (12) ",
+      "shortname": "ИГА 12 М ПВК",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410019,
+      "summary": "Дисциплина \"<span style=\"font-family:arial, helvetica, sans-serif;font-size:13px;background-color:rgb(238,244,251);\">Итоговая государственная аттестация\" (12 з.е.)</span>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest"
+      ]
+    },
+    {
+      "id": 2341,
+      "fullname": "Информационная безопасность",
+      "displayname": "Информационная безопасность",
+      "shortname": "Информационная безопасность 319",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410018,
+      "summary": "<p>Дисциплина \"Информационная безопасность\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10988,
+          "fullname": "Инютин Сергей Арнольдович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest"
+      ]
+    },
+    {
+      "id": 7351,
+      "fullname": "Проектирование человекоориентированных интерфейсов",
+      "displayname": "Проектирование человекоориентированных интерфейсов",
+      "shortname": "Проектирование человекоориентированных интерфейсов",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 9413,
+      "fullname": "Интеллектуальные системы",
+      "displayname": "Интеллектуальные системы",
+      "shortname": "Интеллектуальные системы 319",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16759,
+          "fullname": "Аверкин Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10161,
+      "fullname": "Интеллектуальные системы (Фомичев)",
+      "displayname": "Интеллектуальные системы (Фомичев)",
+      "shortname": "Интеллектуальные системы 319 Фомичев",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9395,
+          "fullname": "Каленова Наталья Валерьевна"
+        },
+        {
+          "id": 16767,
+          "fullname": "Фомичев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10790,
+      "fullname": "Проектирование и сопровождение баз данных",
+      "displayname": "Проектирование и сопровождение баз данных",
+      "shortname": "Проектирование и сопровождение БД",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13369,
+          "fullname": "Сдобнов Анатолий Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10791,
+      "fullname": "Проектирование информационных систем",
+      "displayname": "Проектирование информационных систем",
+      "shortname": "Проектирование ИС",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10793,
+      "fullname": "Современные методы хранения и обработки информации",
+      "displayname": "Современные методы хранения и обработки информации",
+      "shortname": "Современные методы хранения и обработки информации",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9395,
+          "fullname": "Каленова Наталья Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10797,
+      "fullname": "История и методология информатики и вычислительной техники",
+      "displayname": "История и методология информатики и вычислительной техники",
+      "shortname": "История и методология информатики и вычислительной техники",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10799,
+      "fullname": "Теоретические основы интеллектуального мониторинга",
+      "displayname": "Теоретические основы интеллектуального мониторинга",
+      "shortname": "Теоретические основы интеллектуального мониторинга",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9395,
+          "fullname": "Каленова Наталья Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10800,
+      "fullname": "Вероятностные методы интеллектуального мониторинга",
+      "displayname": "Вероятностные методы интеллектуального мониторинга",
+      "shortname": "Вероятностные методы интеллектуального мониторинга",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9395,
+          "fullname": "Каленова Наталья Валерьевна"
+        },
+        {
+          "id": 56328,
+          "fullname": "Нагибин Сергей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10801,
+      "fullname": "Основы промышленной безопасности критических систем",
+      "displayname": "Основы промышленной безопасности критических систем",
+      "shortname": "Основы промышленной безопасности критических систем",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9395,
+          "fullname": "Каленова Наталья Валерьевна"
+        },
+        {
+          "id": 11592,
+          "fullname": "Павлов Виталий Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10802,
+      "fullname": "Инструментарий нейронных сетей",
+      "displayname": "Инструментарий нейронных сетей",
+      "shortname": "Инструментарий нейронных сетей",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10806,
+      "fullname": "Нейронные сети",
+      "displayname": "Нейронные сети",
+      "shortname": "Нейронные сети 319",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16759,
+          "fullname": "Аверкин Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10809,
+      "fullname": "Методы моделирования",
+      "displayname": "Методы моделирования",
+      "shortname": "Методы моделирования 319",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9395,
+          "fullname": "Каленова Наталья Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12444,
+      "fullname": "Практика и научно-исследовательская работа",
+      "displayname": "Практика и научно-исследовательская работа",
+      "shortname": "Практика и НИР 319",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13479,
+          "fullname": "Коновалов Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13935,
+      "fullname": "Технологии искусственного интеллекта (поток 1) Фомичев",
+      "displayname": "Технологии искусственного интеллекта (поток 1) Фомичев",
+      "shortname": "Технологии ИИ-1 Фомичев",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16767,
+          "fullname": "Фомичев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13936,
+      "fullname": "Технологии искусственного интеллекта (поток 2) Фомичев",
+      "displayname": "Технологии искусственного интеллекта (поток 2) Фомичев",
+      "shortname": "Технологии ИИ-2 Фомичев",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16767,
+          "fullname": "Фомичев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15177,
+      "fullname": "Интеллектуальные системы (Фомичев, дистант1)",
+      "displayname": "Интеллектуальные системы (Фомичев, дистант1)",
+      "shortname": "Интеллектуальные системы 319 Фомичев Д1",
+      "categoryid": 502,
+      "categoryname": "Магистратура",
+      "sortorder": 2410001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16767,
+          "fullname": "Фомичев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

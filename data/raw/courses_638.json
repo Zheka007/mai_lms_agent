@@ -1,0 +1,31 @@
+{
+  "courses": [
+    {
+      "id": 13479,
+      "fullname": "Посещаемость 042600 ОК",
+      "displayname": "Посещаемость 042600 ОК",
+      "shortname": "Посещаемость 042600 ОК",
+      "categoryid": 638,
+      "categoryname": "ТЕСТ",
+      "sortorder": 5680001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

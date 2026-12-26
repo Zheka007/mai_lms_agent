@@ -1,0 +1,2037 @@
+{
+  "courses": [
+    {
+      "id": 4248,
+      "fullname": "Системы автоматизированного проектирования",
+      "displayname": "Системы автоматизированного проектирования",
+      "shortname": "САПР_203",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "CAD2.png",
+          "filepath": "/",
+          "filesize": 433573,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/170842/course/overviewfiles/CAD2.png",
+          "timemodified": 1613137946,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 15029,
+          "fullname": "Широков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5470,
+      "fullname": "Двигательные установки и энергосистемы",
+      "displayname": "Двигательные установки и энергосистемы",
+      "shortname": "Двигательные установки и энергосистемы",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14856,
+          "fullname": "Дмитриев Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5474,
+      "fullname": "Динамика и прочность М2В-402Б-18 и М2О-307Б-19",
+      "displayname": "Динамика и прочность М2В-402Б-18 и М2О-307Б-19",
+      "shortname": "Динамика и прочность",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15012,
+          "fullname": "Ермилов Юрий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5475,
+      "fullname": "Динамика и прочность ВРД",
+      "displayname": "Динамика и прочность ВРД",
+      "shortname": "Динамика и прочность ВРД",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57147,
+          "fullname": "Архипов Александр Николаевич"
+        },
+        {
+          "id": 15018,
+          "fullname": "Леонтьев Михаил Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5476,
+      "fullname": "Динамика и прочность ДЛА",
+      "displayname": "Динамика и прочность ДЛА",
+      "shortname": "ДиП  ДЛА",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280006,
+      "summary": "<p>Уметь\nрассчитывать и экспериментально оценивать напряженно-дефоррмированное и\nвибрационное состояние узлов и деталей авиационнеых двигателей и энергетических\nустановок<br /></p><p>Владеть\nобщими принципами и методами проектирования авиационных двигателей и\nэнергетических установок<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5477,
+      "fullname": "Динамика и прочность ЖРД",
+      "displayname": "Динамика и прочность ЖРД",
+      "shortname": "Динамика и прочность ЖРД",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 15029,
+          "fullname": "Широков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5478,
+      "fullname": "Динамика и прочность силовых установок ЛА",
+      "displayname": "Динамика и прочность силовых установок ЛА",
+      "shortname": "Динамика и прочность силовых установок ЛА",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15012,
+          "fullname": "Ермилов Юрий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5479,
+      "fullname": "Доводка и модернизация ВРД",
+      "displayname": "Доводка и модернизация ВРД",
+      "shortname": "Доводка и модернизация ВРД",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50723,
+          "fullname": "Стародумов Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5480,
+      "fullname": "Колебания узлов и деталей ДЛА",
+      "displayname": "Колебания узлов и деталей ДЛА",
+      "shortname": "Колебания узлов и деталей ДЛА",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15016,
+          "fullname": "Иванов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5481,
+      "fullname": "Компьютерное проектирование узлов и деталей ВРД",
+      "displayname": "Компьютерное проектирование узлов и деталей ВРД",
+      "shortname": "Компьютерное проектирование узлов и деталей ВРД",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 50723,
+          "fullname": "Стародумов Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5482,
+      "fullname": "Конструирование агрегатов ЖРД",
+      "displayname": "Конструирование агрегатов ЖРД",
+      "shortname": "Конструирование агрегатов ЖРД",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50721,
+          "fullname": "Иванов Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5483,
+      "fullname": "Конструирование камер ЖРД",
+      "displayname": "Конструирование камер ЖРД",
+      "shortname": "Конструирование камер ЖРД",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 15029,
+          "fullname": "Широков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5485,
+      "fullname": "Конструкционная прочность ДЛА",
+      "displayname": "Конструкционная прочность ДЛА",
+      "shortname": "Конструкционная прочность ДЛА",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 61869,
+          "fullname": "Ардатов Константин Валерьевич"
+        },
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5486,
+      "fullname": "Конструкция ДЛА и энергетических установок",
+      "displayname": "Конструкция ДЛА и энергетических установок",
+      "shortname": "Конструкция ДЛА и энергетических установок",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15011,
+          "fullname": "Еремин Андрей Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5487,
+      "fullname": "Конструкция и проектирование ГТД",
+      "displayname": "Конструкция и проектирование ГТД",
+      "shortname": "Конструкция и проектирование ГТД",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5489,
+      "fullname": "Конструкция и проектирование двигателей и энергоустановок космических ЛА",
+      "displayname": "Конструкция и проектирование двигателей и энергоустановок космических ЛА",
+      "shortname": "Конструкция и проектирование двигателей и энергоустановок космических ЛА",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15011,
+          "fullname": "Еремин Андрей Георгиевич"
+        },
+        {
+          "id": 50722,
+          "fullname": "Максименко Дмитрий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5490,
+      "fullname": "Конструкция и проектирование жидкостных ракетных двигателей",
+      "displayname": "Конструкция и проектирование жидкостных ракетных двигателей",
+      "shortname": "Конструкция и проектирование жидкостных ракетных двигателей",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14856,
+          "fullname": "Дмитриев Сергей Александрович"
+        },
+        {
+          "id": 14978,
+          "fullname": "Киктев Сергей Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5491,
+      "fullname": "Конструкция и проектирование силовых установок ЛА",
+      "displayname": "Конструкция и проектирование силовых установок ЛА",
+      "shortname": "Конструкция и проектирование силовых установок ЛА",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15014,
+          "fullname": "Звонарев Сергей Львович"
+        },
+        {
+          "id": 43201,
+          "fullname": "Зубко Алексей Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5492,
+      "fullname": "Конструкция и проектирование узлов и деталей ВРД",
+      "displayname": "Конструкция и проектирование узлов и деталей ВРД",
+      "shortname": "Конструкция и проектирование узлов и деталей ВРД",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15018,
+          "fullname": "Леонтьев Михаил Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5493,
+      "fullname": "Конструкция и проектирование узлов и деталей двигателей летательных аппаратов",
+      "displayname": "Конструкция и проектирование узлов и деталей двигателей летательных аппаратов",
+      "shortname": "Конструкция и проектирование узлов и деталей двигателей летательных аппаратов",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11564,
+          "fullname": "Силуянова Марина Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5494,
+      "fullname": "Конструкция и расчеты ЭРД и ЭУ",
+      "displayname": "Конструкция и расчеты ЭРД и ЭУ",
+      "shortname": "Конструкция и расчет ЭРД",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15011,
+          "fullname": "Еремин Андрей Георгиевич"
+        },
+        {
+          "id": 50722,
+          "fullname": "Максименко Дмитрий Валерьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5496,
+      "fullname": "Модульность конструкций ВРД",
+      "displayname": "Модульность конструкций ВРД",
+      "shortname": "Модульность конструкций ВРД",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5497,
+      "fullname": "Надежность и конструкционная прочность ВРД",
+      "displayname": "Надежность и конструкционная прочность ВРД",
+      "shortname": "Надежность и конструкционная прочность ВРД",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5498,
+      "fullname": "Надежность, долговечность и контроль технического состояния ВРД",
+      "displayname": "Надежность, долговечность и контроль технического состояния ВРД",
+      "shortname": "Надежность, долговечность и контроль технического состояния ВРД",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5499,
+      "fullname": "Научный семинар по авиационным и ракетным двигателям",
+      "displayname": "Научный семинар по авиационным и ракетным двигателям",
+      "shortname": "Научный семинар по авиационным и ракетным двигателям",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15014,
+          "fullname": "Звонарев Сергей Львович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5501,
+      "fullname": "Основы конструирования ДЛА и ЭУ",
+      "displayname": "Основы конструирования ДЛА и ЭУ",
+      "shortname": "Основы конструирования двигателей летательных аппаратов",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "engineanimated.gif",
+          "filepath": "/",
+          "filesize": 64603,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/205225/course/overviewfiles/engineanimated.gif",
+          "timemodified": 1772019096,
+          "mimetype": "image/gif"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 84416,
+          "fullname": "Загородников Сергей Анатольевич"
+        },
+        {
+          "id": 11564,
+          "fullname": "Силуянова Марина Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5502,
+      "fullname": "Проектирование контрольно-испытательных стендов и установок",
+      "displayname": "Проектирование контрольно-испытательных стендов и установок",
+      "shortname": "Проектирование контрольно-испытательных стендов и установок",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9338,
+          "fullname": "Хопин Петр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5503,
+      "fullname": "Ресурсное проектирование ДЛА",
+      "displayname": "Ресурсное проектирование ДЛА",
+      "shortname": "Ресурсное проектирование ДЛА",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5504,
+      "fullname": "Системы и агрегаты силовых установок ЛА",
+      "displayname": "Системы и агрегаты силовых установок ЛА",
+      "shortname": "Системы и агрегаты силовых установок ЛА",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9338,
+          "fullname": "Хопин Петр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5505,
+      "fullname": "Схемы и компоновки ВРД",
+      "displayname": "Схемы и компоновки ВРД",
+      "shortname": "Схемы и компоновки ВРД",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 15029,
+          "fullname": "Широков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5507,
+      "fullname": "Схемы и компоновки силовых установок ЛА",
+      "displayname": "Схемы и компоновки силовых установок ЛА",
+      "shortname": "Схемы и компоновки силовых установок ЛА",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 15029,
+          "fullname": "Широков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5510,
+      "fullname": "Схемы и компоновки силовых установок ЛА",
+      "displayname": "Схемы и компоновки силовых установок ЛА",
+      "shortname": "Схемы и компоновки силовых установок ЛА_301Б",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5511,
+      "fullname": "Техническая диагностика ДЛА",
+      "displayname": "Техническая диагностика ДЛА",
+      "shortname": "Техническая диагностика ДЛА",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15014,
+          "fullname": "Звонарев Сергей Львович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5513,
+      "fullname": "Учебно-исследовательская работа студентов",
+      "displayname": "Учебно-исследовательская работа студентов",
+      "shortname": "УИРС_203",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15010,
+          "fullname": "Демидов Анатолий Семенович"
+        },
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 15029,
+          "fullname": "Широков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5514,
+      "fullname": "Конструирование турбонасосных агрегатов",
+      "displayname": "Конструирование турбонасосных агрегатов",
+      "shortname": "Конструирование турбонасосных агрегатов",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50721,
+          "fullname": "Иванов Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5515,
+      "fullname": "Конструкция и расчет ЭРД и ЭУ",
+      "displayname": "Конструкция и расчет ЭРД и ЭУ",
+      "shortname": "Конструкция и расчет ЭРД и ЭУ",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7095,
+      "fullname": "Конструкция и прочность энергоустановок ЛА",
+      "displayname": "Конструкция и прочность энергоустановок ЛА",
+      "shortname": "КиП Э ЛА",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15010,
+          "fullname": "Демидов Анатолий Семенович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7594,
+      "fullname": "Консультации по выпускным квалификационным работам",
+      "displayname": "Консультации по выпускным квалификационным работам",
+      "shortname": "ВКР_209М",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280037,
+      "summary": "Для учебной группы М2О-209М",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14856,
+          "fullname": "Дмитриев Сергей Александрович"
+        },
+        {
+          "id": 15011,
+          "fullname": "Еремин Андрей Георгиевич"
+        },
+        {
+          "id": 15014,
+          "fullname": "Звонарев Сергей Львович"
+        },
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        },
+        {
+          "id": 16283,
+          "fullname": "Хомяков Анатолий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7595,
+      "fullname": "Консультации по выпускным квалификационным работам",
+      "displayname": "Консультации по выпускным квалификационным работам",
+      "shortname": "ВКР_401Б",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280036,
+      "summary": "<p>Для учебной группы М2О-401Б</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14856,
+          "fullname": "Дмитриев Сергей Александрович"
+        },
+        {
+          "id": 15012,
+          "fullname": "Ермилов Юрий Иванович"
+        },
+        {
+          "id": 15014,
+          "fullname": "Звонарев Сергей Львович"
+        },
+        {
+          "id": 15018,
+          "fullname": "Леонтьев Михаил Константинович"
+        },
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7596,
+      "fullname": "Консультации по выпускным квалификационным работам",
+      "displayname": "Консультации по выпускным квалификационным работам",
+      "shortname": "ВКР_411Бки",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280035,
+      "summary": "<p>Для учебной группы М2О-411Бки</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14856,
+          "fullname": "Дмитриев Сергей Александрович"
+        },
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7597,
+      "fullname": "Консультации по выпускным квалификационным работам",
+      "displayname": "Консультации по выпускным квалификационным работам",
+      "shortname": "М2В-501Б",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280034,
+      "summary": "<p>Для учебной группы М2В-501Б </p><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14856,
+          "fullname": "Дмитриев Сергей Александрович"
+        },
+        {
+          "id": 15014,
+          "fullname": "Звонарев Сергей Львович"
+        },
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        },
+        {
+          "id": 50723,
+          "fullname": "Стародумов Андрей Владимирович"
+        },
+        {
+          "id": 50713,
+          "fullname": "Давыдов Аркадий Валентинович"
+        },
+        {
+          "id": 15018,
+          "fullname": "Леонтьев Михаил Константинович"
+        },
+        {
+          "id": 15029,
+          "fullname": "Широков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7923,
+      "fullname": "Государственный экзамен для аспирантов",
+      "displayname": "Государственный экзамен для аспирантов",
+      "shortname": "ГЭ_203",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15011,
+          "fullname": "Еремин Андрей Георгиевич"
+        },
+        {
+          "id": 15018,
+          "fullname": "Леонтьев Михаил Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8202,
+      "fullname": "Учебная практика",
+      "displayname": "Учебная практика",
+      "shortname": "УП-203",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14856,
+          "fullname": "Дмитриев Сергей Александрович"
+        },
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 15029,
+          "fullname": "Широков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 11713,
+      "fullname": "Вычислительные технологии инженерных расчетов",
+      "displayname": "Вычислительные технологии инженерных расчетов",
+      "shortname": "ВТИР",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15026,
+          "fullname": "Терентьев Вадим Васильевич"
+        },
+        {
+          "id": 15029,
+          "fullname": "Широков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11714,
+      "fullname": "Диплом (аспирантура)",
+      "displayname": "Диплом (аспирантура)",
+      "shortname": "Д_аспирантура",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14856,
+          "fullname": "Дмитриев Сергей Александрович"
+        },
+        {
+          "id": 15011,
+          "fullname": "Еремин Андрей Георгиевич"
+        },
+        {
+          "id": 15018,
+          "fullname": "Леонтьев Михаил Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11715,
+      "fullname": "Диплом (бакалавриат, иностранцы) выпуск - лето 2027",
+      "displayname": "Диплом (бакалавриат, иностранцы) выпуск - лето 2027",
+      "shortname": "Д_бакалавриат, иностранцы",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 61869,
+          "fullname": "Ардатов Константин Валерьевич"
+        },
+        {
+          "id": 62974,
+          "fullname": "Волощенко Антон Владимирович"
+        },
+        {
+          "id": 43170,
+          "fullname": "Гогаев Георгий Павлович"
+        },
+        {
+          "id": 14856,
+          "fullname": "Дмитриев Сергей Александрович"
+        },
+        {
+          "id": 15012,
+          "fullname": "Ермилов Юрий Иванович"
+        },
+        {
+          "id": 15014,
+          "fullname": "Звонарев Сергей Львович"
+        },
+        {
+          "id": 43201,
+          "fullname": "Зубко Алексей Игоревич"
+        },
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 11564,
+          "fullname": "Силуянова Марина Владимировна"
+        },
+        {
+          "id": 50723,
+          "fullname": "Стародумов Андрей Владимирович"
+        },
+        {
+          "id": 9338,
+          "fullname": "Хопин Петр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11716,
+      "fullname": "Диплом (магистратура) выпуск - лето 2028",
+      "displayname": "Диплом (магистратура) выпуск - лето 2028",
+      "shortname": "Д_магистратура",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15009,
+          "fullname": "Абашев Виктор Михайлович"
+        },
+        {
+          "id": 15014,
+          "fullname": "Звонарев Сергей Львович"
+        },
+        {
+          "id": 43201,
+          "fullname": "Зубко Алексей Игоревич"
+        },
+        {
+          "id": 80427,
+          "fullname": "Коломин Илья Викторович"
+        },
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 11564,
+          "fullname": "Силуянова Марина Владимировна"
+        },
+        {
+          "id": 9338,
+          "fullname": "Хопин Петр Николаевич"
+        },
+        {
+          "id": 57763,
+          "fullname": "Шахов Александр Сергеевич"
+        },
+        {
+          "id": 15029,
+          "fullname": "Широков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11717,
+      "fullname": "Конструкторско-технологическая практика (в том числе НИР)",
+      "displayname": "Конструкторско-технологическая практика (в том числе НИР)",
+      "shortname": "КТП",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 61869,
+          "fullname": "Ардатов Константин Валерьевич"
+        },
+        {
+          "id": 50723,
+          "fullname": "Стародумов Андрей Владимирович"
+        },
+        {
+          "id": 16283,
+          "fullname": "Хомяков Анатолий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11718,
+      "fullname": "Конструкционная прочность и надежность ДЛА",
+      "displayname": "Конструкционная прочность и надежность ДЛА",
+      "shortname": "КПН ДЛА",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 61869,
+          "fullname": "Ардатов Константин Валерьевич"
+        },
+        {
+          "id": 14856,
+          "fullname": "Дмитриев Сергей Александрович"
+        },
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11719,
+      "fullname": "Научно-исследовательская практика",
+      "displayname": "Научно-исследовательская практика",
+      "shortname": "НИП_аспирантура",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15011,
+          "fullname": "Еремин Андрей Георгиевич"
+        },
+        {
+          "id": 15018,
+          "fullname": "Леонтьев Михаил Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11720,
+      "fullname": "Педагогическая практика",
+      "displayname": "Педагогическая практика",
+      "shortname": "ПП_аспирантура",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15010,
+          "fullname": "Демидов Анатолий Семенович"
+        },
+        {
+          "id": 15011,
+          "fullname": "Еремин Андрей Георгиевич"
+        },
+        {
+          "id": 50721,
+          "fullname": "Иванов Андрей Владимирович"
+        },
+        {
+          "id": 15018,
+          "fullname": "Леонтьев Михаил Константинович"
+        },
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11721,
+      "fullname": "Преддипломная практика (бакалавриат)",
+      "displayname": "Преддипломная практика (бакалавриат)",
+      "shortname": "ПП_бакалавриат",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 62974,
+          "fullname": "Волощенко Антон Владимирович"
+        },
+        {
+          "id": 15014,
+          "fullname": "Звонарев Сергей Львович"
+        },
+        {
+          "id": 43201,
+          "fullname": "Зубко Алексей Игоревич"
+        },
+        {
+          "id": 15017,
+          "fullname": "Коцюбинский Сергей Вадимович"
+        },
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        },
+        {
+          "id": 50723,
+          "fullname": "Стародумов Андрей Владимирович"
+        },
+        {
+          "id": 15029,
+          "fullname": "Широков Игорь Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11722,
+      "fullname": "Преддипломная практика (магистратура)",
+      "displayname": "Преддипломная практика (магистратура)",
+      "shortname": "ПП_магистратура",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15014,
+          "fullname": "Звонарев Сергей Львович"
+        },
+        {
+          "id": 15018,
+          "fullname": "Леонтьев Михаил Константинович"
+        },
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11723,
+      "fullname": "Преддипломная практика (специалитет)",
+      "displayname": "Преддипломная практика (специалитет)",
+      "shortname": "ПП_специалитет",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15014,
+          "fullname": "Звонарев Сергей Львович"
+        },
+        {
+          "id": 15018,
+          "fullname": "Леонтьев Михаил Константинович"
+        },
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11724,
+      "fullname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации)",
+      "displayname": "Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации)",
+      "shortname": "ПНД_аспирантура",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15011,
+          "fullname": "Еремин Андрей Георгиевич"
+        },
+        {
+          "id": 15018,
+          "fullname": "Леонтьев Михаил Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11726,
+      "fullname": "Руководство аспирантами",
+      "displayname": "Руководство аспирантами",
+      "shortname": "Р_аспирантура",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15010,
+          "fullname": "Демидов Анатолий Семенович"
+        },
+        {
+          "id": 50721,
+          "fullname": "Иванов Андрей Владимирович"
+        },
+        {
+          "id": 15018,
+          "fullname": "Леонтьев Михаил Константинович"
+        },
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11727,
+      "fullname": "Схемы и компоновки ДЛА",
+      "displayname": "Схемы и компоновки ДЛА",
+      "shortname": "СК_ДЛА",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 62974,
+          "fullname": "Волощенко Антон Владимирович"
+        },
+        {
+          "id": 15016,
+          "fullname": "Иванов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11728,
+      "fullname": "\"УИРС\"",
+      "displayname": "\"УИРС\"",
+      "shortname": "УИРС",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12037,
+      "fullname": "Пересдачи",
+      "displayname": "Пересдачи",
+      "shortname": "П",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280045,
+      "summary": "<p>Пересдача по дисциплине \"Компьютерное проектирование узлов и деталей авиационных силовых установок\"</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13133,
+      "fullname": "Учебно-исследовательская практика (магистратура)",
+      "displayname": "Учебно-исследовательская практика (магистратура)",
+      "shortname": "УИП",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15014,
+          "fullname": "Звонарев Сергей Львович"
+        },
+        {
+          "id": 43201,
+          "fullname": "Зубко Алексей Игоревич"
+        },
+        {
+          "id": 15018,
+          "fullname": "Леонтьев Михаил Константинович"
+        },
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14695,
+      "fullname": "Дипломное проектирование магистратура ПИШ_2025",
+      "displayname": "Дипломное проектирование магистратура ПИШ_2025",
+      "shortname": "Диплом ПИШ",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 19215,
+          "fullname": "Иванов Илья Германович"
+        },
+        {
+          "id": 43201,
+          "fullname": "Зубко Алексей Игоревич"
+        },
+        {
+          "id": 43325,
+          "fullname": "Тулинова Екатерина Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15063,
+      "fullname": "Системы и агрегаты ГТД",
+      "displayname": "Системы и агрегаты ГТД",
+      "shortname": "Системы и агрегаты ГТД",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9338,
+          "fullname": "Хопин Петр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15086,
+      "fullname": "Диплом (магистратура) - выпуск 2027",
+      "displayname": "Диплом (магистратура) - выпуск 2027",
+      "shortname": "Диплом (магистратура)",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57147,
+          "fullname": "Архипов Александр Николаевич"
+        },
+        {
+          "id": 43170,
+          "fullname": "Гогаев Георгий Павлович"
+        },
+        {
+          "id": 15014,
+          "fullname": "Звонарев Сергей Львович"
+        },
+        {
+          "id": 43201,
+          "fullname": "Зубко Алексей Игоревич"
+        },
+        {
+          "id": 75891,
+          "fullname": "Кондряков Артур Дмитриевич"
+        },
+        {
+          "id": 15018,
+          "fullname": "Леонтьев Михаил Константинович"
+        },
+        {
+          "id": 15020,
+          "fullname": "Матушкин Антон Алексеевич"
+        },
+        {
+          "id": 15022,
+          "fullname": "Нестеренко Валерий Григорьевич"
+        },
+        {
+          "id": 11564,
+          "fullname": "Силуянова Марина Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15135,
+      "fullname": "Проектно-конструкторская практика_2026_М2О-410С-22, М20-401С-22",
+      "displayname": "Проектно-конструкторская практика_2026_М2О-410С-22, М20-401С-22",
+      "shortname": "Проектно-кнструкторская практика",
+      "categoryid": 515,
+      "categoryname": "Весенний семестр",
+      "sortorder": 1280051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9338,
+          "fullname": "Хопин Петр Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

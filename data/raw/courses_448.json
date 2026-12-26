@@ -1,0 +1,115 @@
+{
+  "courses": [
+    {
+      "id": 8274,
+      "fullname": "Аспирантура. Междисциплинарный экзамен.",
+      "displayname": "Аспирантура. Междисциплинарный экзамен.",
+      "shortname": "Аспирантура ВИ",
+      "categoryid": 448,
+      "categoryname": "Приемная кампания 2021-2022",
+      "sortorder": 3020003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15506,
+          "fullname": "Горелов Борис Алексеевич"
+        },
+        {
+          "id": 17323,
+          "fullname": "Зубеева Елена Валериевна"
+        },
+        {
+          "id": 15587,
+          "fullname": "Ильяхинская Галина Владимировна"
+        },
+        {
+          "id": 15447,
+          "fullname": "Новиков Сергей Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8279,
+      "fullname": "День открытых дверей Институт 5",
+      "displayname": "День открытых дверей Институт 5",
+      "shortname": "ДОД 5",
+      "categoryid": 448,
+      "categoryname": "Приемная кампания 2021-2022",
+      "sortorder": 3020002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 23477,
+          "fullname": "Андреев Сергей Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8280,
+      "fullname": "Магистратура по направлению Экономика",
+      "displayname": "Магистратура по направлению Экономика",
+      "shortname": "МагЭкВИ",
+      "categoryid": 448,
+      "categoryname": "Приемная кампания 2021-2022",
+      "sortorder": 3020001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15573,
+          "fullname": "Москвичева Наталья Валерьевна"
+        },
+        {
+          "id": 15567,
+          "fullname": "Бурдина Анна Анатольевна"
+        },
+        {
+          "id": 15506,
+          "fullname": "Горелов Борис Алексеевич"
+        },
+        {
+          "id": 15465,
+          "fullname": "Ермолаева Елена Николаевна"
+        },
+        {
+          "id": 15478,
+          "fullname": "Суркова Екатерина Валерьевна"
+        },
+        {
+          "id": 15479,
+          "fullname": "Чайка Надежда Кирилловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

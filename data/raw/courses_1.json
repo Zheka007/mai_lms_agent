@@ -1,0 +1,461 @@
+{
+  "courses": [
+    {
+      "id": 1790,
+      "fullname": "Разработка программного комплекса автоматизации учебной работы ВУЗа",
+      "displayname": "Разработка программного комплекса автоматизации учебной работы ВУЗа",
+      "shortname": "Разработчикам",
+      "categoryid": 1,
+      "categoryname": "Разделы сайта",
+      "sortorder": 10010,
+      "summary": "<p>Раздел предназначен для поддержки процесса разработки системы автоматизации образовательной деятельности ВУЗа на базе программной оболочки Moodle.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        },
+        {
+          "id": 10763,
+          "fullname": "Квашнин Владимир Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 2637,
+      "fullname": "Студентам и преподавателям МАИ",
+      "displayname": "Студентам и преподавателям МАИ",
+      "shortname": "Студентам и преподавателям",
+      "categoryid": 1,
+      "categoryname": "Разделы сайта",
+      "sortorder": 10009,
+      "summary": "<p>Информационный раздел системы для всех студентов и преподавателей МАИ. В данном разделе обсуждаются вопросы расписания занятий, связанные с обучением и организацией учебного процесса.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "person-3547740_960_720.jpg",
+          "filepath": "/",
+          "filesize": 155502,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/56460/course/overviewfiles/person-3547740_960_720.jpg",
+          "timemodified": 1567569622,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 10763,
+          "fullname": "Квашнин Владимир Михайлович"
+        },
+        {
+          "id": 17339,
+          "fullname": "Новиков Алексей Игоревич"
+        },
+        {
+          "id": 26,
+          "fullname": "Хорошко Леонид Леонидович"
+        },
+        {
+          "id": 9539,
+          "fullname": "Шевченко Михаил Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ],
+      "format": "singleactivity",
+      "showgrades": 0,
+      "newsitems": 0,
+      "startdate": 1451163600,
+      "enddate": 0,
+      "maxbytes": 5242880,
+      "showreports": 0,
+      "visible": 1,
+      "groupmode": 2,
+      "groupmodeforce": 0,
+      "defaultgroupingid": 0,
+      "enablecompletion": 0,
+      "completionnotify": 0,
+      "lang": "",
+      "theme": "",
+      "marker": 0,
+      "filters": [
+        {
+          "filter": "mediaplugin",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "mathjaxloader",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "tex",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "multilang",
+          "localstate": 0,
+          "inheritedstate": 1
+        },
+        {
+          "filter": "censor",
+          "localstate": 0,
+          "inheritedstate": 1
+        }
+      ],
+      "courseformatoptions": [
+        {
+          "name": "activitytype",
+          "value": "page"
+        }
+      ]
+    },
+    {
+      "id": 3373,
+      "fullname": "Комиссия по электронному обучению МАИ",
+      "displayname": "Комиссия по электронному обучению МАИ",
+      "shortname": "КЭО",
+      "categoryid": 1,
+      "categoryname": "Разделы сайта",
+      "sortorder": 10008,
+      "summary": "<p>В данном разделе проводятся обсуждения материалов Комиссией по электронному обучению МАИ. Размещаются и разрабатываются руководящие документы в области электронного обучения и дистанционных образовательных технологий МАИ.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "hammer-719066_960_720.jpg",
+          "filepath": "/",
+          "filesize": 118474,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/95668/course/overviewfiles/hammer-719066_960_720.jpg",
+          "timemodified": 1567569808,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 26,
+          "fullname": "Хорошко Леонид Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest"
+      ]
+    },
+    {
+      "id": 7206,
+      "fullname": "Стипендии Президента РФ и Правительства РФ для студентов и аспирантов",
+      "displayname": "Стипендии Президента РФ и Правительства РФ для студентов и аспирантов",
+      "shortname": "Стипендии",
+      "categoryid": 1,
+      "categoryname": "Разделы сайта",
+      "sortorder": 10011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56606,
+          "fullname": "Гиголо Людмила Антоновна"
+        },
+        {
+          "id": 15182,
+          "fullname": "Веремеенко Константин Константинович"
+        },
+        {
+          "id": 56452,
+          "fullname": "Гавва Любовь Михайловна"
+        },
+        {
+          "id": 50349,
+          "fullname": "Гордеева Маргарита Игоревна"
+        },
+        {
+          "id": 15772,
+          "fullname": "Заговорчев Владимир Александрович"
+        },
+        {
+          "id": 15053,
+          "fullname": "Ионов Алексей Владимирович"
+        },
+        {
+          "id": 15116,
+          "fullname": "Неретин Евгений Сергеевич"
+        },
+        {
+          "id": 15409,
+          "fullname": "Петраков Александр Михайлович"
+        },
+        {
+          "id": 15986,
+          "fullname": "Северина Наталья Сергеевна"
+        },
+        {
+          "id": 11564,
+          "fullname": "Силуянова Марина Владимировна"
+        },
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10818,
+      "fullname": "Управление поддержки и мониторинга электронного обучения",
+      "displayname": "Управление поддержки и мониторинга электронного обучения",
+      "shortname": "Управление поддержки и мониторинга электронного обучения",
+      "categoryid": 1,
+      "categoryname": "Разделы сайта",
+      "sortorder": 10007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "lms_course_image.jpg",
+          "filepath": "/",
+          "filesize": 58871,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/585034/course/overviewfiles/lms_course_image.jpg",
+          "timemodified": 1634650768,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 7646,
+          "fullname": "Викулин Максим Александрович"
+        },
+        {
+          "id": 10763,
+          "fullname": "Квашнин Владимир Михайлович"
+        },
+        {
+          "id": 17339,
+          "fullname": "Новиков Алексей Игоревич"
+        },
+        {
+          "id": 26,
+          "fullname": "Хорошко Леонид Леонидович"
+        },
+        {
+          "id": 9539,
+          "fullname": "Шевченко Михаил Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13844,
+      "fullname": "Разработка ЛК аспиранта",
+      "displayname": "Разработка ЛК аспиранта",
+      "shortname": "ЛКА",
+      "categoryid": 1,
+      "categoryname": "Разделы сайта",
+      "sortorder": 10006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "lms_course_image (1).jpg",
+          "filepath": "/",
+          "filesize": 58871,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/838270/course/overviewfiles/lms_course_image%20%281%29.jpg",
+          "timemodified": 1671524056,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self"
+      ]
+    },
+    {
+      "id": 14638,
+      "fullname": "Конструкционные неметаллические материалы",
+      "displayname": "Конструкционные неметаллические материалы",
+      "shortname": "УК70139",
+      "categoryid": 1,
+      "categoryname": "Разделы сайта",
+      "sortorder": 10005,
+      "summary": "<p>Дисциплина \"Материаловедение\": курс \"Конструкционные неметаллические материалы\" представляет собой цикл лекций, дающих общую характеристику конструкционных неметаллических материалов авиастроения, рассматриваются их состав, структура, свойства и приводятся сведения о применении органических полимеров (термопластов, смол, каучуков), а также  резиновых, лакокрасочных, клеевых и герметизирующих материалов на их основе.</p><p> </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Пример полимера.jpg",
+          "filepath": "/",
+          "filesize": 136440,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/984563/course/overviewfiles/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%20%D0%BF%D0%BE%D0%BB%D0%B8%D0%BC%D0%B5%D1%80%D0%B0.jpg",
+          "timemodified": 1712156164,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 70139,
+          "fullname": "Ремизова Надежда Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15424,
+      "fullname": "Идет процесс восстановления курса копия 2",
+      "displayname": "Идет процесс восстановления курса копия 2",
+      "shortname": "идет восстановление_2",
+      "categoryid": 1,
+      "categoryname": "Разделы сайта",
+      "sortorder": 10004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": []
+    },
+    {
+      "id": 15468,
+      "fullname": "Общая физика",
+      "displayname": "Общая физика",
+      "shortname": "УК15468",
+      "categoryid": 1,
+      "categoryname": "Разделы сайта",
+      "sortorder": 10003,
+      "summary": "<p></p>ЧАСТЬ 1<br />МЕХАНИКА. МОЛЕКУЛЯРНАЯ ФИЗИКА И\nТЕРМОДИНАМИКА<br /><br />ЧАСТЬ 2\n<br />ЭЛЕКТРИЧЕСТВО. ОПТИКА. АТОМНАЯ ФИЗИКА.\nФИЗИКА ТВЕРДОГО ТЕЛА<br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Обложка.jpg",
+          "filepath": "/",
+          "filesize": 10396,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1156032/course/overviewfiles/%D0%9E%D0%B1%D0%BB%D0%BE%D0%B6%D0%BA%D0%B0.jpg",
+          "timemodified": 1765891981,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 100008,
+          "fullname": "Вагапова Елена Вадимовна"
+        },
+        {
+          "id": 10763,
+          "fullname": "Квашнин Владимир Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15657,
+      "fullname": "ФОС Фундаментальные дисциплины",
+      "displayname": "ФОС Фундаментальные дисциплины",
+      "shortname": "ФОС_ФД",
+      "categoryid": 1,
+      "categoryname": "Разделы сайта",
+      "sortorder": 10002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 66271,
+          "fullname": "Господарик Матвей Егорович"
+        },
+        {
+          "id": 52820,
+          "fullname": "Емельяненкова Анастасия Александровна"
+        },
+        {
+          "id": 18794,
+          "fullname": "Ерикова Анастасия Михайловна"
+        },
+        {
+          "id": 15119,
+          "fullname": "Румакина Алена Владимировна"
+        },
+        {
+          "id": 46876,
+          "fullname": "Черкашина Эллина Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15782,
+      "fullname": "Информационная структура предприятия копия 1",
+      "displayname": "Информационная структура предприятия копия 1",
+      "shortname": "ИСПП К316_1",
+      "categoryid": 1,
+      "categoryname": "Разделы сайта",
+      "sortorder": 10001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

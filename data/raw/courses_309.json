@@ -1,0 +1,457 @@
+{
+  "courses": [
+    {
+      "id": 6645,
+      "fullname": "Стратегический менеджмент",
+      "displayname": "Стратегический менеджмент",
+      "shortname": "Стратегический менеджмент С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17162,
+          "fullname": "Суродейкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6677,
+      "fullname": "Основы менеджмента",
+      "displayname": "Основы менеджмента",
+      "shortname": "Основы менеджмента C17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56573,
+          "fullname": "Арефьев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6678,
+      "fullname": "Маркетинг",
+      "displayname": "Маркетинг",
+      "shortname": "Маркетинг С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56573,
+          "fullname": "Арефьев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6679,
+      "fullname": "Основы развития организационно-экономических систем",
+      "displayname": "Основы развития организационно-экономических систем",
+      "shortname": "ОРОЭС С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56573,
+          "fullname": "Арефьев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6680,
+      "fullname": "Управление изменениями",
+      "displayname": "Управление изменениями",
+      "shortname": "Управление изменениями С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56573,
+          "fullname": "Арефьев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6683,
+      "fullname": "Основы развития организационно-экономических систем (заочное)",
+      "displayname": "Основы развития организационно-экономических систем (заочное)",
+      "shortname": "ОРОЭС З С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56573,
+          "fullname": "Арефьев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6684,
+      "fullname": "Маркетинг (заочное)",
+      "displayname": "Маркетинг (заочное)",
+      "shortname": "Маркетинг З С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56573,
+          "fullname": "Арефьев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6685,
+      "fullname": "Управление изменениями (заочное)",
+      "displayname": "Управление изменениями (заочное)",
+      "shortname": "Управление изменениями З С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56573,
+          "fullname": "Арефьев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6686,
+      "fullname": "Системная оценка эффективности проектов (заочное)",
+      "displayname": "Системная оценка эффективности проектов (заочное)",
+      "shortname": "СОЭП З С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56573,
+          "fullname": "Арефьев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6688,
+      "fullname": "Технико-экономическое обоснование проектно-конструкторских и технологических решений (заочное)",
+      "displayname": "Технико-экономическое обоснование проектно-конструкторских и технологических решений (заочное)",
+      "shortname": "ТЭОПКиТР З С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56573,
+          "fullname": "Арефьев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6689,
+      "fullname": "Страхование в инновационном бизнесе (заочное)",
+      "displayname": "Страхование в инновационном бизнесе (заочное)",
+      "shortname": "СвИБ З С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56573,
+          "fullname": "Арефьев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6918,
+      "fullname": "Информационные технологии в менеджменте (заочное)",
+      "displayname": "Информационные технологии в менеджменте (заочное)",
+      "shortname": "ИТМ З С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56576,
+          "fullname": "Важенин Сергей Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6919,
+      "fullname": "Планирование на предприятии",
+      "displayname": "Планирование на предприятии",
+      "shortname": "Планирование на предприятии С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17164,
+          "fullname": "Ульянова Анастасия Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6920,
+      "fullname": "Управление человеческими ресурсами",
+      "displayname": "Управление человеческими ресурсами",
+      "shortname": "Управление человеческими ресурсами С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17164,
+          "fullname": "Ульянова Анастасия Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7066,
+      "fullname": "Системный анализ в менеджменте",
+      "displayname": "Системный анализ в менеджменте",
+      "shortname": "Системный анализ в менеджменте С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7067,
+      "fullname": "Методы принятия управленческих решений",
+      "displayname": "Методы принятия управленческих решений",
+      "shortname": "Методы принятия управленческих решений С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7293,
+      "fullname": "Основы внешнеэкономической деятельности",
+      "displayname": "Основы внешнеэкономической деятельности",
+      "shortname": "Основы внешнеэкономической деятельности С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7606,
+      "fullname": "Мониторинг проектов и программ",
+      "displayname": "Мониторинг проектов и программ",
+      "shortname": "Мониторинг проектов и программ С17",
+      "categoryid": 309,
+      "categoryname": "Кафедра С-17 «Экономика и управление авиационной промышленности»",
+      "sortorder": 5000001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56573,
+          "fullname": "Арефьев Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

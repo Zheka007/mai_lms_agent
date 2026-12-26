@@ -1,0 +1,57 @@
+{
+  "courses": [
+    {
+      "id": 969,
+      "fullname": "Предпринимательское право (2)",
+      "displayname": "Предпринимательское право (2)",
+      "shortname": "Пред.пр.(2)",
+      "categoryid": 59,
+      "categoryname": "Кафедра «Социология и гуманитарные дисциплины»",
+      "sortorder": 4830002,
+      "summary": "Дисциплина \"Предпринимательское право\" (2 з.е.):<br />\n<br />\n",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9325,
+          "fullname": "Лисовский Иван Антонович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 7990,
+      "fullname": "Идет процесс восстановления курса копия 1",
+      "displayname": "Идет процесс восстановления курса копия 1",
+      "shortname": "идет восстановление_1",
+      "categoryid": 59,
+      "categoryname": "Кафедра «Социология и гуманитарные дисциплины»",
+      "sortorder": 4830001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9325,
+          "fullname": "Лисовский Иван Антонович"
+        }
+      ],
+      "enrollmentmethods": [
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

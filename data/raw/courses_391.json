@@ -1,0 +1,769 @@
+{
+  "courses": [
+    {
+      "id": 6230,
+      "fullname": "Алгоритмические языки и программирование",
+      "displayname": "Алгоритмические языки и программирование",
+      "shortname": "АЯП_",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790032,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a><u>знаниями по архитектуре ЭВМ,\nструктурой и функциям операционной системы,  ознакомлением с основных методов\nпрограммирования и прививает практические навыки программирования.</u></p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50438,
+          "fullname": "Скиданов Сергей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6480,
+      "fullname": "Информационная поддержка жизненного цикла изделия 5",
+      "displayname": "Информационная поддержка жизненного цикла изделия 5",
+      "shortname": "ИПЖЦИ_5",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790031,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>получением теоретических знаний и\nпрактических в области информационной поддержки изделий</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50436,
+          "fullname": "Рыченков Денис Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6481,
+      "fullname": "Гидравлика",
+      "displayname": "Гидравлика",
+      "shortname": "Гидравлика_",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790030,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a><u>законами движения и равновесия\nжидкостей и способами приложения этих законов к решению задач инженерной\nпрактики.</u></p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6483,
+      "fullname": "Конструкция топливной системы самолета",
+      "displayname": "Конструкция топливной системы самолета",
+      "shortname": "Конструкция ТСС",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790029,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>знаниями основ конструкции топливных\nсистем самолетов (ТСС), анализа типовых схем и методов расчетов систем подачи\nтоплива в двигатели, перекачки топлива в расходные баки, наддува топливных\nбаков, заправки и слива топлива, рационального выбора основных параметров ТСС,\nагрегатов и элементов конструкции, массовых характеристик агрегатов, с учетом\nих влияния на взлетную массу проектируемого самолета, а так же их\nконструктивных и функциональных связей с другими системами самолета и влияния\nТСС на аэродинамические, прочностные и эксплуатационные характеристики\nразличных типов самолетов.</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50426,
+          "fullname": "Найдюк Андрей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6484,
+      "fullname": "Методы измерений и обработки экспериментальных данных",
+      "displayname": "Методы измерений и обработки экспериментальных данных",
+      "shortname": "Методы измерений и обработки ЭД",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790028,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>практическими навыками в\nиспользовании физического моделирования при создании агрегатов и оборудования,\nа также ознакомить с методами и приборами измерения различных физических\nвеличин</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50452,
+          "fullname": "Шорина Екатерина Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6485,
+      "fullname": "Моделирование инженерных задач",
+      "displayname": "Моделирование инженерных задач",
+      "shortname": "МИЗ",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790027,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>знаниями по основам использования\nЭВМ для решения задач специальности, основными методами решения практических\nзадач и существующим программным обеспечением, используемым для этих целей.</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50438,
+          "fullname": "Скиданов Сергей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6486,
+      "fullname": "Надежность систем оборудования",
+      "displayname": "Надежность систем оборудования",
+      "shortname": "Надежность систем оборудования",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790026,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>методами обеспечения и расчета\nнадежности авиационных систем при проектировании и навыки их практического\nиспользования.</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15776,
+          "fullname": "Коробовский Александр Валентинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6492,
+      "fullname": "Научный семинар по авиастроению",
+      "displayname": "Научный семинар по авиастроению",
+      "shortname": "Научный семинар по авиастроению",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790025,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>применением современных методов\nпроектирования наукоемких объектов аэрокосмической отрасли для создания\nконкурентоспособной продукции отвечающей всем требованиям мирового уровня. </p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50434,
+          "fullname": "Пугачев Юрий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6494,
+      "fullname": "Проектирование систем аварийного покидания самолета",
+      "displayname": "Проектирование систем аварийного покидания самолета",
+      "shortname": "Проектирование САП",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790024,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>назначением, устройством, принципом\nдействия и конструктивном исполнении систем аварийного покидания и их\nагрегатов, а также с методами выбора и обоснованием проектных решений.</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50450,
+          "fullname": "Швед Юрий Витальевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6496,
+      "fullname": "Проектирование систем индивидуального жизнеобеспечения",
+      "displayname": "Проектирование систем индивидуального жизнеобеспечения",
+      "shortname": "Проектирование СИЖ",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790023,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>с назначением, устройством, принципе\nдействия и конструкции систем индивидуального жизнеобеспечения (СИЖ) и их\nагрегатов, а также привить им практические навыки проектирования и испытаний\nэтих систем.</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50429,
+          "fullname": "Островская Вера Михайловна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6497,
+      "fullname": "Проектирование систем кондиционирования воздуха",
+      "displayname": "Проектирование систем кондиционирования воздуха",
+      "shortname": "Проектирование СКВ",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790022,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>приобретением знаний о назначении,\nустройстве, принципе действия и конструктивном воплощении авиационных систем\nкондиционирования воздуха и их агрегатов, а также о методах выбора и\nобоснования проектных решений.</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50404,
+          "fullname": "Гришина Лариса Андреевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6498,
+      "fullname": "Проектирование систем энергооборудования",
+      "displayname": "Проектирование систем энергооборудования",
+      "shortname": "Проектирование систем энергооборудования",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790021,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>знаниями о роли гидропривода на\nсовременном  ЛА, с методами расчета\nнагрузок, основных параметров гидропривода и его компоновки в функциональных\nсистемах, с подготовкой студентов к самостоятельной работе в области\nпроектирования гидравлических и газовых систем ЛА.</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6500,
+      "fullname": "Системы механического оборудования ЗБ",
+      "displayname": "Системы механического оборудования ЗБ",
+      "shortname": "Системы механического оборудования ЗБ",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790020,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>системи механического оборудования\nна современных ЛА, о принципах их работы, основных параметрах, характеристиках\nи методах проектирования, а также о перспективах их развития.</p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6501,
+      "fullname": "Системы оборудования самолетов",
+      "displayname": "Системы оборудования самолетов",
+      "shortname": "Системы оборудования самолетов",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6502,
+      "fullname": "Технологии и системы технической эксплуатации ВС",
+      "displayname": "Технологии и системы технической эксплуатации ВС",
+      "shortname": "Технологии и системы технической эксплуатации ВС",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790018,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>особенностями проектирования,\nобслуживания и ремонта систем воздушногото судна в условиях CALS/ технологий.</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6566,
+      "fullname": "Информационная поддержка жизненного цикла изделия В",
+      "displayname": "Информационная поддержка жизненного цикла изделия В",
+      "shortname": "ИПЖЦИ_В",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790017,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>получением теоретических знаний и\nпрактических в области информационной поддержки изделий</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6567,
+      "fullname": "Информационная поддержка жизненного цикла изделия 2",
+      "displayname": "Информационная поддержка жизненного цикла изделия 2",
+      "shortname": "ИПЖЦИ_2",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790016,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>получением теоретических знаний и\nпрактических в области информационной поддержки изделий</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6568,
+      "fullname": "Информационная поддержка жизненного цикла изделия 4",
+      "displayname": "Информационная поддержка жизненного цикла изделия 4",
+      "shortname": "ИПЖЦИ_4",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790015,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>получением теоретических знаний и\nпрактических в области информационной поддержки изделий</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6571,
+      "fullname": "Информационная поддержка жизненного цикла изделия М",
+      "displayname": "Информационная поддержка жизненного цикла изделия М",
+      "shortname": "ИПЖЦИ_М",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790014,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>получением теоретических знаний и\nпрактических в области информационной поддержки изделий</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6574,
+      "fullname": "Системы механического оборудования ЗС101",
+      "displayname": "Системы механического оборудования ЗС101",
+      "shortname": "Системы механического оборудования ЗС101",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790013,
+      "summary": "<p>Содержание дисциплины охватывает круг вопросов, связанных с: <a></a>системами механического оборудования на современных ЛА, о принципах их работы, основных параметрах, характеристиках и методах проектирования, а также о перспективах их развития.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50447,
+          "fullname": "Федоткина Татьяна Ивановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6575,
+      "fullname": "Системы механического оборудования ЗСВ",
+      "displayname": "Системы механического оборудования ЗСВ",
+      "shortname": "Системы механического оборудования ЗСВ",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790012,
+      "summary": "<p>Содержание дисциплины охватывает круг вопросов, связанных с: <a></a>системами механического оборудования на современных ЛА, о принципах их работы, основных параметрах, характеристиках и методах проектирования, а также о перспективах их развития.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6577,
+      "fullname": "Системы механического оборудования ЗС102",
+      "displayname": "Системы механического оборудования ЗС102",
+      "shortname": "Системы механического оборудования ЗС102",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790011,
+      "summary": "<p>Содержание дисциплины охватывает круг вопросов, связанных с: системами механического оборудования на современных ЛА, о принципах их работы, основных параметрах, характеристиках и методах проектирования, а также о перспективах их развития.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50430,
+          "fullname": "Петровичев Владимир Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6578,
+      "fullname": "УИРС2",
+      "displayname": "УИРС2",
+      "shortname": "УИРС2",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6579,
+      "fullname": "УИРС3",
+      "displayname": "УИРС3",
+      "shortname": "УИРС3",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6580,
+      "fullname": "УИРС4",
+      "displayname": "УИРС4",
+      "shortname": "УИРС4",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50426,
+          "fullname": "Найдюк Андрей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6581,
+      "fullname": "УИРС5",
+      "displayname": "УИРС5",
+      "shortname": "УИРС5",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6582,
+      "fullname": "История авиационной и ракетно-космической науки и техники",
+      "displayname": "История авиационной и ракетно-космической науки и техники",
+      "shortname": "История авиационной и ракетно-космической науки и техники_",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790006,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a>изучением истории развития\nавиационной и ракетно-космической технике, а так же с получение начальных\nзнаний по устройству авиационной и космической техники, специальной\nтерминологии.</p><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7349,
+      "fullname": "АЯП",
+      "displayname": "АЯП",
+      "shortname": "_АЯП",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50440,
+          "fullname": "Сорокин Константин Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7591,
+      "fullname": "Эксплуатационная технологичность и надежность ",
+      "displayname": "Эксплуатационная технологичность и надежность ",
+      "shortname": "ЭТ и надежность",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50426,
+          "fullname": "Найдюк Андрей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 12695,
+      "fullname": "Алгоритмические языки и программирование",
+      "displayname": "Алгоритмические языки и программирование",
+      "shortname": "Алгоритмические языки и программирование (2022)",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50440,
+          "fullname": "Сорокин Константин Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12704,
+      "fullname": "ВВАИРКТ 4 институт",
+      "displayname": "ВВАИРКТ 4 институт",
+      "shortname": "ВВАИРКТ 4 институт",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50440,
+          "fullname": "Сорокин Константин Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14026,
+      "fullname": "Введение в авиацию для студентов института \"Иностранные языки\"",
+      "displayname": "Введение в авиацию для студентов института \"Иностранные языки\"",
+      "shortname": "Введение в авиацию для студентов института \"Иностранные языки\"",
+      "categoryid": 391,
+      "categoryname": "Направление системы",
+      "sortorder": 790001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50440,
+          "fullname": "Сорокин Константин Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

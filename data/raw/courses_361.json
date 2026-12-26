@@ -1,0 +1,737 @@
+{
+  "courses": [
+    {
+      "id": 2035,
+      "fullname": "Управление надёжностью летательных аппаратов",
+      "displayname": "Управление надёжностью летательных аппаратов",
+      "shortname": "УН ЛА ТИЭ",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300021,
+      "summary": "<br /><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70777,
+          "fullname": "Антошина Виктория Михайловна"
+        },
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 11566,
+          "fullname": "Кириллин Андрей Викторович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 3589,
+      "fullname": "Методология науки и техники 2 семестр",
+      "displayname": "Методология науки и техники 2 семестр",
+      "shortname": "МНиТ",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16752,
+          "fullname": "Круглов Виктор Иванович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        },
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3591,
+      "fullname": "Современные проблемы авиационной науки, техники и технологии 1 семестр",
+      "displayname": "Современные проблемы авиационной науки, техники и технологии 1 семестр",
+      "shortname": "СПАНТИТ",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300019,
+      "summary": "<p></p><ul><li><span>Лекции (16 часа),</span></li><li><span>Практические занятия (24 часа),</span></li><li><span>Контроль самостоятельной работы (8 часов)</span></li></ul><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 16752,
+          "fullname": "Круглов Виктор Иванович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3592,
+      "fullname": "Управление жизненным циклом изделий авиационной техники 1,2 семестр",
+      "displayname": "Управление жизненным циклом изделий авиационной техники 1,2 семестр",
+      "shortname": "УЖЦИАТ",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 10,
+          "fullname": "Козлова Ольга Васильевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3594,
+      "fullname": "Безопасность полетов и эксплуатация авиационной техники 3 семестр",
+      "displayname": "Безопасность полетов и эксплуатация авиационной техники 3 семестр",
+      "shortname": "БПиЭАТ",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 11,
+          "fullname": "Куликов Сергей Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3595,
+      "fullname": "Менеджмент в сервисе авиационной техники 3 семестр",
+      "displayname": "Менеджмент в сервисе авиационной техники 3 семестр",
+      "shortname": "МвСАТ",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3596,
+      "fullname": "Нормативное обеспечение эксплуатации авиационной техники 1 семестр",
+      "displayname": "Нормативное обеспечение эксплуатации авиационной техники 1 семестр",
+      "shortname": "НОЭАТ",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300015,
+      "summary": "<p>Курс \"Нормативное обеспечение эксплуатации авиационной техники\" направлен на изучение студентами-магистрами основ нормативного регулирования деятельности по технической эксплуатации и послепродажному обслуживанию гражданской авиационной техники отечественных компаний, а также изучение нормативных практик зарубежных лидеров транспортной авиационной отрасли.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 11566,
+          "fullname": "Кириллин Андрей Викторович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3597,
+      "fullname": "Организация структуры и эволюция авиационных сервисов 1,2,3 семестр",
+      "displayname": "Организация структуры и эволюция авиационных сервисов 1,2,3 семестр",
+      "shortname": "ОСиЭАС",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 17177,
+          "fullname": "Смирнов Николай Яковлевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3598,
+      "fullname": "Поддержание лётной годности 2,3 семестр",
+      "displayname": "Поддержание лётной годности 2,3 семестр",
+      "shortname": "ПЛГ",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 11566,
+          "fullname": "Кириллин Андрей Викторович"
+        },
+        {
+          "id": 56407,
+          "fullname": "Кирпичев Игорь Геннадьевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3599,
+      "fullname": "Сертификация и обеспечение качества",
+      "displayname": "Сертификация и обеспечение качества",
+      "shortname": "СиОК",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 16757,
+          "fullname": "Рожков Вячеслав Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3600,
+      "fullname": "Системное моделирование транспортной логистики МТО 4 семестр",
+      "displayname": "Системное моделирование транспортной логистики МТО 4 семестр",
+      "shortname": "СМТЛ ТИЭ",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 77873,
+          "fullname": "Илюхина Светлана Сергеевна"
+        },
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3601,
+      "fullname": "LEAN-технологии в технической эксплуатации ВС",
+      "displayname": "LEAN-технологии в технической эксплуатации ВС",
+      "shortname": "ТБП",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 11566,
+          "fullname": "Кириллин Андрей Викторович"
+        },
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3603,
+      "fullname": "Системный анализ в задачах послепродажного обслуживания авиационной техники",
+      "displayname": "Системный анализ в задачах послепродажного обслуживания авиационной техники",
+      "shortname": "САвЗПОТ",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 9408,
+          "fullname": "Пилишкин Владимир Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3604,
+      "fullname": "Математическое моделирование процессов в сервисе авиационной техники 4 семестр",
+      "displayname": "Математическое моделирование процессов в сервисе авиационной техники 4 семестр",
+      "shortname": "ММПвСАТ",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        },
+        {
+          "id": 50373,
+          "fullname": "Денисов Михаил Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3606,
+      "fullname": "Инженерия знаний 3 семестр",
+      "displayname": "Инженерия знаний 3 семестр",
+      "shortname": "ИЗ",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 11,
+          "fullname": "Куликов Сергей Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3607,
+      "fullname": "Интеллектуальные системы обработки эксплуатационных данных 3 семестр",
+      "displayname": "Интеллектуальные системы обработки эксплуатационных данных 3 семестр",
+      "shortname": "ИСОЭД",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 9408,
+          "fullname": "Пилишкин Владимир Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3608,
+      "fullname": "Системы автоматизированного проектирования 4 семестр",
+      "displayname": "Системы автоматизированного проектирования 4 семестр",
+      "shortname": "САП",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        },
+        {
+          "id": 9408,
+          "fullname": "Пилишкин Владимир Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3610,
+      "fullname": "Человеко-машинные системы и технологии послепродажного обслуживания авиационной техники 3 семестр",
+      "displayname": "Человеко-машинные системы и технологии послепродажного обслуживания авиационной техники 3 семестр",
+      "shortname": "ЧМСиТПО",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        },
+        {
+          "id": 17175,
+          "fullname": "Найченко Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3611,
+      "fullname": "Научный семинар по авиастроению",
+      "displayname": "Научный семинар по авиастроению",
+      "shortname": "НС ТИЭ",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 11566,
+          "fullname": "Кириллин Андрей Викторович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5327,
+      "fullname": "Эргономика в обслуживании авиационной техники",
+      "displayname": "Эргономика в обслуживании авиационной техники",
+      "shortname": "ЭвОАТ ИЛА",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 17175,
+          "fullname": "Найченко Михаил Васильевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6586,
+      "fullname": "Особенности эксплуатации авиационной техники и авионики",
+      "displayname": "Особенности эксплуатации авиационной техники и авионики",
+      "shortname": "ОЭФТиА ТИиЭ ",
+      "categoryid": 361,
+      "categoryname": "24.04.04.М36 Программа магистратуры \"Технологии эксплуатации и послепродажного обслуживания авиационной техники\" по направлению \"Авиастроение\"",
+      "sortorder": 4300001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 16756,
+          "fullname": "Питомиц Евгений Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

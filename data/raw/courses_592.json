@@ -1,0 +1,471 @@
+{
+  "courses": [
+    {
+      "id": 5071,
+      "fullname": "Мехатронные подходы в динамике механических колебательных систем",
+      "displayname": "Мехатронные подходы в динамике механических колебательных систем",
+      "shortname": "Мехатронные подходы в динамике механических колебательных систем",
+      "categoryid": 592,
+      "categoryname": "8 институт, магистры",
+      "sortorder": 3290009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15903,
+          "fullname": "Бардин Борис Сабирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5078,
+      "fullname": "Теория устойчивости движения",
+      "displayname": "Теория устойчивости движения",
+      "shortname": "Теория устойчивости движения",
+      "categoryid": 592,
+      "categoryname": "8 институт, магистры",
+      "sortorder": 3290015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15903,
+          "fullname": "Бардин Борис Сабирович"
+        },
+        {
+          "id": 57795,
+          "fullname": "Максимов Бадма Александрович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5082,
+      "fullname": "Управление и принятие решения в мехатронных системах",
+      "displayname": "Управление и принятие решения в мехатронных системах",
+      "shortname": "Управление и принятие решения в мехатронных системах",
+      "categoryid": 592,
+      "categoryname": "8 институт, магистры",
+      "sortorder": 3290013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15903,
+          "fullname": "Бардин Борис Сабирович"
+        },
+        {
+          "id": 43147,
+          "fullname": "Беличенко Михаил Валериевич"
+        },
+        {
+          "id": 15925,
+          "fullname": "Чекин Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8916,
+      "fullname": "Компьютерное моделирование и визуализация в механике и мехатронике",
+      "displayname": "Компьютерное моделирование и визуализация в механике и мехатронике",
+      "shortname": "КМ и визуализация",
+      "categoryid": 592,
+      "categoryname": "8 институт, магистры",
+      "sortorder": 3290011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15924,
+          "fullname": "Чекина Евгения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 8917,
+      "fullname": "Технология программирования на платформе .NET и ее применение в мехатронике (2 курс)",
+      "displayname": "Технология программирования на платформе .NET и ее применение в мехатронике (2 курс)",
+      "shortname": "Чекина NET 2",
+      "categoryid": 592,
+      "categoryname": "8 институт, магистры",
+      "sortorder": 3290007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15924,
+          "fullname": "Чекина Евгения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10294,
+      "fullname": "Технология программирования на платформе .NET и ее применение в мехатронике",
+      "displayname": "Технология программирования на платформе .NET и ее применение в мехатронике",
+      "shortname": "Чекина NET Маг",
+      "categoryid": 592,
+      "categoryname": "8 институт, магистры",
+      "sortorder": 3290006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15924,
+          "fullname": "Чекина Евгения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 11024,
+      "fullname": "Устойчивость динамических систем",
+      "displayname": "Устойчивость динамических систем",
+      "shortname": "Уст ДС",
+      "categoryid": 592,
+      "categoryname": "8 институт, магистры",
+      "sortorder": 3290014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15903,
+          "fullname": "Бардин Борис Сабирович"
+        },
+        {
+          "id": 57795,
+          "fullname": "Максимов Бадма Александрович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11029,
+      "fullname": "Технологии машинного обучения",
+      "displayname": "Технологии машинного обучения",
+      "shortname": "ТМО",
+      "categoryid": 592,
+      "categoryname": "8 институт, магистры",
+      "sortorder": 3290005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15925,
+          "fullname": "Чекин Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11030,
+      "fullname": "Аналитические методы динамики мехатронных систем",
+      "displayname": "Аналитические методы динамики мехатронных систем",
+      "shortname": "АМ ДМС",
+      "categoryid": 592,
+      "categoryname": "8 институт, магистры",
+      "sortorder": 3290016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15923,
+          "fullname": "Холостова Ольга Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11031,
+      "fullname": "Виртуальные динамические модели и цифровые двойники",
+      "displayname": "Виртуальные динамические модели и цифровые двойники",
+      "shortname": "ВДМ и ЦД",
+      "categoryid": 592,
+      "categoryname": "8 институт, магистры",
+      "sortorder": 3290010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43147,
+          "fullname": "Беличенко Михаил Валериевич"
+        },
+        {
+          "id": 15911,
+          "fullname": "Косенко Иван Иванович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15924,
+          "fullname": "Чекина Евгения Алексеевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11035,
+      "fullname": "Математические модели безопасности информационных систем",
+      "displayname": "Математические модели безопасности информационных систем",
+      "shortname": "ММБ ИС",
+      "categoryid": 592,
+      "categoryname": "8 институт, магистры",
+      "sortorder": 3290012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        },
+        {
+          "id": 15920,
+          "fullname": "Синицин Игорь Николаевич"
+        },
+        {
+          "id": 43313,
+          "fullname": "Сухов Егор Аркадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11036,
+      "fullname": "Математические и компьютерные модели мехатроники",
+      "displayname": "Математические и компьютерные модели мехатроники",
+      "shortname": "МиКММ",
+      "categoryid": 592,
+      "categoryname": "8 институт, магистры",
+      "sortorder": 3290008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15903,
+          "fullname": "Бардин Борис Сабирович"
+        },
+        {
+          "id": 56414,
+          "fullname": "Рачков Алексей Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14265,
+      "fullname": "Методы компьютерного зрения и видеоаналитика движения объектов",
+      "displayname": "Методы компьютерного зрения и видеоаналитика движения объектов",
+      "shortname": "МКЗиВДО",
+      "categoryid": 592,
+      "categoryname": "8 институт, магистры",
+      "sortorder": 3290004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49290,
+          "fullname": "Доброславский Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14266,
+      "fullname": "Математическое моделирование и наилучшая параметризация инженерных задач",
+      "displayname": "Математическое моделирование и наилучшая параметризация инженерных задач",
+      "shortname": "ММиНПИЖ",
+      "categoryid": 592,
+      "categoryname": "8 институт, магистры",
+      "sortorder": 3290003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15945,
+          "fullname": "Кузнецов Евгений Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14267,
+      "fullname": "Математические основы машинного обучения",
+      "displayname": "Математические основы машинного обучения",
+      "shortname": "МОМО",
+      "categoryid": 592,
+      "categoryname": "8 институт, магистры",
+      "sortorder": 3290002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76257,
+          "fullname": "Мясниченко Олег Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14866,
+      "fullname": "Управление IT проектами",
+      "displayname": "Управление IT проектами",
+      "shortname": "Упр_ИТ_802",
+      "categoryid": 592,
+      "categoryname": "8 институт, магистры",
+      "sortorder": 3290001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

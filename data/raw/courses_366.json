@@ -1,0 +1,2129 @@
+{
+  "courses": [
+    {
+      "id": 3972,
+      "fullname": "Базы данных",
+      "displayname": "Базы данных",
+      "shortname": "БДБ21",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16526,
+          "fullname": "Тарасенко Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3973,
+      "fullname": "Теория вероятностей и математическая статистика",
+      "displayname": "Теория вероятностей и математическая статистика",
+      "shortname": "ТВиМСБ21",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16526,
+          "fullname": "Тарасенко Анна Александровна"
+        },
+        {
+          "id": 61866,
+          "fullname": "Дарибаева Нурзия Туребековна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 3974,
+      "fullname": "Технология разработки программных систем",
+      "displayname": "Технология разработки программных систем",
+      "shortname": "ТРПСБ21",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16523,
+          "fullname": "Кулепётова Надежда Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6939,
+      "fullname": "Языки и методы программирования",
+      "displayname": "Языки и методы программирования",
+      "shortname": "Языки и методы программирования Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16523,
+          "fullname": "Кулепётова Надежда Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6940,
+      "fullname": "Элементы теории функций и функционального анализа (часть1)",
+      "displayname": "Элементы теории функций и функционального анализа (часть1)",
+      "shortname": "ЭТФиФА Ч1 Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16517,
+          "fullname": "Гуржий Александр Евгеньевич"
+        },
+        {
+          "id": 61404,
+          "fullname": "Хайрадимова Виктория Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6941,
+      "fullname": "Экспертные системы",
+      "displayname": "Экспертные системы",
+      "shortname": "Экспертные системы Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16523,
+          "fullname": "Кулепётова Надежда Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6942,
+      "fullname": "Численные методы (часть 1) ",
+      "displayname": "Численные методы (часть 1) ",
+      "shortname": "Численные методы (часть 1)  Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 43006,
+          "fullname": "Баенов Нурхан Абатович"
+        },
+        {
+          "id": 16520,
+          "fullname": "Колодяжный Артем Николаевич"
+        },
+        {
+          "id": 43027,
+          "fullname": "Павлов Владислав Вадимович"
+        },
+        {
+          "id": 61403,
+          "fullname": "Соколов Вячеслав Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6943,
+      "fullname": "Численные методы",
+      "displayname": "Численные методы",
+      "shortname": "Численные методы Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 43006,
+          "fullname": "Баенов Нурхан Абатович"
+        },
+        {
+          "id": 16517,
+          "fullname": "Гуржий Александр Евгеньевич"
+        },
+        {
+          "id": 16521,
+          "fullname": "Кондратьева Елена Ивановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6944,
+      "fullname": "Уравнения в частных производных (часть 1)",
+      "displayname": "Уравнения в частных производных (часть 1)",
+      "shortname": "Уравнения в частных производных (часть 1) Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 43006,
+          "fullname": "Баенов Нурхан Абатович"
+        },
+        {
+          "id": 61866,
+          "fullname": "Дарибаева Нурзия Туребековна"
+        },
+        {
+          "id": 16526,
+          "fullname": "Тарасенко Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6945,
+      "fullname": "Теория функций комплексного переменного",
+      "displayname": "Теория функций комплексного переменного",
+      "shortname": "Теория функций комплексного переменного Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 43006,
+          "fullname": "Баенов Нурхан Абатович"
+        },
+        {
+          "id": 16517,
+          "fullname": "Гуржий Александр Евгеньевич"
+        },
+        {
+          "id": 16521,
+          "fullname": "Кондратьева Елена Ивановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6946,
+      "fullname": "Программирование на языке высокого уровня (часть 1)",
+      "displayname": "Программирование на языке высокого уровня (часть 1)",
+      "shortname": "Программирование на языке высокого уровня (часть 1) Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6947,
+      "fullname": "Программирование на с/с++",
+      "displayname": "Программирование на с/с++",
+      "shortname": "Программирование на с/с++ Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16523,
+          "fullname": "Кулепётова Надежда Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6948,
+      "fullname": "Программирование для Интернет",
+      "displayname": "Программирование для Интернет",
+      "shortname": "Программирование для Интернет Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16526,
+          "fullname": "Тарасенко Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6949,
+      "fullname": "Программирование в 1С: Предприятие",
+      "displayname": "Программирование в 1С: Предприятие",
+      "shortname": "Программирование в 1С: Предприятие Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16525,
+          "fullname": "Савинов Юрий Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6950,
+      "fullname": "Практикум на ЭВМ",
+      "displayname": "Практикум на ЭВМ",
+      "shortname": "Практикум на ЭВМ Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16523,
+          "fullname": "Кулепётова Надежда Николаевна"
+        },
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6951,
+      "fullname": "Основы научных исследований",
+      "displayname": "Основы научных исследований",
+      "shortname": "Основы научных исследований Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6952,
+      "fullname": "Механика сплошных сред",
+      "displayname": "Механика сплошных сред",
+      "shortname": "Механика сплошных сред Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16525,
+          "fullname": "Савинов Юрий Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6953,
+      "fullname": "Математический анализ (часть 4)",
+      "displayname": "Математический анализ (часть 4)",
+      "shortname": "Математический анализ (часть 4) Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 56433,
+          "fullname": "Алтынбек Индира Алтынбек Кызы"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6954,
+      "fullname": "Математический анализ (часть 2)",
+      "displayname": "Математический анализ (часть 2)",
+      "shortname": "Математический анализ (часть 2) Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16517,
+          "fullname": "Гуржий Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6955,
+      "fullname": "Математический анализ (2 семестр)",
+      "displayname": "Математический анализ (2 семестр)",
+      "shortname": "Математический анализ (2 семестр) Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 43006,
+          "fullname": "Баенов Нурхан Абатович"
+        },
+        {
+          "id": 16517,
+          "fullname": "Гуржий Александр Евгеньевич"
+        },
+        {
+          "id": 58089,
+          "fullname": "Спандияр Сабинур Муратовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6956,
+      "fullname": "Математическая логика и теория графов (часть 2)",
+      "displayname": "Математическая логика и теория графов (часть 2)",
+      "shortname": "Математическая логика и теория графов (часть 2) Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16526,
+          "fullname": "Тарасенко Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6957,
+      "fullname": "Математическая логика и теория алгоритмов",
+      "displayname": "Математическая логика и теория алгоритмов",
+      "shortname": "Математическая логика и теория алгоритмов Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6958,
+      "fullname": "Линейная алгебра и аналитическая геометрия (часть 2)",
+      "displayname": "Линейная алгебра и аналитическая геометрия (часть 2)",
+      "shortname": "Линейная алгебра и аналитическая геометрия (часть 2) Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 43006,
+          "fullname": "Баенов Нурхан Абатович"
+        },
+        {
+          "id": 16517,
+          "fullname": "Гуржий Александр Евгеньевич"
+        },
+        {
+          "id": 43027,
+          "fullname": "Павлов Владислав Вадимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6959,
+      "fullname": "Информатика (часть 2)",
+      "displayname": "Информатика (часть 2)",
+      "shortname": "Информатика (часть 2) Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6960,
+      "fullname": "Интернет-технологии ведения бизнеса",
+      "displayname": "Интернет-технологии ведения бизнеса",
+      "shortname": "Интернет-технологии ведения бизнеса Б22",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 9535,
+      "fullname": "Основы информатики",
+      "displayname": "Основы информатики",
+      "shortname": "Основы информатики",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9536,
+      "fullname": "Информатика 24.05.03 (часть 1)",
+      "displayname": "Информатика 24.05.03 (часть 1)",
+      "shortname": "Информатика 24.05.03 (часть 1)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9537,
+      "fullname": "Информатика Восход",
+      "displayname": "Информатика Восход",
+      "shortname": "Информатика Восход",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9538,
+      "fullname": "Информационные технологии в менеджменте 38.03.02",
+      "displayname": "Информационные технологии в менеджменте 38.03.02",
+      "shortname": "Информационные технологии в менеджменте 38.03.02",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9539,
+      "fullname": "Логическое программирование 01.03.04",
+      "displayname": "Логическое программирование 01.03.04",
+      "shortname": "Логическое программирование 01.03.04",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16523,
+          "fullname": "Кулепётова Надежда Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9540,
+      "fullname": "Объектно-ориентированное программирование 01.03.04",
+      "displayname": "Объектно-ориентированное программирование 01.03.04",
+      "shortname": "Объектно-ориентированное программирование 01.03.04",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16523,
+          "fullname": "Кулепётова Надежда Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9541,
+      "fullname": "Математическая логика и теория графов (часть 1)",
+      "displayname": "Математическая логика и теория графов (часть 1)",
+      "shortname": "Математическая логика и теория графов (часть 1)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16526,
+          "fullname": "Тарасенко Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9542,
+      "fullname": "Математический анализ   01.03.04 (часть 1)",
+      "displayname": "Математический анализ   01.03.04 (часть 1)",
+      "shortname": "Математический анализ   01.03.04 (часть 1)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 56433,
+          "fullname": "Алтынбек Индира Алтынбек Кызы"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9543,
+      "fullname": "Математический анализ  01.03.04 (часть 3)",
+      "displayname": "Математический анализ  01.03.04 (часть 3)",
+      "shortname": "Математический анализ  01.03.04 (часть 3)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 56433,
+          "fullname": "Алтынбек Индира Алтынбек Кызы"
+        },
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9544,
+      "fullname": "Дифференциальные уравнения 01.03.04",
+      "displayname": "Дифференциальные уравнения 01.03.04",
+      "shortname": "Дифференциальные уравнения 01.03.04",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 56433,
+          "fullname": "Алтынбек Индира Алтынбек Кызы"
+        },
+        {
+          "id": 43033,
+          "fullname": "Набатов Нуржан Нурбулатович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9545,
+      "fullname": "Теория вероятностей и математическая статистика 01.03.04 (часть 2)",
+      "displayname": "Теория вероятностей и математическая статистика 01.03.04 (часть 2)",
+      "shortname": "Теория вероятностей и математическая статистика 01.03.04 (часть 2)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 56433,
+          "fullname": "Алтынбек Индира Алтынбек Кызы"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9546,
+      "fullname": "Уравнения в частных производных 01.03.04 (часть 2)",
+      "displayname": "Уравнения в частных производных 01.03.04 (часть 2)",
+      "shortname": "Уравнения в частных производных 01.03.04 (часть 2)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16526,
+          "fullname": "Тарасенко Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9547,
+      "fullname": "Теория вероятностей и математическая статистика 38.03.02",
+      "displayname": "Теория вероятностей и математическая статистика 38.03.02",
+      "shortname": "Теория вероятностей и математическая статистика 38.03.02",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 43006,
+          "fullname": "Баенов Нурхан Абатович"
+        },
+        {
+          "id": 61866,
+          "fullname": "Дарибаева Нурзия Туребековна"
+        },
+        {
+          "id": 61403,
+          "fullname": "Соколов Вячеслав Владимирович"
+        },
+        {
+          "id": 16526,
+          "fullname": "Тарасенко Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9548,
+      "fullname": "Линейная алгебра и аналитическая геометрия 01.03.04 (часть 1)",
+      "displayname": "Линейная алгебра и аналитическая геометрия 01.03.04 (часть 1)",
+      "shortname": "Линейная алгебра и аналитическая геометрия 01.03.04 (часть 1)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 43006,
+          "fullname": "Баенов Нурхан Абатович"
+        },
+        {
+          "id": 16517,
+          "fullname": "Гуржий Александр Евгеньевич"
+        },
+        {
+          "id": 58089,
+          "fullname": "Спандияр Сабинур Муратовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9549,
+      "fullname": "Компьютерная графика 01.03.04",
+      "displayname": "Компьютерная графика 01.03.04",
+      "shortname": "Компьютерная графика 01.03.04",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 43006,
+          "fullname": "Баенов Нурхан Абатович"
+        },
+        {
+          "id": 16517,
+          "fullname": "Гуржий Александр Евгеньевич"
+        },
+        {
+          "id": 16526,
+          "fullname": "Тарасенко Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9550,
+      "fullname": "Математический анализ (часть 1)",
+      "displayname": "Математический анализ (часть 1)",
+      "shortname": "Математический анализ (часть 1)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 43006,
+          "fullname": "Баенов Нурхан Абатович"
+        },
+        {
+          "id": 16517,
+          "fullname": "Гуржий Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9551,
+      "fullname": "Математическое моделирование",
+      "displayname": "Математическое моделирование",
+      "shortname": "Математическое моделирование",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16525,
+          "fullname": "Савинов Юрий Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9552,
+      "fullname": "Численные методы 01.03.04 (часть 2)",
+      "displayname": "Численные методы 01.03.04 (часть 2)",
+      "shortname": "Численные методы 01.03.04 (часть 2)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 43006,
+          "fullname": "Баенов Нурхан Абатович"
+        },
+        {
+          "id": 16520,
+          "fullname": "Колодяжный Артем Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9553,
+      "fullname": "Элементы теории функций и функционального анализа  (часть 2)",
+      "displayname": "Элементы теории функций и функционального анализа  (часть 2)",
+      "shortname": "Элементы теории функций и функционального анализа  (часть 2)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16517,
+          "fullname": "Гуржий Александр Евгеньевич"
+        },
+        {
+          "id": 61404,
+          "fullname": "Хайрадимова Виктория Олеговна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9606,
+      "fullname": "Программирование на языке высокого уровня 09.03.01 ОФО (часть 2)",
+      "displayname": "Программирование на языке высокого уровня 09.03.01 ОФО (часть 2)",
+      "shortname": "Программирование на языке высокого уровня 09.03.01 ОФО (часть 2)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16523,
+          "fullname": "Кулепётова Надежда Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9607,
+      "fullname": "Дифференциальные уравнения ОФО",
+      "displayname": "Дифференциальные уравнения ОФО",
+      "shortname": "Дифференциальные уравнения ОФО",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 56433,
+          "fullname": "Алтынбек Индира Алтынбек Кызы"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9608,
+      "fullname": "Теория вероятностей и математическая статистика ОФО",
+      "displayname": "Теория вероятностей и математическая статистика ОФО",
+      "shortname": "Теория вероятностей и математическая статистика ОФО",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 56433,
+          "fullname": "Алтынбек Индира Алтынбек Кызы"
+        },
+        {
+          "id": 43006,
+          "fullname": "Баенов Нурхан Абатович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9609,
+      "fullname": "Линейная алгебра и аналитическая геометрия ОФО",
+      "displayname": "Линейная алгебра и аналитическая геометрия ОФО",
+      "shortname": "Линейная алгебра и аналитическая геометрия ОФО",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 43006,
+          "fullname": "Баенов Нурхан Абатович"
+        },
+        {
+          "id": 16517,
+          "fullname": "Гуржий Александр Евгеньевич"
+        },
+        {
+          "id": 16526,
+          "fullname": "Тарасенко Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9610,
+      "fullname": "Дифференциальные уравнения ОЗФО",
+      "displayname": "Дифференциальные уравнения ОЗФО",
+      "shortname": "Дифференциальные уравнения ОЗФО",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16526,
+          "fullname": "Тарасенко Анна Александровна"
+        },
+        {
+          "id": 61866,
+          "fullname": "Дарибаева Нурзия Туребековна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9611,
+      "fullname": "Линейная алгебра и аналитическая геометрия ОЗФО",
+      "displayname": "Линейная алгебра и аналитическая геометрия ОЗФО",
+      "shortname": "Линейная алгебра и аналитическая геометрия ОЗФО",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16517,
+          "fullname": "Гуржий Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9612,
+      "fullname": "Программирование на языке высокого уровня 09.03.01 ОЗФО (часть 2)",
+      "displayname": "Программирование на языке высокого уровня 09.03.01 ОЗФО (часть 2)",
+      "shortname": "Программирование на языке высокого уровня 09.03.01 ОЗФО (часть 2)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16520,
+          "fullname": "Колодяжный Артем Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11018,
+      "fullname": "Научно-исследовательская работа (получение первичных навыков научно-исследовательской работы)",
+      "displayname": "Научно-исследовательская работа (получение первичных навыков научно-исследовательской работы)",
+      "shortname": "Научно-исследовательская работа (получение первичных навыков научно-исследовательской работы)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11019,
+      "fullname": "Преддипломная практика 01.03.04",
+      "displayname": "Преддипломная практика 01.03.04",
+      "shortname": "Преддипломная практика 01.03.04",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16523,
+          "fullname": "Кулепётова Надежда Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11021,
+      "fullname": "Учебная практика 01.03.04",
+      "displayname": "Учебная практика 01.03.04",
+      "shortname": "Учебная практика 01.03.04",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 43006,
+          "fullname": "Баенов Нурхан Абатович"
+        },
+        {
+          "id": 16517,
+          "fullname": "Гуржий Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11022,
+      "fullname": "Вычислительная практика 01.03.04",
+      "displayname": "Вычислительная практика 01.03.04",
+      "shortname": "Вычислительная практика 01.03.04",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16523,
+          "fullname": "Кулепётова Надежда Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11023,
+      "fullname": "Научно-исследовательская работа 01.03.04",
+      "displayname": "Научно-исследовательская работа 01.03.04",
+      "shortname": "Научно-исследовательская работа 01.03.04",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11025,
+      "fullname": "Ознакомительная практика 01.03.04",
+      "displayname": "Ознакомительная практика 01.03.04",
+      "shortname": "Ознакомительная практика 01.03.04",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 43006,
+          "fullname": "Баенов Нурхан Абатович"
+        },
+        {
+          "id": 16517,
+          "fullname": "Гуржий Александр Евгеньевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11026,
+      "fullname": "Итоговая гос. аттестация 01.03.04",
+      "displayname": "Итоговая гос. аттестация 01.03.04",
+      "shortname": "Итоговая гос. аттестация 01.03.04",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11027,
+      "fullname": "Проектирование информационных систем 01.03.04",
+      "displayname": "Проектирование информационных систем 01.03.04",
+      "shortname": "Проектирование информационных систем 01.03.04",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 16526,
+          "fullname": "Тарасенко Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11032,
+      "fullname": "Уравнения математической физики 24.05.03",
+      "displayname": "Уравнения математической физики 24.05.03",
+      "shortname": "Уравнения математической физики 24.05.03",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11045,
+      "fullname": "Учебная практика (Вычислительная) 38.03.02",
+      "displayname": "Учебная практика (Вычислительная) 38.03.02",
+      "shortname": "Учебная практика (Вычислительная) 38.03.02",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 61866,
+          "fullname": "Дарибаева Нурзия Туребековна"
+        },
+        {
+          "id": 16526,
+          "fullname": "Тарасенко Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11046,
+      "fullname": "Математический анализ 01.03.04 (часть 2)",
+      "displayname": "Математический анализ 01.03.04 (часть 2)",
+      "shortname": "Математический анализ 01.03.04 (часть 2)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 56433,
+          "fullname": "Алтынбек Индира Алтынбек Кызы"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11047,
+      "fullname": "Теория вероятностей и математическая статистика 01.03.04 (часть 1)",
+      "displayname": "Теория вероятностей и математическая статистика 01.03.04 (часть 1)",
+      "shortname": "Теория вероятностей и математическая статистика 01.03.04 (часть 1)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 56433,
+          "fullname": "Алтынбек Индира Алтынбек Кызы"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11048,
+      "fullname": "Теория вероятностей и математическая статистика 01.03.04 (часть 3)",
+      "displayname": "Теория вероятностей и математическая статистика 01.03.04 (часть 3)",
+      "shortname": "Теория вероятностей и математическая статистика 01.03.04 (часть 3)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 56433,
+          "fullname": "Алтынбек Индира Алтынбек Кызы"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13262,
+      "fullname": "Компьютерные технологии в науке и образовании 09.04.01",
+      "displayname": "Компьютерные технологии в науке и образовании 09.04.01",
+      "shortname": "Компьютерные технологии в науке и образовании 09.04.01",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13812,
+      "fullname": "﻿Компьютерные технологии в науке и образовании 01.03.04",
+      "displayname": "﻿Компьютерные технологии в науке и образовании 01.03.04",
+      "shortname": "﻿Компьютерные технологии в науке и образовании 01.03.04",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170013,
+      "summary": "<p>Компьютерные технологии в науке и образовании</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13813,
+      "fullname": "﻿Средства и технологии малтимедиа 01.03.04",
+      "displayname": "﻿Средства и технологии малтимедиа 01.03.04",
+      "shortname": "﻿Средства и технологии малтимедиа 01.03.04",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13814,
+      "fullname": "Программирование 09.03.01 (часть 1)",
+      "displayname": "Программирование 09.03.01 (часть 1)",
+      "shortname": "Программирование 09.03.01 (часть 1)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13950,
+      "fullname": "Методы защиты информации",
+      "displayname": "Методы защиты информации",
+      "shortname": "Методы защиты информации",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13951,
+      "fullname": "Программирование 09.03.01 (часть 2)",
+      "displayname": "Программирование 09.03.01 (часть 2)",
+      "shortname": "Программирование 09.03.01 (часть 2)",
+      "categoryid": 366,
+      "categoryname": "Кафедра Б22 «Математическое и программное обеспечение информационных систем»",
+      "sortorder": 5170042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43940,
+          "fullname": "Алтухов Александр Владимирович"
+        },
+        {
+          "id": 43006,
+          "fullname": "Баенов Нурхан Абатович"
+        },
+        {
+          "id": 16523,
+          "fullname": "Кулепётова Надежда Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

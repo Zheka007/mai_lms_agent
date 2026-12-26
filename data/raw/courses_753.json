@@ -1,0 +1,563 @@
+{
+  "courses": [
+    {
+      "id": 5441,
+      "fullname": "Радиотехнические цепи и сигналы",
+      "displayname": "Радиотехнические цепи и сигналы",
+      "shortname": "Радиотехнические цепи и сигналы(306Б, 307Б)",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5451,
+      "fullname": "Радиотехнические цепи и сигналы",
+      "displayname": "Радиотехнические цепи и сигналы",
+      "shortname": "Радиотехнические цепи и сигналы(301С-307С)",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        },
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        },
+        {
+          "id": 54254,
+          "fullname": "Гущина Оксана Александровна"
+        },
+        {
+          "id": 14843,
+          "fullname": "Кирдяшкин Владимир Владимирович"
+        },
+        {
+          "id": 15386,
+          "fullname": "Коновальцева Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6035,
+      "fullname": "Радиотехнические цепи и сигналы",
+      "displayname": "Радиотехнические цепи и сигналы",
+      "shortname": "Радиотехнические цепи и сигналы(Вечернее отделение)",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15332,
+          "fullname": "Хачикян Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 11572,
+      "fullname": "Радиотехнические цепи и сигналы (весна 2020/2021)",
+      "displayname": "Радиотехнические цепи и сигналы (весна 2020/2021)",
+      "shortname": "Радиотехнические цепи и сигналы (206б, 207б)",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 54254,
+          "fullname": "Гущина Оксана Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11830,
+      "fullname": "Радиотехнические цепи и сигналы (весна 2020/2021, вечернее отделение)",
+      "displayname": "Радиотехнические цепи и сигналы (весна 2020/2021, вечернее отделение)",
+      "shortname": "Радиотехнические цепи и сигналы (М4В-301Б, М4В-302Б)",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15332,
+          "fullname": "Хачикян Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12182,
+      "fullname": "Радиотехнические цепи и сигналы (осень 2021/2022), бакалавриат",
+      "displayname": "Радиотехнические цепи и сигналы (осень 2021/2022), бакалавриат",
+      "shortname": "РТЦиС (осень 2021/2022)бак",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12193,
+      "fullname": "Радиотехнические цепи и сигналы (осень 2021/2022), спец.",
+      "displayname": "Радиотехнические цепи и сигналы (осень 2021/2022), спец.",
+      "shortname": "РТЦиС, спец.",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        },
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12200,
+      "fullname": "Радиотехнические цепи и сигналы (осень 2021/2022), очно-заочн.",
+      "displayname": "Радиотехнические цепи и сигналы (осень 2021/2022), очно-заочн.",
+      "shortname": "РТЦиС, очно-заочн.",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15332,
+          "fullname": "Хачикян Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13039,
+      "fullname": "Радиотехнические цепи и сигналы (весна 2021/2022, бакалавриат)",
+      "displayname": "Радиотехнические цепи и сигналы (весна 2021/2022, бакалавриат)",
+      "shortname": "РТЦиС, 2021/2022, бак.",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15349,
+          "fullname": "Голованов Вадим Валентинович"
+        },
+        {
+          "id": 54254,
+          "fullname": "Гущина Оксана Александровна"
+        },
+        {
+          "id": 15332,
+          "fullname": "Хачикян Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13475,
+      "fullname": "Радиотехнические цепи и сигналы (весна 2021/2022, специалитет)",
+      "displayname": "Радиотехнические цепи и сигналы (весна 2021/2022, специалитет)",
+      "shortname": "Радиотехнические цепи и сигналы (весна 2021/2022, специалитет)",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 54254,
+          "fullname": "Гущина Оксана Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14152,
+      "fullname": "РТЦиС (2024/2025) и ОТЭЦ (2023/2024) [специалитет]",
+      "displayname": "РТЦиС (2024/2025) и ОТЭЦ (2023/2024) [специалитет]",
+      "shortname": "ОТЭЦ (2023/2024, специалитет)",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 54254,
+          "fullname": "Гущина Оксана Александровна"
+        },
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14256,
+      "fullname": "Радиотехнические цепи и сигналы (2023/2024, специалитет)",
+      "displayname": "Радиотехнические цепи и сигналы (2023/2024, специалитет)",
+      "shortname": "РТЦ и С (2023/2024, специалитет)",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 54254,
+          "fullname": "Гущина Оксана Александровна"
+        },
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14759,
+      "fullname": "Радиотехнические цепи и сигналы (2024/2025, бакалавриат, лектор Коновалюк М.А.)",
+      "displayname": "Радиотехнические цепи и сигналы (2024/2025, бакалавриат, лектор Коновалюк М.А.)",
+      "shortname": "РТЦ и С (2023/2024, бакалавриат)",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15164,
+      "fullname": "РТЦиС и ОТЭЦ 2025/2026 (лектор Шевгунов Т.Я.)",
+      "displayname": "РТЦиС и ОТЭЦ 2025/2026 (лектор Шевгунов Т.Я.)",
+      "shortname": "РТЦиС и ОТЭЦ 2025/2026 (лектор Шевгунов Т.Я.)",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15187,
+      "fullname": "Радиотехнические цепи и сигналы (2025/2026, специалитет)",
+      "displayname": "Радиотехнические цепи и сигналы (2025/2026, специалитет)",
+      "shortname": "РТЦ и С (2025/2026, специалитет)",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15512,
+      "fullname": "Радиотехнические цепи и сигналы, Баев А.Б.",
+      "displayname": "Радиотехнические цепи и сигналы, Баев А.Б.",
+      "shortname": "РТЦ и С, Баев А.Б.",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15544,
+      "fullname": "РТЦ и С - методические материалы",
+      "displayname": "РТЦ и С - методические материалы",
+      "shortname": "РТЦ и С - методические материалы",
+      "categoryid": 753,
+      "categoryname": "РТЦ и С",
+      "sortorder": 2540001,
+      "summary": "<p>Методические материалы по курсу \"Радиотехнические цепи и сигналы\" </p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15347,
+          "fullname": "Баев Андрей Борисович"
+        },
+        {
+          "id": 15350,
+          "fullname": "Горбунова Анастасия Александровна"
+        },
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        },
+        {
+          "id": 15352,
+          "fullname": "Коновалюк Максим Александрович"
+        },
+        {
+          "id": 15353,
+          "fullname": "Кузнецов Юрий Владимирович"
+        },
+        {
+          "id": 15359,
+          "fullname": "Шевгунов Тимофей Яковлевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

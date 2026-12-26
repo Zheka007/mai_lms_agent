@@ -1,0 +1,55 @@
+{
+  "courses": [
+    {
+      "id": 15755,
+      "fullname": "Управление карьерой",
+      "displayname": "Управление карьерой",
+      "shortname": "УпрКарьерой",
+      "categoryid": 799,
+      "categoryname": "Факультативы для аспирантов",
+      "sortorder": 3770002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16688,
+          "fullname": "Ткаченко Татьяна Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15756,
+      "fullname": "Психология командной работы",
+      "displayname": "Психология командной работы",
+      "shortname": "ПсихолКомРаб",
+      "categoryid": 799,
+      "categoryname": "Факультативы для аспирантов",
+      "sortorder": 3770001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

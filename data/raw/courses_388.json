@@ -1,0 +1,188 @@
+{
+  "courses": [
+    {
+      "id": 12749,
+      "fullname": "Основы экономической безопасности",
+      "displayname": "Основы экономической безопасности",
+      "shortname": "Основы ЭБ",
+      "categoryid": 388,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2760007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15574,
+          "fullname": "Николенко Татьяна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13758,
+      "fullname": "Безопасность жизнедеятельности (заочная форма)",
+      "displayname": "Безопасность жизнедеятельности (заочная форма)",
+      "shortname": "БЖД (заочная форма)",
+      "categoryid": 388,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2760006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15574,
+          "fullname": "Николенко Татьяна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14021,
+      "fullname": "Бенчмаркинг",
+      "displayname": "Бенчмаркинг",
+      "shortname": "Бенчмаркинг",
+      "categoryid": 388,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2760005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15572,
+          "fullname": "Мелик-Асланова Нармина Октай Кызы"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14694,
+      "fullname": "Финансовый менеджмент",
+      "displayname": "Финансовый менеджмент",
+      "shortname": "Фин менеджмент ",
+      "categoryid": 388,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2760004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15572,
+          "fullname": "Мелик-Асланова Нармина Октай Кызы"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15054,
+      "fullname": "Учебная практика",
+      "displayname": "Учебная практика",
+      "shortname": "Учебн. практика",
+      "categoryid": 388,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2760003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15574,
+          "fullname": "Николенко Татьяна Юрьевна"
+        },
+        {
+          "id": 15577,
+          "fullname": "Сёмина Лидия Викторовна"
+        },
+        {
+          "id": 56408,
+          "fullname": "Опрышко Юлия Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15081,
+      "fullname": "Цифровизация бизнес-процессов",
+      "displayname": "Цифровизация бизнес-процессов",
+      "shortname": "Цифровизация БП",
+      "categoryid": 388,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2760002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15567,
+          "fullname": "Бурдина Анна Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15771,
+      "fullname": "Информационная безопасность в экономике",
+      "displayname": "Информационная безопасность в экономике",
+      "shortname": "ИБ",
+      "categoryid": 388,
+      "categoryname": "Бакалавриат",
+      "sortorder": 2760001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 35286,
+          "fullname": "Нехрест-Бобкова Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

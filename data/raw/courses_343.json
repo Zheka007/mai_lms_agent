@@ -1,0 +1,450 @@
+{
+  "courses": [
+    {
+      "id": 7225,
+      "fullname": "Учебно-исследовательская работа студента  (УИРС)",
+      "displayname": "Учебно-исследовательская работа студента  (УИРС)",
+      "shortname": "УИРС 510б",
+      "categoryid": 343,
+      "categoryname": "Кафедра 510Б «Информационные технологии в экономике и менеджменте»",
+      "sortorder": 2860016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16350,
+          "fullname": "Гордеенко Анатолий Михайлович"
+        },
+        {
+          "id": 16303,
+          "fullname": "Данилов Владимир Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7226,
+      "fullname": "Информационные технологии в экономике",
+      "displayname": "Информационные технологии в экономике",
+      "shortname": "ИТвЭ 510б",
+      "categoryid": 343,
+      "categoryname": "Кафедра 510Б «Информационные технологии в экономике и менеджменте»",
+      "sortorder": 2860015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16350,
+          "fullname": "Гордеенко Анатолий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7890,
+      "fullname": "Итоговая государственная аттестация (ГИА) очн.",
+      "displayname": "Итоговая государственная аттестация (ГИА) очн.",
+      "shortname": "ИГА 510б очная",
+      "categoryid": 343,
+      "categoryname": "Кафедра 510Б «Информационные технологии в экономике и менеджменте»",
+      "sortorder": 2860014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16350,
+          "fullname": "Гордеенко Анатолий Михайлович"
+        },
+        {
+          "id": 16303,
+          "fullname": "Данилов Владимир Петрович"
+        },
+        {
+          "id": 16363,
+          "fullname": "Сивоплясова Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7891,
+      "fullname": "Итоговая государственная аттестация   (ГИА) заочн.",
+      "displayname": "Итоговая государственная аттестация   (ГИА) заочн.",
+      "shortname": "ИГА  510б заочн",
+      "categoryid": 343,
+      "categoryname": "Кафедра 510Б «Информационные технологии в экономике и менеджменте»",
+      "sortorder": 2860013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16350,
+          "fullname": "Гордеенко Анатолий Михайлович"
+        },
+        {
+          "id": 16303,
+          "fullname": "Данилов Владимир Петрович"
+        },
+        {
+          "id": 16363,
+          "fullname": "Сивоплясова Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8030,
+      "fullname": "Управление человеческими ресурсами",
+      "displayname": "Управление человеческими ресурсами",
+      "shortname": "УЧР 510б",
+      "categoryid": 343,
+      "categoryname": "Кафедра 510Б «Информационные технологии в экономике и менеджменте»",
+      "sortorder": 2860012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16350,
+          "fullname": "Гордеенко Анатолий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8066,
+      "fullname": "Управление изменениями",
+      "displayname": "Управление изменениями",
+      "shortname": "УпрИзм510б",
+      "categoryid": 343,
+      "categoryname": "Кафедра 510Б «Информационные технологии в экономике и менеджменте»",
+      "sortorder": 2860011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16350,
+          "fullname": "Гордеенко Анатолий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8068,
+      "fullname": "Организационное развитие",
+      "displayname": "Организационное развитие",
+      "shortname": "ОргРазв510б",
+      "categoryid": 343,
+      "categoryname": "Кафедра 510Б «Информационные технологии в экономике и менеджменте»",
+      "sortorder": 2860010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16350,
+          "fullname": "Гордеенко Анатолий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8069,
+      "fullname": "Организация ВЭД",
+      "displayname": "Организация ВЭД",
+      "shortname": "Организация ВЭД 510Б",
+      "categoryid": 343,
+      "categoryname": "Кафедра 510Б «Информационные технологии в экономике и менеджменте»",
+      "sortorder": 2860009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16363,
+          "fullname": "Сивоплясова Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8070,
+      "fullname": "Корпоративная социальная ответственность",
+      "displayname": "Корпоративная социальная ответственность",
+      "shortname": "КСО 510Б",
+      "categoryid": 343,
+      "categoryname": "Кафедра 510Б «Информационные технологии в экономике и менеджменте»",
+      "sortorder": 2860008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16350,
+          "fullname": "Гордеенко Анатолий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8071,
+      "fullname": "Управление затратами",
+      "displayname": "Управление затратами",
+      "shortname": "УпрЗатр510Б",
+      "categoryid": 343,
+      "categoryname": "Кафедра 510Б «Информационные технологии в экономике и менеджменте»",
+      "sortorder": 2860007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16363,
+          "fullname": "Сивоплясова Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8072,
+      "fullname": "Информационные технологии в управлении предприятием",
+      "displayname": "Информационные технологии в управлении предприятием",
+      "shortname": "ИТвУП 510Б",
+      "categoryid": 343,
+      "categoryname": "Кафедра 510Б «Информационные технологии в экономике и менеджменте»",
+      "sortorder": 2860006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16350,
+          "fullname": "Гордеенко Анатолий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8073,
+      "fullname": "Правовая защита интеллектуальной собственности",
+      "displayname": "Правовая защита интеллектуальной собственности",
+      "shortname": "ПравЗащитаИС 510Б",
+      "categoryid": 343,
+      "categoryname": "Кафедра 510Б «Информационные технологии в экономике и менеджменте»",
+      "sortorder": 2860005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16350,
+          "fullname": "Гордеенко Анатолий Михайлович"
+        },
+        {
+          "id": 16355,
+          "fullname": "Кондрахин Владимир Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8074,
+      "fullname": "Договорное право",
+      "displayname": "Договорное право",
+      "shortname": "ДогПрав 510Б",
+      "categoryid": 343,
+      "categoryname": "Кафедра 510Б «Информационные технологии в экономике и менеджменте»",
+      "sortorder": 2860004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16350,
+          "fullname": "Гордеенко Анатолий Михайлович"
+        },
+        {
+          "id": 16355,
+          "fullname": "Кондрахин Владимир Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 11568,
+      "fullname": "Инновационный менеджмент",
+      "displayname": "Инновационный менеджмент",
+      "shortname": "ИннМен 510б",
+      "categoryid": 343,
+      "categoryname": "Кафедра 510Б «Информационные технологии в экономике и менеджменте»",
+      "sortorder": 2860003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16350,
+          "fullname": "Гордеенко Анатолий Михайлович"
+        },
+        {
+          "id": 16356,
+          "fullname": "Кулагина Яна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11569,
+      "fullname": "Оперативный производственный менеджмент",
+      "displayname": "Оперативный производственный менеджмент",
+      "shortname": "ОперПроизвМен 510б",
+      "categoryid": 343,
+      "categoryname": "Кафедра 510Б «Информационные технологии в экономике и менеджменте»",
+      "sortorder": 2860002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16350,
+          "fullname": "Гордеенко Анатолий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11570,
+      "fullname": "Организация связей с общественностью",
+      "displayname": "Организация связей с общественностью",
+      "shortname": "ОСО 510б",
+      "categoryid": 343,
+      "categoryname": "Кафедра 510Б «Информационные технологии в экономике и менеджменте»",
+      "sortorder": 2860001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16363,
+          "fullname": "Сивоплясова Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

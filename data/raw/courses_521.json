@@ -1,0 +1,1503 @@
+{
+  "courses": [
+    {
+      "id": 3447,
+      "fullname": "Делопроизводство в менеджменте",
+      "displayname": "Делопроизводство в менеджменте",
+      "shortname": "Делопр.в.менедж.",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740031,
+      "summary": "<p>В курсе изучаются вопросы, связанные с принципами  построения современной системы документооборота в организации, а также  навыками грамотной работы с документами.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 41860,
+          "fullname": "Платонова Марина Петровна"
+        },
+        {
+          "id": 16688,
+          "fullname": "Ткаченко Татьяна Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "guest",
+        "self"
+      ]
+    },
+    {
+      "id": 4431,
+      "fullname": "Психология командной работы и техники работ руководителя ИТ",
+      "displayname": "Психология командной работы и техники работ руководителя ИТ",
+      "shortname": "ПКРиТРИТ",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4440,
+      "fullname": "Управление качеством",
+      "displayname": "Управление качеством",
+      "shortname": "УпрКач",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16945,
+          "fullname": "Кирюшкина Наталья Валерьевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4446,
+      "fullname": "Социология и социальные процессы",
+      "displayname": "Социология и социальные процессы",
+      "shortname": "СоцПроц",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16948,
+          "fullname": "Коломоец Елена Николаевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 15210,
+          "fullname": "Горбачев Юрий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4447,
+      "fullname": "Основы делового общения",
+      "displayname": "Основы делового общения",
+      "shortname": "ОДО",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740055,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "деловое общение.jpg",
+          "filepath": "/",
+          "filesize": 856645,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/175795/course/overviewfiles/%D0%B4%D0%B5%D0%BB%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D0%B5.jpg",
+          "timemodified": 1584693195,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16949,
+          "fullname": "Кочнева Любовь Валентиновна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4452,
+      "fullname": "Компьютерные методы обработки данных",
+      "displayname": "Компьютерные методы обработки данных",
+      "shortname": "КМОД",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 4453,
+      "fullname": "Корпоративная социальная ответственность",
+      "displayname": "Корпоративная социальная ответственность",
+      "shortname": "КорпСоцОтв",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740053,
+      "summary": "<p>Данная дисциплина является частью подготовки студентов по направлению 38.03.02 Менеджмент, охватывает круг вопросов, связанных с управлением корпоративной социальной ответственностью и нацелена на формирование компетенций в области разработки стратегии и программ социального развития организации.</p><p>Программа дисциплины включает </p><p>10 лекций (20 часов),</p><p>9 практических занятий (18 часов),</p><p>3 рубежных тестирования (6 часов самостоятельной работы),</p><p>1 контрольная работа (4 часа самостоятельной работы)</p><p>Форма промежуточного контроля - зачет</p><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16954,
+          "fullname": "Матешук Анна Александровна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4454,
+      "fullname": "Экономика и социология труда",
+      "displayname": "Экономика и социология труда",
+      "shortname": "ЭиСТ",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16954,
+          "fullname": "Матешук Анна Александровна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4455,
+      "fullname": "Управленческое консультирование",
+      "displayname": "Управленческое консультирование",
+      "shortname": "УпрКонсульт",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "управленческое консультирование.jpg",
+          "filepath": "/",
+          "filesize": 21602,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/175952/course/overviewfiles/%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5.jpg",
+          "timemodified": 1584693160,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 6107,
+      "fullname": "Преддипломная практика. Руководитель - Перкова Е.П.",
+      "displayname": "Преддипломная практика. Руководитель - Перкова Е.П.",
+      "shortname": "ПреддиплПрактПеркова",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6155,
+      "fullname": "Преддипломная практика. Руководитель - Латышева В.В.",
+      "displayname": "Преддипломная практика. Руководитель - Латышева В.В.",
+      "shortname": "ПреддиплПрактЛатышева",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7117,
+      "fullname": "Преддипломная практика. Руководитель Пономарёва Д.И.",
+      "displayname": "Преддипломная практика. Руководитель Пономарёва Д.И.",
+      "shortname": "Практика Пономарёва",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7119,
+      "fullname": "Социально-экономическое прогнозирование",
+      "displayname": "Социально-экономическое прогнозирование",
+      "shortname": "СоцЭкономПрогноз",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7123,
+      "fullname": "Педагогическая практика. Магистратура",
+      "displayname": "Педагогическая практика. Магистратура",
+      "shortname": "ПедПрактикаМаг",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16945,
+          "fullname": "Кирюшкина Наталья Валерьевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7124,
+      "fullname": "Информационные технологии в системах менеджмента",
+      "displayname": "Информационные технологии в системах менеджмента",
+      "shortname": "ИТвСистемахМен",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7201,
+      "fullname": "Преддипломная практика. Руководитель Кузьмичева А.А.",
+      "displayname": "Преддипломная практика. Руководитель Кузьмичева А.А.",
+      "shortname": "практикаКузьмичева",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16950,
+          "fullname": "Кузьмичева Алла Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7203,
+      "fullname": "Преддипломная практика. Руководитель Коломоец Е.Н.",
+      "displayname": "Преддипломная практика. Руководитель Коломоец Е.Н.",
+      "shortname": "практикаКоломоец",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16948,
+          "fullname": "Коломоец Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7268,
+      "fullname": "Преддипломная практика. Руководитель Коган Е.А.",
+      "displayname": "Преддипломная практика. Руководитель Коган Е.А.",
+      "shortname": "ПрактикаКоган",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16946,
+          "fullname": "Коган Евгения Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7269,
+      "fullname": "Преддипломная практика. Руководитель Лысакова Е.Н.",
+      "displayname": "Преддипломная практика. Руководитель Лысакова Е.Н.",
+      "shortname": "ПрактикаЛысакова",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56342,
+          "fullname": "Лысакова Елена Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7270,
+      "fullname": "Преддипломная практика. Руководитель - Матешук А.А.",
+      "displayname": "Преддипломная практика. Руководитель - Матешук А.А.",
+      "shortname": "ПрактикаМатешук",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16954,
+          "fullname": "Матешук Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7271,
+      "fullname": "Преддипломная практика. Руководитель - Полищук Н.В.",
+      "displayname": "Преддипломная практика. Руководитель - Полищук Н.В.",
+      "shortname": "ПрактикаПолищук",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16957,
+          "fullname": "Полищук Наталия Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7272,
+      "fullname": "Преддипломная практика. Руководитель - Кирюшкина Н.В.",
+      "displayname": "Преддипломная практика. Руководитель - Кирюшкина Н.В.",
+      "shortname": "ПрактикаКирюшкина",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16945,
+          "fullname": "Кирюшкина Наталья Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7280,
+      "fullname": "Преддипломная практика. Руководитель - Ткаченко Т.В.",
+      "displayname": "Преддипломная практика. Руководитель - Ткаченко Т.В.",
+      "shortname": "Практика Ткаченко",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16688,
+          "fullname": "Ткаченко Татьяна Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7315,
+      "fullname": "Преддипломная практика бакалавров 2025 г.",
+      "displayname": "Преддипломная практика бакалавров 2025 г.",
+      "shortname": "Защита4курс",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16948,
+          "fullname": "Коломоец Елена Николаевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        },
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7480,
+      "fullname": "Учебная практика 1 курс. Бакалавры. Руководитель - Коломоец Е.Н.",
+      "displayname": "Учебная практика 1 курс. Бакалавры. Руководитель - Коломоец Е.Н.",
+      "shortname": "УчПрактика1курс",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16948,
+          "fullname": "Коломоец Елена Николаевна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 9716,
+      "fullname": "Основы предприниательской деятельности",
+      "displayname": "Основы предприниательской деятельности",
+      "shortname": "ОсновыПрд-ойДеят-ти",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9808,
+      "fullname": "Инновационный менеджмент. Магистратура 1 курс. Заочники",
+      "displayname": "Инновационный менеджмент. Магистратура 1 курс. Заочники",
+      "shortname": "ИнновацМенМагЗаочники",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9810,
+      "fullname": "Социологические исследования в менеджмент. Магистратура 1 курс. Заочники",
+      "displayname": "Социологические исследования в менеджмент. Магистратура 1 курс. Заочники",
+      "shortname": "СоцИсслМаг1курс",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16946,
+          "fullname": "Коган Евгения Александровна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10441,
+      "fullname": "Социальное моделирование и многомерный анализ данных",
+      "displayname": "Социальное моделирование и многомерный анализ данных",
+      "shortname": "СоцМоделирование",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16959,
+          "fullname": "Почестнев Александр Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10442,
+      "fullname": "Управление взаимоотношениями с клиентами",
+      "displayname": "Управление взаимоотношениями с клиентами",
+      "shortname": "УпрВзаим",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10443,
+      "fullname": "Системы управления базами данных",
+      "displayname": "Системы управления базами данных",
+      "shortname": "Системы управления базами данных",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10444,
+      "fullname": "Социальные технологии. Курс для бакалавров.",
+      "displayname": "Социальные технологии. Курс для бакалавров.",
+      "shortname": "Социальные технологии.Бак",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16688,
+          "fullname": "Ткаченко Татьяна Владиславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10445,
+      "fullname": "Психология переговоров",
+      "displayname": "Психология переговоров",
+      "shortname": "Психология переговоров",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10448,
+      "fullname": "Психология управления",
+      "displayname": "Психология управления",
+      "shortname": "Психология управления",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16941,
+          "fullname": "Гриб Елена Витальевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10449,
+      "fullname": "Основы сетевых технологий. Курс для бакалавров",
+      "displayname": "Основы сетевых технологий. Курс для бакалавров",
+      "shortname": "Основы сетевых технологий. Курс для бакалавров",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10450,
+      "fullname": "Интеллектуальные системы управления",
+      "displayname": "Интеллектуальные системы управления",
+      "shortname": "Интеллектуальные системы управления",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10451,
+      "fullname": "Социальная работа",
+      "displayname": "Социальная работа",
+      "shortname": "Социальная работа",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16949,
+          "fullname": "Кочнева Любовь Валентиновна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10452,
+      "fullname": "Связи с общественностью на предприятиях высокотехнологичных отраслей промышленности",
+      "displayname": "Связи с общественностью на предприятиях высокотехнологичных отраслей промышленности",
+      "shortname": "Связи с общественностью на предприятиях ВТОП",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16958,
+          "fullname": "Пономарева Диана Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10455,
+      "fullname": "Практическая психология",
+      "displayname": "Практическая психология",
+      "shortname": "Практическая психология",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11526,
+          "fullname": "Аванесян Гана Георгиевна"
+        },
+        {
+          "id": 16961,
+          "fullname": "Стульник Татьяна Дмитриевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10456,
+      "fullname": "Финансовый менеджмент",
+      "displayname": "Финансовый менеджмент",
+      "shortname": "Финансовый менеджмент. Курс для бакалавров",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15573,
+          "fullname": "Москвичева Наталья Валерьевна"
+        },
+        {
+          "id": 15574,
+          "fullname": "Николенко Татьяна Юрьевна"
+        },
+        {
+          "id": 16957,
+          "fullname": "Полищук Наталия Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10457,
+      "fullname": "Информационное право",
+      "displayname": "Информационное право",
+      "shortname": "Информационное право. Курс для магистров",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10459,
+      "fullname": "Инвестирование проектов",
+      "displayname": "Инвестирование проектов",
+      "shortname": "Инвестирование проектов",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16945,
+          "fullname": "Кирюшкина Наталья Валерьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10460,
+      "fullname": "Социальный менеджмент",
+      "displayname": "Социальный менеджмент",
+      "shortname": "Социальный менеджмент",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16954,
+          "fullname": "Матешук Анна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10462,
+      "fullname": "ИГА. Магистры кафедра 514",
+      "displayname": "ИГА. Магистры кафедра 514",
+      "shortname": "ИГА. Магистры кафедра 514",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10463,
+      "fullname": "Ознакомительная практика",
+      "displayname": "Ознакомительная практика",
+      "shortname": "Ознакомительная практика. Магистры 1 курс.",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10464,
+      "fullname": "Производственная (ознакомительная) практика. Бакалавры",
+      "displayname": "Производственная (ознакомительная) практика. Бакалавры",
+      "shortname": "Производственная (ознакомительная) практика. Бакалавры",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10465,
+      "fullname": "Организационно-управленческая практика",
+      "displayname": "Организационно-управленческая практика",
+      "shortname": "Организационно-управленческая практика. Курс для магистров",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10466,
+      "fullname": "Научно-производственная практика",
+      "displayname": "Научно-производственная практика",
+      "shortname": "Научно-производственная практика. Курс для магистров",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10467,
+      "fullname": "Рекламный менеджмент",
+      "displayname": "Рекламный менеджмент",
+      "shortname": "Рекламный менеджмент",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11238,
+      "fullname": "Тест курс для Маховой К.Б.",
+      "displayname": "Тест курс для Маховой К.Б.",
+      "shortname": "ТестМахова",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        },
+        {
+          "id": 63482,
+          "fullname": "Махова Ксения Борисовна"
+        },
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12321,
+      "fullname": "Инженерная психология",
+      "displayname": "Инженерная психология",
+      "shortname": "Инженерная спсихология",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12322,
+      "fullname": "Психология воздействия",
+      "displayname": "Психология воздействия",
+      "shortname": "Психология воздействия",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12323,
+      "fullname": "Инновационный менеджмент",
+      "displayname": "Инновационный менеджмент",
+      "shortname": "Инновац-ый",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14780,
+      "fullname": "Основы менеджмента Перкова Е.П.",
+      "displayname": "Основы менеджмента Перкова Е.П.",
+      "shortname": "ОснМенПеркова",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16956,
+          "fullname": "Перкова Екатерина Петровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14793,
+      "fullname": "Сквэр-данс - средство гармоничного развития личности",
+      "displayname": "Сквэр-данс - средство гармоничного развития личности",
+      "shortname": "Сквэр-данс",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64142,
+          "fullname": "Конеева Елена Владимировна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14794,
+      "fullname": "Командообразование в корпоративном спорте",
+      "displayname": "Командообразование в корпоративном спорте",
+      "shortname": "Командообразование в корпоративном спорте",
+      "categoryid": 521,
+      "categoryname": "Архив",
+      "sortorder": 3740001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64142,
+          "fullname": "Конеева Елена Владимировна"
+        },
+        {
+          "id": 16951,
+          "fullname": "Латышева Валентина Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

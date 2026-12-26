@@ -1,0 +1,5384 @@
+{
+  "courses": [
+    {
+      "id": 4201,
+      "fullname": "Надежность ракетно-космической техники",
+      "displayname": "Надежность ракетно-космической техники",
+      "shortname": "Надежность РКТ",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050176,
+      "summary": "Курс представлен в тестовом режиме и позволяет пройти определенные занятия по оценке надежности ракетно-космических систем, включая основные понятия, резервирование, нормирование, готовность.",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "reliability.jpg",
+          "filepath": "/",
+          "filesize": 74223,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/155762/course/overviewfiles/reliability.jpg",
+          "timemodified": 1579133559,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 37678,
+          "fullname": "Нуруллаев Эльмар Джаннаталиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5849,
+      "fullname": "Управление эффективностью и качеством продукции",
+      "displayname": "Управление эффективностью и качеством продукции",
+      "shortname": "Управление эффективностью и качеством продукции 610",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050175,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15618,
+          "fullname": "Кулик Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5850,
+      "fullname": "Управление производственными потоками",
+      "displayname": "Управление производственными потоками",
+      "shortname": "Управление производственными потоками 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050174,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "upp.jpg",
+          "filepath": "/",
+          "filesize": 95835,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212448/course/overviewfiles/upp.jpg",
+          "timemodified": 1586633193,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15614,
+          "fullname": "Кабанов Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5851,
+      "fullname": "УИРС 4-й семестр",
+      "displayname": "УИРС 4-й семестр",
+      "shortname": "УИРС 4-й семестр 601 Береговой В.Г.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050173,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15602,
+          "fullname": "Береговой Виктор Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5852,
+      "fullname": "УИРС 6-й семестр",
+      "displayname": "УИРС 6-й семестр",
+      "shortname": "УИРС 6-й семестр 601 Береговой В.Г.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050172,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15602,
+          "fullname": "Береговой Виктор Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5853,
+      "fullname": "УИРС 10-й семестр",
+      "displayname": "УИРС 10-й семестр",
+      "shortname": "УИРС 10-й семестр 601 Береговой В.Г.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050171,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15602,
+          "fullname": "Береговой Виктор Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5854,
+      "fullname": "УИРС 8-й семестр",
+      "displayname": "УИРС 8-й семестр",
+      "shortname": "УИРС 8-й семестр 601 Береговой В.Г.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050170,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15602,
+          "fullname": "Береговой Виктор Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5855,
+      "fullname": "УИРС 8-й семестр",
+      "displayname": "УИРС 8-й семестр",
+      "shortname": "УИРС 8-й семестр 601 Ельников Р.В.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050169,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15609,
+          "fullname": "Ельников Роман Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5856,
+      "fullname": "НАДЁЖНОСТЬ ИЗДЕЛИЙ И СИСТЕМ РКТ - МАГИСТРЫ - 4 СЕМЕСТР",
+      "displayname": "НАДЁЖНОСТЬ ИЗДЕЛИЙ И СИСТЕМ РКТ - МАГИСТРЫ - 4 СЕМЕСТР",
+      "shortname": "УИРС 6-й семестр 601 Золотов А.А.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050168,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15613,
+          "fullname": "Золотов Александр Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5857,
+      "fullname": "УИРС 4-й семестр",
+      "displayname": "УИРС 4-й семестр",
+      "shortname": "УИРС 4-й семестр 601 Нуруллаев Э.Д.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050167,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5858,
+      "fullname": "УИРС 8-й семестр Охапкин А.С.",
+      "displayname": "УИРС 8-й семестр Охапкин А.С.",
+      "shortname": "УИРС 8-й семестр 601 Охапкин А.С.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050166,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15628,
+          "fullname": "Охапкин Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5859,
+      "fullname": "УИРС 10-й семестр",
+      "displayname": "УИРС 10-й семестр",
+      "shortname": "УИРС 10-й семестр 601 Салосина М.О.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050165,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5860,
+      "fullname": "УИРС 6-й семестр",
+      "displayname": "УИРС 6-й семестр",
+      "shortname": "УИРС 6-й семестр 601 Тузиков С.А.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050164,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5861,
+      "fullname": "УИРС 4-й семестр",
+      "displayname": "УИРС 4-й семестр",
+      "shortname": "УИРС 4-й семестр 601 Ушаков В.В.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050163,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15640,
+          "fullname": "Ушаков Валерий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5862,
+      "fullname": "УИРС 10-й семестр",
+      "displayname": "УИРС 10-й семестр",
+      "shortname": "УИРС 10-й семестр 601 Чумаков В.А.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050162,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5863,
+      "fullname": "УИРС 10-й семестр",
+      "displayname": "УИРС 10-й семестр",
+      "shortname": "УИРС 10-й семестр 601 Юров А.М.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050161,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15645,
+          "fullname": "Юров Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5864,
+      "fullname": "Технология производства малых космических аппаратов",
+      "displayname": "Технология производства малых космических аппаратов",
+      "shortname": "Технология производства малых космических аппаратов 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050160,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15602,
+          "fullname": "Береговой Виктор Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5865,
+      "fullname": "Технология производства летательных аппаратов",
+      "displayname": "Технология производства летательных аппаратов",
+      "shortname": "Технология производства летательных аппаратов 601 Авдюхин В.Е.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050159,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15601,
+          "fullname": "Авдюхин Владимир Егорович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5866,
+      "fullname": "Технология производства летательных аппаратов",
+      "displayname": "Технология производства летательных аппаратов",
+      "shortname": "Технология производства летательных аппаратов 601 Береговой В.Г.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050158,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15602,
+          "fullname": "Береговой Виктор Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5867,
+      "fullname": "Технология производства космических аппаратов",
+      "displayname": "Технология производства космических аппаратов",
+      "shortname": "Технология производства космических аппаратов 601 Авдюхин В.Е.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050157,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15601,
+          "fullname": "Авдюхин Владимир Егорович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5868,
+      "fullname": "Технология производства космических аппаратов (иностранцы)",
+      "displayname": "Технология производства космических аппаратов (иностранцы)",
+      "shortname": "Технология производства космических аппаратов (иностранцы) 601 Гуров Г.А.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050156,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15608,
+          "fullname": "Гуров Геннадий Акимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5869,
+      "fullname": "2 К. СПЕЦИАЛИСТЫ Технология производства космических аппаратов",
+      "displayname": "2 К. СПЕЦИАЛИСТЫ Технология производства космических аппаратов",
+      "shortname": "Технология производства космических аппаратов 601 Гуров Г.А",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050155,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15608,
+          "fullname": "Гуров Геннадий Акимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5870,
+      "fullname": "Технология производства конструкций",
+      "displayname": "Технология производства конструкций",
+      "shortname": "Технология производства конструкций 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050154,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15629,
+          "fullname": "Панасенков Валерий Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5871,
+      "fullname": "Технология конструкционных материалов",
+      "displayname": "Технология конструкционных материалов",
+      "shortname": "Технология конструкционных материалов 601 Гуров Г.А.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050153,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15608,
+          "fullname": "Гуров Геннадий Акимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5872,
+      "fullname": "Технология конструкционных материалов",
+      "displayname": "Технология конструкционных материалов",
+      "shortname": "Технология конструкционных материалов 601 Прохорова О.В.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050152,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15632,
+          "fullname": "Прохорова Ольга Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5873,
+      "fullname": "Технология конструкционных материалов",
+      "displayname": "Технология конструкционных материалов",
+      "shortname": "Технология конструкционных материалов 601 Софронов И.Н.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050151,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "tkm_logo.jpg",
+          "filepath": "/",
+          "filesize": 46507,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212619/course/overviewfiles/tkm_logo.jpg",
+          "timemodified": 1645430371,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43233,
+          "fullname": "Кургузов Алексей Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5874,
+      "fullname": "Технологическое проектирование РКТ",
+      "displayname": "Технологическое проектирование РКТ",
+      "shortname": "Технологическое проектирование РКТ 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050150,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15629,
+          "fullname": "Панасенков Валерий Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5875,
+      "fullname": "Технологические САПР",
+      "displayname": "Технологические САПР",
+      "shortname": "Технологические САПР 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050149,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15641,
+          "fullname": "Федоров Илья Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5876,
+      "fullname": "Технологические процессы в космосе",
+      "displayname": "Технологические процессы в космосе",
+      "shortname": "Технологические процессы в космосе 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050148,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15602,
+          "fullname": "Береговой Виктор Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5877,
+      "fullname": "Технико-экономический анализ проектных решений",
+      "displayname": "Технико-экономический анализ проектных решений",
+      "shortname": "Технико-экономический анализ проектных решений",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050147,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5878,
+      "fullname": "Терия движения космических аппаратов",
+      "displayname": "Терия движения космических аппаратов",
+      "shortname": "Терия движения космических аппаратов 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050146,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15617,
+          "fullname": "Константинов Михаил Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5879,
+      "fullname": "Тепловое проектирование космических аппаратов 10-й семестр",
+      "displayname": "Тепловое проектирование космических аппаратов 10-й семестр",
+      "shortname": "Тепловое проектирование космических аппаратов 10-й семестр 601 Алифанов О.М",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050145,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15600,
+          "fullname": "Алифанов Олег Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5880,
+      "fullname": "Тепловое проектирование космических аппаратов 6-й семестр",
+      "displayname": "Тепловое проектирование космических аппаратов 6-й семестр",
+      "shortname": "Тепловое проектирование космических аппаратов 6-й семестр 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050144,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15600,
+          "fullname": "Алифанов Олег Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5881,
+      "fullname": "Теория принятия решений",
+      "displayname": "Теория принятия решений",
+      "shortname": "Теория принятия решений 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050143,
+      "summary": "<p></p><p>Содержание дисциплины охватывает круг вопросов,\nсвязанных с: <a></a><u>методологической подготовкой\nстудентов и развитию у них творческих способностей, формированию навыков\nрассуждений при решении задач, применению приёмов поиска решений.</u></p>Общая\nтрудоемкость освоения дисциплины составляет <u>3</u> зачетные единицы (<u>108</u>\nчасов).  Программой дисциплины предусмотрены аудиторные занятия: лекции (<u>18</u> часов),\nпрактические (<u>32</u> часа) и выполнение курсовой работы (<u>58</u>\nчасов).<br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15633,
+          "fullname": "Ревенков Алексей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5882,
+      "fullname": "Теория движения летательных аппаратов",
+      "displayname": "Теория движения летательных аппаратов",
+      "shortname": "Теория движения летательных аппаратов 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050142,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5883,
+      "fullname": "Системный инжиниринг РКТ",
+      "displayname": "Системный инжиниринг РКТ",
+      "shortname": "Системный инжиниринг РКТ 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050141,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15629,
+          "fullname": "Панасенков Валерий Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5884,
+      "fullname": "Проектно-баллистический анализ функционирования  космических аппаратов",
+      "displayname": "Проектно-баллистический анализ функционирования  космических аппаратов",
+      "shortname": "Проектно-баллистический анализ функционирования  космических аппаратов 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050140,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50761,
+          "fullname": "Николичев Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5885,
+      "fullname": "Проектно-баллистический анализ космических систем",
+      "displayname": "Проектно-баллистический анализ космических систем",
+      "shortname": "Проектно-баллистический анализ космических систем 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050139,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50761,
+          "fullname": "Николичев Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5886,
+      "fullname": "Проектирование малых космических аппаратов и комплексов",
+      "displayname": "Проектирование малых космических аппаратов и комплексов",
+      "shortname": "Проектирование малых космических аппаратов и комплексов 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050138,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15605,
+          "fullname": "Воронцов Виктор Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5888,
+      "fullname": "Проектирование летательных аппаратов и комплексов",
+      "displayname": "Проектирование летательных аппаратов и комплексов",
+      "shortname": "Проектирование летательных аппаратов и комплексов 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050137,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5889,
+      "fullname": "Проектирование космических аппаратов и комплексов",
+      "displayname": "Проектирование космических аппаратов и комплексов",
+      "shortname": "Проектирование космических аппаратов и комплексов 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050136,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15605,
+          "fullname": "Воронцов Виктор Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5891,
+      "fullname": "Преддипломный курс",
+      "displayname": "Преддипломный курс",
+      "shortname": "Преддипломный курс 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050135,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15619,
+          "fullname": "Ламзин Владимир Алексеевич"
+        },
+        {
+          "id": 15630,
+          "fullname": "Пантюхов Александр Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5894,
+      "fullname": "Планирование эксперимента и методы обработка экспериментальных данных",
+      "displayname": "Планирование эксперимента и методы обработка экспериментальных данных",
+      "shortname": "Планирование эксперимента и методы обработка экспериментальных данных 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050134,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5895,
+      "fullname": "Основы устройства ракет и космических аппаратов 2-й семестр",
+      "displayname": "Основы устройства ракет и космических аппаратов 2-й семестр",
+      "shortname": "Основы устройства ракет и космических аппаратов 2-й семестр 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050133,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5896,
+      "fullname": "Основы устройства ракет и космических аппаратов 6-й семестр",
+      "displayname": "Основы устройства ракет и космических аппаратов 6-й семестр",
+      "shortname": "Основы устройства ракет и космических аппаратов 6-й семестр 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050132,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ouk.jpg",
+          "filepath": "/",
+          "filesize": 85428,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212749/course/overviewfiles/ouk.jpg",
+          "timemodified": 1586633085,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15614,
+          "fullname": "Кабанов Александр Александрович"
+        },
+        {
+          "id": 15624,
+          "fullname": "Моржухина Алена Вячеславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5897,
+      "fullname": "Основы устройства ракет. Охапкин А.С. ",
+      "displayname": "Основы устройства ракет. Охапкин А.С. ",
+      "shortname": "Основы устройства ракет 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050131,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "soyuz-5.jpg",
+          "filepath": "/",
+          "filesize": 62279,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212751/course/overviewfiles/soyuz-5.jpg",
+          "timemodified": 1599654721,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15628,
+          "fullname": "Охапкин Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5898,
+      "fullname": "Основы устройства космических аппаратов (бакалавриат)",
+      "displayname": "Основы устройства космических аппаратов (бакалавриат)",
+      "shortname": "Основы устройства космических аппаратов (бакалавриат) 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050130,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Orbital_stations_438347.jpg",
+          "filepath": "/",
+          "filesize": 2982737,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212770/course/overviewfiles/Orbital_stations_438347.jpg",
+          "timemodified": 1588169424,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15624,
+          "fullname": "Моржухина Алена Вячеславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5899,
+      "fullname": "Основы устройства космических аппаратов (специалитет)",
+      "displayname": "Основы устройства космических аппаратов (специалитет)",
+      "shortname": "Основы устройства космических аппаратов (специалитет) 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050129,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "soyuztma15m.jpg",
+          "filepath": "/",
+          "filesize": 3375957,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212771/course/overviewfiles/soyuztma15m.jpg",
+          "timemodified": 1588169289,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15624,
+          "fullname": "Моржухина Алена Вячеславовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5900,
+      "fullname": "Основы технологии производства ЛА",
+      "displayname": "Основы технологии производства ЛА",
+      "shortname": "Основы технологии производства ЛА 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050128,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15635,
+          "fullname": "Слесарев Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5901,
+      "fullname": "Основы технологии производства изделий РКТ",
+      "displayname": "Основы технологии производства изделий РКТ",
+      "shortname": "Основы технологии производства изделий РКТ 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050127,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15635,
+          "fullname": "Слесарев Александр Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5902,
+      "fullname": "Основы технологии производства",
+      "displayname": "Основы технологии производства",
+      "shortname": "Основы технологии производства 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050126,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15608,
+          "fullname": "Гуров Геннадий Акимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5903,
+      "fullname": "Основы теории полета",
+      "displayname": "Основы теории полета",
+      "shortname": "Основы теории полета 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050125,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15609,
+          "fullname": "Ельников Роман Викторович"
+        },
+        {
+          "id": 15617,
+          "fullname": "Константинов Михаил Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5904,
+      "fullname": "Основы производства КА",
+      "displayname": "Основы производства КА",
+      "shortname": "Основы производства КА 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050124,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15606,
+          "fullname": "Гетманов Александр Георгиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5905,
+      "fullname": "Основы проектирования летательных аппаратов 10-й семестр",
+      "displayname": "Основы проектирования летательных аппаратов 10-й семестр",
+      "shortname": "Основы проектирования летательных аппаратов 10-й семестр 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050123,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15603,
+          "fullname": "Бирюкова Мария Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5906,
+      "fullname": "Основы проектирования летательных аппаратов 8-й семестр",
+      "displayname": "Основы проектирования летательных аппаратов 8-й семестр",
+      "shortname": "Основы проектирования летательных аппаратов 8-й семестр 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050122,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5907,
+      "fullname": "Основы проектирования КА",
+      "displayname": "Основы проектирования КА",
+      "shortname": "Основы проектирования КА 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050121,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "rocket-booster-logo-template-dribbble-preview.png",
+          "filepath": "/",
+          "filesize": 28410,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212814/course/overviewfiles/rocket-booster-logo-template-dribbble-preview.png",
+          "timemodified": 1585079009,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15642,
+          "fullname": "Фирсюк Сергей Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5908,
+      "fullname": "Основы проектирования изделий РКТ",
+      "displayname": "Основы проектирования изделий РКТ",
+      "shortname": "Основы проектирования изделий РКТ 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050120,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15642,
+          "fullname": "Фирсюк Сергей Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5909,
+      "fullname": "Основы конструирования летательных аппаратов",
+      "displayname": "Основы конструирования летательных аппаратов",
+      "shortname": "Основы конструирования летательных аппаратов 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050119,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15626,
+          "fullname": "Нетелев Андрей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5910,
+      "fullname": "Основы конструирования КА",
+      "displayname": "Основы конструирования КА",
+      "shortname": "Основы конструирования КА 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050118,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15616,
+          "fullname": "Козедра Петр Андреевич"
+        },
+        {
+          "id": 15626,
+          "fullname": "Нетелев Андрей Викторович"
+        },
+        {
+          "id": 43233,
+          "fullname": "Кургузов Алексей Вячеславович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5911,
+      "fullname": "Основы конструирования изделий РКТ",
+      "displayname": "Основы конструирования изделий РКТ",
+      "shortname": "Основы конструирования изделий РКТ 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050117,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15626,
+          "fullname": "Нетелев Андрей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5912,
+      "fullname": "Основы инженерной разработки космических систем",
+      "displayname": "Основы инженерной разработки космических систем",
+      "shortname": "Основы инженерной разработки космических систем 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050116,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "oir.jpg",
+          "filepath": "/",
+          "filesize": 110510,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212819/course/overviewfiles/oir.jpg",
+          "timemodified": 1586632973,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15614,
+          "fullname": "Кабанов Александр Александрович"
+        },
+        {
+          "id": 46654,
+          "fullname": "Борисов Вадим Дмитриевич"
+        },
+        {
+          "id": 32281,
+          "fullname": "Пауков Дмитрий Игоревич"
+        }
+      ],
+      "enrollmentmethods": [
+        "self",
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5913,
+      "fullname": "Надежность изделий и систем РКТ",
+      "displayname": "Надежность изделий и систем РКТ",
+      "shortname": "Надежность изделий и систем РКТ 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050115,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5914,
+      "fullname": "Надежность и эффективность летательных аппаратов",
+      "displayname": "Надежность и эффективность летательных аппаратов",
+      "shortname": "Надежность и эффективность летательных аппаратов 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050114,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 37678,
+          "fullname": "Нуруллаев Эльмар Джаннаталиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5915,
+      "fullname": "Модели функционирования КА",
+      "displayname": "Модели функционирования КА",
+      "shortname": "Модели функционирования КА 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050113,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15625,
+          "fullname": "Ненарокомов Алексей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5916,
+      "fullname": "Метрология, стандартизация и сертификация",
+      "displayname": "Метрология, стандартизация и сертификация",
+      "shortname": "Метрология, стандартизация и сертификация 601 Балыбердин Ю.А.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050112,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14834,
+          "fullname": "Балыбердин Юрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5917,
+      "fullname": "Метрология, стандартизация и сертификация",
+      "displayname": "Метрология, стандартизация и сертификация",
+      "shortname": "Метрология, стандартизация и сертификация 601 Бронфман В.Ю.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050111,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15604,
+          "fullname": "Бронфман Владимир Юльевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5918,
+      "fullname": "Материаловедение и технология конструкционных материалов",
+      "displayname": "Материаловедение и технология конструкционных материалов",
+      "shortname": "Материаловедение и технология конструкционных материалов 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050110,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15606,
+          "fullname": "Гетманов Александр Георгиевич"
+        },
+        {
+          "id": 15632,
+          "fullname": "Прохорова Ольга Викторовна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5919,
+      "fullname": "Маркетинг ракетно-космических услуг (бакалавриат)",
+      "displayname": "Маркетинг ракетно-космических услуг (бакалавриат)",
+      "shortname": "Маркетинг ракетно-космических услуг (бакалавриат) 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050109,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "social-media-marketing-nasa.png",
+          "filepath": "/",
+          "filesize": 491306,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212852/course/overviewfiles/social-media-marketing-nasa.png",
+          "timemodified": 1585078892,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15642,
+          "fullname": "Фирсюк Сергей Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5920,
+      "fullname": "Маркетинг ракетно-космических услуг (специалитет)",
+      "displayname": "Маркетинг ракетно-космических услуг (специалитет)",
+      "shortname": "Маркетинг ракетно-космических услуг (специалитет) 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050108,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "social-media-marketing-nasa.png",
+          "filepath": "/",
+          "filesize": 491306,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212853/course/overviewfiles/social-media-marketing-nasa.png",
+          "timemodified": 1585078868,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15642,
+          "fullname": "Фирсюк Сергей Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5921,
+      "fullname": "Маркетинг ракетно-космических услуг (магистратура)",
+      "displayname": "Маркетинг ракетно-космических услуг (магистратура)",
+      "shortname": "Маркетинг ракетно-космических услуг (магистратура) 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050107,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "social-media-marketing-nasa.png",
+          "filepath": "/",
+          "filesize": 491306,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/212870/course/overviewfiles/social-media-marketing-nasa.png",
+          "timemodified": 1585078813,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15642,
+          "fullname": "Фирсюк Сергей Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5922,
+      "fullname": "Конструкция летательных аппаратов",
+      "displayname": "Конструкция летательных аппаратов",
+      "shortname": "Конструкция летательных аппаратов 601 Нетелев А.В.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050106,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15626,
+          "fullname": "Нетелев Андрей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5923,
+      "fullname": "Конструкция летательных аппаратов",
+      "displayname": "Конструкция летательных аппаратов",
+      "shortname": "Конструкция летательных аппаратов 601 Ушаков В.В.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050105,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15640,
+          "fullname": "Ушаков Валерий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5924,
+      "fullname": "Конструкция космических летательных аппаратов",
+      "displayname": "Конструкция космических летательных аппаратов",
+      "shortname": "Конструкция космических летательных аппаратов 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050104,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5925,
+      "fullname": "Конструирование малых космических аппаратов и их агрегатов",
+      "displayname": "Конструирование малых космических аппаратов и их агрегатов",
+      "shortname": "Конструирование малых космических аппаратов и их агрегатов 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050103,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15637,
+          "fullname": "Титов Дмитрий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5926,
+      "fullname": "Конструирование летательных аппаратов и их агрегатов",
+      "displayname": "Конструирование летательных аппаратов и их агрегатов",
+      "shortname": "Конструирование летательных аппаратов и их агрегатов 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050102,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15616,
+          "fullname": "Козедра Петр Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5927,
+      "fullname": "Конструирование космических аппаратов и их агрегатов",
+      "displayname": "Конструирование космических аппаратов и их агрегатов",
+      "shortname": "Конструирование космических аппаратов и их агрегатов 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050101,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15616,
+          "fullname": "Козедра Петр Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5928,
+      "fullname": "Конструирование космических аппаратов",
+      "displayname": "Конструирование космических аппаратов",
+      "shortname": "Конструирование космических аппаратов 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050100,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15626,
+          "fullname": "Нетелев Андрей Викторович"
+        },
+        {
+          "id": 37678,
+          "fullname": "Нуруллаев Эльмар Джаннаталиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5929,
+      "fullname": "Компьютерные технологии (бакалавриат)",
+      "displayname": "Компьютерные технологии (бакалавриат)",
+      "shortname": "Компьютерные технологии (бакалавриат) 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050099,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15637,
+          "fullname": "Титов Дмитрий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5930,
+      "fullname": "Компьютерные технологии (специалитет)",
+      "displayname": "Компьютерные технологии (специалитет)",
+      "shortname": "Компьютерные технологии (специалитет) 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050098,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15637,
+          "fullname": "Титов Дмитрий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5931,
+      "fullname": "Информационная поддержка производства изделий РКТ",
+      "displayname": "Информационная поддержка производства изделий РКТ",
+      "shortname": "Информационная поддержка производства изделий РКТ 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050097,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15641,
+          "fullname": "Федоров Илья Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5932,
+      "fullname": "Инновационные технологии разработки космических систем",
+      "displayname": "Инновационные технологии разработки космических систем",
+      "shortname": "Инновационные технологии разработки космических систем 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050096,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5933,
+      "fullname": "Инженерное управление жизненным циклом изделий",
+      "displayname": "Инженерное управление жизненным циклом изделий",
+      "shortname": "Инженерное управление жизненным циклом изделий 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050095,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15618,
+          "fullname": "Кулик Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5934,
+      "fullname": "Инженерная разработка космических систем",
+      "displayname": "Инженерная разработка космических систем",
+      "shortname": "Инженерная разработка космических систем 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050094,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15629,
+          "fullname": "Панасенков Валерий Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5935,
+      "fullname": "Динамика летательных аппаратов",
+      "displayname": "Динамика летательных аппаратов",
+      "shortname": "Динамика летательных аппаратов 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050093,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15610,
+          "fullname": "Ермаков Владимир Юрьевич"
+        },
+        {
+          "id": 50761,
+          "fullname": "Николичев Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5936,
+      "fullname": "Динамика КА",
+      "displayname": "Динамика КА",
+      "shortname": "Динамика КА 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050092,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15610,
+          "fullname": "Ермаков Владимир Юрьевич"
+        },
+        {
+          "id": 50761,
+          "fullname": "Николичев Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5937,
+      "fullname": "Введение в инженерную деятельность",
+      "displayname": "Введение в инженерную деятельность",
+      "shortname": "Введение в инженерную деятельность 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050091,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 5938,
+      "fullname": "Анализ и синтез космических систем",
+      "displayname": "Анализ и синтез космических систем",
+      "shortname": "Анализ и синтез космических систем 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050090,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15629,
+          "fullname": "Панасенков Валерий Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7873,
+      "fullname": "Государственная итоговая аттестация бакалавриат 2020",
+      "displayname": "Государственная итоговая аттестация бакалавриат 2020",
+      "shortname": "ГИА Б 2020 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050089,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "3750x2500_1045963_[www.ArtFile.ru].jpg",
+          "filepath": "/",
+          "filesize": 1838512,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/345702/course/overviewfiles/3750x2500_1045963_%5Bwww.ArtFile.ru%5D.jpg",
+          "timemodified": 1589454991,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15624,
+          "fullname": "Моржухина Алена Вячеславовна"
+        },
+        {
+          "id": 15600,
+          "fullname": "Алифанов Олег Михайлович"
+        },
+        {
+          "id": 15602,
+          "fullname": "Береговой Виктор Георгиевич"
+        },
+        {
+          "id": 15613,
+          "fullname": "Золотов Александр Алексеевич"
+        },
+        {
+          "id": 15625,
+          "fullname": "Ненарокомов Алексей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7880,
+      "fullname": "Государственная итоговая аттестация магистратура 2020",
+      "displayname": "Государственная итоговая аттестация магистратура 2020",
+      "shortname": "ГИА М 2020 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050088,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "s1200.jpg",
+          "filepath": "/",
+          "filesize": 135644,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/345816/course/overviewfiles/s1200.jpg",
+          "timemodified": 1589459171,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15624,
+          "fullname": "Моржухина Алена Вячеславовна"
+        },
+        {
+          "id": 15600,
+          "fullname": "Алифанов Олег Михайлович"
+        },
+        {
+          "id": 15602,
+          "fullname": "Береговой Виктор Георгиевич"
+        },
+        {
+          "id": 15613,
+          "fullname": "Золотов Александр Алексеевич"
+        },
+        {
+          "id": 15625,
+          "fullname": "Ненарокомов Алексей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7900,
+      "fullname": "Государственная итоговая аттестация аспирантура 2020 24.06.01",
+      "displayname": "Государственная итоговая аттестация аспирантура 2020 24.06.01",
+      "shortname": "ГИА А 2020 240601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050087,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15782,
+          "fullname": "Палешкин Андрей Вячеславович"
+        },
+        {
+          "id": 15600,
+          "fullname": "Алифанов Олег Михайлович"
+        },
+        {
+          "id": 15733,
+          "fullname": "Балык Владимир Митрофанович"
+        },
+        {
+          "id": 15775,
+          "fullname": "Колесников Анатолий Васильевич"
+        },
+        {
+          "id": 15700,
+          "fullname": "Морозова Татьяна Анатольевна"
+        },
+        {
+          "id": 15625,
+          "fullname": "Ненарокомов Алексей Владимирович"
+        },
+        {
+          "id": 15626,
+          "fullname": "Нетелев Андрей Викторович"
+        },
+        {
+          "id": 15654,
+          "fullname": "Парафесь Сергей Гаврилович"
+        },
+        {
+          "id": 15784,
+          "fullname": "Пичужкин Павел Викторович"
+        },
+        {
+          "id": 15675,
+          "fullname": "Русских Сергей Владимирович"
+        },
+        {
+          "id": 15708,
+          "fullname": "Старков Александр Владимирович"
+        },
+        {
+          "id": 15711,
+          "fullname": "Федоров Александр Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8089,
+      "fullname": "Аттестация аспирантов кафедры 601",
+      "displayname": "Аттестация аспирантов кафедры 601",
+      "shortname": "Аттестация аспирантов кафедры 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050086,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15626,
+          "fullname": "Нетелев Андрей Викторович"
+        },
+        {
+          "id": 15601,
+          "fullname": "Авдюхин Владимир Егорович"
+        },
+        {
+          "id": 15600,
+          "fullname": "Алифанов Олег Михайлович"
+        },
+        {
+          "id": 15602,
+          "fullname": "Береговой Виктор Георгиевич"
+        },
+        {
+          "id": 15603,
+          "fullname": "Бирюкова Мария Васильевна"
+        },
+        {
+          "id": 56602,
+          "fullname": "Викулов Алексей Геннадьевич"
+        },
+        {
+          "id": 15605,
+          "fullname": "Воронцов Виктор Александрович"
+        },
+        {
+          "id": 15606,
+          "fullname": "Гетманов Александр Георгиевич"
+        },
+        {
+          "id": 15608,
+          "fullname": "Гуров Геннадий Акимович"
+        },
+        {
+          "id": 15609,
+          "fullname": "Ельников Роман Викторович"
+        },
+        {
+          "id": 15610,
+          "fullname": "Ермаков Владимир Юрьевич"
+        },
+        {
+          "id": 15613,
+          "fullname": "Золотов Александр Алексеевич"
+        },
+        {
+          "id": 56603,
+          "fullname": "Иванюхин Алексей Викторович"
+        },
+        {
+          "id": 15614,
+          "fullname": "Кабанов Александр Александрович"
+        },
+        {
+          "id": 15616,
+          "fullname": "Козедра Петр Андреевич"
+        },
+        {
+          "id": 15618,
+          "fullname": "Кулик Юрий Павлович"
+        },
+        {
+          "id": 15619,
+          "fullname": "Ламзин Владимир Алексеевич"
+        },
+        {
+          "id": 15624,
+          "fullname": "Моржухина Алена Вячеславовна"
+        },
+        {
+          "id": 15625,
+          "fullname": "Ненарокомов Алексей Владимирович"
+        },
+        {
+          "id": 50761,
+          "fullname": "Николичев Илья Андреевич"
+        },
+        {
+          "id": 37678,
+          "fullname": "Нуруллаев Эльмар Джаннаталиевич"
+        },
+        {
+          "id": 15628,
+          "fullname": "Охапкин Александр Сергеевич"
+        },
+        {
+          "id": 15629,
+          "fullname": "Панасенков Валерий Петрович"
+        },
+        {
+          "id": 15630,
+          "fullname": "Пантюхов Александр Леонидович"
+        },
+        {
+          "id": 15633,
+          "fullname": "Ревенков Алексей Владимирович"
+        },
+        {
+          "id": 15635,
+          "fullname": "Слесарев Александр Владимирович"
+        },
+        {
+          "id": 15637,
+          "fullname": "Титов Дмитрий Михайлович"
+        },
+        {
+          "id": 15640,
+          "fullname": "Ушаков Валерий Викторович"
+        },
+        {
+          "id": 15642,
+          "fullname": "Фирсюк Сергей Олегович"
+        },
+        {
+          "id": 15645,
+          "fullname": "Юров Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8155,
+      "fullname": "Учебная практика (кафедра 601, бакалавриат 1-й курс)",
+      "displayname": "Учебная практика (кафедра 601, бакалавриат 1-й курс)",
+      "shortname": "Учебная практика",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050085,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15637,
+          "fullname": "Титов Дмитрий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8156,
+      "fullname": "Ознакомительная практика (кафедра 601, специалисты 2-й курс)",
+      "displayname": "Ознакомительная практика (кафедра 601, специалисты 2-й курс)",
+      "shortname": "Ознакомительная практика",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050084,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15645,
+          "fullname": "Юров Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8157,
+      "fullname": "Вычислительная практика (кафедра 601, бакалавры 2-й курс)",
+      "displayname": "Вычислительная практика (кафедра 601, бакалавры 2-й курс)",
+      "shortname": "Вычислительная практика (кафедра 601, бакалавры 2-й курс)",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050083,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15637,
+          "fullname": "Титов Дмитрий Михайлович"
+        },
+        {
+          "id": 15645,
+          "fullname": "Юров Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8158,
+      "fullname": "Производственная «Конструкторско технологическая» (кафедра 601, специалисты 3-й курс)",
+      "displayname": "Производственная «Конструкторско технологическая» (кафедра 601, специалисты 3-й курс)",
+      "shortname": "Производственная «Конструкторско технологическая» (кафедра 601, специалисты 3-й курс)",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050082,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15632,
+          "fullname": "Прохорова Ольга Викторовна"
+        },
+        {
+          "id": 15634,
+          "fullname": "Сафронов Иван Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8159,
+      "fullname": "Производственная «Конструкторско технологическая» (кафедра 601, бакалавры 3-й курс)",
+      "displayname": "Производственная «Конструкторско технологическая» (кафедра 601, бакалавры 3-й курс)",
+      "shortname": "Производственная «Конструкторско технологическая» (кафедра 601, бакалавры 3-й курс)",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050081,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15632,
+          "fullname": "Прохорова Ольга Викторовна"
+        },
+        {
+          "id": 15634,
+          "fullname": "Сафронов Иван Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8160,
+      "fullname": "Производственная «Проектно конструкторская» (кафедра 601, специалисты 4-й курс)",
+      "displayname": "Производственная «Проектно конструкторская» (кафедра 601, специалисты 4-й курс)",
+      "shortname": "Производственная «Проектно конструкторская» (кафедра 601, специалисты 4-й курс)",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050080,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15616,
+          "fullname": "Козедра Петр Андреевич"
+        },
+        {
+          "id": 15626,
+          "fullname": "Нетелев Андрей Викторович"
+        },
+        {
+          "id": 15609,
+          "fullname": "Ельников Роман Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8161,
+      "fullname": "Производственная (кафедра 601, специалисты 5-й курс)",
+      "displayname": "Производственная (кафедра 601, специалисты 5-й курс)",
+      "shortname": "Производственная (кафедра 601, специалисты 5-й курс)",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050079,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15609,
+          "fullname": "Ельников Роман Викторович"
+        },
+        {
+          "id": 50761,
+          "fullname": "Николичев Илья Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 10040,
+      "fullname": "Проектирование космических аппаратов и комплексов",
+      "displayname": "Проектирование космических аппаратов и комплексов",
+      "shortname": "Проектирование космических аппаратов и комплексов",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050078,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15603,
+          "fullname": "Бирюкова Мария Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 12063,
+      "fullname": "Master Thesis Public Review.",
+      "displayname": "Master Thesis Public Review.",
+      "shortname": "Master Thesis Public Review.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050077,
+      "summary": "<p>Public Review of Master Thesis for Foreign Students, June 22, 2021, State Certification Committee #2<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15629,
+          "fullname": "Панасенков Валерий Петрович"
+        },
+        {
+          "id": 15600,
+          "fullname": "Алифанов Олег Михайлович"
+        },
+        {
+          "id": 15602,
+          "fullname": "Береговой Виктор Георгиевич"
+        },
+        {
+          "id": 15613,
+          "fullname": "Золотов Александр Алексеевич"
+        },
+        {
+          "id": 15624,
+          "fullname": "Моржухина Алена Вячеславовна"
+        },
+        {
+          "id": 15625,
+          "fullname": "Ненарокомов Алексей Владимирович"
+        },
+        {
+          "id": 50761,
+          "fullname": "Николичев Илья Андреевич"
+        },
+        {
+          "id": 43294,
+          "fullname": "Рудой Иван Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12206,
+      "fullname": "Технологическая отработка изделий РКТ",
+      "displayname": "Технологическая отработка изделий РКТ",
+      "shortname": "Технологическая отработка изделий РКТ",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050076,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15618,
+          "fullname": "Кулик Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12209,
+      "fullname": "Основы системной инженерии в аэрокосмической технике",
+      "displayname": "Основы системной инженерии в аэрокосмической технике",
+      "shortname": "Основы системной инженерии",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050075,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15618,
+          "fullname": "Кулик Юрий Павлович"
+        },
+        {
+          "id": 41548,
+          "fullname": "Гинзбург Илья Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12211,
+      "fullname": "Проектирование, конструкция летательных аппаратов (Кулик Ю.П.)",
+      "displayname": "Проектирование, конструкция летательных аппаратов (Кулик Ю.П.)",
+      "shortname": "Проектирование, конструкция летательных аппаратов",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050074,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15618,
+          "fullname": "Кулик Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12531,
+      "fullname": "Теория поиска и принятия решений",
+      "displayname": "Теория поиска и принятия решений",
+      "shortname": "Теория поиска и принятия решений",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050073,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15633,
+          "fullname": "Ревенков Алексей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12533,
+      "fullname": "Контроль и испытания ЛА",
+      "displayname": "Контроль и испытания ЛА",
+      "shortname": "Контроль и испытания ЛА",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050072,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15604,
+          "fullname": "Бронфман Владимир Юльевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12669,
+      "fullname": "Тепловое проектирование КА",
+      "displayname": "Тепловое проектирование КА",
+      "shortname": "Тепловое проектирование КА.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050071,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56602,
+          "fullname": "Викулов Алексей Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12690,
+      "fullname": "Теория поиска и принятия решений осень",
+      "displayname": "Теория поиска и принятия решений осень",
+      "shortname": "Теория поиска и принятия решений осень",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050070,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14834,
+          "fullname": "Балыбердин Юрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12691,
+      "fullname": "Моделирование технических систем в РКТ осень",
+      "displayname": "Моделирование технических систем в РКТ осень",
+      "shortname": "Моделирование технических систем в РКТ",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050069,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14834,
+          "fullname": "Балыбердин Юрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12871,
+      "fullname": "Технология производства космических аппаратов(Гуров)",
+      "displayname": "Технология производства космических аппаратов(Гуров)",
+      "shortname": "Технология производства космических аппаратов",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050068,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15608,
+          "fullname": "Гуров Геннадий Акимович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12917,
+      "fullname": "Введение в РКТ (осенний семестр)",
+      "displayname": "Введение в РКТ (осенний семестр)",
+      "shortname": "Введение в РКТ",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050067,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12923,
+      "fullname": "Технологическая часть ВКР",
+      "displayname": "Технологическая часть ВКР",
+      "shortname": "Технологическая часть ВКР",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050066,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15629,
+          "fullname": "Панасенков Валерий Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12937,
+      "fullname": "Заседание кафедры 601",
+      "displayname": "Заседание кафедры 601",
+      "shortname": "Заседание кафедры 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050065,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15600,
+          "fullname": "Алифанов Олег Михайлович"
+        },
+        {
+          "id": 15602,
+          "fullname": "Береговой Виктор Георгиевич"
+        },
+        {
+          "id": 15603,
+          "fullname": "Бирюкова Мария Васильевна"
+        },
+        {
+          "id": 15604,
+          "fullname": "Бронфман Владимир Юльевич"
+        },
+        {
+          "id": 56602,
+          "fullname": "Викулов Алексей Геннадьевич"
+        },
+        {
+          "id": 15605,
+          "fullname": "Воронцов Виктор Александрович"
+        },
+        {
+          "id": 15606,
+          "fullname": "Гетманов Александр Георгиевич"
+        },
+        {
+          "id": 15608,
+          "fullname": "Гуров Геннадий Акимович"
+        },
+        {
+          "id": 64263,
+          "fullname": "Дацюк Иван Владимирович"
+        },
+        {
+          "id": 15609,
+          "fullname": "Ельников Роман Викторович"
+        },
+        {
+          "id": 15610,
+          "fullname": "Ермаков Владимир Юрьевич"
+        },
+        {
+          "id": 15613,
+          "fullname": "Золотов Александр Алексеевич"
+        },
+        {
+          "id": 56603,
+          "fullname": "Иванюхин Алексей Викторович"
+        },
+        {
+          "id": 15614,
+          "fullname": "Кабанов Александр Александрович"
+        },
+        {
+          "id": 15616,
+          "fullname": "Козедра Петр Андреевич"
+        },
+        {
+          "id": 15617,
+          "fullname": "Константинов Михаил Сергеевич"
+        },
+        {
+          "id": 50760,
+          "fullname": "Крайнова Ирина Валерьевна"
+        },
+        {
+          "id": 15618,
+          "fullname": "Кулик Юрий Павлович"
+        },
+        {
+          "id": 43233,
+          "fullname": "Кургузов Алексей Вячеславович"
+        },
+        {
+          "id": 15619,
+          "fullname": "Ламзин Владимир Алексеевич"
+        },
+        {
+          "id": 15621,
+          "fullname": "Макаров Вячеслав Петрович"
+        },
+        {
+          "id": 15624,
+          "fullname": "Моржухина Алена Вячеславовна"
+        },
+        {
+          "id": 15625,
+          "fullname": "Ненарокомов Алексей Владимирович"
+        },
+        {
+          "id": 15626,
+          "fullname": "Нетелев Андрей Викторович"
+        },
+        {
+          "id": 50761,
+          "fullname": "Николичев Илья Андреевич"
+        },
+        {
+          "id": 37678,
+          "fullname": "Нуруллаев Эльмар Джаннаталиевич"
+        },
+        {
+          "id": 15628,
+          "fullname": "Охапкин Александр Сергеевич"
+        },
+        {
+          "id": 15629,
+          "fullname": "Панасенков Валерий Петрович"
+        },
+        {
+          "id": 15630,
+          "fullname": "Пантюхов Александр Леонидович"
+        },
+        {
+          "id": 15631,
+          "fullname": "Петухов Вячеслав Георгиевич"
+        },
+        {
+          "id": 15632,
+          "fullname": "Прохорова Ольга Викторовна"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        },
+        {
+          "id": 15633,
+          "fullname": "Ревенков Алексей Владимирович"
+        },
+        {
+          "id": 15634,
+          "fullname": "Сафронов Иван Николаевич"
+        },
+        {
+          "id": 15637,
+          "fullname": "Титов Дмитрий Михайлович"
+        },
+        {
+          "id": 15640,
+          "fullname": "Ушаков Валерий Викторович"
+        },
+        {
+          "id": 15641,
+          "fullname": "Федоров Илья Александрович"
+        },
+        {
+          "id": 15642,
+          "fullname": "Фирсюк Сергей Олегович"
+        },
+        {
+          "id": 15645,
+          "fullname": "Юров Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12991,
+      "fullname": "Современные системы имитационного моделирования ",
+      "displayname": "Современные системы имитационного моделирования ",
+      "shortname": "Современные системы имитационного моделирования",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050064,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56603,
+          "fullname": "Иванюхин Алексей Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13278,
+      "fullname": "Основы инженерной деятельности",
+      "displayname": "Основы инженерной деятельности",
+      "shortname": "Основы инженерной деятельности",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050063,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43136,
+          "fullname": "Амосов Алексей Германович"
+        },
+        {
+          "id": 15618,
+          "fullname": "Кулик Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13282,
+      "fullname": "Преддипломный курс М6О-509С-19",
+      "displayname": "Преддипломный курс М6О-509С-19",
+      "shortname": "Преддипломный курс М6О-509С-19",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050062,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15618,
+          "fullname": "Кулик Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13284,
+      "fullname": "Управление эффективностью и качеством продукции",
+      "displayname": "Управление эффективностью и качеством продукции",
+      "shortname": "Управление эффективностью и качеством продукции",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050061,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15618,
+          "fullname": "Кулик Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13287,
+      "fullname": "Технология конструкционных материалов ",
+      "displayname": "Технология конструкционных материалов ",
+      "shortname": "Технология конструкционных материалов 2 курс",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050060,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17377,
+          "fullname": "Дуров Дмитрий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13367,
+      "fullname": "Теория поиска и принятия решений,группа М6О-215бки-20",
+      "displayname": "Теория поиска и принятия решений,группа М6О-215бки-20",
+      "shortname": "Теория поиска и принятия решений группа,М6О-215бки-20",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050059,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14834,
+          "fullname": "Балыбердин Юрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13457,
+      "fullname": "Введение в авиационную и ракетно-космическую технику. ПЗ",
+      "displayname": "Введение в авиационную и ракетно-космическую технику. ПЗ",
+      "shortname": "Введение в авиационную и ракетно-космическую технику. ПЗ",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050058,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13461,
+      "fullname": "Научный семинар по РКТ и Космонавтике",
+      "displayname": "Научный семинар по РКТ и Космонавтике",
+      "shortname": "Научный семинар по РКТ и Космонавтике",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050057,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15628,
+          "fullname": "Охапкин Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13467,
+      "fullname": " Введение в авиационную и ракетно-космическую технику ПЗ ",
+      "displayname": " Введение в авиационную и ракетно-космическую технику ПЗ ",
+      "shortname": " Введение в авиационную и ракетно-космическую технику ПЗ ",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050056,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "c77eab120029285.60a9b7b7018ae.gif",
+          "filepath": "/",
+          "filesize": 6296140,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/747357/course/overviewfiles/c77eab120029285.60a9b7b7018ae.gif",
+          "timemodified": 1683870536,
+          "mimetype": "image/gif"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43294,
+          "fullname": "Рудой Иван Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13468,
+      "fullname": "УИРС ПЗ",
+      "displayname": "УИРС ПЗ",
+      "shortname": "УИРС ПЗ",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050055,
+      "summary": "<p>Научно-исследовательская работа студентов. Практические занятия.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "заставка 01.gif",
+          "filepath": "/",
+          "filesize": 2508751,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/747359/course/overviewfiles/%D0%B7%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%2001.gif",
+          "timemodified": 1645702632,
+          "mimetype": "image/gif"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13778,
+      "fullname": "Основы проектирования летательных аппаратов",
+      "displayname": "Основы проектирования летательных аппаратов",
+      "shortname": "Основы проектирования летательных аппаратов ",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050054,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15645,
+          "fullname": "Юров Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13831,
+      "fullname": "УИРС",
+      "displayname": "УИРС",
+      "shortname": "УИРС преподаватель Рудой И.А.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050053,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "fc39fc149016775.62dffac91b913.gif",
+          "filepath": "/",
+          "filesize": 4808884,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/824011/course/overviewfiles/fc39fc149016775.62dffac91b913.gif",
+          "timemodified": 1683870393,
+          "mimetype": "image/gif"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43294,
+          "fullname": "Рудой Иван Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13843,
+      "fullname": "Введение в РКТ",
+      "displayname": "Введение в РКТ",
+      "shortname": "Введение в РКТ 119Бки",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050052,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15628,
+          "fullname": "Охапкин Александр Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14005,
+      "fullname": "УИРС Кулик Ю.П.",
+      "displayname": "УИРС Кулик Ю.П.",
+      "shortname": "УИРС Кулик",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050051,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15618,
+          "fullname": "Кулик Юрий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14063,
+      "fullname": "Основы инженерной разработки изделий РКТ",
+      "displayname": "Основы инженерной разработки изделий РКТ",
+      "shortname": "Основы инженерной разработки изделий РКТ",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050050,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15629,
+          "fullname": "Панасенков Валерий Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14080,
+      "fullname": "Введение в технологии искусственного интеллекта",
+      "displayname": "Введение в технологии искусственного интеллекта",
+      "shortname": "Введение в технологии искусственного интеллекта",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14834,
+          "fullname": "Балыбердин Юрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14113,
+      "fullname": "Планирование, проведение и обработка результатов эксперимента",
+      "displayname": "Планирование, проведение и обработка результатов эксперимента",
+      "shortname": "Планирование, проведение и обработка результатов эксперимента",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14834,
+          "fullname": "Балыбердин Юрий Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14115,
+      "fullname": " Ознакомительная практика (И)",
+      "displayname": " Ознакомительная практика (И)",
+      "shortname": " Ознакомительная практика (И)",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15645,
+          "fullname": "Юров Александр Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14146,
+      "fullname": "Введение в РКТ (СмолГУ)",
+      "displayname": "Введение в РКТ (СмолГУ)",
+      "shortname": "Введение в РКТ (СмолГУ)",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Безымянный.png",
+          "filepath": "/",
+          "filesize": 4185384,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/921214/course/overviewfiles/%D0%91%D0%B5%D0%B7%D1%8B%D0%BC%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9.png",
+          "timemodified": 1728660663,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24515,
+          "fullname": "Ильин Владислав Викторович"
+        },
+        {
+          "id": 15616,
+          "fullname": "Козедра Петр Андреевич"
+        },
+        {
+          "id": 15637,
+          "fullname": "Титов Дмитрий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14171,
+      "fullname": "ВАРКТ",
+      "displayname": "ВАРКТ",
+      "shortname": "Лабораторные работы ВАРКТ",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "388628_HeKO10bjUn_xjd7rkukgwxusg1muxpc_animation-_1_.gif",
+          "filepath": "/",
+          "filesize": 2631879,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/923255/course/overviewfiles/388628_HeKO10bjUn_xjd7rkukgwxusg1muxpc_animation-_1_.gif",
+          "timemodified": 1696361703,
+          "mimetype": "image/gif"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43294,
+          "fullname": "Рудой Иван Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14476,
+      "fullname": "Лабораторные работы ВАРКТ",
+      "displayname": "Лабораторные работы ВАРКТ",
+      "shortname": "Лабораторные работы ВАРКТ Ильин В.В.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Principles of space flight.png",
+          "filepath": "/",
+          "filesize": 2777069,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/975254/course/overviewfiles/Principles%20of%20space%20flight.png",
+          "timemodified": 1707840617,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24515,
+          "fullname": "Ильин Владислав Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14477,
+      "fullname": "УИРС Ильин В.В.",
+      "displayname": "УИРС Ильин В.В.",
+      "shortname": "УИРС Ильин В.В.",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Безымянный.png",
+          "filepath": "/",
+          "filesize": 3165127,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/975255/course/overviewfiles/%D0%91%D0%B5%D0%B7%D1%8B%D0%BC%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9.png",
+          "timemodified": 1728660915,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24515,
+          "fullname": "Ильин Владислав Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14645,
+      "fullname": "Олимпиада 3д",
+      "displayname": "Олимпиада 3д",
+      "shortname": "Олимпиада 3д",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050042,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15637,
+          "fullname": "Титов Дмитрий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14870,
+      "fullname": "Введение в специальность 6О-219БВ-23",
+      "displayname": "Введение в специальность 6О-219БВ-23",
+      "shortname": "Введение в специальность 6О-219БВ-23",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15016,
+      "fullname": "Цифровая практика ",
+      "displayname": "Цифровая практика ",
+      "shortname": "Цифровая практика",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "к601.png",
+          "filepath": "/",
+          "filesize": 257129,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1038924/course/overviewfiles/%D0%BA601.png",
+          "timemodified": 1766324281,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 66540,
+          "fullname": "Бикеев Вадим Владимирович"
+        },
+        {
+          "id": 74241,
+          "fullname": "Ведерников Ян Олегович"
+        },
+        {
+          "id": 15637,
+          "fullname": "Титов Дмитрий Михайлович"
+        },
+        {
+          "id": 52608,
+          "fullname": "Беляев Григор Дмитриевич"
+        },
+        {
+          "id": 46654,
+          "fullname": "Борисов Вадим Дмитриевич"
+        },
+        {
+          "id": 33177,
+          "fullname": "Верещагин Андрей Олегович"
+        },
+        {
+          "id": 49044,
+          "fullname": "Гончаров Денис Андреевич"
+        },
+        {
+          "id": 49048,
+          "fullname": "Гриненко Александр Сергеевич"
+        },
+        {
+          "id": 46195,
+          "fullname": "Зайцев Никита Дмитриевич"
+        },
+        {
+          "id": 71953,
+          "fullname": "Матасов Никита Александрович"
+        },
+        {
+          "id": 52909,
+          "fullname": "Мяукин Денис Андреевич"
+        },
+        {
+          "id": 32281,
+          "fullname": "Пауков Дмитрий Игоревич"
+        },
+        {
+          "id": 46964,
+          "fullname": "Понимасов Юрий Сергеевич"
+        },
+        {
+          "id": 52591,
+          "fullname": "Предеин Клим Владимирович"
+        },
+        {
+          "id": 24253,
+          "fullname": "Сесюкалов Владимир Алексеевич"
+        },
+        {
+          "id": 53666,
+          "fullname": "Скакун Валерий Сергеевич"
+        },
+        {
+          "id": 24286,
+          "fullname": "Шевченко Виктория Витальевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15033,
+      "fullname": "Теория решения изобретательских задач как инструмент повышения эффективности дополнительного образования",
+      "displayname": "Теория решения изобретательских задач как инструмент повышения эффективности дополнительного образования",
+      "shortname": "Теория решения изобретательских задач как инструмент повышения эффективности дополнительного образов",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24984,
+          "fullname": "Пронина Полина Федоровна"
+        },
+        {
+          "id": 15637,
+          "fullname": "Титов Дмитрий Михайлович"
+        },
+        {
+          "id": 15639,
+          "fullname": "Тузиков Сергей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15077,
+      "fullname": "УИРС",
+      "displayname": "УИРС",
+      "shortname": "УИРС 219БВ",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15222,
+      "fullname": "Введение в специальность",
+      "displayname": "Введение в специальность",
+      "shortname": "Введение в специальность 219бв",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15422,
+      "fullname": "Общее проектирование и управление разработками КА",
+      "displayname": "Общее проектирование и управление разработками КА",
+      "shortname": "Общее проектирование и управление разработками КА\"",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56602,
+          "fullname": "Викулов Алексей Геннадьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15461,
+      "fullname": "Введению в инж.деятельность",
+      "displayname": "Введению в инж.деятельность",
+      "shortname": "Введению в инж.деятельность",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15509,
+      "fullname": "Управление качеством продукции",
+      "displayname": "Управление качеством продукции",
+      "shortname": "Управление качеством продукции",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15629,
+          "fullname": "Панасенков Валерий Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15560,
+      "fullname": "Основы проектной деятельности (иностранцы)",
+      "displayname": "Основы проектной деятельности (иностранцы)",
+      "shortname": "Основы проектной деятельности (иностранцы)",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 26540,
+          "fullname": "Орехов Александр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15674,
+      "fullname": "Введение в авиационную и ракетно-космическую технику",
+      "displayname": "Введение в авиационную и ракетно-космическую технику",
+      "shortname": "Введение в авиационную и ракетно-космическую технику ЛК,ЛР,КР",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        },
+        {
+          "id": 15639,
+          "fullname": "Тузиков Сергей Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15677,
+      "fullname": "Технология конструкционных материалов",
+      "displayname": "Технология конструкционных материалов",
+      "shortname": "Технология конструкционных материалов ЛК, ЛР",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15603,
+          "fullname": "Бирюкова Мария Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15682,
+      "fullname": "Применение CAM-систем в проектировании ракетно-космических комплексов",
+      "displayname": "Применение CAM-систем в проектировании ракетно-космических комплексов",
+      "shortname": "Применение CAM-систем в проектировании ракетно-космических комплексов ЛК,ПЗ 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 55327,
+          "fullname": "Бон Александр Филиппович Марат"
+        },
+        {
+          "id": 15637,
+          "fullname": "Титов Дмитрий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15689,
+      "fullname": "Основы устройства ракетно-космической техники",
+      "displayname": "Основы устройства ракетно-космической техники",
+      "shortname": "Основы устройства ракетно-космической техники ЛК,ПЗ, ЛР, КП",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "7e767793fc9962c503d53cc845744a3f.png",
+          "filepath": "/",
+          "filesize": 2298764,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/1202821/course/overviewfiles/7e767793fc9962c503d53cc845744a3f.png",
+          "timemodified": 1785762268,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24515,
+          "fullname": "Ильин Владислав Викторович"
+        },
+        {
+          "id": 15614,
+          "fullname": "Кабанов Александр Александрович"
+        },
+        {
+          "id": 15624,
+          "fullname": "Моржухина Алена Вячеславовна"
+        },
+        {
+          "id": 15786,
+          "fullname": "Родченко Владимир Викторович"
+        },
+        {
+          "id": 46731,
+          "fullname": "Шелков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15690,
+      "fullname": "Основы теории полета",
+      "displayname": "Основы теории полета",
+      "shortname": "Основы теории полета ЛК,ПЗ,ЛР",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33177,
+          "fullname": "Верещагин Андрей Олегович"
+        },
+        {
+          "id": 15617,
+          "fullname": "Константинов Михаил Сергеевич"
+        },
+        {
+          "id": 46731,
+          "fullname": "Шелков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15691,
+      "fullname": "Основы теплового проектирования",
+      "displayname": "Основы теплового проектирования",
+      "shortname": "Основы теплового проектирования ЛК,ЛР",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        },
+        {
+          "id": 40013,
+          "fullname": "Судуров Александр Альбертович"
+        },
+        {
+          "id": 46731,
+          "fullname": "Шелков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15692,
+      "fullname": "Основы конструирования узлов и агрегатов ракетно-космической техники",
+      "displayname": "Основы конструирования узлов и агрегатов ракетно-космической техники",
+      "shortname": "Основы конструирования узлов и агрегатов ракетно-космической техники",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 39059,
+          "fullname": "Ивашиненко Мария Олеговна"
+        },
+        {
+          "id": 15626,
+          "fullname": "Нетелев Андрей Викторович"
+        },
+        {
+          "id": 46731,
+          "fullname": "Шелков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15693,
+      "fullname": "Основы производства ракетно-космической техники",
+      "displayname": "Основы производства ракетно-космической техники",
+      "shortname": "Основы производства ракетно-космической техники ЛК,ЛР",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15602,
+          "fullname": "Береговой Виктор Георгиевич"
+        },
+        {
+          "id": 15614,
+          "fullname": "Кабанов Александр Александрович"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        },
+        {
+          "id": 46731,
+          "fullname": "Шелков Кирилл Андреевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15699,
+      "fullname": "Управление качеством продукции",
+      "displayname": "Управление качеством продукции",
+      "shortname": "Управление качеством продукции ЛК,ПЗ",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33192,
+          "fullname": "Миланко Кирилл Николаевич"
+        },
+        {
+          "id": 15629,
+          "fullname": "Панасенков Валерий Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15700,
+      "fullname": "Проектная деятельность",
+      "displayname": "Проектная деятельность",
+      "shortname": "Проектная деятельность ПЗ,КП",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15619,
+          "fullname": "Ламзин Владимир Алексеевич"
+        },
+        {
+          "id": 37678,
+          "fullname": "Нуруллаев Эльмар Джаннаталиевич"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        },
+        {
+          "id": 40013,
+          "fullname": "Судуров Александр Альбертович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15701,
+      "fullname": "Основы проектной деятельности",
+      "displayname": "Основы проектной деятельности",
+      "shortname": "Основы проектной деятельности ПЗ,КП",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 24515,
+          "fullname": "Ильин Владислав Викторович"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15702,
+      "fullname": "Технология производства космических аппаратов",
+      "displayname": "Технология производства космических аппаратов",
+      "shortname": "Технология производства космических аппаратов ЛК,ПЗ,ЛР,КП",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15602,
+          "fullname": "Береговой Виктор Георгиевич"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15703,
+      "fullname": "Динамика космических аппаратов",
+      "displayname": "Динамика космических аппаратов",
+      "shortname": "Динамика космических аппаратов ЛК,ПЗ,ЛР,КР",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15603,
+          "fullname": "Бирюкова Мария Васильевна"
+        },
+        {
+          "id": 15610,
+          "fullname": "Ермаков Владимир Юрьевич"
+        },
+        {
+          "id": 34808,
+          "fullname": "Туфан Ант"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15704,
+      "fullname": "Математические модели функционирования ракетно-космических систем",
+      "displayname": "Математические модели функционирования ракетно-космических систем",
+      "shortname": "Математические модели функционирования ракетно-космических систем",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 49048,
+          "fullname": "Гриненко Александр Сергеевич"
+        },
+        {
+          "id": 15625,
+          "fullname": "Ненарокомов Алексей Владимирович"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15705,
+      "fullname": "Теория поиска и принятия решений",
+      "displayname": "Теория поиска и принятия решений",
+      "shortname": "Теория поиска и принятия решений ЛК,ПЗ,КР",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50761,
+          "fullname": "Николичев Илья Андреевич"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        },
+        {
+          "id": 24253,
+          "fullname": "Сесюкалов Владимир Алексеевич"
+        },
+        {
+          "id": 24286,
+          "fullname": "Шевченко Виктория Витальевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15706,
+      "fullname": "Системный анализ",
+      "displayname": "Системный анализ",
+      "shortname": "Системный анализ ЛК,ПЗ 601",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15707,
+      "fullname": "Проектирование космических аппаратов и комплексов",
+      "displayname": "Проектирование космических аппаратов и комплексов",
+      "shortname": "Проектирование космических аппаратов и комплексов ЛК,ПЗ, КР",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15605,
+          "fullname": "Воронцов Виктор Александрович"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        },
+        {
+          "id": 34808,
+          "fullname": "Туфан Ант"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15708,
+      "fullname": "Конструирование космических аппаратов и их агрегатов",
+      "displayname": "Конструирование космических аппаратов и их агрегатов",
+      "shortname": "Конструирование космических аппаратов и их агрегатов",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15616,
+          "fullname": "Козедра Петр Андреевич"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15709,
+      "fullname": "Бортовые системы космических аппаратов",
+      "displayname": "Бортовые системы космических аппаратов",
+      "shortname": "Бортовые системы космических аппаратов",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15619,
+          "fullname": "Ламзин Владимир Алексеевич"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15710,
+      "fullname": "Преддипломный курс",
+      "displayname": "Преддипломный курс",
+      "shortname": "Преддипломный курс ЛК,ПЗ",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15619,
+          "fullname": "Ламзин Владимир Алексеевич"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15711,
+      "fullname": "Основы проектирования и конструирования аэрокосмической техники",
+      "displayname": "Основы проектирования и конструирования аэрокосмической техники",
+      "shortname": "Основы проектирования и конструирования аэрокосмической техники",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        },
+        {
+          "id": 34808,
+          "fullname": "Туфан Ант"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15712,
+      "fullname": "Технико-экономический анализ проектных решений",
+      "displayname": "Технико-экономический анализ проектных решений",
+      "shortname": "Технико-экономический анализ проектных решений ЛК,ПЗ",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43148,
+          "fullname": "Белый Руслан Владимирович"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        },
+        {
+          "id": 71158,
+          "fullname": "Федотов Дмитрий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15713,
+      "fullname": "Проектно-баллистический анализ летательных аппаратов",
+      "displayname": "Проектно-баллистический анализ летательных аппаратов",
+      "shortname": "Проектно-баллистический анализ летательных аппаратов",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15609,
+          "fullname": "Ельников Роман Викторович"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15714,
+      "fullname": "Проектно-динамический анализ летательных аппаратов",
+      "displayname": "Проектно-динамический анализ летательных аппаратов",
+      "shortname": "Проектно-динамический анализ летательных аппаратов",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15610,
+          "fullname": "Ермаков Владимир Юрьевич"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        },
+        {
+          "id": 34808,
+          "fullname": "Туфан Ант"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15715,
+      "fullname": "Маркетинг ракетно-космических услуг",
+      "displayname": "Маркетинг ракетно-космических услуг",
+      "shortname": "Маркетинг ракетно-космических услуг",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 52608,
+          "fullname": "Беляев Григор Дмитриевич"
+        },
+        {
+          "id": 24515,
+          "fullname": "Ильин Владислав Викторович"
+        },
+        {
+          "id": 37678,
+          "fullname": "Нуруллаев Эльмар Джаннаталиевич"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15716,
+      "fullname": "Промышленный маркетинг",
+      "displayname": "Промышленный маркетинг",
+      "shortname": "Промышленный маркетинг",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 52608,
+          "fullname": "Беляев Григор Дмитриевич"
+        },
+        {
+          "id": 24515,
+          "fullname": "Ильин Владислав Викторович"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15717,
+      "fullname": "Малогабаритные космические аппараты и наноспутники",
+      "displayname": "Малогабаритные космические аппараты и наноспутники",
+      "shortname": "Малогабаритные космические аппараты и наноспутники",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15616,
+          "fullname": "Козедра Петр Андреевич"
+        },
+        {
+          "id": 33192,
+          "fullname": "Миланко Кирилл Николаевич"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15721,
+      "fullname": "Межпланетные перелеты с использованием солнечного паруса",
+      "displayname": "Межпланетные перелеты с использованием солнечного паруса",
+      "shortname": "Межпланетные перелеты с использованием солнечного паруса",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15609,
+          "fullname": "Ельников Роман Викторович"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15722,
+      "fullname": "Многофункциональные композиционные материалы",
+      "displayname": "Многофункциональные композиционные материалы",
+      "shortname": "Многофункциональные композиционные материалы",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 17377,
+          "fullname": "Дуров Дмитрий Сергеевич"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15724,
+      "fullname": "Моделирование перспективных электроракетных установок",
+      "displayname": "Моделирование перспективных электроракетных установок",
+      "shortname": "Моделирование перспективных электроракетных установок",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56603,
+          "fullname": "Иванюхин Алексей Викторович"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15727,
+      "fullname": "Теория движения космических аппаратов",
+      "displayname": "Теория движения космических аппаратов",
+      "shortname": "Теория движения космических аппаратов ЛК,ПЗ",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33177,
+          "fullname": "Верещагин Андрей Олегович"
+        },
+        {
+          "id": 15617,
+          "fullname": "Константинов Михаил Сергеевич"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15728,
+      "fullname": "Теория полета и управления ЛА",
+      "displayname": "Теория полета и управления ЛА",
+      "shortname": "Теория полета и управления ЛА ЛК,ПЗ",
+      "categoryid": 240,
+      "categoryname": "Кафедра 601 «Космические системы и ракетостроение»",
+      "sortorder": 3050001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33177,
+          "fullname": "Верещагин Андрей Олегович"
+        },
+        {
+          "id": 15617,
+          "fullname": "Константинов Михаил Сергеевич"
+        },
+        {
+          "id": 50761,
+          "fullname": "Николичев Илья Андреевич"
+        },
+        {
+          "id": 23992,
+          "fullname": "Рамазанова Джамиля Рамазановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

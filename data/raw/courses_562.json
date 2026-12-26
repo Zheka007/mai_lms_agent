@@ -1,0 +1,479 @@
+{
+  "courses": [
+    {
+      "id": 11169,
+      "fullname": "Конструкция Авиационной техники (К-141)",
+      "displayname": "Конструкция Авиационной техники (К-141)",
+      "shortname": "КАТ (К-141)",
+      "categoryid": 562,
+      "categoryname": "Кафедра «Летательных аппаратов»",
+      "sortorder": 5370013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Sukhoi_Su-27.jpg",
+          "filepath": "/",
+          "filesize": 599843,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/591905/course/overviewfiles/Sukhoi_Su-27.jpg",
+          "timemodified": 1608629546,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 62974,
+          "fullname": "Волощенко Антон Владимирович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 14989,
+          "fullname": "Родионов Алексей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11184,
+      "fullname": "Эксплуатация авиационной техники (К-151)",
+      "displayname": "Эксплуатация авиационной техники (К-151)",
+      "shortname": "ЭАТ",
+      "categoryid": 562,
+      "categoryname": "Кафедра «Летательных аппаратов»",
+      "sortorder": 5370012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "wx1080.jpg",
+          "filepath": "/",
+          "filesize": 215907,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/594596/course/overviewfiles/wx1080.jpg",
+          "timemodified": 1608629276,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69398,
+          "fullname": "Выступов Вячеслав Владимирович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 14989,
+          "fullname": "Родионов Алексей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11185,
+      "fullname": "Тактика Военно-воздушных сил (К-151)",
+      "displayname": "Тактика Военно-воздушных сил (К-151)",
+      "shortname": "Тактика ВВС",
+      "categoryid": 562,
+      "categoryname": "Кафедра «Летательных аппаратов»",
+      "sortorder": 5370011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "0_946a4_b92adf9a_orig.jpg",
+          "filepath": "/",
+          "filesize": 254222,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/594618/course/overviewfiles/0_946a4_b92adf9a_orig.jpg",
+          "timemodified": 1608630035,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 84992,
+          "fullname": "Брынчиков Сергей Викторович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 14989,
+          "fullname": "Родионов Алексей Васильевич"
+        },
+        {
+          "id": 69414,
+          "fullname": "Селезнев Владислав Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11186,
+      "fullname": "Войсковой ремонт авиационной техники (К-151)",
+      "displayname": "Войсковой ремонт авиационной техники (К-151)",
+      "shortname": "ВРАТ",
+      "categoryid": 562,
+      "categoryname": "Кафедра «Летательных аппаратов»",
+      "sortorder": 5370010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "su-na-sajt.jpg",
+          "filepath": "/",
+          "filesize": 226942,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/594622/course/overviewfiles/su-na-sajt.jpg",
+          "timemodified": 1608629222,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16572,
+          "fullname": "Олешко Владимир Станиславович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12643,
+      "fullname": "Конструкция АТ О121-О126",
+      "displayname": "Конструкция АТ О121-О126",
+      "shortname": "КАТ Оф. зап.",
+      "categoryid": 562,
+      "categoryname": "Кафедра «Летательных аппаратов»",
+      "sortorder": 5370009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "d046cf66d29fb1a6e1606171097edfe2.jpg",
+          "filepath": "/",
+          "filesize": 503331,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/694106/course/overviewfiles/d046cf66d29fb1a6e1606171097edfe2.jpg",
+          "timemodified": 1635160143,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64222,
+          "fullname": "Пигин Сергей Васильевич"
+        },
+        {
+          "id": 16557,
+          "fullname": "Герасимов Игорь Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12644,
+      "fullname": "Техническая эксплуатация АТ (Офицеры запаса) О 131-136",
+      "displayname": "Техническая эксплуатация АТ (Офицеры запаса) О 131-136",
+      "shortname": "ТЭ АТ Оф. зап.",
+      "categoryid": 562,
+      "categoryname": "Кафедра «Летательных аппаратов»",
+      "sortorder": 5370008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1487099436.jpg",
+          "filepath": "/",
+          "filesize": 110339,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/694177/course/overviewfiles/1487099436.jpg",
+          "timemodified": 1669883972,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64222,
+          "fullname": "Пигин Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12646,
+      "fullname": "Конструкция авиационной техники (К-131)",
+      "displayname": "Конструкция авиационной техники (К-131)",
+      "shortname": "КАТ К-131",
+      "categoryid": 562,
+      "categoryname": "Кафедра «Летательных аппаратов»",
+      "sortorder": 5370007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 62974,
+          "fullname": "Волощенко Антон Владимирович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 14989,
+          "fullname": "Родионов Алексей Васильевич"
+        },
+        {
+          "id": 16557,
+          "fullname": "Герасимов Игорь Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12765,
+      "fullname": "Техническая (Специальная) подготовка С122.",
+      "displayname": "Техническая (Специальная) подготовка С122.",
+      "shortname": "Т(С)П СДс",
+      "categoryid": 562,
+      "categoryname": "Кафедра «Летательных аппаратов»",
+      "sortorder": 5370006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "в ми 8.jpg",
+          "filepath": "/",
+          "filesize": 481406,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/710146/course/overviewfiles/%D0%B2%20%D0%BC%D0%B8%208.jpg",
+          "timemodified": 1635159990,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70237,
+          "fullname": "Ложеницын Вадим Сергеевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12843,
+      "fullname": "Техническая (Специальная) подготовка С121",
+      "displayname": "Техническая (Специальная) подготовка С121",
+      "shortname": "Т(С)П -1",
+      "categoryid": 562,
+      "categoryname": "Кафедра «Летательных аппаратов»",
+      "sortorder": 5370005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "253459.jpg",
+          "filepath": "/",
+          "filesize": 1079511,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/713037/course/overviewfiles/253459.jpg",
+          "timemodified": 1635499233,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 70237,
+          "fullname": "Ложеницын Вадим Сергеевич"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12849,
+      "fullname": "Воздушные суда СД-204, СД-205",
+      "displayname": "Воздушные суда СД-204, СД-205",
+      "shortname": "ВС СД-204, СД-205",
+      "categoryid": 562,
+      "categoryname": "Кафедра «Летательных аппаратов»",
+      "sortorder": 5370004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16557,
+          "fullname": "Герасимов Игорь Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12850,
+      "fullname": "Воздушные суда СД-206",
+      "displayname": "Воздушные суда СД-206",
+      "shortname": "ВС СД-206",
+      "categoryid": 562,
+      "categoryname": "Кафедра «Летательных аппаратов»",
+      "sortorder": 5370003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12951,
+      "fullname": "Научно-исследовательская работа студентов",
+      "displayname": "Научно-исследовательская работа студентов",
+      "shortname": "НИРС",
+      "categoryid": 562,
+      "categoryname": "Кафедра «Летательных аппаратов»",
+      "sortorder": 5370002,
+      "summary": "<p></p><p>В данном курсе\nосваиваются основные методы сбора, обработки, анализа и систематизации\nнаучно-технической информации, отечественного и зарубежного опыта по направлению\nисследований, выбираются методы и средства решения научно-исследовательских\nзадач.</p>\n\n<p>Изучаются методы\nобработки и анализа результатов экспериментальных исследований, стендовой,\nлетной отработки и эксплуатации авиационных и ракетных двигателей и\nэнергоустановок в составе ЛА. Используются и применяются компьютерные методы\nдля решения типовых расчетных и оптимизационных задач. Составляются\nнаучно-технические отчеты по результатам теоретических и экспериментальных\nисследований.</p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "кар -1.jpg",
+          "filepath": "/",
+          "filesize": 120992,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/722027/course/overviewfiles/%D0%BA%D0%B0%D1%80%20-1.jpg",
+          "timemodified": 1636644110,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 14989,
+          "fullname": "Родионов Алексей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13374,
+      "fullname": "Эксплуатация авиационной техники (К-141)",
+      "displayname": "Эксплуатация авиационной техники (К-141)",
+      "shortname": "ЭАТ К-141",
+      "categoryid": 562,
+      "categoryname": "Кафедра «Летательных аппаратов»",
+      "sortorder": 5370001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "333.jpg",
+          "filepath": "/",
+          "filesize": 476117,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/743899/course/overviewfiles/333.jpg",
+          "timemodified": 1644831334,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 69398,
+          "fullname": "Выступов Вячеслав Владимирович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 14989,
+          "fullname": "Родионов Алексей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

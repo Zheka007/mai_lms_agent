@@ -1,0 +1,1405 @@
+{
+  "courses": [
+    {
+      "id": 4481,
+      "fullname": "Электронные издания",
+      "displayname": "Электронные издания",
+      "shortname": "Курс: электронные издания",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15260,
+          "fullname": "Афанасьева Лада Павловна"
+        },
+        {
+          "id": 61882,
+          "fullname": "Дёмин Дмитрий Олегович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4484,
+      "fullname": "Теория оптимизации и численные методы",
+      "displayname": "Теория оптимизации и численные методы",
+      "shortname": "Курс: теория оптимизации и численные методы",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4485,
+      "fullname": "Основы функционального анализа и вариационное исчисление ",
+      "displayname": "Основы функционального анализа и вариационное исчисление ",
+      "shortname": "Курс: основы функционального анализа и вариационное исчисление ",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ВИ. КР гр. 216, 217, 218..png",
+          "filepath": "/",
+          "filesize": 50330,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/176418/course/overviewfiles/%D0%92%D0%98.%20%D0%9A%D0%A0%20%D0%B3%D1%80.%20216%2C%20217%2C%20218..png",
+          "timemodified": 1584683009,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15264,
+          "fullname": "Гладков Сергей Октябринович"
+        },
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4489,
+      "fullname": "Математические методы и модели в экономике ",
+      "displayname": "Математические методы и модели в экономике ",
+      "shortname": "Курс: математические методы и модели в экономике ",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15543,
+          "fullname": "Кузовкин Владимир Викторович"
+        },
+        {
+          "id": 15269,
+          "fullname": "Малашкин Анатолий Владимирович"
+        },
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4494,
+      "fullname": "Передача данных в мобильных сетях",
+      "displayname": "Передача данных в мобильных сетях",
+      "shortname": "Курс: передача данных в мобильных сетях",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15275,
+          "fullname": "Шевченко Валерий Павлович"
+        },
+        {
+          "id": 15543,
+          "fullname": "Кузовкин Владимир Викторович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4500,
+      "fullname": "Компьютерная математика",
+      "displayname": "Компьютерная математика",
+      "shortname": "Курс: компьютерная математика",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4505,
+      "fullname": "Математическое и компьютерное моделирование в теории колебаний",
+      "displayname": "Математическое и компьютерное моделирование в теории колебаний",
+      "shortname": "Курс: математическое и компьютерное моделирование в теории колебаний",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4513,
+      "fullname": "Математические методы в теории колебаний",
+      "displayname": "Математические методы в теории колебаний",
+      "shortname": "Курс: математические методы в теории колебаний",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4516,
+      "fullname": "Механика сплошных сред",
+      "displayname": "Механика сплошных сред",
+      "shortname": "Курс: механика сплошных сред",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4517,
+      "fullname": "Теория чисел",
+      "displayname": "Теория чисел",
+      "shortname": "Курс: теория чисел",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15268,
+          "fullname": "Кан Игорь Давидович"
+        },
+        {
+          "id": 70819,
+          "fullname": "Водина Наталья Александровна"
+        },
+        {
+          "id": 56351,
+          "fullname": "Зареченский Алексей Михайлович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 4518,
+      "fullname": "Звуковой дизайн мультимедиа",
+      "displayname": "Звуковой дизайн мультимедиа",
+      "shortname": "Курс: звуковой дизайн мультимедиа",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15543,
+          "fullname": "Кузовкин Владимир Викторович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4613,
+      "fullname": "Методы социально-экономического прогнозирования",
+      "displayname": "Методы социально-экономического прогнозирования",
+      "shortname": "Курс: методы социально-экономического прогнозирования",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15543,
+          "fullname": "Кузовкин Владимир Викторович"
+        },
+        {
+          "id": 15269,
+          "fullname": "Малашкин Анатолий Владимирович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4614,
+      "fullname": "Математические структуры данных",
+      "displayname": "Математические структуры данных",
+      "shortname": "Курс: математические структуры данных",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15269,
+          "fullname": "Малашкин Анатолий Владимирович"
+        },
+        {
+          "id": 15268,
+          "fullname": "Кан Игорь Давидович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4616,
+      "fullname": "Интернет-технологии",
+      "displayname": "Интернет-технологии",
+      "shortname": "Курс: интернет-технологии",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15275,
+          "fullname": "Шевченко Валерий Павлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4618,
+      "fullname": "Алгебра и тензорный анализ",
+      "displayname": "Алгебра и тензорный анализ",
+      "shortname": "Курс: алгебра и тензорный анализ",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15271,
+          "fullname": "Мусин Юрат Рашитович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4621,
+      "fullname": "Тензорный анализ",
+      "displayname": "Тензорный анализ",
+      "shortname": "Курс: тензорный анализ",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120035,
+      "summary": "<p>Связность</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15271,
+          "fullname": "Мусин Юрат Рашитович"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4626,
+      "fullname": "Проектный практикум",
+      "displayname": "Проектный практикум",
+      "shortname": "Курс: проектный практикум",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 63630,
+          "fullname": "Кос Оксана Игоревна"
+        },
+        {
+          "id": 15272,
+          "fullname": "Рабаданов Рамазан Газимагомедович"
+        },
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4630,
+      "fullname": "Практикум по информационным технологиям",
+      "displayname": "Практикум по информационным технологиям",
+      "shortname": "Курс: практикум по информационным технологиям",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 63630,
+          "fullname": "Кос Оксана Игоревна"
+        },
+        {
+          "id": 15272,
+          "fullname": "Рабаданов Рамазан Газимагомедович"
+        },
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        },
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 7918,
+      "fullname": "Защита ВКР",
+      "displayname": "Защита ВКР",
+      "shortname": "ВКР-311",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57246,
+          "fullname": "Аксенов Сергей Алексеевич"
+        },
+        {
+          "id": 22672,
+          "fullname": "Аревшатян Эдуард Сергеевич"
+        },
+        {
+          "id": 15260,
+          "fullname": "Афанасьева Лада Павловна"
+        },
+        {
+          "id": 15261,
+          "fullname": "Богданова Софья Борисовна"
+        },
+        {
+          "id": 15262,
+          "fullname": "Вестяк Анатолий Васильевич"
+        },
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 15264,
+          "fullname": "Гладков Сергей Октябринович"
+        },
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        },
+        {
+          "id": 61882,
+          "fullname": "Дёмин Дмитрий Олегович"
+        },
+        {
+          "id": 15752,
+          "fullname": "Ермаков Александр Александрович"
+        },
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        },
+        {
+          "id": 15268,
+          "fullname": "Кан Игорь Давидович"
+        },
+        {
+          "id": 57243,
+          "fullname": "Краснова Елена Владиславовна"
+        },
+        {
+          "id": 15543,
+          "fullname": "Кузовкин Владимир Викторович"
+        },
+        {
+          "id": 15269,
+          "fullname": "Малашкин Анатолий Владимирович"
+        },
+        {
+          "id": 56417,
+          "fullname": "Матевосян Овик Амаякович"
+        },
+        {
+          "id": 15271,
+          "fullname": "Мусин Юрат Рашитович"
+        },
+        {
+          "id": 57245,
+          "fullname": "Петров Лев Федорович"
+        },
+        {
+          "id": 15219,
+          "fullname": "Склеймин Юрий Борисович"
+        },
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        },
+        {
+          "id": 15275,
+          "fullname": "Шевченко Валерий Павлович"
+        },
+        {
+          "id": 9539,
+          "fullname": "Шевченко Михаил Игоревич"
+        },
+        {
+          "id": 57244,
+          "fullname": "Шнырев Андрей Геннадьевич"
+        },
+        {
+          "id": 15276,
+          "fullname": "Яганов Владимир Михайлович"
+        },
+        {
+          "id": 57250,
+          "fullname": "Пшеничнов Сергей Геннадиевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8016,
+      "fullname": "Практика по каф. 311",
+      "displayname": "Практика по каф. 311",
+      "shortname": "П-311",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15260,
+          "fullname": "Афанасьева Лада Павловна"
+        },
+        {
+          "id": 15261,
+          "fullname": "Богданова Софья Борисовна"
+        },
+        {
+          "id": 15262,
+          "fullname": "Вестяк Анатолий Васильевич"
+        },
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 15264,
+          "fullname": "Гладков Сергей Октябринович"
+        },
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        },
+        {
+          "id": 61882,
+          "fullname": "Дёмин Дмитрий Олегович"
+        },
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        },
+        {
+          "id": 15268,
+          "fullname": "Кан Игорь Давидович"
+        },
+        {
+          "id": 57243,
+          "fullname": "Краснова Елена Владиславовна"
+        },
+        {
+          "id": 24531,
+          "fullname": "Кулаженкова Ксения Алексеевна"
+        },
+        {
+          "id": 15269,
+          "fullname": "Малашкин Анатолий Владимирович"
+        },
+        {
+          "id": 56417,
+          "fullname": "Матевосян Овик Амаякович"
+        },
+        {
+          "id": 15271,
+          "fullname": "Мусин Юрат Рашитович"
+        },
+        {
+          "id": 15219,
+          "fullname": "Склеймин Юрий Борисович"
+        },
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        },
+        {
+          "id": 50470,
+          "fullname": "Терновсков Владимир Борисович"
+        },
+        {
+          "id": 15275,
+          "fullname": "Шевченко Валерий Павлович"
+        },
+        {
+          "id": 15276,
+          "fullname": "Яганов Владимир Михайлович"
+        },
+        {
+          "id": 30,
+          "fullname": "Агамиров Левон Владимирович"
+        },
+        {
+          "id": 59453,
+          "fullname": "Горбунова Елизавета Петровна"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8364,
+      "fullname": "Заседание кафедры",
+      "displayname": "Заседание кафедры",
+      "shortname": "Заседание кафедры 311",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15260,
+          "fullname": "Афанасьева Лада Павловна"
+        },
+        {
+          "id": 15261,
+          "fullname": "Богданова Софья Борисовна"
+        },
+        {
+          "id": 15262,
+          "fullname": "Вестяк Анатолий Васильевич"
+        },
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 15264,
+          "fullname": "Гладков Сергей Октябринович"
+        },
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        },
+        {
+          "id": 61882,
+          "fullname": "Дёмин Дмитрий Олегович"
+        },
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        },
+        {
+          "id": 15268,
+          "fullname": "Кан Игорь Давидович"
+        },
+        {
+          "id": 57243,
+          "fullname": "Краснова Елена Владиславовна"
+        },
+        {
+          "id": 15543,
+          "fullname": "Кузовкин Владимир Викторович"
+        },
+        {
+          "id": 15269,
+          "fullname": "Малашкин Анатолий Владимирович"
+        },
+        {
+          "id": 56417,
+          "fullname": "Матевосян Овик Амаякович"
+        },
+        {
+          "id": 15271,
+          "fullname": "Мусин Юрат Рашитович"
+        },
+        {
+          "id": 15272,
+          "fullname": "Рабаданов Рамазан Газимагомедович"
+        },
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        },
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        },
+        {
+          "id": 15275,
+          "fullname": "Шевченко Валерий Павлович"
+        },
+        {
+          "id": 15276,
+          "fullname": "Яганов Владимир Михайлович"
+        },
+        {
+          "id": 30,
+          "fullname": "Агамиров Левон Владимирович"
+        },
+        {
+          "id": 59453,
+          "fullname": "Горбунова Елизавета Петровна"
+        },
+        {
+          "id": 63630,
+          "fullname": "Кос Оксана Игоревна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9286,
+      "fullname": "Основы рекламы и паблик релейшнз",
+      "displayname": "Основы рекламы и паблик релейшнз",
+      "shortname": "ОРиПР",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15543,
+          "fullname": "Кузовкин Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9311,
+      "fullname": "Информационные технологии в журналистике",
+      "displayname": "Информационные технологии в журналистике",
+      "shortname": "ИТвЖ",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15543,
+          "fullname": "Кузовкин Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9706,
+      "fullname": "Теория принятия решений",
+      "displayname": "Теория принятия решений",
+      "shortname": "ТПР",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15266,
+          "fullname": "Григоревский Николай Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9707,
+      "fullname": "технологии редакционно-издательского процесса",
+      "displayname": "технологии редакционно-издательского процесса",
+      "shortname": "ТРИП",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16608,
+          "fullname": "Грязнова Ирина Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9708,
+      "fullname": "Теория игр и исследование операций",
+      "displayname": "Теория игр и исследование операций",
+      "shortname": "ТИИО",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 9781,
+      "fullname": "Дополнительные главы численных методов",
+      "displayname": "Дополнительные главы численных методов",
+      "shortname": "Доп ЧМ",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11891,
+      "fullname": "Программирование (АЯП)",
+      "displayname": "Программирование (АЯП)",
+      "shortname": "Прог(АЯП)311",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "код.jpg",
+          "filepath": "/",
+          "filesize": 1056879,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/617792/course/overviewfiles/%D0%BA%D0%BE%D0%B4.jpg",
+          "timemodified": 1613397121,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30,
+          "fullname": "Агамиров Левон Владимирович"
+        },
+        {
+          "id": 61882,
+          "fullname": "Дёмин Дмитрий Олегович"
+        },
+        {
+          "id": 15269,
+          "fullname": "Малашкин Анатолий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11892,
+      "fullname": "Мультимедиа технологии",
+      "displayname": "Мультимедиа технологии",
+      "shortname": "МультТех",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15269,
+          "fullname": "Малашкин Анатолий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12905,
+      "fullname": "Теория Упругости",
+      "displayname": "Теория Упругости",
+      "shortname": "ТУ311",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12916,
+      "fullname": "Дипломники, Магистры, Аспиранты",
+      "displayname": "Дипломники, Магистры, Аспиранты",
+      "shortname": "ДМА",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13034,
+      "fullname": "Экономика и организация промышленности",
+      "displayname": "Экономика и организация промышленности",
+      "shortname": "ЭиОП311",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15543,
+          "fullname": "Кузовкин Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13593,
+      "fullname": "Информационные технологии",
+      "displayname": "Информационные технологии",
+      "shortname": "ИТ311",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16766,
+          "fullname": "Терновский Владимир Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13727,
+      "fullname": "Объектно-ориентированное программирование",
+      "displayname": "Объектно-ориентированное программирование",
+      "shortname": "ООП 311",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30,
+          "fullname": "Агамиров Левон Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13962,
+      "fullname": "Объектно-ориентированное программирование",
+      "displayname": "Объектно-ориентированное программирование",
+      "shortname": "(ООП)",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15269,
+          "fullname": "Малашкин Анатолий Владимирович"
+        },
+        {
+          "id": 61882,
+          "fullname": "Дёмин Дмитрий Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13977,
+      "fullname": "Обработка экспериментальных данных на ЭВМ",
+      "displayname": "Обработка экспериментальных данных на ЭВМ",
+      "shortname": "(Обработка данных ЭВМ)",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 30,
+          "fullname": "Агамиров Левон Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14049,
+      "fullname": "Вычислительные методы математической физики",
+      "displayname": "Вычислительные методы математической физики",
+      "shortname": "ВМ матфиз",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15264,
+          "fullname": "Гладков Сергей Октябринович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14074,
+      "fullname": "Защита информации",
+      "displayname": "Защита информации",
+      "shortname": "ЗИ 311",
+      "categoryid": 355,
+      "categoryname": "Кафедра 311 «Прикладные программные средства и математические методы»  ",
+      "sortorder": 2120001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 77954,
+          "fullname": "Агамиров Владимир Левонович"
+        },
+        {
+          "id": 30,
+          "fullname": "Агамиров Левон Владимирович"
+        },
+        {
+          "id": 15263,
+          "fullname": "Вестяк Владимир Анатольевич"
+        },
+        {
+          "id": 15267,
+          "fullname": "Земсков Андрей Владимирович"
+        },
+        {
+          "id": 63630,
+          "fullname": "Кос Оксана Игоревна"
+        },
+        {
+          "id": 15274,
+          "fullname": "Смирнов Владимир Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

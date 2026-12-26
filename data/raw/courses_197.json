@@ -1,0 +1,686 @@
+{
+  "courses": [
+    {
+      "id": 6637,
+      "fullname": "Лабораторный практикум по динамике и управлению полетом",
+      "displayname": "Лабораторный практикум по динамике и управлению полетом",
+      "shortname": "Лабораторный практикум",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 14971,
+          "fullname": "Тяглик Михаил Сергеевич"
+        },
+        {
+          "id": 50413,
+          "fullname": "Иргалеев Ильяс Хусаинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 12543,
+      "fullname": "Динамика полета (Мальцев Ю.И.)",
+      "displayname": "Динамика полета (Мальцев Ю.И.)",
+      "shortname": "Динамика полета (106)",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940023,
+      "summary": "\"Динамика полета\" ",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14965,
+          "fullname": "Мальцев Юрий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12556,
+      "fullname": "Аэродинамика и динамика полета",
+      "displayname": "Аэродинамика и динамика полета",
+      "shortname": "Аэродинамика и динамика полета",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940022,
+      "summary": "<p>Аэродинамика и динамика полета (кафедра 106) для студентов 3 и 7 институтов<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33238,
+          "fullname": "Гришина Алена Юрьевна"
+        },
+        {
+          "id": 14962,
+          "fullname": "Грумондз Валерий Тихонович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12558,
+      "fullname": "Оптимальное управление ЛА",
+      "displayname": "Оптимальное управление ЛА",
+      "shortname": "Оптимальное управление ЛА",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940021,
+      "summary": "<p>Оптимальное управление ЛА (кафедра 106)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50443,
+          "fullname": "Тюменцев Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12559,
+      "fullname": "Адаптивное интеллектуальное управление движением летательных аппаратов",
+      "displayname": "Адаптивное интеллектуальное управление движением летательных аппаратов",
+      "shortname": "Методы интеллектуального управления в авиационной технике",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940020,
+      "summary": "<p>Методы адаптивного и интеллектуального управления движением летательных аппаратов (кафедра 106)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50443,
+          "fullname": "Тюменцев Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12562,
+      "fullname": "Теория автоматического управления",
+      "displayname": "Теория автоматического управления",
+      "shortname": "ТАУ (106)",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940019,
+      "summary": "<p>Теория автоматического управления (кафедра 106)</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14971,
+          "fullname": "Тяглик Михаил Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12566,
+      "fullname": "Динамика летательных аппаратов",
+      "displayname": "Динамика летательных аппаратов",
+      "shortname": "Динамика летательных аппаратов (105)",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940018,
+      "summary": "<p>Динамика летательных аппаратов</p><p>(для студентов кафедры 105)<br /></p><p>лектор - Грумондз В.Т.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33238,
+          "fullname": "Гришина Алена Юрьевна"
+        },
+        {
+          "id": 14962,
+          "fullname": "Грумондз Валерий Тихонович"
+        },
+        {
+          "id": 18214,
+          "fullname": "Ефремов Евгений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12719,
+      "fullname": "Численные методы и методы оптимизации",
+      "displayname": "Численные методы и методы оптимизации",
+      "shortname": "Численные методы и методы оптимизации",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940017,
+      "summary": "<p>Численные методы и методы оптимизации (каф. 106)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64193,
+          "fullname": "Тяглик Алексей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12720,
+      "fullname": "Методы искусственного интеллекта в авиационной и ракетно-космической технике",
+      "displayname": "Методы искусственного интеллекта в авиационной и ракетно-космической технике",
+      "shortname": "Методы искусственного интеллекта в авиационной и ракетно-космической технике",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940016,
+      "summary": "<p>Методы искусственного интеллекта в авиационной и ракетно-космической технике (аспирантура)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50443,
+          "fullname": "Тюменцев Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12721,
+      "fullname": "Численные методы в динамике полета",
+      "displayname": "Численные методы в динамике полета",
+      "shortname": "Численные методы в динамике полета",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940015,
+      "summary": "<p>Численные методы в динамике полета<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14965,
+          "fullname": "Мальцев Юрий Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12722,
+      "fullname": "Введение в авиационную и ракетно-космическую технику",
+      "displayname": "Введение в авиационную и ракетно-космическую технику",
+      "shortname": "Введение в АРКТ (24.03.03)",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940014,
+      "summary": "<p>Введение в авиационную и ракетно-космическую технику<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 64193,
+          "fullname": "Тяглик Алексей Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12728,
+      "fullname": "Статистическая динамика",
+      "displayname": "Статистическая динамика",
+      "shortname": "Статистическая динамика",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940013,
+      "summary": "<p>Статистическая динамика (каф. 106)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14969,
+          "fullname": "Овчаренко Валерий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12730,
+      "fullname": "Информатика",
+      "displayname": "Информатика",
+      "shortname": "Информатика",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940012,
+      "summary": "<p>Информатика (каф.106)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33245,
+          "fullname": "Корзун Федор Александрович"
+        },
+        {
+          "id": 33251,
+          "fullname": "Проданик Владислав Александрович"
+        },
+        {
+          "id": 14971,
+          "fullname": "Тяглик Михаил Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12833,
+      "fullname": "Летные испытания самолетов",
+      "displayname": "Летные испытания самолетов",
+      "shortname": "Летные испытания самолетов",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940011,
+      "summary": "<p>Летные испытания самолетов (каф. 106)<br /></p><p>Актуальные проблемы в вопросах летных испытаний самолетов</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14967,
+          "fullname": "Масленникова Галина Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12834,
+      "fullname": "Управление движением ЛА",
+      "displayname": "Управление движением ЛА",
+      "shortname": "Управление движением ЛА",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940010,
+      "summary": "<p>Управление движением ЛА (каф. 106)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33235,
+          "fullname": "Воронка Татьяна Владимировна"
+        },
+        {
+          "id": 50413,
+          "fullname": "Иргалеев Ильяс Хусаинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12836,
+      "fullname": "Управление полетом высокоавтоматизированных самолетов",
+      "displayname": "Управление полетом высокоавтоматизированных самолетов",
+      "shortname": "Управление полетом высокоавтоматизированных самолетов",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940009,
+      "summary": "<p>Управление полетом высокоавтоматизированных самолетов (каф. 106)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14963,
+          "fullname": "Ефремов Александр Викторович"
+        },
+        {
+          "id": 18214,
+          "fullname": "Ефремов Евгений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12846,
+      "fullname": "Методы экспериментальных исследований авиационно-космических систем",
+      "displayname": "Методы экспериментальных исследований авиационно-космических систем",
+      "shortname": "Методы экспериментальных исследований авиационно-космических систем",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940008,
+      "summary": "<p>Методы экспериментальных исследований авиационно-космических систем (каф. 106)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14963,
+          "fullname": "Ефремов Александр Викторович"
+        },
+        {
+          "id": 18214,
+          "fullname": "Ефремов Евгений Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12862,
+      "fullname": "Динамика полета самолета (группы 401С, 402С, 403С)",
+      "displayname": "Динамика полета самолета (группы 401С, 402С, 403С)",
+      "shortname": "Динамика полета самолета (Овчаренко В.Н.)",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940007,
+      "summary": "<p>Динамика полета самолета (каф. 106)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14969,
+          "fullname": "Овчаренко Валерий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12870,
+      "fullname": "Испытания объектов",
+      "displayname": "Испытания объектов",
+      "shortname": "Испытания объектов",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940006,
+      "summary": "<p>Испытания объектов (каф. 106)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14967,
+          "fullname": "Масленникова Галина Евгеньевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12882,
+      "fullname": "Авиационные стенды и тренажеры",
+      "displayname": "Авиационные стенды и тренажеры",
+      "shortname": "Авиационные стенды и тренажеры",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940005,
+      "summary": "<p>Авиационные стенды и тренажеры (каф. 106)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14963,
+          "fullname": "Ефремов Александр Викторович"
+        },
+        {
+          "id": 18214,
+          "fullname": "Ефремов Евгений Владимирович"
+        },
+        {
+          "id": 14971,
+          "fullname": "Тяглик Михаил Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12885,
+      "fullname": "Динамика полета",
+      "displayname": "Динамика полета",
+      "shortname": "Динамика полета (каф. 106)",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940004,
+      "summary": "<p>Динамика полета (каф.106)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 33235,
+          "fullname": "Воронка Татьяна Владимировна"
+        },
+        {
+          "id": 33238,
+          "fullname": "Гришина Алена Юрьевна"
+        },
+        {
+          "id": 18214,
+          "fullname": "Ефремов Евгений Владимирович"
+        },
+        {
+          "id": 17378,
+          "fullname": "Тихонов Владимир Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12926,
+      "fullname": "Современные проблемы баллистики и гидроаэродинамики",
+      "displayname": "Современные проблемы баллистики и гидроаэродинамики",
+      "shortname": "Современные проблемы баллистики и гидроаэродинамики",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940003,
+      "summary": "<p>Современные проблемы баллистики и гидроаэродинамики (каф. 106)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14962,
+          "fullname": "Грумондз Валерий Тихонович"
+        },
+        {
+          "id": 14963,
+          "fullname": "Ефремов Александр Викторович"
+        },
+        {
+          "id": 14967,
+          "fullname": "Масленникова Галина Евгеньевна"
+        },
+        {
+          "id": 14969,
+          "fullname": "Овчаренко Валерий Николаевич"
+        },
+        {
+          "id": 50443,
+          "fullname": "Тюменцев Юрий Владимирович"
+        },
+        {
+          "id": 14971,
+          "fullname": "Тяглик Михаил Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13198,
+      "fullname": "Интеллектуальные информационные технологии",
+      "displayname": "Интеллектуальные информационные технологии",
+      "shortname": "Интеллектуальные ИТ",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940002,
+      "summary": "<p>Интеллектуальные информационные технологии (каф. 106)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50443,
+          "fullname": "Тюменцев Юрий Владимирович"
+        },
+        {
+          "id": 40261,
+          "fullname": "Цхай Роман Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13199,
+      "fullname": "Компьютерные и информационные технологии",
+      "displayname": "Компьютерные и информационные технологии",
+      "shortname": "Компьютерные и информационные технологии",
+      "categoryid": 197,
+      "categoryname": "Кафедра 106 «Динамика и управление полетом ЛА»",
+      "sortorder": 940001,
+      "summary": "<p>Компьютерные и информационные технологии(каф. 106)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50443,
+          "fullname": "Тюменцев Юрий Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

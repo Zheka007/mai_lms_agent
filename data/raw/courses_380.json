@@ -1,0 +1,815 @@
+{
+  "courses": [
+    {
+      "id": 3947,
+      "fullname": "Программа \"Управление процессом разработки программного обеспечения\"",
+      "displayname": "Программа \"Управление процессом разработки программного обеспечения\"",
+      "shortname": "Управление ПРПО",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360026,
+      "summary": "<p>Раздел программы \"Управление процессом разработки программного обеспечения\" содержит фонды оценочных средств и материалы для оценки компетенций программы.</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "mai.jpg",
+          "filepath": "/",
+          "filesize": 76952,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/122381/course/overviewfiles/mai.jpg",
+          "timemodified": 1568794517,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 6666,
+      "fullname": "Мониторинг проектной деятельности (Управление разработкой ПО)",
+      "displayname": "Мониторинг проектной деятельности (Управление разработкой ПО)",
+      "shortname": "МПД-УР",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360013,
+      "summary": "<p>Мониторинг проектной деятельности для студентов программы \"Управление продуктовой разработкой ИТ-сервисов\"<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "devops-3148408_960_720.png",
+          "filepath": "/",
+          "filesize": 714975,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/250109/course/overviewfiles/devops-3148408_960_720.png",
+          "timemodified": 1585732446,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 8096,
+      "fullname": "Государственная итоговая аттестация",
+      "displayname": "Государственная итоговая аттестация",
+      "shortname": "ГИА-ITC",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360025,
+      "summary": "<p>Раздел для защиты выпускных квалификационных работ по направлению 09.04.01 Информатика и вычислительная техника, профиль \"Управление процессом разработки программного обеспечения</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "26.jpg",
+          "filepath": "/",
+          "filesize": 65621,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/438597/course/overviewfiles/26.jpg",
+          "timemodified": 1592377580,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48996,
+          "fullname": "Булакина Мария Борисовна"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        },
+        {
+          "id": 57535,
+          "fullname": "Дружков Александр Александрович"
+        },
+        {
+          "id": 57523,
+          "fullname": "Иванников Александр Дмитриевич"
+        },
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 49040,
+          "fullname": "Ляпина Светлана Юрьевна"
+        },
+        {
+          "id": 57536,
+          "fullname": "Россинский Евгений Борисович"
+        },
+        {
+          "id": 13495,
+          "fullname": "Семенов Григорий Евгеньевич"
+        },
+        {
+          "id": 15136,
+          "fullname": "Судаков Владимир Анатольевич"
+        },
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 15316,
+          "fullname": "Шемяков Александр Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 8326,
+      "fullname": "Гибкие методологии разработки программного обеспечения",
+      "displayname": "Гибкие методологии разработки программного обеспечения",
+      "shortname": "ГиМРПО",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "photo_2019-11-16_14-34-30.jpg",
+          "filepath": "/",
+          "filesize": 56744,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/462919/course/overviewfiles/photo_2019-11-16_14-34-30.jpg",
+          "timemodified": 1607940863,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57535,
+          "fullname": "Дружков Александр Александрович"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10663,
+      "fullname": "UX/UI-дизайн и прототипирование",
+      "displayname": "UX/UI-дизайн и прототипирование",
+      "shortname": "UX/UI-дизайн и прототипирование М_ТИиЭ",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ux-ui-dizaynery.png",
+          "filepath": "/",
+          "filesize": 29528,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/579989/course/overviewfiles/ux-ui-dizaynery.png",
+          "timemodified": 1607941241,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10667,
+      "fullname": "Анализ данных",
+      "displayname": "Анализ данных",
+      "shortname": "Анализ данных М_ТИиЭ",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10668,
+      "fullname": "Планирование и анализ качества ИТ-решений",
+      "displayname": "Планирование и анализ качества ИТ-решений",
+      "shortname": "Планирование и анализ качества ИТ-решений",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10670,
+      "fullname": "Прикладные решения для управления ИТ проектами",
+      "displayname": "Прикладные решения для управления ИТ проектами",
+      "shortname": "Прикладные решения для управления ИТ проектами",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10672,
+      "fullname": "Программирование на Python",
+      "displayname": "Программирование на Python",
+      "shortname": "Программирование на Python М_ТИиС",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10674,
+      "fullname": "Продуктовая аналитика в ИТ",
+      "displayname": "Продуктовая аналитика в ИТ",
+      "shortname": "Продуктовая аналитика в ИТ",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10677,
+      "fullname": "Работа с данными",
+      "displayname": "Работа с данными",
+      "shortname": "Работа с данными М_ТИиЭ",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56369,
+          "fullname": "Джумурат Александр Степанович"
+        },
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        },
+        {
+          "id": 2,
+          "fullname": "Ухов Петр Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk",
+        "self"
+      ]
+    },
+    {
+      "id": 10678,
+      "fullname": "Разработка программного обеспечения",
+      "displayname": "Разработка программного обеспечения",
+      "shortname": "Разработка программного обеспечения",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10680,
+      "fullname": "Управление персоналом",
+      "displayname": "Управление персоналом",
+      "shortname": "Управление персоналом М_ТИиЭ",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10681,
+      "fullname": "Управление проектами в сфере информационных технологий",
+      "displayname": "Управление проектами в сфере информационных технологий",
+      "shortname": "Управление проектами в сфере информационных технологий",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10682,
+      "fullname": "Экономика ИТ-продуктов и решений",
+      "displayname": "Экономика ИТ-продуктов и решений",
+      "shortname": "Экономика ИТ-продуктов М_ТИиЭ и решений",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10685,
+      "fullname": "Вычислительные системы",
+      "displayname": "Вычислительные системы",
+      "shortname": "Вычислительные системы М_ТИиЭ",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10686,
+      "fullname": "Интеллектуальные системы",
+      "displayname": "Интеллектуальные системы",
+      "shortname": "Интеллектуальные системы М_ТИиЭ",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10687,
+      "fullname": "Информационная безопасность",
+      "displayname": "Информационная безопасность",
+      "shortname": "Информационная безопасность М_ТИиЭ",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10688,
+      "fullname": "Методы моделирования",
+      "displayname": "Методы моделирования",
+      "shortname": "Методы моделирования",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10690,
+      "fullname": "Методы оптимизации и принятия решений",
+      "displayname": "Методы оптимизации и принятия решений",
+      "shortname": "Методы оптимизации и принятия решений М_ТИиЭ",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10691,
+      "fullname": "Проектирование и сопровождение баз данных",
+      "displayname": "Проектирование и сопровождение баз данных",
+      "shortname": "Проектирование и сопровождение баз данных М_ТИиЭ",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10693,
+      "fullname": "Технологии разработки программного обеспечения",
+      "displayname": "Технологии разработки программного обеспечения",
+      "shortname": "Технологии разработки программного обеспечения М_ТИиЭ",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10694,
+      "fullname": "Управление IT-проектами",
+      "displayname": "Управление IT-проектами",
+      "shortname": "Управление IT-проектами М_ТИиЭ",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10715,
+      "fullname": "НИРМ12",
+      "displayname": "НИРМ12",
+      "shortname": "НИРМ12",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10716,
+      "fullname": "Производственная практика 12",
+      "displayname": "Производственная практика 12",
+      "shortname": "Производственная практика 12",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10717,
+      "fullname": "Программирование на C# (ИТ центр)",
+      "displayname": "Программирование на C# (ИТ центр)",
+      "shortname": "Программирование на C#",
+      "categoryid": 380,
+      "categoryname": "09.04.01.М25 Программа магистратуры \"Управление продуктовой разработкой ИТ-сервисов\" по направлению \"Информатика и вычислительная техника\"",
+      "sortorder": 3360001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1200px-C_Sharp_wordmark.svg.png",
+          "filepath": "/",
+          "filesize": 68954,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/580647/course/overviewfiles/1200px-C_Sharp_wordmark.svg.png",
+          "timemodified": 1607940705,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50837,
+          "fullname": "Лобанов Захар Олегович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

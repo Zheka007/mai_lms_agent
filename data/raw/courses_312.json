@@ -1,0 +1,1180 @@
+{
+  "courses": [
+    {
+      "id": 4620,
+      "fullname": "Введение в специальность",
+      "displayname": "Введение в специальность",
+      "shortname": "ВС (Торопов В.А.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060038,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Торопов Владимир Александрович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Траектории полета.jpg",
+          "filepath": "/",
+          "filesize": 79349,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/181049/course/overviewfiles/%D0%A2%D1%80%D0%B0%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%B8%D0%B8%20%D0%BF%D0%BE%D0%BB%D0%B5%D1%82%D0%B0.jpg",
+          "timemodified": 1589041903,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16454,
+          "fullname": "Торопов Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4767,
+      "fullname": "Методы оценки авиационных комплексов",
+      "displayname": "Методы оценки авиационных комплексов",
+      "shortname": "МОАК(Торопов В.А.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060037,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Торопов Владимир Александрович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16454,
+          "fullname": "Торопов Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4770,
+      "fullname": "Испытания систем бортового оборудования летательных аппаратов",
+      "displayname": "Испытания систем бортового оборудования летательных аппаратов",
+      "shortname": "ИСБОЛА(Литвинова А.Ю.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060036,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Литвинова Анна Юрьевна<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "s1200.jpg",
+          "filepath": "/",
+          "filesize": 107259,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/183811/course/overviewfiles/s1200.jpg",
+          "timemodified": 1587553788,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4780,
+      "fullname": "Летные испытания самолетов",
+      "displayname": "Летные испытания самолетов",
+      "shortname": "ЛИС(Торопов В.А.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060035,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Торопов Владимир Александрович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16454,
+          "fullname": "Торопов Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4789,
+      "fullname": "Основы аэродинамики",
+      "displayname": "Основы аэродинамики",
+      "shortname": "Осн АэД(Торопов В.А.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060034,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Торопов Владимир Александрович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16454,
+          "fullname": "Торопов Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4792,
+      "fullname": "Динамика полета",
+      "displayname": "Динамика полета",
+      "shortname": "ДП(Осадчий С.П.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060014,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Осадчий Сергей Петрович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1718.png",
+          "filepath": "/",
+          "filesize": 49849,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/184758/course/overviewfiles/1718.png",
+          "timemodified": 1716210660,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48514,
+          "fullname": "Жиделев Андрей Викторович"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16448,
+          "fullname": "Осадчий Сергей Петрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4802,
+      "fullname": "Метрология и стандартизация",
+      "displayname": "Метрология и стандартизация",
+      "shortname": "МиС(Харитонов В.В.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060033,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Харитонов Владимир Васильевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16455,
+          "fullname": "Харитонов Владимир Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4836,
+      "fullname": "Информационно-измерительные системы",
+      "displayname": "Информационно-измерительные системы",
+      "shortname": "ИИС(Харитонов В.В.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060032,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Харитонов Владимир Васильевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16455,
+          "fullname": "Харитонов Владимир Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4841,
+      "fullname": "Авиационная эргономика",
+      "displayname": "Авиационная эргономика",
+      "shortname": "АЭ(Харитонов В.В.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060031,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Харитонов Владимир Васильевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Image-01.JPG",
+          "filepath": "/",
+          "filesize": 420462,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/185480/course/overviewfiles/Image-01.JPG",
+          "timemodified": 1729954764,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16455,
+          "fullname": "Харитонов Владимир Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4845,
+      "fullname": "Авиационная аэродинамика ",
+      "displayname": "Авиационная аэродинамика ",
+      "shortname": "АЭ(Канышев А.В.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060030,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Канышев Алексей Васильевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 70396,
+          "fullname": "Гончаров Владислав Владимирович"
+        },
+        {
+          "id": 56457,
+          "fullname": "Канышев Алексей Васильевич"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 76267,
+          "fullname": "Меренцов Дмитрий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4847,
+      "fullname": "Безопасность полетов и расследование авиационных происшествий",
+      "displayname": "Безопасность полетов и расследование авиационных происшествий",
+      "shortname": "БпРАП(Кравцов М.С.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060029,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Кравцов Максим Сергеевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "Заставка на курс.jpg",
+          "filepath": "/",
+          "filesize": 14260,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/185607/course/overviewfiles/%D0%97%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D0%BA%D1%83%D1%80%D1%81.jpg",
+          "timemodified": 1646556404,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 77866,
+          "fullname": "Гольцева Жания Курмановна"
+        },
+        {
+          "id": 70393,
+          "fullname": "Кравцов Максим Сергеевич"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4849,
+      "fullname": "Термодинамика и теплопередача",
+      "displayname": "Термодинамика и теплопередача",
+      "shortname": "ТТП",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76268,
+          "fullname": "Галактионов Максим Васильевич"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4851,
+      "fullname": "Строительная механика и прочность ЛА",
+      "displayname": "Строительная механика и прочность ЛА",
+      "shortname": "СМиПЛА",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060027,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Пенчученко Виктор Владимирович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "фон1.png",
+          "filepath": "/",
+          "filesize": 1428619,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/185680/course/overviewfiles/%D1%84%D0%BE%D0%BD1.png",
+          "timemodified": 1758051316,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56309,
+          "fullname": "Пенчученко Виктор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4852,
+      "fullname": "Летные испытания силовых установок",
+      "displayname": "Летные испытания силовых установок",
+      "shortname": "ЛИСУ ЛА",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76268,
+          "fullname": "Галактионов Максим Васильевич"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16447,
+          "fullname": "Николаев Сергей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4853,
+      "fullname": "Детали машин",
+      "displayname": "Детали машин",
+      "shortname": "ДМ(Пенчученко В.В.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060025,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Пенчученко Виктор Владимирович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "фон1.jpg",
+          "filepath": "/",
+          "filesize": 140941,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/185726/course/overviewfiles/%D1%84%D0%BE%D0%BD1.jpg",
+          "timemodified": 1587460522,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56309,
+          "fullname": "Пенчученко Виктор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4855,
+      "fullname": "Надежность и техническая диагностика",
+      "displayname": "Надежность и техническая диагностика",
+      "shortname": "НТД(Пенчученко В.В.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060023,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Пенчученко Виктор Владимирович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56309,
+          "fullname": "Пенчученко Виктор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4857,
+      "fullname": "Испытание летательного аппарата на прочность",
+      "displayname": "Испытание летательного аппарата на прочность",
+      "shortname": "ИЛАП(Пенчученко В.В.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060022,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Пенчученко Виктор Владимирович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "фон.jpg",
+          "filepath": "/",
+          "filesize": 408067,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/185792/course/overviewfiles/%D1%84%D0%BE%D0%BD.jpg",
+          "timemodified": 1588078771,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56309,
+          "fullname": "Пенчученко Виктор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4858,
+      "fullname": "Моделирование систем и процессов",
+      "displayname": "Моделирование систем и процессов",
+      "shortname": "МСП(Николаев С.В.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060021,
+      "summary": "<p><span style=\"font-size:0.9375rem;\">Целью освоения дисциплины Моделирование систем и процессов является достижение следующих результатов освоения: </span><br /></p><p><span style=\"font-size:0.9375rem;\">Уметь проводить расчеты с использованием фундаментальных констант, пользоваться основными приемами обработки экспериментальных данных с представлением их в виде схем, графиков и т.д.;</span><br /></p><p>Уметь: строить физические модели для простых прикладных задач.</p><p>Уметь составлять уравнения, описывающие механические процессы, т.е. кинетические и динамические уравнения, уравнения равновесия</p><p>Уметь технически сформулированную задачу представить в виде упрощенной модели так, чтобы для ее решения можно было применять законы механики и строгие математические методы</p><p>Знать методы математического и физического моделирования условий эксплуатации летательного аппарата и комплекса систем наземного обслуживания</p><p>Уметь использовать прикладные программы для моделирования и расчета различных подсистем летательных аппаратов</p><p>Владеть методами моделирования для исследования условий эксплуатации объектов наземного оборудования и летательных аппаратов, н<span style=\"font-size:0.9375rem;\">авыками моделирования задач динамики полета, управления полетом ЛА</span></p><p><br /></p><p><br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16447,
+          "fullname": "Николаев Сергей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4861,
+      "fullname": "Испытание комплексных систем управления полетом ЛА",
+      "displayname": "Испытание комплексных систем управления полетом ЛА",
+      "shortname": "ИКСУЛА(Николаев С.В.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060020,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Николаев Сергей Владимирович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16447,
+          "fullname": "Николаев Сергей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4862,
+      "fullname": "Летные испытания самолетов",
+      "displayname": "Летные испытания самолетов",
+      "shortname": "ЛИС(Николаев С.В.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060019,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Николаев Сергей Владимирович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16447,
+          "fullname": "Николаев Сергей Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4882,
+      "fullname": "Материаловедение",
+      "displayname": "Материаловедение",
+      "shortname": "МВ (Взлет_Тихонов А.А.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060018,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Тихонов А.А.<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "slide-0.jpg",
+          "filepath": "/",
+          "filesize": 81618,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/186533/course/overviewfiles/slide-0.jpg",
+          "timemodified": 1694591530,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4884,
+      "fullname": "Конструкция летательных аппаратов",
+      "displayname": "Конструкция летательных аппаратов",
+      "shortname": "КЛА(Бондаревская Л.Е.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060017,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Бондаревская Людмила Евгеньевна<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56459,
+          "fullname": "Бондаревская Людмила Евгеньевна"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6514,
+      "fullname": "Методы автоматизированной обработки результатов летных испытаний",
+      "displayname": "Методы автоматизированной обработки результатов летных испытаний",
+      "shortname": "МАОР(Харитонов В.В.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060016,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Харитонов Владимир Васильевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16455,
+          "fullname": "Харитонов Владимир Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6515,
+      "fullname": "Техническая эксплуатация летательного аппарата и систем",
+      "displayname": "Техническая эксплуатация летательного аппарата и систем",
+      "shortname": "ТЭЛА(Пенчученко В.В.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060015,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Пенчученко Виктор Владимирович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "фон.jpg",
+          "filepath": "/",
+          "filesize": 195737,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/237306/course/overviewfiles/%D1%84%D0%BE%D0%BD.jpg",
+          "timemodified": 1588020529,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 56309,
+          "fullname": "Пенчученко Виктор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6544,
+      "fullname": "Теоретическая механика",
+      "displayname": "Теоретическая механика",
+      "shortname": "ТМ (Гейко А.В.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060013,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Гейко Андрей Владимирович</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57439,
+          "fullname": "Гейко Андрей Владимирович"
+        },
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 7062,
+      "fullname": "База и средства испытаний",
+      "displayname": "База и средства испытаний",
+      "shortname": "БиСИ",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060012,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Волотов Евгений Михайлович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56307,
+          "fullname": "Волотов Евгений Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 7409,
+      "fullname": "Беспилотные авиационные системы",
+      "displayname": "Беспилотные авиационные системы",
+      "shortname": "БАС(Харитонов В.В.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060024,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Харитонов Владимир Васильевич<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "1.jpg",
+          "filepath": "/",
+          "filesize": 201623,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/309262/course/overviewfiles/1.jpg",
+          "timemodified": 1744092690,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16455,
+          "fullname": "Харитонов Владимир Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8082,
+      "fullname": "Гидрогазодинамика",
+      "displayname": "Гидрогазодинамика",
+      "shortname": "Гидрогазодинамика (Письменный В.Л.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060011,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Письменный Владимир Леонидович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16449,
+          "fullname": "Письменный Владимир Леонидович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9954,
+      "fullname": "Введение в авиационную и ракетно-космическую технику",
+      "displayname": "Введение в авиационную и ракетно-космическую технику",
+      "shortname": "ВАРКТ(Торопов В.А.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060010,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Торопов Владимир Александрович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 16454,
+          "fullname": "Торопов Владимир Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9967,
+      "fullname": "Технология конструкционных материалов",
+      "displayname": "Технология конструкционных материалов",
+      "shortname": "ТКМ(Тихонов А.А.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060009,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Тихонов Альберт Александрович<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48999,
+          "fullname": "Литвинова Анна Юрьевна"
+        },
+        {
+          "id": 56310,
+          "fullname": "Тихонов Альберт Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 9977,
+      "fullname": "Теория планирования летных испытаний",
+      "displayname": "Теория планирования летных испытаний",
+      "shortname": "ТПЛИ(Терентьев В.Б.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060008,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Терентьев Владимир Борисович<br /></p><p>Теория планирования лётных испытаний: Тема 1, Тема 2, Тема 3, Тема 4</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16453,
+          "fullname": "Терентьев Владимир Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 10296,
+      "fullname": "Теория планирования летных испытаний (часть 2)",
+      "displayname": "Теория планирования летных испытаний (часть 2)",
+      "shortname": "ТПЛИ2(Терентьев В.Б.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060007,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> Терентьев Владимир Борисович<br /></p><p><b>Теория планирования лётных испытаний (часть 2)</b></p><p>Тема 13 эффективность системы испытаний</p><p>Тема 14 Метод динамического программирования</p><p>Тема 15 Метод статистических испытаний</p><p>Тема 16 Системы массового обслуживания при испытаниях</p><p>Тема 17 Интеллектуальные технологии в испытаниях</p><p>Тема 18 Создание и работа нечёткого алгоритма</p><p>Тема 19 Нечёткая система оценки лётчика</p><p>Тема 20 Экспертный метод сравнения объектов</p><p>Тема 21 Многокритериальный анализ объектов</p><p>Тема 22 Сравнение объектов методом идеальной точки</p><p>Тема 23 Методы обработки материалов испытаний</p><p>Тема 24 Математическая статистика при испытаниях</p><p>Тема 25 Интервальные методы оценки характеристик</p><p>Тема 26 Объединение статистических выборок</p><p>Тема 27 Оценка необходимого количества наблюдений</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16453,
+          "fullname": "Терентьев Владимир Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11733,
+      "fullname": "Автоматика и управление",
+      "displayname": "Автоматика и управление",
+      "shortname": "АУ(Кравцов М.С.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ОС.png",
+          "filepath": "/",
+          "filesize": 50640,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/612633/course/overviewfiles/%D0%9E%D0%A1.png",
+          "timemodified": 1773137469,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16443,
+          "fullname": "Клименко Анатолий Григорьевич"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12708,
+      "fullname": "УИРС",
+      "displayname": "УИРС",
+      "shortname": "УИРС(Терентьева А.В.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16482,
+          "fullname": "Терентьева Альбина Владимировна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12715,
+      "fullname": "Испытания авиационных комплексов",
+      "displayname": "Испытания авиационных комплексов",
+      "shortname": "ИАК(Терентьев В.Б.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 16453,
+          "fullname": "Терентьев Владимир Борисович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 14301,
+      "fullname": "Прочность летательных аппаратов",
+      "displayname": "Прочность летательных аппаратов",
+      "shortname": "ПЛА(В.В. Пенученко)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "ПЛА.png",
+          "filepath": "/",
+          "filesize": 968114,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/938468/course/overviewfiles/%D0%9F%D0%9B%D0%90.png",
+          "timemodified": 1698868400,
+          "mimetype": "image/png"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56309,
+          "fullname": "Пенчученко Виктор Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15028,
+      "fullname": "Двигательные установки и энергосистемы ",
+      "displayname": "Двигательные установки и энергосистемы ",
+      "shortname": "ДУЭ_Галактионов",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060002,
+      "summary": "<p><b>Площадка:</b> филиал \"Взлет\" МАИ в г. Ахтубинске<br /><b>Кафедра:</b> А11<br /><b>Преподаватель:</b> <br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 76268,
+          "fullname": "Галактионов Максим Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 15556,
+      "fullname": "Испытания космических аппаратов/Космические системы и комплексы управления космическими аппаратами",
+      "displayname": "Испытания космических аппаратов/Космические системы и комплексы управления космическими аппаратами",
+      "shortname": "ИКА (Кисляков А.И.)",
+      "categoryid": 312,
+      "categoryname": "Кафедра «Испытания авиационной техники»",
+      "sortorder": 5060001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 62613,
+          "fullname": "Кисляков Александр Ильич"
+        },
+        {
+          "id": 16465,
+          "fullname": "Нестеров Сергей Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

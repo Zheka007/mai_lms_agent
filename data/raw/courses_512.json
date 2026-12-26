@@ -1,0 +1,30 @@
+{
+  "courses": [
+    {
+      "id": 9312,
+      "fullname": "Теория систем и системный анализ",
+      "displayname": "Теория систем и системный анализ",
+      "shortname": "ТСиСА311",
+      "categoryid": 512,
+      "categoryname": "Магистратура",
+      "sortorder": 2140001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15543,
+          "fullname": "Кузовкин Владимир Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

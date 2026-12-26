@@ -1,0 +1,1463 @@
+{
+  "courses": [
+    {
+      "id": 7651,
+      "fullname": "БД.01 Русский язык  С",
+      "displayname": "БД.01 Русский язык  С",
+      "shortname": "БД.01 Русский язык для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340002,
+      "summary": "<p>Для специальности 38.02.01 Экономика и бухгалтерский учет (по отраслям)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56530,
+          "fullname": "Гладких Ольга Николаевна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7652,
+      "fullname": "БД.02 Литература С",
+      "displayname": "БД.02 Литература С",
+      "shortname": "БД.02 Литература для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340003,
+      "summary": "<p>Для специальности 38.02.01 Экономика и бухгалтерский учет (по отраслям)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56530,
+          "fullname": "Гладких Ольга Николаевна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7653,
+      "fullname": "БД.03 Иностранный язык",
+      "displayname": "БД.03 Иностранный язык",
+      "shortname": "БД.03 Иностранный язык для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56536,
+          "fullname": "Банаева Людмила Николаевна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7654,
+      "fullname": "БД.04 История",
+      "displayname": "БД.04 История",
+      "shortname": "БД.04 История для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56543,
+          "fullname": "Кондрашкина Ольга Ивановна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7655,
+      "fullname": "БД.05 Обществознание",
+      "displayname": "БД.05 Обществознание",
+      "shortname": "БД.05 Обществознание для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56542,
+          "fullname": "Калишенко Валентина Дмитриевна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7656,
+      "fullname": "БД.06 Астрономия",
+      "displayname": "БД.06 Астрономия",
+      "shortname": "БД.06 Астрономия для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56540,
+          "fullname": "Ершова Елена Гарриковна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7657,
+      "fullname": "БД.07 Естествознание Химия",
+      "displayname": "БД.07 Естествознание Химия",
+      "shortname": "БД.07 Химия для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56531,
+          "fullname": "Ильченко Наталия Львовна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7658,
+      "fullname": "БД.07 Естествознание Биология",
+      "displayname": "БД.07 Естествознание Биология",
+      "shortname": "БД.07 Биология для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7659,
+      "fullname": "БД.07 Естествознание Физика",
+      "displayname": "БД.07 Естествознание Физика",
+      "shortname": "БД.07 Физика для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56540,
+          "fullname": "Ершова Елена Гарриковна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7660,
+      "fullname": "БД.08 Физическая культура",
+      "displayname": "БД.08 Физическая культура",
+      "shortname": "БД.08 Физ культура для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 16900,
+          "fullname": "Килярский Владимир Данилович"
+        },
+        {
+          "id": 56557,
+          "fullname": "Цыренов Элбэк Жундеевич"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7661,
+      "fullname": "БД.09 Основы безопасности жизнедеятельности",
+      "displayname": "БД.09 Основы безопасности жизнедеятельности",
+      "shortname": "БД.09 ОБЖ для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7662,
+      "fullname": "ПД.01 Математика",
+      "displayname": "ПД.01 Математика",
+      "shortname": "ПД.01 Математика для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48492,
+          "fullname": "Меликсетова Мария Олеговна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7663,
+      "fullname": "ПД.02 Информатика",
+      "displayname": "ПД.02 Информатика",
+      "shortname": "ПД.02 Информатика для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7664,
+      "fullname": "ПД.03 Экономика",
+      "displayname": "ПД.03 Экономика",
+      "shortname": "ПД.03 Экономика для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56535,
+          "fullname": "Ашмарина Татьяна Игоревна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7665,
+      "fullname": "ПОО.01 Психология",
+      "displayname": "ПОО.01 Психология",
+      "shortname": "ПОО.01 Психология для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56542,
+          "fullname": "Калишенко Валентина Дмитриевна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7666,
+      "fullname": "ПОО.01 Родной язык",
+      "displayname": "ПОО.01 Родной язык",
+      "shortname": "ПОО.01 Родной язык для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340017,
+      "summary": "<p>Для специальности 38.02.01 Экономика и бухгалтерский учет (по отраслям)<br /></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56530,
+          "fullname": "Гладких Ольга Николаевна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7667,
+      "fullname": "ОГСЭ.01 Основы философии",
+      "displayname": "ОГСЭ.01 Основы философии",
+      "shortname": "ОГСЭ.01 Основы философии для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 57861,
+          "fullname": "Белов Федор Рудольфович"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7668,
+      "fullname": "ОГСЭ.02 История",
+      "displayname": "ОГСЭ.02 История",
+      "shortname": "ОГСЭ.02 История для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56543,
+          "fullname": "Кондрашкина Ольга Ивановна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7669,
+      "fullname": "ОГСЭ.03 Психология общения",
+      "displayname": "ОГСЭ.03 Психология общения",
+      "shortname": "ОГСЭ.03 Психология общения для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56542,
+          "fullname": "Калишенко Валентина Дмитриевна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7670,
+      "fullname": "ОГСЭ.04 Иностранный язык в профессиональной деятельности",
+      "displayname": "ОГСЭ.04 Иностранный язык в профессиональной деятельности",
+      "shortname": "ОГСЭ.04 Иностр язык для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 48489,
+          "fullname": "Бальчюнене Ирина Петрасовна"
+        },
+        {
+          "id": 56536,
+          "fullname": "Банаева Людмила Николаевна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7671,
+      "fullname": "ОГСЭ.05 Физическая культура",
+      "displayname": "ОГСЭ.05 Физическая культура",
+      "shortname": "ОГСЭ.05 Физ культура для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56534,
+          "fullname": "Антоников Игорь Михайлович"
+        },
+        {
+          "id": 16900,
+          "fullname": "Килярский Владимир Данилович"
+        },
+        {
+          "id": 56557,
+          "fullname": "Цыренов Элбэк Жундеевич"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7672,
+      "fullname": "ЕН.01 Математика",
+      "displayname": "ЕН.01 Математика",
+      "shortname": "ЕН.01 Математика для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7673,
+      "fullname": "ЕН.02 Информационные технологии в профессиональной деятельности",
+      "displayname": "ЕН.02 Информационные технологии в профессиональной деятельности",
+      "shortname": "ЕН.02 Инф технологии для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56541,
+          "fullname": "Жилина Татьяна Анатольевна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7674,
+      "fullname": "ОПЦ.01 Экономика организации",
+      "displayname": "ОПЦ.01 Экономика организации",
+      "shortname": "ОПЦ.01 Экономика организации для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56535,
+          "fullname": "Ашмарина Татьяна Игоревна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7675,
+      "fullname": "ОПЦ.02 Статистика",
+      "displayname": "ОПЦ.02 Статистика",
+      "shortname": "ОПЦ.02 Статистика для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56535,
+          "fullname": "Ашмарина Татьяна Игоревна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7676,
+      "fullname": "ОПЦ.03 Менеджмент",
+      "displayname": "ОПЦ.03 Менеджмент",
+      "shortname": "ОПЦ.03 Менеджмент для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56550,
+          "fullname": "Осипова Виктория Николаевна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7677,
+      "fullname": "ОПЦ.04 Документационное обеспечение управления",
+      "displayname": "ОПЦ.04 Документационное обеспечение управления",
+      "shortname": "ОПЦ.04 Документационное обеспечение управления для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56550,
+          "fullname": "Осипова Виктория Николаевна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7678,
+      "fullname": "ОПЦ.05 Правовое обеспечение профессиональной деятельности",
+      "displayname": "ОПЦ.05 Правовое обеспечение профессиональной деятельности",
+      "shortname": "ОПЦ.05 Правовое обеспечение для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        },
+        {
+          "id": 56559,
+          "fullname": "Шестерикова Вилена Васильевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7679,
+      "fullname": "ОПЦ.06 Финансы, денежное обращение и кредит",
+      "displayname": "ОПЦ.06 Финансы, денежное обращение и кредит",
+      "shortname": "ОПЦ.06 Финансы, денежное обращение и кредит для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7680,
+      "fullname": "ОПЦ.07 Налоги и налогообложение",
+      "displayname": "ОПЦ.07 Налоги и налогообложение",
+      "shortname": "ОПЦ.07 Налоги для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56550,
+          "fullname": "Осипова Виктория Николаевна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7681,
+      "fullname": "ОПЦ.08 Основы бухгалтерского учета",
+      "displayname": "ОПЦ.08 Основы бухгалтерского учета",
+      "shortname": "ОПЦ.08 Основы бух учета для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7682,
+      "fullname": "ОПЦ.09 Аудит ",
+      "displayname": "ОПЦ.09 Аудит ",
+      "shortname": "ОПЦ.09 Аудит для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340033,
+      "summary": "<p></p><p>1. Тезисы лекций</p><p>2.Тесты</p><p>3. Практические занятия </p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56550,
+          "fullname": "Осипова Виктория Николаевна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7683,
+      "fullname": "ОПЦ.10 Безопасность жизнедеятельности",
+      "displayname": "ОПЦ.10 Безопасность жизнедеятельности",
+      "shortname": "ОПЦ.10 БЖД для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7684,
+      "fullname": "ОПЦ.11 Деловое общение",
+      "displayname": "ОПЦ.11 Деловое общение",
+      "shortname": "ОПЦ.11 Деловое общение для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340035,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7685,
+      "fullname": "ОПЦ.12 Делопроизводство на компьютере",
+      "displayname": "ОПЦ.12 Делопроизводство на компьютере",
+      "shortname": "ОПЦ.12 Делопроизводство на компьютере для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340036,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7686,
+      "fullname": "МДК.01.01 Практические основы бухгалтерского учета активов организации",
+      "displayname": "МДК.01.01 Практические основы бухгалтерского учета активов организации",
+      "shortname": "МДК.01.01 для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340037,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7687,
+      "fullname": "УП.01.01 Учебная практика ",
+      "displayname": "УП.01.01 Учебная практика ",
+      "shortname": "УП.01.01 Учебная практика для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340038,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7688,
+      "fullname": "МДК.02.01 Практические основы бухгалтерского учета источников формирования активов организации",
+      "displayname": "МДК.02.01 Практические основы бухгалтерского учета источников формирования активов организации",
+      "shortname": "МДК.02.01 для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340039,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7689,
+      "fullname": "МДК.02.02 Бухгалтерская технология проведения и оформления инвентаризации",
+      "displayname": "МДК.02.02 Бухгалтерская технология проведения и оформления инвентаризации",
+      "shortname": "МДК.02.02 для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340040,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7690,
+      "fullname": "ПП.02.01 Производственная практика",
+      "displayname": "ПП.02.01 Производственная практика",
+      "shortname": "ПП.02.01 для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340041,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7691,
+      "fullname": "МДК.03.01 Организация расчетов с бюджетом и внебюджетными фондами",
+      "displayname": "МДК.03.01 Организация расчетов с бюджетом и внебюджетными фондами",
+      "shortname": "МДК.03.01 для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340042,
+      "summary": "<p></p><p align=\"center\">Министерство науки  и высшего образования   Российской Федерации</p>\n\n<p>Федеральное\nгосударственное бюджетное образовательное учреждение  высшего образования</p>\n\n<p align=\"center\"><b>Московский\nавиационный институт</b></p>\n\n<p align=\"center\"><b> (национальный исследовательский университет)</b></p>\n\n<p align=\"center\">Филиал «РКТ» МАИ в г. Химки Московской области</p>\n\n<p align=\"center\"> </p>\n\n<p align=\"center\"><b> </b></p>\n\n<p align=\"center\"><b> </b></p>\n\n<p align=\"center\"><b> </b></p>\n\n<p align=\"center\"><b> </b></p>\n\n<p align=\"center\"><b> </b></p>\n\n<p align=\"center\"><b> </b></p>\n\n<p align=\"center\"><b> </b></p>\n\n<p align=\"center\"><b> </b></p>\n\n<p align=\"center\"><b> </b></p>\n\n<p align=\"center\"><b> </b></p>\n\n<p align=\"center\"><b>ТЕЗИСЫ ЛЕКЦИЙ</b></p>\n\n<p align=\"center\"> </p>\n\n<p align=\"center\">по   \nпрофессиональному модулю ПМ. 03 Проведение расчетов с  бюджетом и внебюджетными фондами</p>\n\n<p align=\"center\">МДК. 03.01.  Организация расчетов с бюджетом и внебюджетными фондами</p>\n\n<p align=\"center\"> </p>\n\n<p align=\"center\"><b> </b><b></b></p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n<p>Специальности 38.02.01 Экономика и бухгалтерский учет (по отраслям)</p>\n\n<p align=\"center\">(очная форма обучения)</p>\n\n<p align=\"center\"> </p>\n\n<p align=\"center\"> </p>\n\n<p align=\"center\"> </p>\n\n<p align=\"center\"> </p>\n\n<p align=\"center\"> </p>\n\n<p align=\"center\">Москва \n2020 г.</p><div>\n\n<p>                \nАвтор   </p>\n\n<p> Осипова Виктория  Николаевна                     _________________</p>\n\n<p> </p>\n\n<p>Тезисы лекций  МДК. 03.01.  Организация расчетов с бюджетом и внебюджетными\nфондами, являющегося   составной\nчастью       профессионального  модуля  ПМ. 03 Проведение\nрасчетов с  бюджетом и внебюджетными\nфондами   одобрены:</p>\n\n<p>предметно\n- цикловой комиссией общеобразовательных дисциплин (далее – ПЦК). </p>\n\n<p> </p>\n\n<p>Заключение  \nПЦК № ____ от «___» ________________ 2018 г.</p>\n\n<p> </p>\n\n<p>Председатель ПЦК     _________________   / \nЧевела О.Н../</p>\n\n<p>                                                                                     \nФ.И.О.</p>\n\n<p>Зав. отделением           _________________/ Ворникова И.А./</p>\n\n<p>                                                                                       \nФ.И.О.</p>\n\n<p>Начальник учебного отдела   ________________/Бутуханова  Д.Г../</p>\n\n<p>                                                                                         \nФ.И.О.</p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n<p>Согласовано:</p>\n\n<p> </p>\n\n<p>Директор\nфилиала«РКТ»\nМАИ</p>\n\n<p> в г. Химки Московской\nобласти_________________/\nАвдеев А.В./</p>\n\n<p>                                                                                              \nФ.И.О.</p>\n\n<p> </p>\n\n<p>Зам.\nдиректора по УВР                ________________/Ильченко\nН.Л./</p>\n\n<p>                                                                                             \nФ.И.О.          </p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p align=\"center\">Предисловие </p>\n\n<p>          Для усвоения\nсодержания дисциплины МДК. 3.01 Организация расчетов с бюджетом и внебюджетными\nфондами,  являющегося частью     профессионального модуля ПМ. 03 Проведение\nрасчетов с  бюджетом и внебюджетными\nфондами  составлены тезисы лекций    </p>\n\n<p>для студентов третьего курса специальности 38.02.01 Экономика\nи бухгалтерский учет (по отраслям)   </p>\n\n<p>           Успешное освоение профессионального\nмодуля предполагает активное, творческое участие обучающегося на всех этапах\nего освоения путем планомерной, повседневной работы.</p>\n\n<p>       \n  Главной задачей каждой лекции МДК. 3.01 Организация расчетов с бюджетом и внебюджетными фондами является\nраскрытие сущности темы и анализ ее основных положений.   </p>\n\n<p>         Содержание лекций определяется\nнастоящей рабочей программой дисциплины, разработанной  на основе ФГОС для среднего профессионального\nобразования по специальности   38.02.01  Экономика и бухгалтерский учет (по отраслям)</p>\n\n<p>.       Лекции – это систематическое устное\nизложение учебного материала. На них обучающийся получает основной объем\nинформации по каждой конкретной теме. Лекции обычно носят проблемный характер и\nнацелены на освещение наиболее трудных и дискуссионных вопросов, кроме того они\nспособствуют формированию у обучающихся навыков самостоятельной работы с\nнаучной литературой.  Предполагается, что\nобучающиеся приходят на лекции, предварительно проработав соответствующий\nучебный материал по источникам, рекомендуемым программой.   . Если самостоятельно не удалось разобраться\nв материале, сформулируйте вопросы и обратитесь за помощью к преподавателю.  </p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p align=\"center\"><br /></p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p align=\"center\">Введение  </p>\n\n<p>Цель\nлекции -  ознакомить студентов с  важнейшими  направлениями освоения основного\nвида профессиональной деятельности (ВПД): Проведение расчетов с бюджетоми и\nвнебюджетными фондами</p>\n\n<p>1.     \nОсновные цели и задачи изучения МДК 03.01«Организация расчетов с  бюджетом и внебюджетными фондами</p>\n\n<p> </p>\n\n<p>Тезисы\nлекции</p>\n\n<p>1.    Цели\nизучения МДК 03.02 :</p>\n\n<p>2.    Задачи  изучения МДК 03.02 :</p>\n\n<p> </p>\n\n<p>          Целью освоения ПМ.03 «Проведение расчетов с бюджетом и\nвнебюджетными фондами» является   овладение указанным видом профессиональной\nдеятельности и соответствующими профессиональными компетенциями. </p>\n\n<p>Обучающийся в ходе освоения профессионального\nмодуля должен</p>\n\n<p><b>знать:</b></p>\n\n<p>- виды и\nпорядок налогообложения;</p>\n\n<p>-\nсистему налогов Российской Федерации;</p>\n\n<p>- элементы\nналогообложения;</p>\n\n<p>-\nисточники уплаты налогов, сборов, пошлин;</p>\n\n<p>-\nоформление бухгалтерскими проводками начисления и перечисления сумм налогов и\nсборов;</p>\n\n<p>-\nаналитический учет по счету 68 \"Расчеты по налогам и сборам\";</p>\n\n<p>-\nпорядок заполнения платежных поручений по перечислению налогов и сборов;</p>\n\n<p>- правила\nзаполнения данных статуса плательщика, идентификационный номер\nналогоплательщика (далее - ИНН) получателя, код причины постановки на учет\n(далее - КПП) получателя, наименования налоговой инспекции, код бюджетной\nклассификации (далее - КБК), общероссийский <a href=\"http://legalacts.ru/doc/ok-019-95-obshcherossiiskii-klassifikator-obektov-administrativno-territorialnogo-delenija/\">классификатор</a> объектов административно-территориального\nделения (далее - ОКАТО), основания платежа, налогового периода, номера\nдокумента, даты документа, типа платежа;</p>\n\n<p>- коды\nбюджетной классификации, порядок их присвоения для налога, штрафа и пени;</p>\n\n<p>-\nобразец заполнения платежных поручений по перечислению налогов, сборов и пошлин;</p>\n\n<p>- учет\nрасчетов по социальному страхованию и обеспечению;</p>\n\n<p>- аналитический\nучет по счету 69 \"Расчеты по социальному страхованию\";</p>\n\n<p>- сущность и структуру страховых взносов в Федеральную\nналоговую службу (далее - ФНС России) и государственные внебюджетные фонды;</p>\n\n<p>- объекты налогообложения для исчисления страховых\nвзносов в государственные внебюджетные фонды;</p>\n\n<p>- порядок и сроки исчисления страховых взносов в ФНС\nРоссии и государственные внебюджетные фонды;</p>\n\n<p>- порядок и сроки представления отчетности в системе ФНС\nРоссии и внебюджетного фонда;</p>\n\n<p>- особенности\nзачисления сумм страховых взносов в государственные внебюджетные фонды;</p>\n\n<p>- оформление\nбухгалтерскими проводками начисления и перечисления сумм страховых взносов в\nФНС России и государственные внебюджетные фонды: в Пенсионный фонд Российской\nФедерации, Фонд социального страхования Российской Федерации, Фонд\nобязательного медицинского страхования;</p>\n\n<p>- начисление\nи перечисление взносов на страхование от несчастных случаев на производстве и\nпрофессиональных заболеваний;</p>\n\n<p>- использование\nсредств внебюджетных фондов;</p>\n\n<p>- процедуру\nконтроля прохождения платежных поручений по расчетно-кассовым банковским\nоперациям с использованием выписок банка;</p>\n\n<p>- порядок\nзаполнения платежных поручений по перечислению страховых взносов во\nвнебюджетные фонды;</p>\n\n<p>- образец\nзаполнения платежных поручений по перечислению страховых взносов во\nвнебюджетные фонды;</p>\n\n<p>- процедуру\nконтроля прохождения платежных поручений по расчетно-кассовым банковским\nоперациям с использованием выписок банка.</p>\n\n<p><b>уметь:</b></p>\n\n<p>- определять\nвиды и порядок налогообложения;</p>\n\n<p>- ориентироваться\nв системе налогов Российской Федерации;</p>\n\n<p>- выделять\nэлементы налогообложения;</p>\n\n<p>- определять\nисточники уплаты налогов, сборов, пошлин;</p>\n\n<p>- оформлять\nбухгалтерскими проводками начисления и перечисления сумм налогов и сборов;</p>\n\n<p>- организовывать аналитический учет по счету 68\n\"Расчеты по налогам и сборам\";</p>\n\n<p>- заполнять платежные поручения по перечислению\nналогов и сборов;</p>\n\n<p>- выбирать для платежных поручений по видам налогов\nсоответствующие реквизиты;</p>\n\n<p>- выбирать коды бюджетной классификации для\nопределенных налогов, штрафов и пени;</p>\n\n<p>- пользоваться образцом заполнения платежных поручений\nпо перечислению налогов, сборов и пошлин;</p>\n\n<p>- проводить учет\nрасчетов по социальному страхованию и обеспечению;</p>\n\n<p>- определять объекты\nналогообложения для исчисления, отчеты по страховым взносам в ФНС России и\nгосударственные внебюджетные фонды;</p>\n\n<p>- применять порядок и\nсоблюдать сроки исчисления по страховым взносам в государственные внебюджетные\nфонды;</p>\n\n<p>- применять особенности\nзачисления сумм по страховым взносам в ФНС России и в государственные\nвнебюджетные фонды: в Пенсионный фонд Российской Федерации, Фонд социального\nстрахования Российской Федерации, Фонды обязательного медицинского страхования;</p>\n\n<p>- оформлять бухгалтерскими\nпроводками начисление и перечисление сумм по страховым взносам в ФНС России и\nгосударственные внебюджетные фонды: в Пенсионный фонд Российской Федерации,\nФонд социального страхования Российской Федерации, Фонд обязательного\nмедицинского страхования;</p>\n\n<p>- осуществлять\nаналитический учет по счету 69 \"Расчеты по социальному страхованию\";</p>\n\n<p>- проводить начисление и перечисление взносов на\nстрахование от несчастных случаев на производстве и профессиональных\nзаболеваний;</p>\n\n<p>- использовать средства внебюджетных фондов по\nнаправлениям, определенным законодательством;</p>\n\n<p>- осуществлять контроль прохождения платежных\nпоручений по расчетно-кассовым банковским операциям с использованием выписок\nбанка;</p>\n\n<p>- заполнять платежные поручения по перечислению\nстраховых взносов в Пенсионный фонд Российской Федерации, Фонд социального\nстрахования Российской Федерации, Фонд обязательного медицинского страхования;</p>\n\n<p>- выбирать для платежных поручений по видам страховых\nвзносов соответствующие реквизиты;</p>\n\n<p>- оформлять платежные поручения по штрафам и пеням\nвнебюджетных фондов;</p>\n\n<p>пользоваться образцом заполнения платежных поручений\nпо перечислению страховых взносов во внебюджетные фонды;</p>\n\n<p>- заполнять данные статуса плательщика, ИНН\nполучателя, КПП получателя, наименование налоговой инспекции, КБК, <a href=\"http://legalacts.ru/doc/ok-019-95-obshcherossiiskii-klassifikator-obektov-administrativno-territorialnogo-delenija/\">ОКАТО</a>, основания платежа, страхового периода, номера\nдокумента, даты документа;</p>\n\n<p>- пользоваться образцом заполнения платежных\nпоручений по перечислению страховых взносов во внебюджетные фонды;</p>\n\n<p>- осуществлять контроль прохождения\nплатежных поручений по расчетно-кассовым банковским операциям с использованием\nвыписок банка.</p>\n\n<p><b>иметь\nпрактический опыт в:</b></p>\n\n<p>- проведении расчетов с бюджетом и внебюджетными\nфондами.</p>\n\n<p> </p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p> </p>\n\n<p>2.            \nСодержание дисциплины,   структура курса «Организация расчетов с \nбюджетом и внебюджетными фондами»</p>\n\n<p><b>Цель лекции -</b>  ознакомление студентов с основными\nтемами  МДК 03.01 </p>\n\n<p> </p>\n\n<p><b>         Тезисы лекции :</b></p>\n\n<p>1.      Содержание\nдисциплины :   </p>\n\n<p>Тема 1.1. Организация\nрасчетов с бюджетом по федеральным налогам</p>\n\n<p>Тема 1.2. Организация\nрасчетов с бюджетом по региональным и местным налогам</p>\n\n<p>Тема 1.3 Организация расчетов по Фонду социального страхования Российской\nФедерации</p>\n\n<p>Тема 1.4. Организация расчетов по Пенсионному фонду Российской Федерации</p>\n\n<p>Тема 1.5. Организация расчетов  по Фонду\nобязательного медицинского страхования</p>\n\n<p> </p>\n\n<p>2.      Структура\nкурса «Организация расчетов\nс  бюджетом и внебюджетными фондами»</p>\n\n<p>1.Лекции темы 1.1 – 1.5.</p>\n\n<p>2. Выполнение\nпрактических работ по пройденным темам 1.1 – 1.5.</p>\n\n<p>3. Выполнение\nсамостоятельных работ по  пройденным  темам 1.1 – 1.5.  с использованием основной и дополнительной\nлитературы</p>\n\n<p>3.      Формы\nтекущего контроля по темам : устный и письменный опрос.</p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p>Тема 1.1 \nОрганизация расчетов с бюджетом по федеральным налогам</p>\n\n<p><b>Цель лекции</b>  -\nознакомление студентов  законодательной\nбазой , регулирующей  налоговые отношения\nв РФ</p>\n\n<p>1.1.1.     \nНормативно-правовая\nбаза и принципы организации расчетов с бюджетом</p>\n\n<p><b>Тезисы лекции </b></p>\n\n<p> </p>\n\n<p>1.Три уровня  нормативных документов;</p>\n\n<p>2. Экономическая\nсущность налогов и сборов,</p>\n\n<p>3.\nФункции налогов и сборов: фискальная, \nраспределительная,  контрольная, регулирующая</p>\n\n<p>4.\nОтличия налогов от сборов. 4. Элементы налога. </p>\n\n<p>       \n    5.\nПрава и обязанности налоговых органов.</p>\n\n<p>6.  Критерии классификации налогов.</p>\n\n<p> </p>\n\n<p><b>Контрольные\nвопросы </b></p>\n\n<p><b> </b></p>\n\n<p>1.   \nКакой\nосновной законодательный документ регулирует налоговые отношения в РФ?</p>\n\n<p>2.   \nКакой нормативно-правовой базой регламентируется порядок налогообложения\nпредприятий? </p>\n\n<p>3.   \nКакими уровнями представлена общепринятая система налогообложения в нашей\nстране? </p>\n\n<p>4.   \n Какие основные функции налогов и\nсборов различают в рыночной экономике?</p>\n\n<p>5.   \n Назовите виды налогообложения в\nнастоящее время используются в России?</p>\n\n<p>6.   \n Что необходимо провести для выбора\nсистемы налогообложения?</p>\n\n<p>7.   \n Дайте определение налогу и сбору?</p>\n\n<p>8.   \n Назовите основные отличия между налогом и\nсбором?</p>\n\n<p>9.   \n  В чем\nзаключаются функции налогов?  </p>\n\n<p>10.   \nКаков\nпорядок классификации налогов по принадлежности к уровням управления?</p>\n\n<p>11.   \n Что представляют собой прямые и косвенные\nналоги?</p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p>1.1.2.\n Принципы исчисления  и порядок организации расчетов с бюджетом по\nналогу на добавленную стоимость: расчет налоговой базы, расчет суммы налога,\nрасчет налоговых вычетов, начисление сумм налога  по счетам </p>\n\n<p>Сч.19 «НДС по приобретенным\nценностям» и сч.68.2 «Налог на добавленную стоимость»</p>\n\n<p> </p>\n\n<p><b>Цель\nлекции</b>  - \nознакомление студентов с принципами  исчисления и поряд ком  организации расчетов с бюджетом по налогу на\nдобавленную стоимость: расчет налоговой базы, расчет суммы налога, расчет\nналоговых вычетов, начисление сумм налога</p>\n\n<p> </p>\n\n<p><b>Тезисы лекции </b></p>\n\n<p>1.     \nПринципы\nисчисления </p>\n\n<p>Порядок\nорганизации расчетов с бюджетом по налогу на добавленную стоимость: - - расчет\nналоговой базы, </p>\n\n<p>      - расчет суммы налога, расчет налоговых\nвычетов,</p>\n\n<p>      - начисление сумм налога  по счетам \nСч.19 «НДС по приобретенным ценностям» и сч.68.2 «Налог на добавленную\nстоимость»</p>\n\n<p> </p>\n\n<p><b> Контрольные вопросы </b></p>\n\n<p>1.\nНалог на добавленную стоимость (НДС). </p>\n\n<p>2.\nКлассификация налогов. </p>\n\n<p>3.\nКритерии, используемые для классификации налогов.</p>\n\n<p>4.\nНалоговая система Российской Федерации. </p>\n\n<p>5.\nВиды налогов и сборов, предусмотренные налоговым кодексом Российской Федерации.</p>\n\n<p>6.Кто\nявляется плательщиком НДС?</p>\n\n<p>7.\nКаковы объекты налогообложения по НДС? </p>\n\n<p>8.\nПри каком условии организации освобождаются от уплаты НДС?</p>\n\n<p>9.\nКакие услуги освобождаются от уплаты НДС?</p>\n\n<p>10.\nКакие ставки НДС действуют в РФ в настоящее время?</p>\n\n<p>11.\nКак и когда определяется налоговая база для уплаты НДС? </p>\n\n<p>12.\nКакие суммы НДС подлежат вычету?  </p>\n\n<p>13.\nКакие налоговые ставки НДС применяются к товаром, ввезенным на таможенную\nтерриторию РФ?</p>\n\n<p> 14. Какие налоговые регистры, сопутствующие\nсчетам-фактурам, должны вести плательщики НДС?</p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p>1.1.3.\nПринципы исчисления  и порядок\nорганизации расчетов с бюджетом по налогу на прибыль: расчет налоговой базы,\nрасчет суммы налога, начисление сумм налога по сч.68.4 «Налог на прибыль\nорганизаций»</p>\n\n<p> </p>\n\n<p><b>Цель\nлекции  -</b>  ознакомление студентов с принципами  исчисления и порядком  организации расчетов с бюджетом по налогу на\nприбыль: расчет налоговой базы, расчет суммы налога, начисление сумм налога</p>\n\n<p> </p>\n\n<p><b>Тезисы\nлекции</b></p>\n\n<p><b> </b></p>\n\n<p>1. Принципы исчисления \n</p>\n\n<p>2.\nПорядок организации расчетов с бюджетом по налогу на прибыль:</p>\n\n<p>      - расчет налоговой базы,</p>\n\n<p>      - расчет суммы налога, </p>\n\n<p>      - начисление сумм налога по сч.68.4\n«Налог на прибыль организаций»</p>\n\n<p> 3. \nПрименение  регистров  налогового учета;    </p>\n\n<p> 4. Порядок заполнения   налоговой \nдеклараци  </p>\n\n<p> </p>\n\n<p><b>Контрольные\nвопросы :</b></p>\n\n<p> 1.\nПеречислите налогоплательщиков налога на прибыль организаций. </p>\n\n<p>2. Как устанавливается объект\nналогообложения по налогу на прибыль организаций?</p>\n\n<p> 3.\nОт чего зависит величина налоговой базы налога на прибыль организаций?</p>\n\n<p> 4.\nПриведите классификацию доходов в соответствии с главой 25 НК РФ.</p>\n\n<p> 5.\nПриведите группировку расходов в соответствии с главой 25 НК РФ. </p>\n\n<p>6. Каковы ставки налога на прибыль\nорганизаций?</p>\n\n<p>7. Определите налоговый период и отчетные\nпериоды по налогу на прибыль организаций.</p>\n\n<p>8. Каков порядок исчисления налоговой базы\nпо налогу на прибыль организаций?</p>\n\n<p>9. Какие сроки\nуплаты налога на прибыль организаций предусматривает НК РФ?</p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p>1.1. 4. Принципы исчисления  и порядок организации расчетов с бюджетом по\nналогу на доходы физических лиц:</p>\n\n<p> </p>\n\n<p><b>Цель\nлекции</b> ознакомление студентов с основными   принципами\n исчисления и порядок организации\nрасчетов с бюджетом по налогу на доходы физических лиц: </p>\n\n<p> </p>\n\n<p><b>Тезисы лекции</b></p>\n\n<p><b> </b></p>\n\n<p>1.      Принципы исчисления  налога на доходы физических лиц</p>\n\n<p>2.      Порядок организации расчетов\nс бюджетом по налогу на доходы физических лиц:</p>\n\n<p> </p>\n\n<p>1.1.5.     \n Порядок применения льгот, порядок применения\nсоциальных и имущественных вычетов,</p>\n\n<p> </p>\n\n<p> <b>Цель\nлекции</b>  - ознакомление студентов с порядком\nприменения льгот, порядок применения социальных и имущественных вычетов, расчет\nсуммы налога, начисление сумм налога.</p>\n\n<p><b> Тезисы лекции</b></p>\n\n<p> </p>\n\n<p>1.Порядок\nприменения льгот,</p>\n\n<p>2.Порядок\nприменения социальных вычетов</p>\n\n<p>3. Порядок\nприменения   имущественных вычетов,</p>\n\n<p> </p>\n\n<p> </p>\n\n<p>1.1.6.      Расчет налоговой базы,  расчет суммы налога, начисление сумм налога по\nсч.68.1 «Налог на доходы физических лиц»</p>\n\n<p> </p>\n\n<p>Цель\nлекции  -ознакомление студентов с расчетом\nналоговой базы, расчет\nсуммы налога, начисление сумм налога по сч.68.1 «Налог на доходы физических\nлиц»</p>\n\n<p><b>   Тезисы лекции </b></p>\n\n<p> </p>\n\n<p>1.      Расчет налоговой базы,  </p>\n\n<p>2.      Расчет суммы налога, </p>\n\n<p>3.      Начисление сумм налога по\nсч.68.1 «Налог на доходы физических лиц»</p>\n\n<p> </p>\n\n<p><b>Контрольные\nвопросы : </b></p>\n\n<p><b> </b></p>\n\n<p>1.\nНалог на доходы физических лиц (НДФЛ). </p>\n\n<p>2.\nНалогообложение индивидуальных предпринимателей.</p>\n\n<p>3. Системы,\nиспользуемые при налогообложении.</p>\n\n<p> 4. Материальная выгода по налогу на доходы\nфизических лиц.</p>\n\n<p> 5. Доходы, не подлежащие налогообложению\nналогом на доходы физических лиц.</p>\n\n<p> 6. Налоговые вычеты по налогу на доходы\nфизических лиц. </p>\n\n<p>7.  Обязанности налогоплательщиков и налоговых\nагентов.</p>\n\n<p>8.  Объясните\nпонятие «налоговый резидент».</p>\n\n<p>9. . Какие физические\nлица являются плательщиками НДФЛ?</p>\n\n<p>10.  Какие доходы включают в совокупный\nналогооблагаемый доход? </p>\n\n<p>11.. Какие ставки налога установлены на\nдоходы физических лиц? </p>\n\n<p>12. .Какие виды доходов облагаются по\nповышенным ставкам? </p>\n\n<p>13. .Назовите\nдоходы физических лиц, не подлежащие налогообложению.</p>\n\n<p>14..\nПодлежат ли налогообложению пособия по временной нетрудоспособности? </p>\n\n<p>15.\n Перечислите стандартные налоговые\nвычеты.</p>\n\n<p>16.\nКакие категории налогоплательщиков имеют право на стандартные налоговые вычеты?\n</p>\n\n<p>17.\nНазовите документы, которое необходимо предоставить для получения стандартного\nналогового вычета?</p>\n\n<p>     18.\nКаков срок действия стандартного налогового вычета? </p>\n\n<p>19.\nВ каком случае налогоплательщик может оформить социальный налоговый вычет? </p>\n\n<p>20.\nВ какие инстанции налогоплательщик подает документы на социальный налоговый\nвычет?</p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p>1.1.7.     \nПринципы\nисчисления  и порядок организации\nрасчетов с бюджетом по прочим федеральным налогам.</p>\n\n<p><b> Цель лекции</b>  -  ознакомление студентов  с расчетами  платежей за пользование природными\nресурсами,  госпошлины , определением\nналоговой базы, порядком уплаты.</p>\n\n<p><b> </b></p>\n\n<p><b>Тезисы\nлекции</b><b></b></p>\n\n<p>1.     \nПринципы\nисчисления </p>\n\n<p>2.     \nПорядок\nорганизации расчетов с бюджетом по прочим федеральным налогам: </p>\n\n<p>- водный налог.</p>\n\n<p>- \nправа и обязанности налоговых органов.</p>\n\n<p>- \nсборы за пользование объектами животного мира </p>\n\n<p>- сборы \nза пользование объектами водных биологических ресурсов</p>\n\n<p>3. Сущность\nи краткая характеристика налогов.</p>\n\n<p>4.  Плательщики, объект налогообложения, порядок\nисчисления и сроки уплаты федеральных налогов. </p>\n\n<p>5. Акцизы,\\</p>\n\n<p>6.  Государственная пошлина,</p>\n\n<p>7. Налог\nна добычу полезных ископаемых</p>\n\n<p>8. Водный\nналог,</p>\n\n<p>9.  Сборы за пользование объектами животного мира </p>\n\n<p>10  Сборы  за пользование объектами водных биологических\nресурсов.</p>\n\n<p> </p>\n\n<p><b>Контрольные вопросы</b></p>\n\n<p><b> </b></p>\n\n<p>1.\n Сколько существует способов определения\nналогооблагаемой базы по налогу?</p>\n\n<p>2.\n. Назовите сроки платежей по налогу</p>\n\n<p>3.   \n Права налогоплательщиков и налоговых органов.\n3. Зачет и возврат излишне уплаченных или взысканных сумм налога.</p>\n\n<p>4.\nСборы за пользование объектами животного мира и за пользование объектами водных\nбиологических ресурсов.</p>\n\n<p>5.\nГоспошлина. </p>\n\n<p>6.\nКто является плательщиком государственной пошлины? </p>\n\n<p>7.\nЧто является объектом обложения государственной пошлиной?</p>\n\n<p> 8. В каких случаях взимается государственная\nпошлина?</p>\n\n<p> 9. Как исчисляется государственная пошлина?</p>\n\n<p>10.\n Каковы необходимость и экономическая обоснованность\nвведения водного налога?</p>\n\n<p>11.\n Кто является плательщиком водного\nналога? Какие предприятия и организации освобождены от уплаты налога? </p>\n\n<p>12.\n. Что является объектом налогообложения?</p>\n\n<p> 13.. Кто устанавливает льготу по водному\nналогу? </p>\n\n<p>14.\nКакова налоговая база по водному налогу? </p>\n\n<p>15.\n Каков порядок исчисления и уплаты\nналога?</p>\n\n<p> 16. Каковы сроки уплаты водного налога?</p>\n\n<p>137\nЧто является объектом сбора за пользование объектами животного мира или водными\nбиологическими ресурсами? </p>\n\n<p>18.\nКто является плательщиками сбора? </p>\n\n<p>19.\nУкажите сроки уплаты сбора? </p>\n\n<p>20\n.Для кого установлены льготы по уплате сбора?</p>\n\n<p>21.\n. Назовите основные категории физических лиц, которые имеют право пользоваться\nльготами при уплате государственной пошлины?</p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n<p> Тема 1.2. Организация расчетов с бюджетом по региональным и местным налогам</p>\n\n<p> </p>\n\n<p>1.2.1.      Нормативно-правовая\nбаза  по региональным и местным налогам</p>\n\n<p><b>Цель\nлекции</b>  -\nознакомление студентов с нормативно-правовыми  документами \nпо региональным и местным\nналогам, регламентирующими\n  порядок налогообложения предприятий</p>\n\n<p>   </p>\n\n<p><b> </b><b>Тезисы лекции</b></p>\n\n<p>  1.  Нормативная база,\nнеобходимая организациям при исчислении региональных и местных налогов.</p>\n\n<p>2.  Нормы Налогового кодекса РФ, регулирующие взимание\nрегиональных и местных налогов с организаций.</p>\n\n<p>3.  Нормативные акты <a title=\"Муниципальные образования\" href=\"https://pandia.ru/text/category/munitcipalmznie_obrazovaniya/\">муниципальных образований</a> при исчислении и уплате <a title=\"Земельный налог\" href=\"https://pandia.ru/text/category/zemelmznij_nalog/\">земельного налога</a> организациями.</p>\n\n<p>4.  Нормативно правовые акты органов исполнительной власти\nсубъектов РФ, исполнительных органов муниципальных образований при исчислении и\nуплате региональных и местных налогов и сборов с организаций.</p>\n\n<p> </p>\n\n<p> </p>\n\n<p><b>Контрольные\nвопросы </b></p>\n\n<p>1. \nКакими <a title=\"Акт нормативный\" href=\"https://pandia.ru/text/category/akt_normativnij/\">нормативными актами</a> руководствуется\nорганизация при исчислении региональных и местных налогов?</p>\n\n<p>2. \nКакие статьи Налогового кодекса РФ регулируют взимание региональных и местных\nналогов и сборов с организаций?</p>\n\n<p>3. \nКакие законы субъектов РФ регулируют региональные налоги?</p>\n\n<p>4. \nЧто входит в компетенцию региональных и муниципальных органов власти при\nустановлении налогов?</p>\n\n<p>5. \nКакие нормативные акты муниципальных образований регулируют механизм исчисления\nместных налогов?</p>\n\n<p> </p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p> </p>\n\n<p>1.2.2.      Принципы исчисления  и порядок организации расчетов с бюджетом по\nналогу на имущество организаций: расчет налоговой базы, расчет суммы налога,\nначисление сумм налога по сч.68.8 «Налог на имущество»</p>\n\n<p> </p>\n\n<p><b> </b><b>Цель\nлекции</b>  - ознакомление студентов с принципами  исчисления и порядком  организации расчетов с бюджетом по налогу на\nимущество организаций: расчет налоговой базы, расчет суммы налога, начисление\nсумм налога</p>\n\n<p>  <b>Тезисы\nлекции</b></p>\n\n<p> 1. \nНалогоплательщики налога на имущество организаций.</p>\n\n<p>2.  Объект налогообложения налога на имущество организаций.</p>\n\n<p>3.  Налоговая база налога на имущество организаций.</p>\n\n<p>4.  Порядок исчисления и уплаты налога на имущество организациями\nСроки уплаты налога на имущество организаций.</p>\n\n<p>5.  Порядок исчисления и уплаты налога на имущество обособленными\nподразделениями.</p>\n\n<p> </p>\n\n<p> </p>\n\n<p><b>Контрольные\nвопросы </b></p>\n\n<p>.  Кто является, а кто не является плательщиком налога на имущество\nорганизаций?</p>\n\n<p>2.  Какое имущество не признается объектом налогообложения?</p>\n\n<p>3.  В каком порядке определяется стоимость объектов основных средств,\nесли для них не предусмотрено начисление амортизации?</p>\n\n<p>4.  Как исчисляется среднегодовая стоимость имущества, признаваемого\nобъектом налогообложения?</p>\n\n<p>5.  Какое имущество организации включается в налоговую базу при\nисчислении её среднегодовой стоимости?</p>\n\n<p>6.  Какое имущество организации не включается в налоговую базу при\nисчислении её среднегодовой стоимости?</p>\n\n<p>7.  Каков порядок определения налоговой базы по налогу на имущество\nорганизаций?</p>\n\n<p>8.  Каков порядок определения налоговой базы в отношении имущества\nобособленного подразделения организации?</p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p> 1.2.3. Принципы исчисления  и порядок организации расчетов с бюджетом по\nтранспортному  налогу:  расчет налоговой базы, порядок применения\nльгот, расчет суммы налога, начисление сумм налога по сч.68.7 «Налог с\nвладельцев транспортных средств»</p>\n\n<p> </p>\n\n<p><b>Цель лекции</b>  - \nознакомить студентов  с  основными принципами \nисчисления  и порядком  организации расчетов с бюджетом по\nтранспортному  налогу</p>\n\n<p><b>Тезисы\nлекции</b></p>\n\n<p> </p>\n\n<p>1.Принципы\nисчисления  транспортного  налога</p>\n\n<p>2.  Порядок организации расчетов с бюджетом по\nтранспортному  налогу:  </p>\n\n<p>- расчет\nналоговой базы,</p>\n\n<p>-\nпорядок применения льгот, </p>\n\n<p>- расчет\nсуммы налога, </p>\n\n<p>- начисление\nсумм налога по сч.68.7 «Налог с владельцев транспортных средств»</p>\n\n<p> </p>\n\n<p><b> </b></p>\n\n<p><b>Контрольные\nвопросы </b></p>\n\n<p>1. \nКакие транспортные средства не являются объектом налогообложения транспортным\nналогом?</p>\n\n<p>2. \nКак определяется налоговая база в отношении транспортных средств, имеющих любые\nдвигатели?</p>\n\n<p>3. \nКакие показатели и характеристики транспортных средств учитываются при\nустановлении налоговой ставки?</p>\n\n<p>4. \nКакие налогоплательщики самостоятельно исчисляют сумму транспортного налога?</p>\n\n<p>5. \nВ каком порядке исчисляется сумма транспортного налога в случае <a title=\"Регистрация транспорта\" href=\"https://pandia.ru/text/category/registratciya_transporta/\">регистрации транспортного</a> средства и\n(или) снятия его с учета?</p>\n\n<p>6. \nВ каком порядке производится уплата транспортного налога</p>\n\n<p>7.\n. Назовите объекты налогообложения для транспортного налога. </p>\n\n<p>8.\nКакие транспортные средства не облагаются транспортным налогом?</p>\n\n<p> 9. Как определяются, как и кем устанавливаются\nналоговые ставки при уплате транспортного налога?</p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p>1..2.4.    Принципы исчисления  и порядок организации расчетов с бюджетом по\nземельному  налогу: расчет налоговой\nбазы, порядок применения льгот, расчет суммы налога, начисление сумм налога по\nсч. 68.10 «Прочие налоги и сборы»</p>\n\n<p><b> Цель\nлекции -  </b>ознакомление студентов  с основными принципами  исчисления \nи порядком  организации расчетов с\nбюджетом по земельному  налогу </p>\n\n<p><b> Тезисы лекции</b></p>\n\n<p>1.  Налогоплательщики земельного налога и объект налогообложения.</p>\n\n<p>2.  Налоговая база земельного налога. Налоговый период и отчетный\nпериод.</p>\n\n<p>3.  Налоговая ставка земельного налога и порядок ее установления.</p>\n\n<p>4.  Порядок исчисления земельного налога и сумм авансовых платежей.</p>\n\n<p> </p>\n\n<p><b>Контрольные\nвопросы</b><b></b></p>\n\n<p>1.  Какие земельные участки не являются объектом\nналогообложения земельным налогом?</p>\n\n<p>2.  Что такое кадастровая стоимость земельного\nучастка и кто ее определяет для целей налогообложения?</p>\n\n<p>3.  Каковы особенности определения налоговой базы\nв отношении земельных участков, находящихся в общей собственности?</p>\n\n<p>4.  Какие льготы установлены по земельному налогу\nв Налоговом кодексе РФ и в нормативных актах муниципальных образований?</p>\n\n<p>5.  Каков порядок исчисления авансовых платежей\nпо земельному налогу?</p>\n\n<p>6.  Каков порядок исчисления земельного налога?</p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p>1.2.5.Принципы\nисчисления  и порядок организации\nрасчетов с бюджетом по    налогу за\nпользование природными ресурсами: расчет налоговой базы, порядок применения\nльгот, расчет суммы налога, начисление сумм налога </p>\n\n<p> </p>\n\n<p><b> Цель\nлекции</b> - ознакомление студентов  с основными принципами  исчисления \nи порядком  организации расчетов с\nбюджетом   по   \nналогу за пользование природными ресурсами</p>\n\n<p><b> Тезисы лекции</b></p>\n\n<p><b>1.                 \n</b><b>Виды природных ресурсов </b></p>\n\n<p><b>2.                 \n</b>Право \nсобственности на природные ресурсы<b></b></p>\n\n<p>4.                 \nВиды налогов на природные ресурсы.</p>\n\n<p>5.                 \n Принципы исчисления  налога \n</p>\n\n<p>6.                 \nПорядок\nорганизации расчетов с бюджетом по   \nналогу за пользование природными ресурсами:</p>\n\n<p>10.Расчет\nналоговой базы,</p>\n\n<p> 11. Порядок применения льгот,</p>\n\n<p>12.             \n Расчет суммы налога, </p>\n\n<p>13.             \nНачисление\nсумм налога </p>\n\n<p> </p>\n\n<p><b>Контрольные вопросы</b></p>\n\n<p><b> </b></p>\n\n<p>1. Дайте\nопределение права собственности на природные ресурсы. </p>\n\n<p>2.\nКакие формы собственности на природные ресурсы установлены законодательством\nРФ?</p>\n\n<p>3.\nКакие природные объекты (компоненты природной среды) не могут выступать в\nкачестве объектов права собственности? </p>\n\n<p>4.\nКакие природные ресурсы могут находиться в частной собственности? </p>\n\n<p>5.\nНазовите виды государственной собственности на природные ресурсы.</p>\n\n<p>6.\nЭкономическое содержание налогов на природные ресурсы</p>\n\n<p>7.Кто\nустанавливает льготы на платежи за пользование природными ресурсами?</p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p>1.2.6. Принципы исчисления  и порядок организации расчетов с бюджетом по\nналогу на имущество физических лиц  :\nрасчет налоговой базы, порядок применения льгот, расчет суммы налога, начисление\nсумм налога  </p>\n\n<p> </p>\n\n<p> </p>\n\n<p><b>Цель лекции</b> -  - ознакомление\nстудентов  с основными принципами  исчисления \nи порядком  организации расчетов с\nбюджетом   по     налогу на имущество физических лиц</p>\n\n<p> </p>\n\n<p><b>Тезисы\nлекции</b></p>\n\n<p>1. Сущность и\nособенности формирования налога на имущество физического\nлица<b></b></p>\n\n<p>                  2. Расчет налоговой базы, </p>\n\n<p>                  3.Порядок применения льгот,</p>\n\n<p>                  4.  Расчет суммы налога, </p>\n\n<p>                  5. Начисление сумм\nналога  </p>\n\n<p> </p>\n\n<p>   </p>\n\n<p><b>Контрольные вопросы</b></p>\n\n<p>a.  Назовите нормативный\nдокумент, регламентирующий налог на имущество  физических  лиц в РФ?</p>\n\n<p>2.   Перечислите элементы налогообложения.</p>\n\n<p>3.   Каков порядок расчета налога на имущество физических лиц?</p>\n\n<p>4.Перечислите ставки налога на имущество физических лиц.</p>\n\n<p>5. Кому предоставляются льготы по налогу?</p>\n\n<p> </p>\n\n<p> </p>\n\n<p> </p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p>Тема 1.3 Организация расчетов по Фонду социального\nстрахования Российской Федерации</p>\n\n<p> </p>\n\n<p>1.3.1.      Нормативно-правовая база  по расчетам во внебюджетные фонды Российской\nФедерации</p>\n\n<p> </p>\n\n<p> <b>Цель\nлекции</b> -  ознакомление студентов  с общими  положения и понятиями  расчетов с внебюджетными фондами , с\nнормативно-правовой  базой  по расчетам во внебюджетные фонды Российской\nФедерации</p>\n\n<p><b>  Тезисы\nлекции</b></p>\n\n<p>1. Нормативно-правовая база  по расчетам во внебюджетные фонды Российской </p>\n\n<p>2. Сущность и структура страховых взносов в    ФНС\nРоссии и государственные внебюджетные фонды.</p>\n\n<p>3. Аналитический учет по счету 69 \"Расчеты по социальному\nстрахованию\".</p>\n\n<p>Федерации</p>\n\n<p>4. Разграничение полномочий между ФНС России и государственными\nвнебюджетными фондами</p>\n\n<p>5. Особенности постановки на учет плательщиков страховых взносов</p>\n\n<p>6. Согласие налогоплательщика (плательщика страховых взносов) на признание\nсведений, составляющих налоговую тайну, общедоступными.</p>\n\n<p> </p>\n\n<p>1.3.2.      Система\nгосударственного социального страхования в РФ</p>\n\n<p> </p>\n\n<p><b>Цель\nлекции -</b> ознакомление студентов   с\nосновными принципами  системаы\nгосударственного социального страхования в РФ</p>\n\n<p><b>Тезисы\nлекции</b></p>\n\n<p>1. Объекты налогообложения для исчисления страховых взносов в\nгосударственные внебюджетные фонды.</p>\n\n<p>2. Порядок и сроки исчисления страховых взносов в ФНС России и государственные\nвнебюджетные фонды.</p>\n\n<p>3. Порядок и сроки представления отчетности в системе ФНС России и\nвнебюджетного фонда.</p>\n\n<p>4. Особенности зачисления сумм страховых взносов в государственные\nвнебюджетные фонды.</p>\n\n<p> </p>\n\n<p> </p>\n\n<p>1.3.3.      Принципы организации расчетов\n</p>\n\n<p> </p>\n\n<p><b>Цель\nлекции -</b>  ознакомление\nстудентов  с порядком ведения учета  начисленных взносов и зачтенных расходов   на\nсчете 69 «Расчеты по социальному страхованию и обеспечению»<b></b></p>\n\n<p><b> </b></p>\n\n<p><b>Тезисы\nлекции</b></p>\n\n<p>1.Учет\nначисленных взносов и зачтенных расходов осуществляется на счете 69 «Расчеты по\nсоциальному страхованию и обеспечению»</p>\n\n<p>2.\nСубсчет 69-1 «Расчеты по социальному страхованию» – для учета расчетов по\nстраховым взносам, перечисляемым в Фонд социального страхования, и взносам на\nсоциальное страхование от несчастных случаев на производстве и профессиональных\nзаболеваний;</p>\n\n<p>3.\nСубсчет 69-1-1 «Расчеты с Фондом социального страхования по страховым взносам»;</p>\n\n<p>4.\nСубсчет 69-1-2 «Расчеты с Фондом социального страхования по взносам на социальное\nстрахование от несчастных случаев на производстве и профессиональных\nзаболеваний».</p>\n\n<p> </p>\n\n<p> </p>\n\n<p>1.3.4.      Порядок расчетов,\nи перечисления</p>\n\n<p> <b>Тезисы\nлекции</b></p>\n\n<p><b>1.   \n</b>В течение <a href=\"http://www.consultant.ru/document/cons_doc_LAW_358819/317de5618f4e3445ebcf5772ab2fcbc2c8988a51/#dst13464\">расчетного периода</a> по\nитогам каждого календарного месяца плательщики производят исчисление и уплату\nстраховых взносов исходя из базы для исчисления страховых взносов с начала\nрасчетного периода до окончания соответствующего календарного месяца и тарифов\nстраховых взносов за вычетом сумм страховых взносов, исчисленных с начала\nрасчетного периода по предшествующий календарный месяц включительно.<b></b></p>\n\n<p> 2. Сумма страховых взносов на обязательное\nсоциальное страхование на случай временной нетрудоспособности и в связи с\nматеринством уменьшается плательщиками страховых взносов на сумму произведенных\nими <a href=\"http://www.consultant.ru/document/cons_doc_LAW_354694/d1033fbc9d2fa4e266bc235b06114b9a7594a28c/#dst25\">расходов</a> на\nвыплату страхового обеспечения по указанному виду обязательного социального\nстрахования в соответствии с законодательством Российской Федерации.<b></b></p>\n\n<p>3.\nСумма страховых взносов, исчисленная для уплаты за календарный месяц, подлежит\nуплате в срок не позднее 15-го числа следующего календарного месяца.</p>\n\n<p><a name=\"dst14006\"></a>4. Плательщики обязаны вести учет сумм начисленных\nвыплат и иных вознаграждений (за исключением указанных в <a href=\"http://www.consultant.ru/document/cons_doc_LAW_358819/30e4690deae106140c96017db18054a3175e14f6/#dst14003\">подпункте 3 пункта 3 статьи 422</a> настоящего\nКодекса), сумм страховых взносов, относящихся к ним, в отношении каждого\nфизического лица, в пользу которого осуществлялись выплаты. (в ред.\nФедерального <a href=\"http://www.consultant.ru/document/cons_doc_LAW_312024/b004fed0b70d0f223e4a81f8ad6cd92af90a7e3b/#dst100614\">закона</a> от\n30.11.2016 N 401-ФЗ)</p>\n\n<p> <a name=\"dst13650\"></a>5. Сумма страховых взносов, подлежащая перечислению,\nисчисляется в рублях и копейках.</p>\n\n<p><a name=\"dst13651\"></a>6. Сумма страховых\nвзносов исчисляется и уплачивается плательщиками страховых взносов, указанными\nв <a href=\"http://www.consultant.ru/document/cons_doc_LAW_358819/f4ff102a9228a8dad12c831ba03c457000a62d3c/#dst13385\">подпункте 1 пункта 1 статьи 419</a> настоящего\nКодекса, отдельно в отношении страховых взносов на обязательное пенсионное\nстрахование, страховых взносов на обязательное социальное страхование на случай\nвременной нетрудоспособности и в связи с материнством, страховых взносов на\nобязательное медицинское страхование.</p>\n\n<p> <a name=\"dst18425\"></a>7. Плательщики, указанные в <a href=\"http://www.consultant.ru/document/cons_doc_LAW_358819/f4ff102a9228a8dad12c831ba03c457000a62d3c/#dst13385\">подпункте 1 пункта 1 статьи 419</a> настоящего\nКодекса (за исключением физических лиц, производящих выплаты, указанные в <a href=\"http://www.consultant.ru/document/cons_doc_LAW_358819/30e4690deae106140c96017db18054a3175e14f6/#dst14003\">подпункте 3 пункта 3 статьи 422</a> настоящего\nКодекса), представляют расчет по страховым взносам не позднее 30-го\nчисла месяца, следующего за расчетным (отчетным) периодом, в налоговый орган по\nместу нахождения организации и по месту нахождения обособленных подразделений\nорганизации, которым организацией открыты счета в банках и которые начисляют и\nпроизводят выплаты и иные вознаграждения в пользу физических лиц, по месту\nжительства физического лица, производящего выплаты и иные вознаграждения\nфизическим лицам.</p>\n\n<p>(в ред. Федеральных законов от 30.11.2016 <a href=\"http://www.consultant.ru/document/cons_doc_LAW_312024/b004fed0b70d0f223e4a81f8ad6cd92af90a7e3b/#dst100616\">N 401-ФЗ</a>, от\n29.09.2019 <a href=\"http://www.consultant.ru/document/cons_doc_LAW_348661/b004fed0b70d0f223e4a81f8ad6cd92af90a7e3b/#dst100745\">N 325-ФЗ</a>)</p>\n\n<p>(см. текст в предыдущей редакции)</p>\n\n<p> </p>\n\n<p>1.3.5.      Порядок начисления страховых\nвзносов в Фонд социального страхования Российской Федерации</p>\n\n<p> <b> Тезисы лекции</b></p>\n\n<p>1.Отражение   начисления заработной платы нужно  записать \nкак  начисление страховых взносов\nво внебюджетные фонды и взносов на обязательное страхование от несчастных\nслучаев на производстве и профзаболеваний следующими проводками:</p>\n\n<p>- ДЕБЕТ 20 (08, 23, 25, 26, 29, 44, 91-2, 96, 97) КРЕДИТ 69-1-1 - начислены\nстраховых взносов  во внебюджетные фонды\nс заработной платы работников в части, подлежащей перечислению в Фонд\nсоциального страхования;</p>\n\n<p>- ДЕБЕТ 20 (08, 23, 25, 26, 29, 44, 91-2, 96, 97) КРЕДИТ 69-1-2- -\nначислены взносы на страхование от несчастных случаев на производстве и\nпрофзаболеваний с заработной платы работников</p>\n\n<p> </p>\n\n<p>1.3.6.      Порядок\nперечисления страховых взносов в Фонд социального страхования Российской\nФедерации </p>\n\n<p><b>Тезисы\nлекции</b></p>\n\n<p> </p>\n\n<p>2.    Непосредственное\nперечисление средств во внебюджетные фонды отражается по дебету счета 69:</p>\n\n<p>     ДЕБЕТ 69-1, 69-2, 69-3 КРЕДИТ 51</p>\n\n<p>3.    Перечисление страховых взносов\n во внебюджетные фонды.</p>\n\n<p> </p>\n\n<p> </p>\n\n<p>1.3.7.      Порядок  начисление сумм сборов по сч. 69.1 «Расчеты\nпо социальному страхованию»</p>\n\n<p><b>  Тезисы лекции</b></p>\n\n<p>1.  \nСтраховые взносы по\nсоциальному страхованию -   расходы \nпо обычным видам деятельности (п. 8 ПБУ 10/99 «Расходы организации»,\nутв. приказом Минфина России от 6 мая 1999 г. № 33н). </p>\n\n<p>2.  \nОтражение  соответствующих  сумм на счетах  необходимо в последний день месяца, за\nкоторый они начисляются.</p>\n\n<p>3.  \nФиксирование  суммы взносов на счете 69 «Расчеты по\nсоциальному страхованию и обеспечению».</p>\n\n<p>4.   Открытие \nсубсчета:  69-1 «Расчеты по\nсоциальному страхованию»</p>\n\n<p> </p>\n\n<p> </p>\n\n<p>1.3.8.      Порядок расчетов  взносов на страхование от несчастных случаев\nна производстве и профессиональных заболеваний</p>\n\n<p><b> </b></p>\n\n<p><b>Тезисы\nлекции</b></p>\n\n<p>1.4.            \nОсобенности\nначисления взносов на страхование от несчастных случаев и профессиональных\nзаболеваний.</p>\n\n<p>1.5.            \nПравила\nначисления, учета и расходования средств на осуществление обязательного\nсоциального страхования от несчастных случаев на производстве и профессиональных\nзаболеваний утверждены Постановлением Правительство РФ № 184.</p>\n\n<p>1.6.            \nРазмер\nстрахового взноса формируется исходя из страхового тарифа, который определяется\nисходя из класса профессионального риска. Всего классов профессионального риска\n- 32. Первый класс страхового риска имеет страховой тариф в размере 0,2%, а\nпоследний - 32-й - 8,5%.</p>\n\n<p>2.   \n Определение  \nкласса профессионального риска, к которому относится деятельность\nплательщика единого налога,  по  Классификации видов экономической\nдеятельности по классам профессионального риска, утвержденной приказом\nМинздравсоцразвития России № 857.</p>\n\n<p> </p>\n\n<p> </p>\n\n<p>1.3.9.      Порядок\nначисления и перечисления взносов на страхование от несчастных случаев на\nпроизводстве и профессиональных заболеваний, начисление сумм сборов</p>\n\n<p><b> Тезисы лекции</b></p>\n\n<p>1.   \nПравила установления страхователям скидок и надбавок к страховым\nтарифам на обязательное социальное страхование от несчастных случаев на\nпроизводстве и профессиональных заболеваний утверждены Постановлением\nПравительства РФ № 652.</p>\n\n<p>2.   \nМаксимальный размер скидки или надбавки не может превышать 40%\nстрахового тарифа, установленного страхователю.</p>\n\n<p> </p>\n\n<p> </p>\n\n<p>1.3.10  Порядок начисление сумм сборов по сч.69.1-1\n«Расчеты по обязательному социальному страхованию от несчастных случаев на\nпроизводстве и профессиональных заболеваний»</p>\n\n<p><b>  Тезисы лекции</b></p>\n\n<p>1.   Ведение  учета  по статьям :</p>\n\n<p>-начисленных страховых взносов и других платежей (пеней,\nштрафов);</p>\n\n<p>-расходов, произведенных за счет таких взносов;</p>\n\n<p> -сумм по расчетам с\nФСС РФ по средствам на осуществление страхования.</p>\n\n<p>2.  Ежеквартальное   составление  отчетности  по средствам на осуществление обязательного\nсоциального страхования от несчастных случаев на производстве и\nпрофессиональных заболеваний по форме, утверждаемой ФСС РФ, и представление  ее в установленный срок.</p>\n\n<p> </p>\n\n<p><b>Контрольные вопросы</b></p>\n\n<p> </p>\n\n<p>1.   \nЗа счет каких средств\nработник будет получать выплаты при наступлении страхового случая?</p>\n\n<p>2.   \nНазовите максимальный\nпредел начисленного дохода, при котором применяется размер тарифа страховых\nвзносов 22%. ?</p>\n\n<p>3.    Какой счет предусмотрен для учета страховых взносов?</p>\n\n<p> </p>\n\n<p>4.   \nЧто является объектом\nобложения страховыми взносами?</p>\n\n<p>5.   \nНазовите расчетный\nи отчетный периоды по страховым взносам?</p>\n\n<p>6.    Куда оплачиваются страховые взносы?</p>\n\n<p>7. На каком счете отражается начисление страховых взносов?</p>\n\n<p>8.  Какие субсчета\nоткрываются к счету по начислению страховых взносов?</p>\n\n<p>9.  Как определяется\nразмер страхового взноса исходя из класса профессионального риска?</p>\n\n<p>10.  Сколько всего\nклассов профессионального риска предусмотрено законодательством?</p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p>Тема\n1.4. Организация расчетов по\nПенсионному фонду Российской Федерации</p>\n\n<p> </p>\n\n<p><b>Цель\nлекции</b> – ознакомить студентов с  порядком  расчетов, начисления и перечисления страховых\nвзносов в Пенсионный фонд Российской Федерации и  порядком  использования средств Пенсионного фонда по\nнаправлениям, определенным законодательством.</p>\n\n<p> </p>\n\n<p>1.4.1.\nПорядок расчетов, начисления и перечисления страховых взносов в Пенсионный фонд\nРоссийской Федерации, начисление сумм сборов по сч.69.2 «Расчеты по пенсионному\nобеспечению»</p>\n\n<p> </p>\n\n<p><b>Тезисы лекции </b></p>\n\n<p>1.\nЭкономическая сущность страховых взносов на обязательное пенсионное страхование</p>\n\n<p>2.\nПлательщики,</p>\n\n<p>3. Объекты\nначисления,</p>\n\n<p>4. Порядок\nопределения базы начисления</p>\n\n<p>5. Необлагаемые\nвыплаты</p>\n\n<p>6. Ставки,</p>\n\n<p>7.  Порядок исчисления и уплаты</p>\n\n<p> </p>\n\n<p>         \n1.4.2.  Правовые основы\nрегулирующие положения по расчету страховых взносов.</p>\n\n<p><b>Тезисы\nлекции </b></p>\n\n<p> 1.  Законодательство Российской Федерации об\nобязательном пенсионном страховании состоит из следующих нормативно-правовых актов:</p>\n\n<p>-.Конституция\nРоссийской Федерации,</p>\n\n<p>-.Федеральный\nзакон от 15.12.2001 N 167-ФЗ \"Об обязательном пенсионном страховании в\nРоссийской Федерации\",</p>\n\n<p>-Федеральный\nзакон от 16 июля 1999 года N 165-ФЗ \"Об основах обязательного социального\nстрахования\",</p>\n\n<p>- Федеральный\nзакон от 28 декабря 2013 года N 400-ФЗ \"О страховых пенсиях\",</p>\n\n<p>- Федеральный\nзакон от 28 декабря 2013 года N 424-ФЗ \"О накопительной пенсии\"</p>\n\n<p>- Федеральный\nзакон от 1 апреля 1996 года N 27-ФЗ \"Об индивидуальном\n(персонифицированном) учете в системе обязательного пенсионного\nстрахования\",</p>\n\n<p><a name=\"dst100014\"></a>2.\nСтраховые пенсии устанавливаются и выплачиваются в соответствии с настоящим\nФедеральным законом. Изменение условий назначения страховых пенсий, норм\nустановления страховых пенсий и порядка выплаты страховых пенсий осуществляется\nне иначе как путем внесения изменений в настоящий Федеральный закон.</p>\n\n<p><a name=\"dst100015\"></a>3. В\nсфере пенсионного обеспечения применяются общепризнанные принципы и нормы\nмеждународного права и международные договоры Российской Федерации. В случае,\nесли международным договором Российской Федерации установлены иные правила, чем\nпредусмотренные настоящим Федеральным законом, применяются правила\nмеждународного договора Российской Федерации.</p>\n\n<p><a name=\"dst100016\"></a>4. В\nслучаях, предусмотренных настоящим Федеральным законом, Правительство\nРоссийской Федерации определяет порядок реализации права граждан Российской\nФедерации на страховые пенсии и правила установления указанных пенсий отдельным\nкатегориям граждан. В целях единообразного применения настоящего Федерального\nзакона при необходимости могут издаваться соответствующие разъяснения в\nпорядке, определяемом Правительством Российской Федерации.</p>\n\n<p><a name=\"dst196\"></a>5. Порядок\nназначения, перерасчета, перевода с одного вида пенсии на другой и порядок\nвыплаты пенсий, финансируемых за счет бюджетных ассигнований федерального\nбюджета, регулируются Федеральным <a href=\"http://www.consultant.ru/document/cons_doc_LAW_334536/#dst0\">законом</a> от 15\nдекабря 2001 года N 166-ФЗ \"О государственном пенсионном обеспечении в\nРоссийской Федерации\", <a href=\"http://www.consultant.ru/document/cons_doc_LAW_357862/#dst0\">Законом</a> Российской\nФедерации от 12 февраля 1993 года N 4468-1 \"О пенсионном обеспечении лиц,\nпроходивших военную службу, службу в органах внутренних дел, Государственной\nпротивопожарной службе, органах по контролю за оборотом наркотических средств и\nпсихотропных веществ, учреждениях и органах уголовно-исполнительной системы,\nвойсках национальной гвардии Российской Федерации, органах принудительного\nисполнения Российской Федерации, и их семей\".</p>\n\n<p>(в ред. Федеральных законов от 27.12.2018 <a href=\"http://www.consultant.ru/document/cons_doc_LAW_314670/6a73a7e61adc45fc3dd224c0e7194a1392c8b071/#dst100045\">N 536-ФЗ</a>, от\n01.10.2019 <a href=\"http://www.consultant.ru/document/cons_doc_LAW_358855/c7f3b85386ddc1381dee0f5c9d6b9a94ec68e053/#dst101324\">N 328-ФЗ</a>)</p>\n\n<p>(см. текст в предыдущей редакции)</p>\n\n<p><a name=\"dst100018\"></a>6. Отношения,\nсвязанные с пенсионным обеспечением граждан за счет бюджетных ассигнований\nбюджетов субъектов Российской Федерации, средств местных бюджетов и средств\nорганизаций, регулируются нормативными правовыми актами органов государственной\nвласти субъектов Российской Федерации, органов местного самоуправления и актами\nорганизаций.</p>\n\n<p> </p>\n\n<p>1.4.3.      Порядок\nи сроки сдачи отчетности страховых Порядок и сроки для индивидуальных\nпредпринимателей.</p>\n\n<p><b>Тезисы\nлекции </b></p>\n\n<p> Порядок  расчетов с пенсионным фондом следующий:</p>\n\n<p>1.   \nДо окончания текущего\nгода в обязательном порядке уплачивается фиксированный взнос. Это обязанность\nвсех предпринимателей. Как уже упоминалось, при уплате этого взноса не играет\nроли ни финансовый результат деятельности, ни режим налогообложения, ни размеры\nдохода, ни его полное отсутствие. Этот взнос уплачивается, поскольку является\nобязательным.</p>\n\n<p> 2. До 1 апреля\nбудущего года перечисляется полученная расчетным путем часть взносов – 1% от\nразмера дохода, превысившего трехсоттысячный предел.</p>\n\n<p> </p>\n\n<p>1.4.4. Порядок использования \nсредств Пенсионного фонда по направлениям, определенным\nзаконодательством. Сч.69.2.1 «Расчеты с Федеральным бюджетом (базовая часть\nтрудовой пенсии)».</p>\n\n<p><b>Тезисы\nлекции </b></p>\n\n<p>1.    Фиксированная выплата - это аналог базовой части\nпенсии. Установлена она в твёрдом размере и выплачивается всем получателям\nстраховой пенсии. Не получают её военные пенсионеры.</p>\n\n<p>2.    По состоянию на <b>01.01.2020</b> размер фиксированной\nвыплаты к страховой пенсии по старости составляет <b>5686 рублей 25 копеек</b> в\nмесяц. </p>\n\n<p>3.    Категории пенсионеров,\nкоторым фиксированная выплата платится в повышенном размере:</p>\n\n<p>1.4.5. Порядок и сроки пересмотра и принятия предельной величины\n(предельной базы) для расчета и начисления страховых взносов в Пенсионный фонд.</p>\n\n<p><b>Тезисы\nлекции </b></p>\n\n<p>1.    \nНачисление взносов на\nобязательное пенсионное страхование в учете отражают следующими проводками:</p>\n\n<p>ДЕБЕТ 20 (08, 23, 25, 26, 29, 44, 91-2, 96, 97) КРЕДИТ\n69-2-1</p>\n\n<p>- начислены взносы на страховую часть пенсии;</p>\n\n<p>ДЕБЕТ 20 (08, 23, 25, 26, 29, 44, 91-2, 96) КРЕДИТ 69-2-2</p>\n\n<p>- начислены взносы на накопительную часть пенсии.</p>\n\n<p>2. Непосредственное перечисление средств во внебюджетные\nфонды отражается по дебету счета 69:</p>\n\n<p>  69-2,   КРЕДИТ 51</p>\n\n<p>- перечислены страховые взносы во внебюджетные фонды.</p>\n\n<p>При начислении взносов с отпускных соответствующие суммы\nотражают по дебету счета 96 в корреспонденции со счетами, на которых\nфиксируются сами отпускные.</p>\n\n<p> </p>\n\n<p>1.4.6. Порядок и сроки пересмотра и принятия предельной величины\n(предельной базы) для расчета и начисления страховых взносов в части\nсоциального страхования.</p>\n\n<p><b>Тезисы\nлекции </b></p>\n\n<p>1.     \nПредельная планка получения дохода для возможности уплаты\nотчислений в фиксированной сумме </p>\n\n<p>2.     \n. Превышение этого уровня доходов потребует доначисления\nразмера взносов: на сумму, полученную сверх этого норматива, начисляется 1 %.</p>\n\n<p> </p>\n\n<p>1.4.7. Порядок использования \nсредств Пенсионного фонда по направлениям, определенным\nзаконодательством. Сч.69.2.2 «Расчеты с Пенсионным фондом РФ (страховая\nчасть трудовой пенсии),</p>\n\n<p><b>Тезисы\nлекции </b></p>\n\n<p><strong>1. Отчисления в ПФ больше не делятся на две части, как это\nосуществлялось ранее, поэтому весь платеж перечисляется на страховой счет.</strong><strong></strong></p>\n\n<p>2. Размер страховой   части   зависит от зарплаты гражданина, а также от\nстажа работы. и   она формируется за счет\nвкладов, поступающих на счет гражданина в процессе его работы.</p>\n\n<p>3. Регулярная индексации, страховой части   позволяет увеличивать данные накопления в\nсвязи с ростом инфляции, поэтому гарантируется сохранность средств на нужном\nуровне.</p>\n\n<p> </p>\n\n<p> </p>\n\n<p>1.4.8. Порядок заполнения РСВ-1. Условия для заполнения отчетности.</p>\n\n<p><b>Тезисы\nлекции </b></p>\n\n<p>1.С\n2020 года страхователи, у которых среднесписочная численность работников более\n10 человек, обязаны подавать отчетность в электронном виде.</p>\n\n<p>-  расчету по страховым взносам (РСВ),</p>\n\n<p>-\nрасчет по  формам 2-НДФЛ и 6-НДФЛ  (письмо ФНС РФ от 15.11.2019 N БС-4-11/23242)</p>\n\n<p>2.  Всем компаниям и ИП, у кого более 10\nсотрудников, придется переходить на электронную форму подачи отчетности.\nИзменения внесены законом от 29.09.19 № 325-ФЗ и вступают в силу с 1 января\n2020 года. То есть за 2019 год отчетность нужно подавать в электронной форме,\nподписав ее квалифицированной электронной подписью (КЭП).  </p>\n\n<p> </p>\n\n<p>1.4.9.      Порядок\nрасчетов, начисления и перечисления страховых взносов в Пенсионный фонд\nРоссийской Федерации для индивидуальных предпринимателей</p>\n\n<p><b>Тезисы\nлекции </b></p>\n\n<p>1.      \nИП и организации, являющиеся работодателями, обязаны с\nвыплат сотрудникам, работающим по трудовым договорам, ежемесячно перечислять\nстраховые взносы на пенсионное, медицинское и социальное страхование в ФНС РФ.\nВзносы на травматизм по-прежнему уплачиваются в ФСС.  </p>\n\n<p>2.      \nИндивидуальные предприниматели, помимо уплаты\nстраховых взносов за работников, дополнительно должны перечислять страховые\nвзносы ИП «за себя».  </p>\n\n<p> </p>\n\n<p>1.4.10.  Порядок\nиспользования  средств Пенсионного фонда\nпо направлениям, определенным законодательством.сч.69.2.3 «Расчеты с Пенсионным\nфондом РФ (накопительная часть трудовой пенсии)».</p>\n\n<p><b>Тезисы\nлекции </b></p>\n\n<p>1.Увеличение \nза счет инвестиционного дохода и взносов по <a href=\"https://www.npfsafmar.ru/consumer/sofinansirovanie\" target=\"_blank\" rel=\"noreferrer noopener\">программе\nсофинансирования</a>, а также туда можно направить <a href=\"https://www.npfsafmar.ru/journal/fingram/maternity-capital\" target=\"_blank\" rel=\"noreferrer noopener\">материнский\nкапитал</a>.</p>\n\n<p>2. Корректировка . размера \nнакопительной пенсии (неважно — в ПФР она копится или\nв НПФ)   <a href=\"http://www.consultant.ru/document/cons_doc_LAW_156541/bee18cdfa9d72572a3ac607d99e91fb074e9bf57/\" target=\"_blank\" rel=\"noreferrer noopener\">вычисляется\nпо сложной формуле</a>  и зависит в том\nчисле от полученного дохода.</p>\n\n<p> </p>\n\n<p>1.4.11.  Порядок\nуплаты страховых взносов для совместителей при работе во вредных условиях.</p>\n\n<p><b>Тезисы лекции </b></p>\n\n<p>1.   \nЗаключение  трудового договора при оформлении    работника , поступившего   на работу по совместительству</p>\n\n<p>2.    Условия  оплаты труда с учетом установленных районных надбавок  и коэффициентов</p>\n\n<p>3.   \nПредоставление  стандартных налоговых вычетов \nвнутренним совместителям с   учетом\nих совокупного заработка, полученного на данном предприятии</p>\n\n<p>4.   \nНа зарплату совместителей начисляют ЕСН,\nпенсионные взносы и взносы «по травме»  в\nобщем порядке.</p>\n\n<p><b>Контрольные\nвопросы </b></p>\n\n<p>  1. Каково содержание и назначение Пенсионного\nфонда РФ?</p>\n\n<p>  2. В\nкаком году был образован Пенсионный фонд РФ?</p>\n\n<p>  3. Из\nкаких элементов состоит система управления Пенсионным фондом РФ.</p>\n\n<p>  4.\nНазовите основные функции Пенсионного фонда РФ? </p>\n\n<p>  5.\nКаково место и значение Пенсионного фонда в системе пенсионного обеспечения?</p>\n\n<p>  6.\nПеречислите права страховщиков.</p>\n\n<p>  7. В\nлице каких организаций могут выступать страховщики </p>\n\n<p>  8. Что\nотносится к субъектам обязательного пенсионного страхования</p>\n\n<p>  9.\nНазовите основные направления реформы пенсионного обеспечения в РФ. </p>\n\n<p> 10. Перечислите источники доходов Пенсионного\nфонда РФ.</p>\n\n<p> 11. Страховые взносы: плательщик, объект\nобложения, ставки, сроки уплаты.</p>\n\n<p> 12. Каковы правовые основания для пенсионного\nобеспечения. </p>\n\n<p> 13. Структура и источники формирования\nбазовой, страховой и накопительной частей </p>\n\n<p>     пенсии? </p>\n\n<p> 14. Каковы надбавки к пенсии по инвалидности?</p>\n\n<p> 15.\nКакие дополнительные тарифы на обязательное пенсионное страхование установлены </p>\n\n<p>      НК\nРФ?</p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<div>\n\n<p><b>Тема\n1.5. Организация расчетов  по Фонду обязательного медицинского\nстрахования</b></p>\n\n<p><b>Цель лекции</b> -  ознакомление студентов с основными принципами\nорганизация расчетов  по Фонду\nобязательного медицинского страхования, \nпорядком их начисления  и\nперечисления  </p>\n\n<p>1.5.1. Порядок\nрасчетов перечисления страховых взносов в Фонд обязательного медицинского\nстрахования</p>\n\n<p><b>Тезисы\nлекции </b></p>\n\n<p>1. Отчисления в фонд обязательного ме­дицинского страхования\nза счет: </p>\n\n<p>-издержек производства и обра­щения </p>\n\n<p>-  прочих источников</p>\n\n<p>2.  Расчет по обязательному\nмедицинскому страхованию определяется как произведение МРОТ   и тарифа страховых взносов в Федеральный\nфонд обязательного медицинского страхования (5,1 процента), увеличенное в 12\nраз.  </p>\n\n<p>3.\nОрганизация может получить одинаковую сумму выручки от разных видов\nдеятельности. В этом случае основной считается деятельность, имеющая наиболее\nвысокий класс профессионального риска.</p>\n\n<p> </p>\n\n<p>1.5.2. Порядок начисления страховых взносов в\nФонд обязательного медицинского страхования</p>\n\n<p><b>Тезисы\nлекции </b></p>\n\n<p>1.  Фиксированный размер страхового взноса по\nобязательному медицинскому страхованию определяется как произведение\nминимального размера оплаты труда, установленного Федеральным законом на начало\nфинансового года, за который уплачиваются страховые взносы, и тарифа страховых\nвзносов в Федеральный фонд обязательного медицинского страхования(212-ФЗ ст.14,\nп.1, пп.1.2).<b></b></p>\n\n<p>2. Начисления страховых взносов во внебюджетные фонды с заработной платы\nработников в части, подлежащей перечислению в Федеральный фонд обязательного\nмедицинского страхования.</p>\n\n<p>ДЕБЕТ 20 (08, 23, 25, 26, 29, 44, 91-2, 96, 97) КРЕДИТ 69-3</p>\n\n<p> </p>\n\n<p>1.5.3.      Порядок\nперечисления страховых взносов в Фонд обязательного медицинского страхования</p>\n\n<p><b>Тезисы\nлекции </b></p>\n\n<p>1.\nОформление платежного поручения </p>\n\n<p>2.\nСрок уплаты медицинских взносов </p>\n\n<p><b> </b></p>\n\n<p>1.5.4. Порядок использования  средств Фонда обязательного медицинского\nстрахования по направлениям, определенным законодательством. Сч.69.3.1 «Расчеты\nс ФФОМС»,</p>\n\n<p><b>Тезисы\nлекции </b></p>\n\n<p><b>1. </b>Финансирование\nцелевых программ по здравоохранению</p>\n\n<p>2.\n Создание нормированного страхового\nзапаса (на случай возникновения критической ситуации с 3. финансированием про­грамм\nобязательного медицинского страхования);</p>\n\n<p>4.\nМеждународное сотрудничество по вопросам обязательного меди-цинского\nстрахования;</p>\n\n<p>5.\n Финансирование научных исследований в\nобласти медицины;</p>\n\n<p>6.\nВыравнивание уровней медицинского обслуживания в территориальном аспекте;</p>\n\n<p>7.\n Оплата медикаментов;</p>\n\n<p>8.\n Оказание медицинской помощи при массовых\nзаболевани­ях, стихийных бедствиях, катастрофах.</p>\n\n<p><b> </b></p>\n\n<p>1.5.5.      Порядок\nиспользования  средств Фонд обязательного\nмедицинского страхования по направлениям, определенным законодательством\nсч.69.3.2 «Расчеты с ТФРМС»</p>\n\n<p><b>Тезисы\nлекции </b></p>\n\n<p>1.   \nБесплатное\nполучение медицинской помощи в рамках Территориальной\nпрограммы обязательного медицинского страхования</p>\n\n<p>2.\n Организация   и осуществление  на местах реализации целей обязательного\nмедицинского страхования6</p>\n\n<p>-\nзаклю­чение  договоров  медицинского страхования со страховыми меди­цинскими\nобществами, имеющими лицензию на страховую дея­тельность </p>\n\n<p>-  выплаты  \nим страховых взносов (премии) в раз­мерах, обеспечивающих выполнение\nпрограммы медицинского страхования.</p>\n\n<p> </p>\n\n<p><b>Контрольные\nвопросы </b></p>\n\n<p>1.\nКакова сущность порядка образования и задач Фонда обязательного медицинского\nстрахования?</p>\n\n<p> 2. Назовите экономические основы\nфункционирования фондов обязательного медицинского страхования. </p>\n\n<p>3.\nЧто представляет собой добровольное медицинское страхование, его назначение?</p>\n\n<p> 4. Что представляет собой обязательное\nмедицинское страхование, правовые аспекты его образования. </p>\n\n<p>5.\nПеречислите источники доходов фондов обязательного медицинского страхования, их\nсостав. </p>\n\n<p>6.\nНа основании чего функционируют федеральный и территориальный фонды\nобязательного медицинского страхования?  </p>\n\n<p>7.\nКаковы направления целевого использования средств фондов обязательного\nмедицинского страхования?</p>\n\n<p> 8. За счет чего формируются средства\nобязательного медицинского страхования?</p>\n\n<p> 9. Назовите функции и задачи ФФОМС и ТФОМС. </p>\n\n<p>10.\nКаковы проблемы повышения эффективности использования средств ФОМС.<b></b></p>\n\n<p>11. Для чего осуществляется медицинское страхование?</p>\n\n<p>12. Для чего нужны территориальные фонды, каковы их обязанности?</p>\n\n<p>13. На каком счете учитываются страховые вносы в ФФОМС, его\nхарактеристика?</p>\n\n<p>14. Как рассчитываются страховые взносы в ФФОМС?</p>\n\n<p>15. Как определяется фиксированный размер страхового взноса в\nФФОМС?</p>\n\n</div>\n\n<br clear=\"all\" />\n\n\n<p align=\"center\"><b>Список\nлитературы</b></p>\n\n<p> </p>\n\n<p><b>Перечень рекомендуемых учебных изданий, интернет-ресурсов, дополнительной\nлитературы</b></p>\n\n<p><b> </b></p>\n\n<p> <b>Основные источники:</b></p>\n\n<p>1.       \nАстахов\nВ.П. Бухгалтерский (финансовый ) учёт: учебное пособие – 9-е издание,\nпереработанное и дополненное.- М.: Издательство Юрайт,  2015. - \n955 с.</p>\n\n<p>2.       \nГончаренко\nЛ. И.  Налоги и налоговая система\nРоссийской Федерации : учеб­ник и практикум для академического бакалавриата /\nпод науч. ред. Л. И. Гончаренко. — М. : Издательство Юрайт, 2015. — 541 с. —\nСерия : Бакалавр. Академический курс.</p>\n\n<p>3.       \nЛыкова,\nЛ. Н. Налоги и налогообложение : учебник и практикум для академического бакалав­риата\n/ Л. Н. Лыкова. — М.: Издательство Юрайт, 2015. — 353 с. — Серия : Бакалавр.\nАкадемический курс.</p>\n\n<p>4.            \nЛыкова,\nЛ. Н. Налоги и налогообложение: учебник и практикум для СПО / Л. Н.\nЛыкова. — М.: Издательство Юрайт, 2015. — 353 с. — Серия : Профессиональное\nобразование.</p>\n\n<p>5.   \nМалис Н.\nИ. Налоговая политика государства : учебник и практикум для академи­ческого\nбакалавриата / под ред. Н. И. Малис. — М.: Издательство Юрайт, 2015.— 388 с. —\nСерия: Бакалавр. Академический курс</p>\n\n<p>6.   \nМаршавина\nЛ. Я., Налоги и налогообложение : учебник для СПО / под ред. Л. Я. Маршавиной,\nЛ. А. Чайковской. — М.: Издательство Юрайт, 2016. — 503 с. — Серия :\nПрофессиональное образование.</p>\n\n<p>7.            \nОрдынская,\nЕ. В. Организация и методика проведения налоговых проверок: учеб­ник и\nпрактикум для СПО / Е. В. Ордынская ; под ред. Л. С. Кири- ной. — М.:\nИздательство Юрайт, 2015. — 406 с. — Серия: Професси­ональное образование.</p>\n\n<p>8.    Пансков, В. Г. Налоги и\nналогообложение. Практикум : учебное пособие для вузов / В. Г. Пан­сков, Т. А.\nЛевочкина. — М.: Издательство Юрайт, 2015. — 319 с. — Серия : Бакалавр.\nАкадемический курс.</p>\n\n<p>9.    Пансков, В. Г. Налоги и\nналогообложение : учебник и практикум для прикладного бакалав­риата / В. Г.\nПансков. — 5-е изд., перераб. и доп. — М.: Издательство Юрайт, 2016. — 382 с. —\nСерия : Бакалавр. Прикладной курс.</p>\n\n<p>10.        \nПоляк  . Г. Б. \nНалоги и налогообложение : учебник и практикум для СПО / под ред. Г.Б.\nПоляка. — 2-е изд., перераб. и доп. — М.: Издательство Юрайт, 2015. — 474 с. —\nСерия: Профессиональ­ное образование.</p>\n\n<p>11.        \nЧерник   . Д. Г. .Налоги и налогообложение : учебник\nи практикум для СПО / под ред. Д. Г. Черника, Ю. Д. Шмелева. — 2-е изд.,\nперераб. и доп. — М. : Издательство Юрайт, 2016. — 495 с. — Серия : Профессио­нальное\nобразование.</p>\n\n<p> </p>\n\n<p><b>Дополнительные источники:</b></p>\n\n<p>12.   \nЗозуля, В. В. Налогообложение\nприродопользования : учебник и практикум для прикладного бакалавриата / В. В.\nЗозуля. — М. : Издательство Юрайт, 2015. — 257 с. — Серия : Бакалавр.\nПрикладной курс.</p>\n\n<p>13.    Пансков, В. Г. Налоги и\nналогообложение: теория и практика. В 2 т. Т. 1 : учебник и практикум для\nакадемического бакалавриата / В. Г. Пансков. — 5-е изд., перераб. и доп. — М. :\nИздательство Юрайт, 2016. — 336 с. — Серия : Бакалавр. Академический курс.</p>\n\n<p>14.    Черник, Д. Г. Теория и\nистория налогообложения : учебник для академического бака­лавриата / Д. Г.\nЧерник, Ю. Д. Шмелев ; под ред. Д. Г. Черника. — М.: Изда­тельство Юрайт, 2016.\n— 364 с. — Серия : Бакалавр. Академический курс.</p>\n\n<p> </p>\n\n<p><b> </b></p>\n\n<p><b>Нормативные документы:</b></p>\n\n<p>15.  Налоговый кодекс РФ</p>\n\n<p>16. Закон № 54-ФЗ – Федеральный закон от 14.05.2003 № 54-ФЗ «О\nприменении</p>\n\n<p>контрольно-кассовой техники\nпри осуществлении наличных денежных расчётов и(или) расчётов с использованием\nплатёжных карт»</p>\n\n<p> 17. ПБУ 15/2008 —\nустанавливает, как отражать в бухучете сведения о расходах по</p>\n\n<p>кредитам и займам;</p>\n\n<p>18.  ПБУ 21/2008 — устанавливает то, как\nраскрывать в отчетности сведения об</p>\n\n<p>изменении\nоценочных значений</p>\n\n<p> 19. .ПБУ 23/2011 — регламентирует, как должен\nсоставляться отчет о движении</p>\n\n<p> денежных средств;</p>\n\n<p>20.  .ПБУ 24/2011 —\nустанавливает порядок отражения в бухучете сведений о расходахна</p>\n\n<p>освоение природных ресурсов</p>\n\n<p>21. План счетов бухгалтерского учета финансово-хозяйственной\nдеятельности</p>\n\n<p> организаций и Инструкция по\nего применению, утвержденные Приказом Минфина </p>\n\n<p>России\nот 31.10.2000 N 94н (с дополнениями и изменениями)</p>\n\n<p><b>Интернет-ресурсы:</b>\n(Перечень адресов интернет-ресурсов с кратким описанием)  </p>\n\n<p> </p>\n\n<p>22.  http://\nwww.<span lang=\"en-us\" xml:lang=\"en-us\">buh</span>.ru\n(Бухгалтерские услуги, статьи и обзоры)</p>\n\n<p>23.  <span lang=\"en-us\" xml:lang=\"en-us\">http</span>:// <span lang=\"en-us\" xml:lang=\"en-us\">www</span>.<span lang=\"en-us\" xml:lang=\"en-us\">klerk</span>.<span lang=\"en-us\" xml:lang=\"en-us\">ru</span>  (Все о бухгалтерском учете, менеджменте,\nналоговом праве, банках, 1С и программах автоматизации бухгалтерского учета) </p>\n\n<p>24. \nhttp://\nwww.<span lang=\"en-us\" xml:lang=\"en-us\">buhsmi</span>.ru  (Средство массовой\nинформации для бухгалтера) </p>\n\n<p>25. \nhttp://\nwww.<span lang=\"en-us\" xml:lang=\"en-us\">consultant</span>.ru (Консультант+)  </p>\n\n<p>26. \nhttp://www.<span lang=\"en-us\" xml:lang=\"en-us\">buhonline</span>.ru (Система Главбух – налогообложение,\nбухгалтерский учет и отчетность)</p>\n\n<p>27.  <span lang=\"en-us\" xml:lang=\"en-us\">http</span>:/<span lang=\"en-us\" xml:lang=\"en-us\">www</span>1.<span lang=\"en-us\" xml:lang=\"en-us\">minfin</span>.<span lang=\"en-us\" xml:lang=\"en-us\">ru</span>/<span lang=\"en-us\" xml:lang=\"en-us\">ru</span>/<span lang=\"en-us\" xml:lang=\"en-us\">sitemap</span>/ - сайт\nМФ РФ.</p>\n\n<p>28.  <span lang=\"en-us\" xml:lang=\"en-us\">http</span>:/<span lang=\"en-us\" xml:lang=\"en-us\">www</span>.<span lang=\"en-us\" xml:lang=\"en-us\">pfrf</span>.<span lang=\"en-us\" xml:lang=\"en-us\">ru</span>/<span lang=\"en-us\" xml:lang=\"en-us\">sitemap</span>/ - сайт ПФ РФ.</p>\n\n<p>29.  <span lang=\"en-us\" xml:lang=\"en-us\">http</span>:/<span lang=\"en-us\" xml:lang=\"en-us\">fss</span>.<span lang=\"en-us\" xml:lang=\"en-us\">ru</span>/ сайт Фонда социального страхования.</p>\n\n<p>30.  <span lang=\"en-us\" xml:lang=\"en-us\">http</span>://<span lang=\"en-us\" xml:lang=\"en-us\">www</span>.<span lang=\"en-us\" xml:lang=\"en-us\">ifns</span>.<span lang=\"en-us\" xml:lang=\"en-us\">su</span>/ - сайт\nФедеральной налоговой службы.</p>\n\n<p> </p> <p></p>\n\n<p align=\"center\"> </p><br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56550,
+          "fullname": "Осипова Виктория Николаевна"
+        },
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7692,
+      "fullname": "ПП.03.01 Производственная практика",
+      "displayname": "ПП.03.01 Производственная практика",
+      "shortname": "ПП.03.01 для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340043,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7693,
+      "fullname": "МДК.04.01 Технология составления бухгалтерской (финансовой) отчетности",
+      "displayname": "МДК.04.01 Технология составления бухгалтерской (финансовой) отчетности",
+      "shortname": "МДК.04.01 для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340044,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7694,
+      "fullname": "МДК.04.02 Основы анализа бухгалтерской (финансовой) отчетности",
+      "displayname": "МДК.04.02 Основы анализа бухгалтерской (финансовой) отчетности",
+      "shortname": "МДК.04.02 для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340045,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7695,
+      "fullname": "ПП.04.01 Производственная практика",
+      "displayname": "ПП.04.01 Производственная практика",
+      "shortname": "ПП.04.01 для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340046,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7696,
+      "fullname": "МДК.05.01 Теоретические основы по профессии 23369 Кассир",
+      "displayname": "МДК.05.01 Теоретические основы по профессии 23369 Кассир",
+      "shortname": "МДК.05.01 для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340047,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7697,
+      "fullname": "ПП.05.01 Производственная практика",
+      "displayname": "ПП.05.01 Производственная практика",
+      "shortname": "ПП.05.01 для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340048,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 7698,
+      "fullname": "ПДП. Преддипломная практика",
+      "displayname": "ПДП. Преддипломная практика",
+      "shortname": "ПДП для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340049,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 10329,
+      "fullname": "УП.05.01 Учебная практика",
+      "displayname": "УП.05.01 Учебная практика",
+      "shortname": "УП.05.01 Учебная практика для С",
+      "categoryid": 401,
+      "categoryname": "38.02.01 Экономика и бухгалтерский учет (по отраслям)*",
+      "sortorder": 5340001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56558,
+          "fullname": "Чевела Ольга Николаевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

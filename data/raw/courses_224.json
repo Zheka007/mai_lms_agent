@@ -1,0 +1,106 @@
+{
+  "courses": [
+    {
+      "id": 4694,
+      "fullname": "Языки программирования высокого уровня",
+      "displayname": "Языки программирования высокого уровня",
+      "shortname": "Языки программирования высокого уровня",
+      "categoryid": 224,
+      "categoryname": "Кафедра 312Б «Аэрокосмические геоинформационные системы информационных технологий» (на базе научной организации ОАО «НИИ точных приборов»)»",
+      "sortorder": 2160004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16288,
+          "fullname": "Русалин Андрей Константинович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4696,
+      "fullname": "Введение в теорию распознавания образов",
+      "displayname": "Введение в теорию распознавания образов",
+      "shortname": "Введение в теорию распознавания образов",
+      "categoryid": 224,
+      "categoryname": "Кафедра 312Б «Аэрокосмические геоинформационные системы информационных технологий» (на базе научной организации ОАО «НИИ точных приборов»)»",
+      "sortorder": 2160003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15215,
+          "fullname": "Максимов Николай Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4697,
+      "fullname": "Геоинформационные системы",
+      "displayname": "Геоинформационные системы",
+      "shortname": "Геоинформационные системы",
+      "categoryid": 224,
+      "categoryname": "Кафедра 312Б «Аэрокосмические геоинформационные системы информационных технологий» (на базе научной организации ОАО «НИИ точных приборов»)»",
+      "sortorder": 2160002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16290,
+          "fullname": "Шишанов Анатолий Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8327,
+      "fullname": "Информационные технологии",
+      "displayname": "Информационные технологии",
+      "shortname": "Информационные технологии 312Б",
+      "categoryid": 224,
+      "categoryname": "Кафедра 312Б «Аэрокосмические геоинформационные системы информационных технологий» (на базе научной организации ОАО «НИИ точных приборов»)»",
+      "sortorder": 2160001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15215,
+          "fullname": "Максимов Николай Анатольевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

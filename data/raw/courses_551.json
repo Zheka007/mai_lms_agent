@@ -1,0 +1,82 @@
+{
+  "courses": [
+    {
+      "id": 10402,
+      "fullname": "Тактика подразделений войсковой ПВО 10семестр",
+      "displayname": "Тактика подразделений войсковой ПВО 10семестр",
+      "shortname": "Тактика подразделений войсковой ПВО 10с ВУС-042600",
+      "categoryid": 551,
+      "categoryname": "10 семестр",
+      "sortorder": 5670002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 56611,
+          "fullname": "Кабешов Андрей Владимирович"
+        },
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 10403,
+      "fullname": "Стрельба и боевая работа",
+      "displayname": "Стрельба и боевая работа",
+      "shortname": "СиБР 10с ВУС-042600",
+      "categoryid": 551,
+      "categoryname": "10 семестр",
+      "sortorder": 5670001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [
+        {
+          "filename": "10 семестр.jpg",
+          "filepath": "/",
+          "filesize": 3992266,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/573569/course/overviewfiles/10%20%D1%81%D0%B5%D0%BC%D0%B5%D1%81%D1%82%D1%80.jpg",
+          "timemodified": 1607680804,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 30300,
+          "fullname": "Потоцкий Михаил Васильевич"
+        },
+        {
+          "id": 61408,
+          "fullname": "Чалкин Дмитрий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

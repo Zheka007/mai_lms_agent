@@ -1,0 +1,674 @@
+{
+  "courses": [
+    {
+      "id": 5438,
+      "fullname": "Метрология, стандартизация и сертификация",
+      "displayname": "Метрология, стандартизация и сертификация",
+      "shortname": "Метрология, стандартизация и сертификация(201Б-202Б)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5442,
+      "fullname": "Метрология и радиоизмерения",
+      "displayname": "Метрология и радиоизмерения",
+      "shortname": "Метрология и радиоизмерения(206Б-207Б)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15354,
+          "fullname": "Кунцевич Вячеслав Альфонсович"
+        },
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5445,
+      "fullname": "Метрология и стандартизация (весна 2020/2021)",
+      "displayname": "Метрология и стандартизация (весна 2020/2021)",
+      "shortname": "\t Метрология и стандартизация(209Б,212Б,213Б)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        },
+        {
+          "id": 15354,
+          "fullname": "Кунцевич Вячеслав Альфонсович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 5448,
+      "fullname": "Метрология и радиоизмерения",
+      "displayname": "Метрология и радиоизмерения",
+      "shortname": "Метрология и радиоизмерения(201С-206С)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        },
+        {
+          "id": 15354,
+          "fullname": "Кунцевич Вячеслав Альфонсович"
+        },
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6032,
+      "fullname": "Метрология и радиоизмерения",
+      "displayname": "Метрология и радиоизмерения",
+      "shortname": "Метрология и радиоизмерения(Вечернее отделение)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510021,
+      "summary": "<p>программа курса</p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15354,
+          "fullname": "Кунцевич Вячеслав Альфонсович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 7734,
+      "fullname": "Метрология и радиоизмерения",
+      "displayname": "Метрология и радиоизмерения",
+      "shortname": "Метрология и радиоизмерения(Заочная форма)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510020,
+      "summary": " Литература. Электрорадиоизмерения. А. С. Сигов. Москва. ФОРУМ-ИНФРА-М 2005",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15354,
+          "fullname": "Кунцевич Вячеслав Альфонсович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 8508,
+      "fullname": "Метрология, стандартизация и сертификация в инфокоммуникациях",
+      "displayname": "Метрология, стандартизация и сертификация в инфокоммуникациях",
+      "shortname": "Метрология, стандартизация и сертификация в инфокоммуникациях(310Б,311Б,314Б)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510019,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15354,
+          "fullname": "Кунцевич Вячеслав Альфонсович"
+        },
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 8672,
+      "fullname": "Метрология и стандартизация",
+      "displayname": "Метрология и стандартизация",
+      "shortname": "Метрология и стандартизация(404С, 408С)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        },
+        {
+          "id": 15354,
+          "fullname": "Кунцевич Вячеслав Альфонсович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11562,
+      "fullname": "Метрология, стандартизация и сертификация (весна 2020/2021)",
+      "displayname": "Метрология, стандартизация и сертификация (весна 2020/2021)",
+      "shortname": "Метрология, стандартизация и сертификация (201б, 202б)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510017,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11571,
+      "fullname": "Метрология и радиоизмерения (весна 2020/2021)",
+      "displayname": "Метрология и радиоизмерения (весна 2020/2021)",
+      "shortname": "Метрология и радиоизмерения (206б, 207б)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        },
+        {
+          "id": 15354,
+          "fullname": "Кунцевич Вячеслав Альфонсович"
+        },
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11594,
+      "fullname": "Метрология и радиоизмерения (весна 2020/2021)",
+      "displayname": "Метрология и радиоизмерения (весна 2020/2021)",
+      "shortname": "Метрология и радиоизмерения (201С-206С)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15354,
+          "fullname": "Кунцевич Вячеслав Альфонсович"
+        },
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        },
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        },
+        {
+          "id": 43889,
+          "fullname": "Нужнов Михаил Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11828,
+      "fullname": "Метрология и радиоизмерения (весна 2020/2021, вечернее отделение)",
+      "displayname": "Метрология и радиоизмерения (весна 2020/2021, вечернее отделение)",
+      "shortname": "Метрология и радиоизмерения (М4В-201Б)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        },
+        {
+          "id": 15354,
+          "fullname": "Кунцевич Вячеслав Альфонсович"
+        },
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12029,
+      "fullname": "Метрология, стандартизация и сертификация (весна 2022-2023)",
+      "displayname": "Метрология, стандартизация и сертификация (весна 2022-2023)",
+      "shortname": "Метрология, стандартизация и сертификация (весна 22/23)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12179,
+      "fullname": "Метрология, стандартизация и сертификация в инфокоммуникациях (осень 2021-2022)",
+      "displayname": "Метрология, стандартизация и сертификация в инфокоммуникациях (осень 2021-2022)",
+      "shortname": "Метрология (осень 2021-2022)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43889,
+          "fullname": "Нужнов Михаил Сергеевич"
+        },
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12189,
+      "fullname": "Метрология и стандартизация (осень 2021/2022)",
+      "displayname": "Метрология и стандартизация (осень 2021/2022)",
+      "shortname": "МиС (осень 2021/2022)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 12968,
+      "fullname": "Метрология и радиоизмерения (заочная форма обучения, весна 2021/2022)",
+      "displayname": "Метрология и радиоизмерения (заочная форма обучения, весна 2021/2022)",
+      "shortname": "Метрология и радиоизмерения (заочная форма, весна 2021/2022)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13024,
+      "fullname": "Метрология и радиоизмерения, заочная форма",
+      "displayname": "Метрология и радиоизмерения, заочная форма",
+      "shortname": "Метрология, заочн.",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13097,
+      "fullname": "Метрология и измерения в защищённых телекоммуникационных системах",
+      "displayname": "Метрология и измерения в защищённых телекоммуникационных системах",
+      "shortname": "Метрология  209Б, 212Б",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13098,
+      "fullname": "Метрология и радиоизмерения, бакалавриат, весна 2021/2022",
+      "displayname": "Метрология и радиоизмерения, бакалавриат, весна 2021/2022",
+      "shortname": "Метрология 206Б, 207Б",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        },
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13099,
+      "fullname": "Метрология, стандартизация и сертификация (весна 2021/2022)",
+      "displayname": "Метрология, стандартизация и сертификация (весна 2021/2022)",
+      "shortname": "Метрология 201Б, 202Б",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13105,
+      "fullname": "Метрология и радиоизмерения, спец. (весна 2021/2022)",
+      "displayname": "Метрология и радиоизмерения, спец. (весна 2021/2022)",
+      "shortname": "Метрология 201С...206С",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15348,
+          "fullname": "Вавилова Жанна Александровна"
+        },
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        },
+        {
+          "id": 43889,
+          "fullname": "Нужнов Михаил Сергеевич"
+        },
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13111,
+      "fullname": "Метрология и радиоизмерения, очно-заочн. (весна 2021/2022)",
+      "displayname": "Метрология и радиоизмерения, очно-заочн. (весна 2021/2022)",
+      "shortname": "Метрология М4В-201Б-20",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15356,
+          "fullname": "Осавчук Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13787,
+      "fullname": "Метрология и стандартизация (весна 2023/2024, бакалавриат)",
+      "displayname": "Метрология и стандартизация (весна 2023/2024, бакалавриат)",
+      "shortname": "Метрология и стандартизация (весна 2023/2024, бакалавриат)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15351,
+          "fullname": "Казаков Геннадий Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13988,
+      "fullname": "Метрология и радиоизмерения (весна 2022/2023, бакалавриат)",
+      "displayname": "Метрология и радиоизмерения (весна 2022/2023, бакалавриат)",
+      "shortname": "Метрология и радиоизмерения (весна 2022/2023, бакалавриат)",
+      "categoryid": 749,
+      "categoryname": "Метрология",
+      "sortorder": 2510003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43889,
+          "fullname": "Нужнов Михаил Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

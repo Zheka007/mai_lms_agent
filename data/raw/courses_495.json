@@ -1,0 +1,59 @@
+{
+  "courses": [
+    {
+      "id": 8978,
+      "fullname": "Технология приборостроения",
+      "displayname": "Технология приборостроения",
+      "shortname": "Технология приборостроения 307",
+      "categoryid": 495,
+      "categoryname": "Специалитет",
+      "sortorder": 2050002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15207,
+          "fullname": "Сокольский Михаил Львович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 11814,
+      "fullname": "Испытания измерительно-управляющих комплексов и их элементов",
+      "displayname": "Испытания измерительно-управляющих комплексов и их элементов",
+      "shortname": "Испытания измерительно-управляющих комплексов и их элементов",
+      "categoryid": 495,
+      "categoryname": "Специалитет",
+      "sortorder": 2050001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15211,
+          "fullname": "Гридин Александр Николаевич"
+        },
+        {
+          "id": 56471,
+          "fullname": "Сокольский Антон Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

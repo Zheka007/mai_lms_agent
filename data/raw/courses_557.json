@@ -1,0 +1,73 @@
+{
+  "courses": [
+    {
+      "id": 10385,
+      "fullname": "Устройство и эксплуатация ЗРК 9К33М3 весенний 6-й семестр",
+      "displayname": "Устройство и эксплуатация ЗРК 9К33М3 весенний 6-й семестр",
+      "shortname": "Военно-техническая подготовка 6с ВУС-041700",
+      "categoryid": 557,
+      "categoryname": "6 семестр",
+      "sortorder": 5420001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 57548,
+          "fullname": "Карасев Вячеслав Анатольевич"
+        },
+        {
+          "id": 56615,
+          "fullname": "Катюрин Андрей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 10386,
+      "fullname": "3-й курс 6-й (весенний) семестр ВУС-041700 2021-2022 год",
+      "displayname": "3-й курс 6-й (весенний) семестр ВУС-041700 2021-2022 год",
+      "shortname": "Тактическая и тактико-специальная подготовка 6с ВУС-041700",
+      "categoryid": 557,
+      "categoryname": "6 семестр",
+      "sortorder": 5420002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 57548,
+          "fullname": "Карасев Вячеслав Анатольевич"
+        },
+        {
+          "id": 56615,
+          "fullname": "Катюрин Андрей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

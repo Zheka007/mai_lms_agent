@@ -1,0 +1,36 @@
+{
+  "courses": [
+    {
+      "id": 7378,
+      "fullname": "Военно-техническая подготовка",
+      "displayname": "Военно-техническая подготовка",
+      "shortname": "Военно-техническая подготовка 5с ВУС-036103",
+      "categoryid": 533,
+      "categoryname": "ВУС-036103",
+      "sortorder": 5490001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13230,
+          "fullname": "Кан Игорь Петрович"
+        },
+        {
+          "id": 56618,
+          "fullname": "Сергеенков Василий Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk",
+        "category"
+      ]
+    }
+  ],
+  "warnings": []
+}

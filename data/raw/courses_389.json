@@ -1,0 +1,570 @@
+{
+  "courses": [
+    {
+      "id": 122,
+      "fullname": "Решение контрольно-испытательных задач в научных исследованиях и при проектировании комплексов и систем ЛА",
+      "displayname": "Решение контрольно-испытательных задач в научных исследованиях и при проектировании комплексов и систем ЛА",
+      "shortname": "РКЗНИ ТИЭ",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320017,
+      "summary": "Аспирантская дисциплина для научной специальности 2.5.13 \"Проектирование, конструкция, производство, испытания и эксплуатация летательных аппаратов\"<br />\n<br />\n<br />\n<br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 31444,
+          "fullname": "Королев Евгений Эдуардович"
+        },
+        {
+          "id": 11,
+          "fullname": "Куликов Сергей Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 244,
+      "fullname": "Введение в авиационную и ракетно-космическую технику",
+      "displayname": "Введение в авиационную и ракетно-космическую технику",
+      "shortname": "ТИЭ Введение в А и РКТ",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320012,
+      "summary": "<div>Дисциплина \"Введение в авиационную и ракетно-космическую технику\"  <br /></div><div>для групп  1 курса специальности \"Испытание летательных аппаратов\"<br /></div><div>для групп  1 курса направления \"Системный анализ\"</div><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 934,
+      "fullname": "Контроль и испытание летательных аппаратов и систем",
+      "displayname": "Контроль и испытание летательных аппаратов и систем",
+      "shortname": "К и И ЛА и С",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320011,
+      "summary": "<div>Контроль и испытание летательных аппаратов и систем. <br /></div><div>Специальность 05.07.07 для аспирантов, обучающихся по направлению 24.06.01 \"Авиационная и ракетно-космическая техника\"<br /></div><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1260,
+      "fullname": "Аспирантура Т12О-А-2023",
+      "displayname": "Аспирантура Т12О-А-2023",
+      "shortname": "Аспирантура_Т12О-А-2023",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9408,
+          "fullname": "Пилишкин Владимир Николаевич"
+        },
+        {
+          "id": 40219,
+          "fullname": "Холкин Илья Григорьевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1491,
+      "fullname": "Научная деятельность, направленная на подготовку диссертации к защите",
+      "displayname": "Научная деятельность, направленная на подготовку диссертации к защите",
+      "shortname": "ТИЭ НИД",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320015,
+      "summary": "<div><span style=\"text-align:justify;text-indent:21.3pt;\">Научно-исследовательская деятельность и подготовка научно-квалификационной работы (диссертации), Преддипломная практика, Научно-исследовательская практика, Государственный экзамен, Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации), Научная деятельность, направленная на подготовку диссертации к защите, Подготовка публикации и (или) заявок на патенты на изобретения, полезные модели, и т.д., предусмотренных абзацем 4 п.5 ФГТ<br /></span></div><div><span style=\"text-align:justify;text-indent:21.3pt;\"><br /></span></div><div><span style=\"text-align:justify;text-indent:21.3pt;\"><br /></span></div><div><span style=\"text-align:justify;text-indent:21.3pt;\"></span></div>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1623,
+      "fullname": "Программы вступительных испытаний в аспирантуру",
+      "displayname": "Программы вступительных испытаний в аспирантуру",
+      "shortname": "ТИЭ вступительные аспирантура",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320013,
+      "summary": "<div>Программы вступительных испытаний в аспирантуру по каф. ТИЭ 09.06.01 05.13.01, 09.06.01 05.13.18, 24.06.01 05.07.07, 24.06.01 05.13.01</div><div><br /></div>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 11566,
+          "fullname": "Кириллин Андрей Викторович"
+        },
+        {
+          "id": 10,
+          "fullname": "Козлова Ольга Васильевна"
+        },
+        {
+          "id": 11,
+          "fullname": "Куликов Сергей Николаевич"
+        },
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1770,
+      "fullname": "Алгоритмические языки и программирование",
+      "displayname": "Алгоритмические языки и программирование",
+      "shortname": "ТИЭ АЯиП",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320014,
+      "summary": "<span style=\"font-size:12.5pt;line-height:120%;font-family:'trebuchet ms', sans-serif;\">Дисциплина \"Алгоритмические языки и программирование\" для студентов групп Т12О-101Б-21,  <span>Т12О-102Б-21</span> (каф. ТПЛА)<br /></span><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 1771,
+      "fullname": "Системный анализ, управление и обработка информации",
+      "displayname": "Системный анализ, управление и обработка информации",
+      "shortname": "СА У ОИ",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320010,
+      "summary": "<div><span style=\"line-height:120%;\">\"Системный анализ, управление и обработка информации\"</span></div><div><span style=\"line-height:120%;\">Курс по специальности<span> 2.3.1 \"Системный анализ, управление и обработка информации, статистика\"</span> для аспирантов направления 09.06.01 \"Информатика и вычислительная техника\"</span></div><p class=\"MsoNormal\"></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 77873,
+          "fullname": "Илюхина Светлана Сергеевна"
+        },
+        {
+          "id": 11,
+          "fullname": "Куликов Сергей Николаевич"
+        },
+        {
+          "id": 30782,
+          "fullname": "Сачков Илья Эдуардович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "self",
+        "guest",
+        "category"
+      ]
+    },
+    {
+      "id": 2978,
+      "fullname": "Методы и средства проектирования информационных систем и технологий",
+      "displayname": "Методы и средства проектирования информационных систем и технологий",
+      "shortname": "МиСПИСиТ ТИЭ",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320007,
+      "summary": "<span>Курс по специальности<span> 2.3.1 \"Системный анализ, управление и обработка информации, статистика\"</span> для аспирантов направления 09.06.01 \"Информатика и вычислительная техника\"</span><br />",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 77873,
+          "fullname": "Илюхина Светлана Сергеевна"
+        },
+        {
+          "id": 30782,
+          "fullname": "Сачков Илья Эдуардович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 3655,
+      "fullname": "Гибкие методологии",
+      "displayname": "Гибкие методологии",
+      "shortname": "ГМ ТИиЭ М",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk",
+        "category"
+      ]
+    },
+    {
+      "id": 5978,
+      "fullname": "Информационные технологии управления",
+      "displayname": "Информационные технологии управления",
+      "shortname": "ИТУ (ТИЭ)",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 50373,
+          "fullname": "Денисов Михаил Михайлович"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 5984,
+      "fullname": "Теория и системы управления",
+      "displayname": "Теория и системы управления",
+      "shortname": "ТиСУ (ТИЭ)",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 77873,
+          "fullname": "Илюхина Светлана Сергеевна"
+        },
+        {
+          "id": 9408,
+          "fullname": "Пилишкин Владимир Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 5988,
+      "fullname": "Системный анализ",
+      "displayname": "Системный анализ",
+      "shortname": "СА ТИЭ",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 77873,
+          "fullname": "Илюхина Светлана Сергеевна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 9863,
+      "fullname": "Консультация (Молчанова)",
+      "displayname": "Консультация (Молчанова)",
+      "shortname": "К9863",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 13478,
+          "fullname": "Молчанова Светлана Ивановна"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 10030,
+      "fullname": "Информатика,  1 семестр, для кафедры ТПЛА",
+      "displayname": "Информатика,  1 семестр, для кафедры ТПЛА",
+      "shortname": "И 1",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11,
+          "fullname": "Куликов Сергей Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 13981,
+      "fullname": "Дипломное проектирование 2025",
+      "displayname": "Дипломное проектирование 2025",
+      "shortname": "ДП 2024",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9438,
+          "fullname": "Трунова Елена Анатольевна"
+        },
+        {
+          "id": 9338,
+          "fullname": "Хопин Петр Николаевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    },
+    {
+      "id": 15877,
+      "fullname": "Материаловедение для ракетно-космической техники",
+      "displayname": "Материаловедение для ракетно-космической техники",
+      "shortname": "МРКТ",
+      "categoryid": 389,
+      "categoryname": "Разное (курсы других направлений, в т.ч. аспирантские и мультипрофильные курсы)",
+      "sortorder": 4320001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": true,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 11529,
+          "fullname": "Зайнетдинова Гульнара Тахировна"
+        },
+        {
+          "id": 42,
+          "fullname": "Иосифов Павел Андреевич"
+        },
+        {
+          "id": 4739,
+          "fullname": "Устинов Андрей Анатольевич"
+        },
+        {
+          "id": 9433,
+          "fullname": "Шишкин Владимир Алексеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "category",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,879 @@
+{
+  "courses": [
+    {
+      "id": 4228,
+      "fullname": "Информатика (Тихонов)",
+      "displayname": "Информатика (Тихонов)",
+      "shortname": "Информатика (Тихонов)",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200034,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 14837,
+          "fullname": "Тихонов Константин Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4235,
+      "fullname": "Моделирование АРТС",
+      "displayname": "Моделирование АРТС",
+      "shortname": "Моделирование АРТС",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200033,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43648,
+          "fullname": "Беклемищев Филипп Сергеевич"
+        },
+        {
+          "id": 14837,
+          "fullname": "Тихонов Константин Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4580,
+      "fullname": "Системы управления вооружением ",
+      "displayname": "Системы управления вооружением ",
+      "shortname": "Управление",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200032,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15801,
+          "fullname": "Лобачев Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4581,
+      "fullname": "Конструкция и проектирование АРВ",
+      "displayname": "Конструкция и проектирование АРВ",
+      "shortname": "КиП АРВ",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200031,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15804,
+          "fullname": "Полянский Виталий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4583,
+      "fullname": "Оснащение ЛА (3 курс)",
+      "displayname": "Оснащение ЛА (3 курс)",
+      "shortname": "Оснащение (3 к)",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200030,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15801,
+          "fullname": "Лобачев Николай Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4589,
+      "fullname": "Основы проектирования и конструирования технических систем",
+      "displayname": "Основы проектирования и конструирования технических систем",
+      "shortname": "Основы проектирования",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200029,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15804,
+          "fullname": "Полянский Виталий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4590,
+      "fullname": "Системы снаряжения  (Полянский)",
+      "displayname": "Системы снаряжения  (Полянский)",
+      "shortname": "Системы снаряжения  ( Полянский )",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200028,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15804,
+          "fullname": "Полянский Виталий Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 4591,
+      "fullname": "Системы снаряжения летательных аппаратов ( Нестеров )",
+      "displayname": "Системы снаряжения летательных аппаратов ( Нестеров )",
+      "shortname": "Системы снаряжения ( Нестеров )",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200027,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15802,
+          "fullname": "Нестеров Виктор Антонович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4593,
+      "fullname": "Руководство аспирантами ( Захаров )",
+      "displayname": "Руководство аспирантами ( Захаров )",
+      "shortname": "Руководство аспирантами (Захаров)",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200026,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15798,
+          "fullname": "Захаров Илья Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4594,
+      "fullname": "Педагогическая практика  (Захаров)",
+      "displayname": "Педагогическая практика  (Захаров)",
+      "shortname": "Педагогическая практика  (Захаров)",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200025,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15798,
+          "fullname": "Захаров Илья Владимирович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4596,
+      "fullname": "Авиационное артиллерийское оружие (Корочков А.Н.)",
+      "displayname": "Авиационное артиллерийское оружие (Корочков А.Н.)",
+      "shortname": "ААО",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200024,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4597,
+      "fullname": "Авиационные боеприпасы",
+      "displayname": "Авиационные боеприпасы",
+      "shortname": "Авиационные боеприпасы",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200023,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15791,
+          "fullname": "Болдинов Виктор Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4598,
+      "fullname": "Бортовое оборудование ЛА",
+      "displayname": "Бортовое оборудование ЛА",
+      "shortname": "Бортовое оборудование ЛА",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200022,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15791,
+          "fullname": "Болдинов Виктор Александрович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4599,
+      "fullname": "Долговечность и безопасность конструкций ЛА",
+      "displayname": "Долговечность и безопасность конструкций ЛА",
+      "shortname": "Долговечность КЛА",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200021,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4600,
+      "fullname": "Динамика и прочность робототехнических систем",
+      "displayname": "Динамика и прочность робототехнических систем",
+      "shortname": "Динамика РС",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200020,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15806,
+          "fullname": "Тишков Виктор Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4601,
+      "fullname": "Информационные технологии в проектировании (Тишков)",
+      "displayname": "Информационные технологии в проектировании (Тишков)",
+      "shortname": "Информационные технологии (Тишков)",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200019,
+      "summary": "Создание чертежных видов",
+      "summaryformat": 1,
+      "summaryfiles": [
+        {
+          "filename": "IMG_20200319_233042.jpg",
+          "filepath": "/",
+          "filesize": 1573679,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/180582/course/summary/IMG_20200319_233042.jpg",
+          "timemodified": 1584651158,
+          "mimetype": "image/jpeg",
+          "isexternalfile": false
+        }
+      ],
+      "overviewfiles": [
+        {
+          "filename": "IMG_20200319_233042.jpg",
+          "filepath": "/",
+          "filesize": 1573679,
+          "fileurl": "https://lms.mai.ru/webservice/pluginfile.php/180582/course/overviewfiles/IMG_20200319_233042.jpg",
+          "timemodified": 1584651158,
+          "mimetype": "image/jpeg"
+        }
+      ],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15806,
+          "fullname": "Тишков Виктор Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4602,
+      "fullname": "Конструкция и проектирование АСП",
+      "displayname": "Конструкция и проектирование АСП",
+      "shortname": "КиП АСП",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200018,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15805,
+          "fullname": "Правидло Михаил Натанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4604,
+      "fullname": "Конструкция и проектирование установок ракетного вооружения ЛА",
+      "displayname": "Конструкция и проектирование установок ракетного вооружения ЛА",
+      "shortname": "КиП УРВ ЛА",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200017,
+      "summary": "<p></p><p>В книге рассмотрены принципы и методологические основы\nпроектирования установок ракетного вооружения (РВ) — авиационных пусковых и\nкатапультных установок, конструкция и принцип действия их систем оборудования,\nпроектировочный расчет основных агрегатов, инженерные методы исследования\nдинамики старта ракет, принципы построения важнейших систем.</p>\n\n<p>Изложены вопросы структуры, кинематики и динамики\n(анализ и синтез) рычажных механизмов авиационных катапультных установок (АКУ),\nсовершенствования перспективных АКУ на основе использования адаптивных схем\nуправления. Рассмотрена динамика перевода установки РВ в боевое положение,\nпроанализированы особенности движения ракет после отделения с учетом работы\nсистемы управления ракеты, приведены критерии технического уровня установок РВ.</p>\n\n<p>Исследованы проблемы обеспечения безопасности отделения\nракет, рассмотрены место и роль систем старта, изложена методология\nкомплексного подхода к процедуре создания систем обеспечения безопасного\nотделения ракет от самолетов пятого поколения. изложены методы математического\nмоделирования систем старта и отделения, в том числе при их внутреннем\nразмещении на перспективных самолетах пятого поколения. Рассмотрены методы\nобеспечения безопасности отделения и отработки систем старта и отделения ракет.</p>\n\n<p>Материалы книги отражают многолетний опыт авторов по\nпроектированию и созданию авиационных установок ракетного вооружения и\nобеспечивающих их функционирование систем.</p>\n\nДля\nстудентов авиационных и других технических гражданских и военных вузов, а также\nдля научных работников, инженеров, аспирантов и адъюнктов, специализирующихся в\nобласти проектирования авиационных установок ракетного вооружения и других\nсложных электромеханических систем.<br /><p></p>",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": true,
+      "contacts": [
+        {
+          "id": 15802,
+          "fullname": "Нестеров Виктор Антонович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4606,
+      "fullname": "Механика авиационных робототехнических систем",
+      "displayname": "Механика авиационных робототехнических систем",
+      "shortname": "Механика АРС",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200016,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15802,
+          "fullname": "Нестеров Виктор Антонович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4609,
+      "fullname": "Наземная и летная отработка робототехнических систем",
+      "displayname": "Наземная и летная отработка робототехнических систем",
+      "shortname": "Летная отработка",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200015,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15797,
+          "fullname": "Ермолаев Андрей Юрьевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4612,
+      "fullname": "Основы проектирования  робототехнических систем ( Быценко)",
+      "displayname": "Основы проектирования  робототехнических систем ( Быценко)",
+      "shortname": "ОПРС Быценко",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200014,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4627,
+      "fullname": "Основы проектирования  робототехнических систем (технология)",
+      "displayname": "Основы проектирования  робототехнических систем (технология)",
+      "shortname": "ОПРС Иванов",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200013,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56483,
+          "fullname": "Быценко Оксана Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4632,
+      "fullname": "Основы проектирования  робототехнических систем (Мартынкевич)",
+      "displayname": "Основы проектирования  робототехнических систем (Мартынкевич)",
+      "shortname": "ОПРС Мартынкевич",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200012,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16569,
+          "fullname": "Мартынкевич Дмитрий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4634,
+      "fullname": "Технология изготовления систем авиационного вооружения ",
+      "displayname": "Технология изготовления систем авиационного вооружения ",
+      "shortname": "Технология изготовления САВ",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200011,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56483,
+          "fullname": "Быценко Оксана Анатольевна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4637,
+      "fullname": "Учебно-исследовательская работа студентов (10-й семестр, 5 курс)",
+      "displayname": "Учебно-исследовательская работа студентов (10-й семестр, 5 курс)",
+      "shortname": "УИРС (10 сем, 5к)",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200010,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 43648,
+          "fullname": "Беклемищев Филипп Сергеевич"
+        },
+        {
+          "id": 14837,
+          "fullname": "Тихонов Константин Михайлович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4639,
+      "fullname": "Учебно-исследовательская работа студентов ( 2 курс Тишков)",
+      "displayname": "Учебно-исследовательская работа студентов ( 2 курс Тишков)",
+      "shortname": "УИРС (2 курс Тишков)",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200009,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15806,
+          "fullname": "Тишков Виктор Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4642,
+      "fullname": "Учебно-исследовательская работа студентов (Нестеров)",
+      "displayname": "Учебно-исследовательская работа студентов (Нестеров)",
+      "shortname": "УИРС Нестеров",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200008,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15802,
+          "fullname": "Нестеров Виктор Антонович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4645,
+      "fullname": "Учебно-исследовательская работа студентов ",
+      "displayname": "Учебно-исследовательская работа студентов ",
+      "shortname": "УИРС (4 курс)",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200007,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16569,
+          "fullname": "Мартынкевич Дмитрий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4648,
+      "fullname": "Бортовое оборудование ЛА (очно-заочное)",
+      "displayname": "Бортовое оборудование ЛА (очно-заочное)",
+      "shortname": "Бортовое оборудование ЛА вечерники",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200006,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15805,
+          "fullname": "Правидло Михаил Натанович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4651,
+      "fullname": "Внешняя баллистика (Кулигин Ю.А.)",
+      "displayname": "Внешняя баллистика (Кулигин Ю.А.)",
+      "shortname": "Внешняя баллистика",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200005,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 56485,
+          "fullname": "Кулигин Юрий Алексеевич"
+        },
+        {
+          "id": 15800,
+          "fullname": "Корочков Алексей Николаевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4652,
+      "fullname": "Конструкция и проектирование АСП ( очно - заочное)",
+      "displayname": "Конструкция и проектирование АСП ( очно - заочное)",
+      "shortname": "КиП АСП вечерники",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200004,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15796,
+          "fullname": "Данеко Александр Иванович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 4654,
+      "fullname": "Оснащение ЛА (очно-заочное)",
+      "displayname": "Оснащение ЛА (очно-заочное)",
+      "shortname": "Оснащение ЛА вечерники",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15796,
+          "fullname": "Данеко Александр Иванович"
+        },
+        {
+          "id": 15803,
+          "fullname": "Обносов Борис Викторович"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 6088,
+      "fullname": "Информационные технологии в проектировании (Тишков очно-заочное)",
+      "displayname": "Информационные технологии в проектировании (Тишков очно-заочное)",
+      "shortname": "ИТП",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 15806,
+          "fullname": "Тишков Виктор Васильевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "self",
+        "itk"
+      ]
+    },
+    {
+      "id": 12840,
+      "fullname": "Учебно-исследовательская работа студентов (3 курс)",
+      "displayname": "Учебно-исследовательская работа студентов (3 курс)",
+      "shortname": "Учебно-исследовательская работа студентов (3 курс)",
+      "categoryid": 251,
+      "categoryname": "Кафедра 701 «Авиационные робототехнические системы»",
+      "sortorder": 3200001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 16569,
+          "fullname": "Мартынкевич Дмитрий Сергеевич"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}

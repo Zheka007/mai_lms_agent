@@ -1,0 +1,70 @@
+{
+  "courses": [
+    {
+      "id": 12797,
+      "fullname": "Технология приборостроения (аспирантура)",
+      "displayname": "Технология приборостроения (аспирантура)",
+      "shortname": "ТП асп",
+      "categoryid": 45,
+      "categoryname": "Кафедра «Технологии производства приборов и информационных систем управления летательных аппаратов»",
+      "sortorder": 4580003,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13100,
+      "fullname": "Управление качеством в приборостроении",
+      "displayname": "Управление качеством в приборостроении",
+      "shortname": "УКВП 4сем",
+      "categoryid": 45,
+      "categoryname": "Кафедра «Технологии производства приборов и информационных систем управления летательных аппаратов»",
+      "sortorder": 4580002,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    },
+    {
+      "id": 13482,
+      "fullname": "Управление качеством в приборостроении",
+      "displayname": "Управление качеством в приборостроении",
+      "shortname": "УКП 2А",
+      "categoryid": 45,
+      "categoryname": "Кафедра «Технологии производства приборов и информационных систем управления летательных аппаратов»",
+      "sortorder": 4580001,
+      "summary": "",
+      "summaryformat": 1,
+      "summaryfiles": [],
+      "overviewfiles": [],
+      "showactivitydates": false,
+      "showcompletionconditions": null,
+      "contacts": [
+        {
+          "id": 9640,
+          "fullname": "Гребенюк Елена Ивановна"
+        }
+      ],
+      "enrollmentmethods": [
+        "manual",
+        "itk"
+      ]
+    }
+  ],
+  "warnings": []
+}
