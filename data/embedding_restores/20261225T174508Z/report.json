@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "restored_records": 13114,
+  "source_backup": "data\\embedding_runs\\20261225T123452Z\\course_embeddings.csv.gz",
+  "source_sha256": "09a1b870ca33324b86f56a3aa0e2d8f2dbd9a0146d83986b0de7275b05bf88c7",
+  "all_texts_vectors_and_timestamps_match_backup": true,
+  "chunk_table_removed": true,
+  "current_state_backups": [
+    {
+      "file": "data\\embedding_restores\\20261225T174508Z\\course_embeddings.csv.gz",
+      "sha256": "04667b7c2176cad748699af7c58fa9fb44e0560d3762010f7fcfa09d306991ab"
+    },
+    {
+      "file": "data\\embedding_restores\\20261225T174508Z\\course_embedding_chunks.csv.gz",
+      "sha256": "eb7abf91845697b094bd4ac4ab8de1500b348d2f961ba2012652bde0856fb58c"
+    }
+  ]
+}

@@ -1,0 +1,6696 @@
+{
+  "complete": true,
+  "created_at_utc": "2026-12-25T12:17:40.374356+00:00",
+  "scope": "controlled retrieval; manual query/filter extraction; no Ollama answers",
+  "ground_truth": "silver deterministic catalog rules, not expert semantic judgments",
+  "dataset_sha256": "4b80041795be1fea67cfd8fe8df54648da2af401f4c1b304b4c1ebd238153017",
+  "source_sha256": {
+    "agent/search.py": "fb87821592f0691955f62f2fff808bae244eb34dc76be2f7646806e344fc150b",
+    "agent/graph_search.py": "828cc726fe23ae5e4da7903f23e2fd3cfc56f6dca3cfad9eb654339bdd05cd41",
+    "agent/chat.py": "2a2d35a8d4cd7074602c235f164b250d2b6c0fabeff3747d17458b0df1b83ab9",
+    "agent/answer.py": "16ca57f6325f728a39d4ab4eb8e78dab431fbc06c6ed35c6aa9a79abd0fc834c"
+  },
+  "environment": {
+    "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "embedding_device": "cpu",
+    "torch": "2.7.1+cpu",
+    "sentence_transformers": "5.1.2",
+    "psycopg": "3.3.7"
+  },
+  "k": 5,
+  "repeats": 3,
+  "warmup_seconds": 1.3389180999947712,
+  "summary": {
+    "RAG": {
+      "precision_at_5": 0.3782608695652174,
+      "recall_at_5": 0.3270009568971651,
+      "normalized_recall_at_5": 0.5492753623188406,
+      "hit_at_5": 0.6304347826086957,
+      "mrr_at_5": 0.5851449275362319,
+      "ndcg_at_5": 0.5499018243867874,
+      "positive_cases": 46,
+      "negative_cases": 4,
+      "correct_rejection_rate": 0.5,
+      "mean_seconds": 0.7283653986710124,
+      "median_seconds": 0.872472149960231,
+      "p95_seconds": 1.4472343999659643,
+      "errors": 0,
+      "unstable_results": 0
+    },
+    "GraphRAG": {
+      "precision_at_5": 0.4260869565217391,
+      "recall_at_5": 0.33083585341108973,
+      "normalized_recall_at_5": 0.5942028985507246,
+      "hit_at_5": 0.6956521739130435,
+      "mrr_at_5": 0.6275362318840579,
+      "ndcg_at_5": 0.5922376340288747,
+      "positive_cases": 46,
+      "negative_cases": 4,
+      "correct_rejection_rate": 0.5,
+      "mean_seconds": 1.0769015606694545,
+      "median_seconds": 1.3336285999976099,
+      "p95_seconds": 1.9215034999651834,
+      "errors": 0,
+      "unstable_results": 0
+    }
+  },
+  "by_category": {
+    "exact_title": {
+      "RAG": {
+        "precision_at_5": 0.26666666666666666,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0,
+        "positive_cases": 6,
+        "negative_cases": 0,
+        "correct_rejection_rate": null,
+        "mean_seconds": 0.9072189388744947,
+        "median_seconds": 0.8509724999894388,
+        "p95_seconds": 1.1699296000879258,
+        "errors": 0,
+        "unstable_results": 0
+      },
+      "GraphRAG": {
+        "precision_at_5": 0.26666666666666666,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0,
+        "positive_cases": 6,
+        "negative_cases": 0,
+        "correct_rejection_rate": null,
+        "mean_seconds": 1.4656952222252988,
+        "median_seconds": 1.4085882500512525,
+        "p95_seconds": 1.925889499951154,
+        "errors": 0,
+        "unstable_results": 0
+      }
+    },
+    "semantic_paraphrase": {
+      "RAG": {
+        "precision_at_5": 0.38333333333333336,
+        "recall_at_5": 0.11770371702807067,
+        "normalized_recall_at_5": 0.43333333333333335,
+        "hit_at_5": 0.5833333333333334,
+        "mrr_at_5": 0.4722222222222222,
+        "ndcg_at_5": 0.4238999096178852,
+        "positive_cases": 12,
+        "negative_cases": 0,
+        "correct_rejection_rate": null,
+        "mean_seconds": 1.0947618250178897,
+        "median_seconds": 1.031259150011465,
+        "p95_seconds": 1.7968906000023708,
+        "errors": 0,
+        "unstable_results": 0
+      },
+      "GraphRAG": {
+        "precision_at_5": 0.4166666666666667,
+        "recall_at_5": 0.12056668557731372,
+        "normalized_recall_at_5": 0.4666666666666667,
+        "hit_at_5": 0.5833333333333334,
+        "mrr_at_5": 0.41944444444444445,
+        "ndcg_at_5": 0.43657486685254854,
+        "positive_cases": 12,
+        "negative_cases": 0,
+        "correct_rejection_rate": null,
+        "mean_seconds": 1.6258327694473944,
+        "median_seconds": 1.5268028500140645,
+        "p95_seconds": 2.352512100012973,
+        "errors": 0,
+        "unstable_results": 0
+      }
+    },
+    "topic_with_filters": {
+      "RAG": {
+        "precision_at_5": 0.66,
+        "recall_at_5": 0.588560606060606,
+        "normalized_recall_at_5": 0.8666666666666667,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 0.925,
+        "ndcg_at_5": 0.8699944698467175,
+        "positive_cases": 10,
+        "negative_cases": 0,
+        "correct_rejection_rate": null,
+        "mean_seconds": 0.236356253332148,
+        "median_seconds": 0.21999879996292293,
+        "p95_seconds": 0.2934510000050068,
+        "errors": 0,
+        "unstable_results": 0
+      },
+      "GraphRAG": {
+        "precision_at_5": 0.48,
+        "recall_at_5": 0.5,
+        "normalized_recall_at_5": 0.6733333333333333,
+        "hit_at_5": 0.9,
+        "mrr_at_5": 0.8333333333333334,
+        "ndcg_at_5": 0.696565773797319,
+        "positive_cases": 10,
+        "negative_cases": 0,
+        "correct_rejection_rate": null,
+        "mean_seconds": 0.4785708400110404,
+        "median_seconds": 0.38679199997568503,
+        "p95_seconds": 1.153752600075677,
+        "errors": 0,
+        "unstable_results": 0
+      }
+    },
+    "teacher_relation": {
+      "RAG": {
+        "precision_at_5": 0.5,
+        "recall_at_5": 0.09575815131370687,
+        "normalized_recall_at_5": 0.5,
+        "hit_at_5": 0.5,
+        "mrr_at_5": 0.5,
+        "ndcg_at_5": 0.5,
+        "positive_cases": 6,
+        "negative_cases": 0,
+        "correct_rejection_rate": null,
+        "mean_seconds": 0.06999488889576039,
+        "median_seconds": 0.060104899981524795,
+        "p95_seconds": 0.26635200006421655,
+        "errors": 0,
+        "unstable_results": 0
+      },
+      "GraphRAG": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.25235155790711344,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0,
+        "positive_cases": 6,
+        "negative_cases": 0,
+        "correct_rejection_rate": null,
+        "mean_seconds": 0.07671351110588552,
+        "median_seconds": 0.0768145999754779,
+        "p95_seconds": 0.12190390005707741,
+        "errors": 0,
+        "unstable_results": 0
+      }
+    },
+    "multi_hop_relation": {
+      "RAG": {
+        "precision_at_5": 0.05,
+        "recall_at_5": 0.005555555555555556,
+        "normalized_recall_at_5": 0.05,
+        "hit_at_5": 0.125,
+        "mrr_at_5": 0.125,
+        "ndcg_at_5": 0.06359253848880303,
+        "positive_cases": 8,
+        "negative_cases": 0,
+        "correct_rejection_rate": null,
+        "mean_seconds": 1.1706711750060397,
+        "median_seconds": 1.0595190000603907,
+        "p95_seconds": 1.9404213998932391,
+        "errors": 0,
+        "unstable_results": 0
+      },
+      "GraphRAG": {
+        "precision_at_5": 0.175,
+        "recall_at_5": 0.022817460317460316,
+        "normalized_recall_at_5": 0.175,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.1875,
+        "ndcg_at_5": 0.17294579592141696,
+        "positive_cases": 8,
+        "negative_cases": 0,
+        "correct_rejection_rate": null,
+        "mean_seconds": 1.5642640708344213,
+        "median_seconds": 1.5122257000184618,
+        "p95_seconds": 1.8478842999320477,
+        "errors": 0,
+        "unstable_results": 0
+      }
+    },
+    "robustness": {
+      "RAG": {
+        "precision_at_5": 0.3,
+        "recall_at_5": 0.28125,
+        "normalized_recall_at_5": 0.5,
+        "hit_at_5": 0.5,
+        "mrr_at_5": 0.5,
+        "ndcg_at_5": 0.5,
+        "positive_cases": 4,
+        "negative_cases": 0,
+        "correct_rejection_rate": null,
+        "mean_seconds": 0.8499089166677246,
+        "median_seconds": 0.807306949980557,
+        "p95_seconds": 1.089456700021401,
+        "errors": 0,
+        "unstable_results": 0
+      },
+      "GraphRAG": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.26875,
+        "normalized_recall_at_5": 0.4,
+        "hit_at_5": 0.5,
+        "mrr_at_5": 0.5,
+        "ndcg_at_5": 0.41370216443828267,
+        "positive_cases": 4,
+        "negative_cases": 0,
+        "correct_rejection_rate": null,
+        "mean_seconds": 1.1977414000042093,
+        "median_seconds": 1.2013288499438204,
+        "p95_seconds": 1.3098941999487579,
+        "errors": 0,
+        "unstable_results": 0
+      }
+    },
+    "no_answer": {
+      "RAG": {
+        "precision_at_5": null,
+        "recall_at_5": null,
+        "normalized_recall_at_5": null,
+        "hit_at_5": null,
+        "mrr_at_5": null,
+        "ndcg_at_5": null,
+        "positive_cases": 0,
+        "negative_cases": 4,
+        "correct_rejection_rate": 0.5,
+        "mean_seconds": 0.5723193666684286,
+        "median_seconds": 0.4828792499611154,
+        "p95_seconds": 1.4472343999659643,
+        "errors": 0,
+        "unstable_results": 0
+      },
+      "GraphRAG": {
+        "precision_at_5": null,
+        "recall_at_5": null,
+        "normalized_recall_at_5": null,
+        "hit_at_5": null,
+        "mrr_at_5": null,
+        "ndcg_at_5": null,
+        "positive_cases": 0,
+        "negative_cases": 4,
+        "correct_rejection_rate": 0.5,
+        "mean_seconds": 0.747461458328568,
+        "median_seconds": 0.6751262500765733,
+        "p95_seconds": 1.6465166999259964,
+        "errors": 0,
+        "unstable_results": 0
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "Q01",
+      "category": "exact_title",
+      "question": "Найди курс «Прикладной анализ данных».",
+      "method": "RAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 15345,
+          "title": "Прикладной анализ данных"
+        },
+        {
+          "id": 2343,
+          "title": "Анализ данных (5)"
+        },
+        {
+          "id": 9502,
+          "title": "Анализ и обработка данных 09.03.01"
+        },
+        {
+          "id": 7675,
+          "title": "ОПЦ.02 Статистика"
+        },
+        {
+          "id": 14478,
+          "title": "2024.Весна Статистический анализ данных 8ф 401Б (Лебедев М.В.)"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15345,
+          2343,
+          9502,
+          7675,
+          14478
+        ],
+        [
+          15345,
+          2343,
+          9502,
+          7675,
+          14478
+        ],
+        [
+          15345,
+          2343,
+          9502,
+          7675,
+          14478
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.8377637999365106,
+        0.7790273999562487,
+        0.7795090000145137
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q01",
+      "category": "exact_title",
+      "question": "Найди курс «Прикладной анализ данных».",
+      "method": "GraphRAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 15345,
+          "title": "Прикладной анализ данных"
+        },
+        {
+          "id": 7675,
+          "title": "ОПЦ.02 Статистика"
+        },
+        {
+          "id": 9502,
+          "title": "Анализ и обработка данных 09.03.01"
+        },
+        {
+          "id": 2343,
+          "title": "Анализ данных (5)"
+        },
+        {
+          "id": 14478,
+          "title": "2024.Весна Статистический анализ данных 8ф 401Б (Лебедев М.В.)"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15345,
+          7675,
+          9502,
+          2343,
+          14478
+        ],
+        [
+          15345,
+          7675,
+          9502,
+          2343,
+          14478
+        ],
+        [
+          15345,
+          7675,
+          9502,
+          2343,
+          14478
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        1.407802400062792,
+        1.3323233999544755,
+        1.303400499979034
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q02",
+      "category": "exact_title",
+      "question": "Найди курс «Металловедение и термическая обработка металлов и сплавов».",
+      "method": "RAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 3976,
+          "title": "Металловедение и термическая обработка металлов и сплавов"
+        },
+        {
+          "id": 13602,
+          "title": "Металлургия и термическая обработка металлов"
+        },
+        {
+          "id": 1267,
+          "title": "Теория, технология и оборудование для создания покрытий (7)"
+        },
+        {
+          "id": 303,
+          "title": "Общая металлургия (3 з.е.) (каф. \"САПР и ТЛП\")"
+        },
+        {
+          "id": 510,
+          "title": "Материаловедение и технологии современных и перспективных материалов"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          3976,
+          13602,
+          1267,
+          303,
+          510
+        ],
+        [
+          3976,
+          13602,
+          1267,
+          303,
+          510
+        ],
+        [
+          3976,
+          13602,
+          1267,
+          303,
+          510
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.9829261000268161,
+        0.8757513999007642,
+        0.8605642999755219
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q02",
+      "category": "exact_title",
+      "question": "Найди курс «Металловедение и термическая обработка металлов и сплавов».",
+      "method": "GraphRAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 3976,
+          "title": "Металловедение и термическая обработка металлов и сплавов"
+        },
+        {
+          "id": 13602,
+          "title": "Металлургия и термическая обработка металлов"
+        },
+        {
+          "id": 510,
+          "title": "Материаловедение и технологии современных и перспективных материалов"
+        },
+        {
+          "id": 44,
+          "title": "Материаловедение и ТКМ (4)"
+        },
+        {
+          "id": 1267,
+          "title": "Теория, технология и оборудование для создания покрытий (7)"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          3976,
+          13602,
+          510,
+          44,
+          1267
+        ],
+        [
+          3976,
+          13602,
+          510,
+          44,
+          1267
+        ],
+        [
+          3976,
+          13602,
+          510,
+          44,
+          1267
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        1.2098569999216124,
+        1.2597807000856847,
+        1.2855867000762373
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q03",
+      "category": "exact_title",
+      "question": "Найди курс «Основы машинного обучения».",
+      "method": "RAG",
+      "expected_count": 3,
+      "found": [
+        {
+          "id": 13560,
+          "title": "Основы машинного обучения"
+        },
+        {
+          "id": 14933,
+          "title": "Основы машинного обучения"
+        },
+        {
+          "id": 15537,
+          "title": "Основы машинного обучения"
+        },
+        {
+          "id": 15105,
+          "title": "Приоритет 2030 \"Основы машинного обучения\""
+        },
+        {
+          "id": 4230,
+          "title": "Теория машинного обучения"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          13560,
+          14933,
+          15537,
+          15105,
+          4230
+        ],
+        [
+          13560,
+          14933,
+          15537,
+          15105,
+          4230
+        ],
+        [
+          13560,
+          14933,
+          15537,
+          15105,
+          4230
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.6,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.8165723999263719,
+        1.0165267999982461,
+        1.1699296000879258
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q03",
+      "category": "exact_title",
+      "question": "Найди курс «Основы машинного обучения».",
+      "method": "GraphRAG",
+      "expected_count": 3,
+      "found": [
+        {
+          "id": 13560,
+          "title": "Основы машинного обучения"
+        },
+        {
+          "id": 14933,
+          "title": "Основы машинного обучения"
+        },
+        {
+          "id": 15537,
+          "title": "Основы машинного обучения"
+        },
+        {
+          "id": 4230,
+          "title": "Теория машинного обучения"
+        },
+        {
+          "id": 15105,
+          "title": "Приоритет 2030 \"Основы машинного обучения\""
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          13560,
+          14933,
+          15537,
+          4230,
+          15105
+        ],
+        [
+          13560,
+          14933,
+          15537,
+          4230,
+          15105
+        ],
+        [
+          13560,
+          14933,
+          15537,
+          4230,
+          15105
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.6,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        1.6050529000349343,
+        1.6958434999687597,
+        1.6432192999636754
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q04",
+      "category": "exact_title",
+      "question": "Найди курс «Алгоритмы на графах».",
+      "method": "RAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 15062,
+          "title": "Алгоритмы на графах"
+        },
+        {
+          "id": 165,
+          "title": "Теория графов (3)"
+        },
+        {
+          "id": 1867,
+          "title": "Теория графов (3) ВО"
+        },
+        {
+          "id": 316,
+          "title": "Анализ алгоритмов (3)"
+        },
+        {
+          "id": 9541,
+          "title": "Математическая логика и теория графов (часть 1)"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15062,
+          165,
+          1867,
+          316,
+          9541
+        ],
+        [
+          15062,
+          165,
+          1867,
+          316,
+          9541
+        ],
+        [
+          15062,
+          165,
+          1867,
+          316,
+          9541
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.741894599981606,
+        0.7412782999454066,
+        0.8313906999537721
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q04",
+      "category": "exact_title",
+      "question": "Найди курс «Алгоритмы на графах».",
+      "method": "GraphRAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 15062,
+          "title": "Алгоритмы на графах"
+        },
+        {
+          "id": 165,
+          "title": "Теория графов (3)"
+        },
+        {
+          "id": 1867,
+          "title": "Теория графов (3) ВО"
+        },
+        {
+          "id": 9541,
+          "title": "Математическая логика и теория графов (часть 1)"
+        },
+        {
+          "id": 14863,
+          "title": "Теория графов и математическая логика"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15062,
+          165,
+          1867,
+          9541,
+          14863
+        ],
+        [
+          15062,
+          165,
+          1867,
+          9541,
+          14863
+        ],
+        [
+          15062,
+          165,
+          1867,
+          9541,
+          14863
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        1.5030108999926597,
+        1.2638457999564707,
+        1.2790199000155553
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q05",
+      "category": "exact_title",
+      "question": "Найди курс «Equations of Mathematical Physics (in  English)».",
+      "method": "RAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 5086,
+          "title": "Equations of Mathematical Physics (in  English)"
+        },
+        {
+          "id": 186,
+          "title": "Линейные и нелинейные уравнения физики 1 (2)"
+        },
+        {
+          "id": 6288,
+          "title": "Уравнения математической физики (Институт №1)"
+        },
+        {
+          "id": 1546,
+          "title": "Математическое моделирование физических процессов(2)"
+        },
+        {
+          "id": 332,
+          "title": "Введение в численные методы решения задач математической физики  (3)"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          5086,
+          186,
+          6288,
+          1546,
+          332
+        ],
+        [
+          5086,
+          186,
+          6288,
+          1546,
+          332
+        ],
+        [
+          5086,
+          186,
+          6288,
+          1546,
+          332
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.8397896999958903,
+        1.086859800037928,
+        1.1419076999882236
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q05",
+      "category": "exact_title",
+      "question": "Найди курс «Equations of Mathematical Physics (in  English)».",
+      "method": "GraphRAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 5086,
+          "title": "Equations of Mathematical Physics (in  English)"
+        },
+        {
+          "id": 1546,
+          "title": "Математическое моделирование физических процессов(2)"
+        },
+        {
+          "id": 332,
+          "title": "Введение в численные методы решения задач математической физики  (3)"
+        },
+        {
+          "id": 6288,
+          "title": "Уравнения математической физики (Институт №1)"
+        },
+        {
+          "id": 7502,
+          "title": "Уравнение математической физики"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          5086,
+          1546,
+          332,
+          6288,
+          7502
+        ],
+        [
+          5086,
+          1546,
+          332,
+          6288,
+          7502
+        ],
+        [
+          5086,
+          1546,
+          332,
+          6288,
+          7502
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        1.453156300005503,
+        1.9097113000461832,
+        1.925889499951154
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q06",
+      "category": "exact_title",
+      "question": "Найди курс «English for Modern Aerospace Engineers. Listening».",
+      "method": "RAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 15874,
+          "title": "English for Modern Aerospace Engineers. Listening"
+        },
+        {
+          "id": 15400,
+          "title": "Профессиональный английский язык"
+        },
+        {
+          "id": 4109,
+          "title": "Aircraft Facility / On-Board Equipment"
+        },
+        {
+          "id": 9191,
+          "title": "Aeronautical Equipment Certification (Zhuravlev, магистратура)"
+        },
+        {
+          "id": 14940,
+          "title": "Иностранный язык в профессиональной деятельности"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15874,
+          15400,
+          4109,
+          9191,
+          14940
+        ],
+        [
+          15874,
+          15400,
+          4109,
+          9191,
+          14940
+        ],
+        [
+          15874,
+          15400,
+          4109,
+          9191,
+          14940
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.8413807000033557,
+        0.970278299995698,
+        1.0165903000161052
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q06",
+      "category": "exact_title",
+      "question": "Найди курс «English for Modern Aerospace Engineers. Listening».",
+      "method": "GraphRAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 15874,
+          "title": "English for Modern Aerospace Engineers. Listening"
+        },
+        {
+          "id": 15400,
+          "title": "Профессиональный английский язык"
+        },
+        {
+          "id": 9191,
+          "title": "Aeronautical Equipment Certification (Zhuravlev, магистратура)"
+        },
+        {
+          "id": 4098,
+          "title": "Introduction to Aeronautical and Aerospace Engineering"
+        },
+        {
+          "id": 12403,
+          "title": "Акустика авиационной и ракетно-космической техники"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15874,
+          15400,
+          9191,
+          4098,
+          12403
+        ],
+        [
+          15874,
+          15400,
+          9191,
+          4098,
+          12403
+        ],
+        [
+          15874,
+          15400,
+          9191,
+          4098,
+          12403
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        1.3435463999630883,
+        1.5520934000378475,
+        1.409374100039713
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q07",
+      "category": "semantic_paraphrase",
+      "question": "Хочу понять, почему самолёт не падает, когда крыло режет воздух. Что изучать?",
+      "method": "RAG",
+      "expected_count": 54,
+      "found": [
+        {
+          "id": 11215,
+          "title": "Основы Аэродинамики ЛА"
+        },
+        {
+          "id": 4065,
+          "title": "Аэродинамика самолета"
+        },
+        {
+          "id": 7461,
+          "title": "Аэродинамика самолета"
+        },
+        {
+          "id": 10227,
+          "title": "Аэродинамика самолёта"
+        },
+        {
+          "id": 5739,
+          "title": "Аэроупругость самолета"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          11215,
+          4065,
+          7461,
+          10227,
+          5739
+        ],
+        [
+          11215,
+          4065,
+          7461,
+          10227,
+          5739
+        ],
+        [
+          11215,
+          4065,
+          7461,
+          10227,
+          5739
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.8,
+        "recall_at_5": 0.07407407407407407,
+        "normalized_recall_at_5": 0.8,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 0.8687949224876583
+      },
+      "seconds": [
+        0.9900956000201404,
+        1.067585700075142,
+        0.9674396000336856
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q07",
+      "category": "semantic_paraphrase",
+      "question": "Хочу понять, почему самолёт не падает, когда крыло режет воздух. Что изучать?",
+      "method": "GraphRAG",
+      "expected_count": 54,
+      "found": [
+        {
+          "id": 7461,
+          "title": "Аэродинамика самолета"
+        },
+        {
+          "id": 11215,
+          "title": "Основы Аэродинамики ЛА"
+        },
+        {
+          "id": 4065,
+          "title": "Аэродинамика самолета"
+        },
+        {
+          "id": 10227,
+          "title": "Аэродинамика самолёта"
+        },
+        {
+          "id": 15358,
+          "title": "Аэродинамика"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          7461,
+          11215,
+          4065,
+          10227,
+          15358
+        ],
+        [
+          7461,
+          11215,
+          4065,
+          10227,
+          15358
+        ],
+        [
+          7461,
+          11215,
+          4065,
+          10227,
+          15358
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.09259259259259259,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        1.9736147000221536,
+        2.1224298999877647,
+        1.4718833999941126
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q08",
+      "category": "semantic_paraphrase",
+      "question": "Мой чай остывает быстрее, чем я делаю домашку: хочу разобраться в тепле и его передаче.",
+      "method": "RAG",
+      "expected_count": 78,
+      "found": [
+        {
+          "id": 4909,
+          "title": "Тепловые процессы при сварке и пайке"
+        },
+        {
+          "id": 10643,
+          "title": "МиТКМ 2, 8сем, Технология термообработки, МТМ-17"
+        },
+        {
+          "id": 8663,
+          "title": "Теплотехника и основы теплопередачи"
+        },
+        {
+          "id": 6550,
+          "title": "МиТКМ 1, 7сем, Технология термической обработки, МТМ-17"
+        },
+        {
+          "id": 6894,
+          "title": "Термодинамика и теплопередача"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          4909,
+          10643,
+          8663,
+          6550,
+          6894
+        ],
+        [
+          4909,
+          10643,
+          8663,
+          6550,
+          6894
+        ],
+        [
+          4909,
+          10643,
+          8663,
+          6550,
+          6894
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.02564102564102564,
+        "normalized_recall_at_5": 0.4,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 0.3333333333333333,
+        "ndcg_at_5": 0.3007851801491499
+      },
+      "seconds": [
+        1.030125700053759,
+        1.032392599969171,
+        1.0782490000128746
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q08",
+      "category": "semantic_paraphrase",
+      "question": "Мой чай остывает быстрее, чем я делаю домашку: хочу разобраться в тепле и его передаче.",
+      "method": "GraphRAG",
+      "expected_count": 78,
+      "found": [
+        {
+          "id": 4909,
+          "title": "Тепловые процессы при сварке и пайке"
+        },
+        {
+          "id": 8663,
+          "title": "Теплотехника и основы теплопередачи"
+        },
+        {
+          "id": 50,
+          "title": "Теплотехника и основы теплопередачи (5)  (каф. \"Т и САПР МП\")"
+        },
+        {
+          "id": 6894,
+          "title": "Термодинамика и теплопередача"
+        },
+        {
+          "id": 11480,
+          "title": "ПЕРЕСДАЧА_ТЕРМОДИНАМИКА"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          4909,
+          8663,
+          50,
+          6894,
+          11480
+        ],
+        [
+          4909,
+          8663,
+          50,
+          6894,
+          11480
+        ],
+        [
+          4909,
+          8663,
+          50,
+          6894,
+          11480
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.8,
+        "recall_at_5": 0.05128205128205128,
+        "normalized_recall_at_5": 0.8,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 0.5,
+        "ndcg_at_5": 0.660839794726384
+      },
+      "seconds": [
+        1.4541664000134915,
+        1.4383813999593258,
+        1.4700144999660552
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q09",
+      "category": "semantic_paraphrase",
+      "question": "Как закалить металлический меч и не превратить его в хрупкое стекло? Нужен учебный курс.",
+      "method": "RAG",
+      "expected_count": 8,
+      "found": [
+        {
+          "id": 13619,
+          "title": "Технология литья слитков"
+        },
+        {
+          "id": 10405,
+          "title": "Современные методы изготовления технологической оснастки в металлургии"
+        },
+        {
+          "id": 13628,
+          "title": "Металлургия сварки и пайки"
+        },
+        {
+          "id": 3583,
+          "title": "Технология прессования легких сплавов"
+        },
+        {
+          "id": 4875,
+          "title": "Основы сварки и пайки"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          13619,
+          10405,
+          13628,
+          3583,
+          4875
+        ],
+        [
+          13619,
+          10405,
+          13628,
+          3583,
+          4875
+        ],
+        [
+          13619,
+          10405,
+          13628,
+          3583,
+          4875
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.0368210999295115,
+        1.355984800029546,
+        1.0426773000508547
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q09",
+      "category": "semantic_paraphrase",
+      "question": "Как закалить металлический меч и не превратить его в хрупкое стекло? Нужен учебный курс.",
+      "method": "GraphRAG",
+      "expected_count": 8,
+      "found": [
+        {
+          "id": 10405,
+          "title": "Современные методы изготовления технологической оснастки в металлургии"
+        },
+        {
+          "id": 3583,
+          "title": "Технология прессования легких сплавов"
+        },
+        {
+          "id": 4875,
+          "title": "Основы сварки и пайки"
+        },
+        {
+          "id": 1833,
+          "title": "Теория резания и режущий инструмент Ступино ДЛА  (3 зе) ВО"
+        },
+        {
+          "id": 4785,
+          "title": "Современные способы исследований металлических материалов"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          10405,
+          3583,
+          4875,
+          1833,
+          4785
+        ],
+        [
+          10405,
+          3583,
+          4875,
+          1833,
+          4785
+        ],
+        [
+          10405,
+          3583,
+          4875,
+          1833,
+          4785
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.9640923000406474,
+        1.9215034999651834,
+        1.5047098000068218
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q10",
+      "category": "semantic_paraphrase",
+      "question": "Хочу научить компьютер отличать кота от самолёта на картинке — подбери дисциплины.",
+      "method": "RAG",
+      "expected_count": 73,
+      "found": [
+        {
+          "id": 6828,
+          "title": "Компьютерные технологии в проектировании самолетов"
+        },
+        {
+          "id": 9398,
+          "title": "CAD"
+        },
+        {
+          "id": 12256,
+          "title": "Вычислительная практика"
+        },
+        {
+          "id": 6095,
+          "title": "Компьютерная графика (Авиастроение)"
+        },
+        {
+          "id": 5736,
+          "title": "Компьютерные технологии прочностного анализа конструкции"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          6828,
+          9398,
+          12256,
+          6095,
+          5736
+        ],
+        [
+          6828,
+          9398,
+          12256,
+          6095,
+          5736
+        ],
+        [
+          6828,
+          9398,
+          12256,
+          6095,
+          5736
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.8947762000607327,
+        1.3568100000265986,
+        1.0531814000569284
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q10",
+      "category": "semantic_paraphrase",
+      "question": "Хочу научить компьютер отличать кота от самолёта на картинке — подбери дисциплины.",
+      "method": "GraphRAG",
+      "expected_count": 73,
+      "found": [
+        {
+          "id": 6828,
+          "title": "Компьютерные технологии в проектировании самолетов"
+        },
+        {
+          "id": 6095,
+          "title": "Компьютерная графика (Авиастроение)"
+        },
+        {
+          "id": 9398,
+          "title": "CAD"
+        },
+        {
+          "id": 12256,
+          "title": "Вычислительная практика"
+        },
+        {
+          "id": 13834,
+          "title": "Проектирование агрегатов ЛА из КМ"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          6828,
+          6095,
+          9398,
+          12256,
+          13834
+        ],
+        [
+          6828,
+          6095,
+          9398,
+          12256,
+          13834
+        ],
+        [
+          6828,
+          6095,
+          9398,
+          12256,
+          13834
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        2.352512100012973,
+        1.8783283000811934,
+        1.909690500004217
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q11",
+      "category": "semantic_paraphrase",
+      "question": "Таблицы Excel больше не справляются: хочу хранить данные в SQL и проектировать связи.",
+      "method": "RAG",
+      "expected_count": 74,
+      "found": [
+        {
+          "id": 211,
+          "title": "Введение в Excel (2)"
+        },
+        {
+          "id": 9825,
+          "title": "Обработка данных с использованием инструментов Microsoft Excel и VBA"
+        },
+        {
+          "id": 3995,
+          "title": "Проектирование баз данных на PostgreSQL"
+        },
+        {
+          "id": 323,
+          "title": "Современные базы данных (3)"
+        },
+        {
+          "id": 14149,
+          "title": "NoSQL DB"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          211,
+          9825,
+          3995,
+          323,
+          14149
+        ],
+        [
+          211,
+          9825,
+          3995,
+          323,
+          14149
+        ],
+        [
+          211,
+          9825,
+          3995,
+          323,
+          14149
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.6,
+        "recall_at_5": 0.04054054054054054,
+        "normalized_recall_at_5": 0.6,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 0.3333333333333333,
+        "ndcg_at_5": 0.4468535299918564
+      },
+      "seconds": [
+        1.1727381999371573,
+        1.0358000000705943,
+        0.9304968001088127
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q11",
+      "category": "semantic_paraphrase",
+      "question": "Таблицы Excel больше не справляются: хочу хранить данные в SQL и проектировать связи.",
+      "method": "GraphRAG",
+      "expected_count": 74,
+      "found": [
+        {
+          "id": 211,
+          "title": "Введение в Excel (2)"
+        },
+        {
+          "id": 9825,
+          "title": "Обработка данных с использованием инструментов Microsoft Excel и VBA"
+        },
+        {
+          "id": 3995,
+          "title": "Проектирование баз данных на PostgreSQL"
+        },
+        {
+          "id": 323,
+          "title": "Современные базы данных (3)"
+        },
+        {
+          "id": 14149,
+          "title": "NoSQL DB"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          211,
+          9825,
+          3995,
+          323,
+          14149
+        ],
+        [
+          211,
+          9825,
+          3995,
+          323,
+          14149
+        ],
+        [
+          211,
+          9825,
+          3995,
+          323,
+          14149
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.6,
+        "recall_at_5": 0.04054054054054054,
+        "normalized_recall_at_5": 0.6,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 0.3333333333333333,
+        "ndcg_at_5": 0.4468535299918564
+      },
+      "seconds": [
+        1.5578620000742376,
+        1.5714890999952331,
+        1.5391873000189662
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q12",
+      "category": "semantic_paraphrase",
+      "question": "Нужна цифровая трёхмерная модель детали самолёта перед изготовлением на заводе.",
+      "method": "RAG",
+      "expected_count": 102,
+      "found": [
+        {
+          "id": 15270,
+          "title": "Приоритет 2030 \"Геометрическое моделирование деталей беспилотных авиационных систем\""
+        },
+        {
+          "id": 10323,
+          "title": "Математическое моделирование. Общие принципы и прикладные задачи"
+        },
+        {
+          "id": 9403,
+          "title": "Digital mock-up management "
+        },
+        {
+          "id": 6828,
+          "title": "Компьютерные технологии в проектировании самолетов"
+        },
+        {
+          "id": 3608,
+          "title": "Системы автоматизированного проектирования 4 семестр"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15270,
+          10323,
+          9403,
+          6828,
+          3608
+        ],
+        [
+          15270,
+          10323,
+          9403,
+          6828,
+          3608
+        ],
+        [
+          15270,
+          10323,
+          9403,
+          6828,
+          3608
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.0196078431372549,
+        "normalized_recall_at_5": 0.4,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 0.47036528278595796
+      },
+      "seconds": [
+        1.7968906000023708,
+        0.9490436000050977,
+        0.9260872999439016
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q12",
+      "category": "semantic_paraphrase",
+      "question": "Нужна цифровая трёхмерная модель детали самолёта перед изготовлением на заводе.",
+      "method": "GraphRAG",
+      "expected_count": 102,
+      "found": [
+        {
+          "id": 11913,
+          "title": "Основы автоматизированного проектирования (Авиастроение)"
+        },
+        {
+          "id": 6828,
+          "title": "Компьютерные технологии в проектировании самолетов"
+        },
+        {
+          "id": 15796,
+          "title": "Технологические основы проектирования и производства самолетов"
+        },
+        {
+          "id": 10323,
+          "title": "Математическое моделирование. Общие принципы и прикладные задачи"
+        },
+        {
+          "id": 15270,
+          "title": "Приоритет 2030 \"Геометрическое моделирование деталей беспилотных авиационных систем\""
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          11913,
+          6828,
+          15796,
+          10323,
+          15270
+        ],
+        [
+          11913,
+          6828,
+          15796,
+          10323,
+          15270
+        ],
+        [
+          11913,
+          6828,
+          15796,
+          10323,
+          15270
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.00980392156862745,
+        "normalized_recall_at_5": 0.2,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 0.2,
+        "ndcg_at_5": 0.1312050775123418
+      },
+      "seconds": [
+        1.8333930999506265,
+        1.5144184000091627,
+        1.5074942000210285
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q13",
+      "category": "semantic_paraphrase",
+      "question": "Две металлические детали должны стать одной: хочу изучить сварные соединения.",
+      "method": "RAG",
+      "expected_count": 26,
+      "found": [
+        {
+          "id": 9277,
+          "title": "Порошковая металлургия и композиционные материалы"
+        },
+        {
+          "id": 4785,
+          "title": "Современные способы исследований металлических материалов"
+        },
+        {
+          "id": 2142,
+          "title": "Перспективные материалы и технологии"
+        },
+        {
+          "id": 853,
+          "title": "Металлические материалы и технический прогресс (2)"
+        },
+        {
+          "id": 14564,
+          "title": "Рентгеноструктурный метод исследования металлических материалов"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          9277,
+          4785,
+          2142,
+          853,
+          14564
+        ],
+        [
+          9277,
+          4785,
+          2142,
+          853,
+          14564
+        ],
+        [
+          9277,
+          4785,
+          2142,
+          853,
+          14564
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        0.9906928000273183,
+        1.1596423001028597,
+        1.0698917000554502
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q13",
+      "category": "semantic_paraphrase",
+      "question": "Две металлические детали должны стать одной: хочу изучить сварные соединения.",
+      "method": "GraphRAG",
+      "expected_count": 26,
+      "found": [
+        {
+          "id": 4785,
+          "title": "Современные способы исследований металлических материалов"
+        },
+        {
+          "id": 2142,
+          "title": "Перспективные материалы и технологии"
+        },
+        {
+          "id": 14564,
+          "title": "Рентгеноструктурный метод исследования металлических материалов"
+        },
+        {
+          "id": 9272,
+          "title": "Вакуумные технологии в металлургии"
+        },
+        {
+          "id": 1266,
+          "title": "Процессы порошковой металлургии (7)"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          4785,
+          2142,
+          14564,
+          9272,
+          1266
+        ],
+        [
+          4785,
+          2142,
+          14564,
+          9272,
+          1266
+        ],
+        [
+          4785,
+          2142,
+          14564,
+          9272,
+          1266
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.3842931999824941,
+        1.4065374000929296,
+        1.5774462999543175
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q14",
+      "category": "semantic_paraphrase",
+      "question": "Нужно найти наилучшее решение при ограниченных ресурсах, а не перебирать всё подряд.",
+      "method": "RAG",
+      "expected_count": 130,
+      "found": [
+        {
+          "id": 1571,
+          "title": "Методы оптимальных решений (3)"
+        },
+        {
+          "id": 12133,
+          "title": "Планирование и учет затрат (заочный бакалавриат)"
+        },
+        {
+          "id": 14448,
+          "title": "Методы синтеза оптимальных проектных решений модуль 2"
+        },
+        {
+          "id": 7388,
+          "title": "Специальные главы высшей математики (Институт №1)"
+        },
+        {
+          "id": 4895,
+          "title": "Методы синтеза оптимальных проектных решений"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          1571,
+          12133,
+          14448,
+          7388,
+          4895
+        ],
+        [
+          1571,
+          12133,
+          14448,
+          7388,
+          4895
+        ],
+        [
+          1571,
+          12133,
+          14448,
+          7388,
+          4895
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        0.9533433000324294,
+        0.9948152999859303,
+        1.025720400037244
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q14",
+      "category": "semantic_paraphrase",
+      "question": "Нужно найти наилучшее решение при ограниченных ресурсах, а не перебирать всё подряд.",
+      "method": "GraphRAG",
+      "expected_count": 130,
+      "found": [
+        {
+          "id": 1571,
+          "title": "Методы оптимальных решений (3)"
+        },
+        {
+          "id": 12133,
+          "title": "Планирование и учет затрат (заочный бакалавриат)"
+        },
+        {
+          "id": 14448,
+          "title": "Методы синтеза оптимальных проектных решений модуль 2"
+        },
+        {
+          "id": 7388,
+          "title": "Специальные главы высшей математики (Институт №1)"
+        },
+        {
+          "id": 4895,
+          "title": "Методы синтеза оптимальных проектных решений"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          1571,
+          12133,
+          14448,
+          7388,
+          4895
+        ],
+        [
+          1571,
+          12133,
+          14448,
+          7388,
+          4895
+        ],
+        [
+          1571,
+          12133,
+          14448,
+          7388,
+          4895
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.6297252000076696,
+        1.5418248999631032,
+        1.7010440999874845
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q15",
+      "category": "semantic_paraphrase",
+      "question": "Мечтаю отправить аппарат на орбиту: ищу дисциплины про космические полёты и движение ракет.",
+      "method": "RAG",
+      "expected_count": 12,
+      "found": [
+        {
+          "id": 15751,
+          "title": "Введение в авиационную и ракетно-космическую технику"
+        },
+        {
+          "id": 9108,
+          "title": "Theory of Spacecraft Moving"
+        },
+        {
+          "id": 4055,
+          "title": "Устройство и проектирование ракет космического назначения и космических аппаратов (4) 2 семестр копия 1"
+        },
+        {
+          "id": 15721,
+          "title": "Межпланетные перелеты с использованием солнечного паруса"
+        },
+        {
+          "id": 5878,
+          "title": "Терия движения космических аппаратов"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15751,
+          9108,
+          4055,
+          15721,
+          5878
+        ],
+        [
+          15751,
+          9108,
+          4055,
+          15721,
+          5878
+        ],
+        [
+          15751,
+          9108,
+          4055,
+          15721,
+          5878
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.081990799983032,
+        1.1077737000305206,
+        0.9591145999729633
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q15",
+      "category": "semantic_paraphrase",
+      "question": "Мечтаю отправить аппарат на орбиту: ищу дисциплины про космические полёты и движение ракет.",
+      "method": "GraphRAG",
+      "expected_count": 12,
+      "found": [
+        {
+          "id": 15751,
+          "title": "Введение в авиационную и ракетно-космическую технику"
+        },
+        {
+          "id": 4055,
+          "title": "Устройство и проектирование ракет космического назначения и космических аппаратов (4) 2 семестр копия 1"
+        },
+        {
+          "id": 14360,
+          "title": "Разработка проекта или программы в ракетно-космической промышленности"
+        },
+        {
+          "id": 8162,
+          "title": "Менеджмент исследований и разработок ракетно-космических систем"
+        },
+        {
+          "id": 15715,
+          "title": "Маркетинг ракетно-космических услуг"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15751,
+          4055,
+          14360,
+          8162,
+          15715
+        ],
+        [
+          15751,
+          4055,
+          14360,
+          8162,
+          15715
+        ],
+        [
+          15751,
+          4055,
+          14360,
+          8162,
+          15715
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.5611037999624386,
+        1.655184599920176,
+        1.3733731999527663
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q16",
+      "category": "semantic_paraphrase",
+      "question": "I need to practise listening to English used by aerospace engineers.",
+      "method": "RAG",
+      "expected_count": 2,
+      "found": [
+        {
+          "id": 15874,
+          "title": "English for Modern Aerospace Engineers. Listening"
+        },
+        {
+          "id": 15400,
+          "title": "Профессиональный английский язык"
+        },
+        {
+          "id": 9191,
+          "title": "Aeronautical Equipment Certification (Zhuravlev, магистратура)"
+        },
+        {
+          "id": 4109,
+          "title": "Aircraft Facility / On-Board Equipment"
+        },
+        {
+          "id": 9112,
+          "title": "Aeronautical Equipment Certification (Zhuravlev, магистратура)"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15874,
+          15400,
+          9191,
+          4109,
+          9112
+        ],
+        [
+          15874,
+          15400,
+          9191,
+          4109,
+          9112
+        ],
+        [
+          15874,
+          15400,
+          9191,
+          4109,
+          9112
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.4,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.8563521000323817,
+        0.9194454000098631,
+        1.0695046000182629
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q16",
+      "category": "semantic_paraphrase",
+      "question": "I need to practise listening to English used by aerospace engineers.",
+      "method": "GraphRAG",
+      "expected_count": 2,
+      "found": [
+        {
+          "id": 15874,
+          "title": "English for Modern Aerospace Engineers. Listening"
+        },
+        {
+          "id": 15400,
+          "title": "Профессиональный английский язык"
+        },
+        {
+          "id": 9191,
+          "title": "Aeronautical Equipment Certification (Zhuravlev, магистратура)"
+        },
+        {
+          "id": 9112,
+          "title": "Aeronautical Equipment Certification (Zhuravlev, магистратура)"
+        },
+        {
+          "id": 4109,
+          "title": "Aircraft Facility / On-Board Equipment"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15874,
+          15400,
+          9191,
+          9112,
+          4109
+        ],
+        [
+          15874,
+          15400,
+          9191,
+          9112,
+          4109
+        ],
+        [
+          15874,
+          15400,
+          9191,
+          9112,
+          4109
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.4,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        1.3849628000753,
+        1.3210778000066057,
+        1.4405923000304028
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q17",
+      "category": "semantic_paraphrase",
+      "question": "Хочу написать свою первую программу на Python, а не содержать живую змею дома.",
+      "method": "RAG",
+      "expected_count": 24,
+      "found": [
+        {
+          "id": 12830,
+          "title": "Приоритет 2030 \"Основы Python\""
+        },
+        {
+          "id": 14558,
+          "title": "Python: продвинутый курс"
+        },
+        {
+          "id": 12544,
+          "title": "Приоритет 2030 \"Основы Python\""
+        },
+        {
+          "id": 15179,
+          "title": "Программирование на языке Python"
+        },
+        {
+          "id": 4022,
+          "title": "Основы программирования на Python"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          12830,
+          14558,
+          12544,
+          15179,
+          4022
+        ],
+        [
+          12830,
+          14558,
+          12544,
+          15179,
+          4022
+        ],
+        [
+          12830,
+          14558,
+          12544,
+          15179,
+          4022
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.20833333333333334,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        1.7076804999960586,
+        1.0224357000552118,
+        0.962818400003016
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q17",
+      "category": "semantic_paraphrase",
+      "question": "Хочу написать свою первую программу на Python, а не содержать живую змею дома.",
+      "method": "GraphRAG",
+      "expected_count": 24,
+      "found": [
+        {
+          "id": 4022,
+          "title": "Основы программирования на Python"
+        },
+        {
+          "id": 15179,
+          "title": "Программирование на языке Python"
+        },
+        {
+          "id": 15155,
+          "title": "Прикладное программирование на языке Python"
+        },
+        {
+          "id": 14335,
+          "title": "Программирование на языке Python (1 курс)"
+        },
+        {
+          "id": 6121,
+          "title": "Программирование на Python_1"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          4022,
+          15179,
+          15155,
+          14335,
+          6121
+        ],
+        [
+          4022,
+          15179,
+          15155,
+          14335,
+          6121
+        ],
+        [
+          4022,
+          15179,
+          15155,
+          14335,
+          6121
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.20833333333333334,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        1.4304947999771684,
+        2.4390715999761596,
+        1.3440660000778735
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q18",
+      "category": "semantic_paraphrase",
+      "question": "Как защитить сеть и информацию организации от утечек? Ищу учебные дисциплины по защите.",
+      "method": "RAG",
+      "expected_count": 113,
+      "found": [
+        {
+          "id": 3516,
+          "title": "Защита информации"
+        },
+        {
+          "id": 4005,
+          "title": "Защита информации"
+        },
+        {
+          "id": 11498,
+          "title": "Конструкционные и схемотехнические методы защиты информации"
+        },
+        {
+          "id": 5112,
+          "title": "Конструкционные и схемотехнические методы защиты информации"
+        },
+        {
+          "id": 10548,
+          "title": "Защита информации Ступино"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          3516,
+          4005,
+          11498,
+          5112,
+          10548
+        ],
+        [
+          3516,
+          4005,
+          11498,
+          5112,
+          10548
+        ],
+        [
+          3516,
+          4005,
+          11498,
+          5112,
+          10548
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.04424778761061947,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.9464066999498755,
+        0.9134476999752223,
+        0.9531541999895126
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q18",
+      "category": "semantic_paraphrase",
+      "question": "Как защитить сеть и информацию организации от утечек? Ищу учебные дисциплины по защите.",
+      "method": "GraphRAG",
+      "expected_count": 113,
+      "found": [
+        {
+          "id": 3516,
+          "title": "Защита информации"
+        },
+        {
+          "id": 11498,
+          "title": "Конструкционные и схемотехнические методы защиты информации"
+        },
+        {
+          "id": 5112,
+          "title": "Конструкционные и схемотехнические методы защиты информации"
+        },
+        {
+          "id": 7053,
+          "title": "Защита информации"
+        },
+        {
+          "id": 3999,
+          "title": "Основы защиты информации"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          3516,
+          11498,
+          5112,
+          7053,
+          3999
+        ],
+        [
+          3516,
+          11498,
+          5112,
+          7053,
+          3999
+        ],
+        [
+          3516,
+          11498,
+          5112,
+          7053,
+          3999
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.04424778761061947,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        1.4605924000497907,
+        1.3899651999818161,
+        1.5034531999845058
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q19",
+      "category": "topic_with_filters",
+      "question": "Найди аэродинамику именно в институте №1, а не №11 и не №12.",
+      "method": "RAG",
+      "expected_count": 8,
+      "found": [
+        {
+          "id": 6639,
+          "title": "аэродинамика"
+        },
+        {
+          "id": 6747,
+          "title": "Аэродинамика"
+        },
+        {
+          "id": 15358,
+          "title": "Аэродинамика"
+        },
+        {
+          "id": 11215,
+          "title": "Основы Аэродинамики ЛА"
+        },
+        {
+          "id": 10227,
+          "title": "Аэродинамика самолёта"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          6639,
+          6747,
+          15358,
+          11215,
+          10227
+        ],
+        [
+          6639,
+          6747,
+          15358,
+          11215,
+          10227
+        ],
+        [
+          6639,
+          6747,
+          15358,
+          11215,
+          10227
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.625,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.2573835999937728,
+        0.2568534000311047,
+        0.2307763999560848
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q19",
+      "category": "topic_with_filters",
+      "question": "Найди аэродинамику именно в институте №1, а не №11 и не №12.",
+      "method": "GraphRAG",
+      "expected_count": 8,
+      "found": [
+        {
+          "id": 6639,
+          "title": "аэродинамика"
+        },
+        {
+          "id": 6747,
+          "title": "Аэродинамика"
+        },
+        {
+          "id": 15358,
+          "title": "Аэродинамика"
+        },
+        {
+          "id": 11215,
+          "title": "Основы Аэродинамики ЛА"
+        },
+        {
+          "id": 12556,
+          "title": "Аэродинамика и динамика полета"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          6639,
+          6747,
+          15358,
+          11215,
+          12556
+        ],
+        [
+          6639,
+          6747,
+          15358,
+          11215,
+          12556
+        ],
+        [
+          6639,
+          6747,
+          15358,
+          11215,
+          12556
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.625,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.4783815999981016,
+        0.44853129994589835,
+        0.4468095999909565
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q20",
+      "category": "topic_with_filters",
+      "question": "Дай курсы по схемотехнике института №3.",
+      "method": "RAG",
+      "expected_count": 8,
+      "found": [
+        {
+          "id": 5125,
+          "title": "Схемотехника"
+        },
+        {
+          "id": 9096,
+          "title": "Основы схемотехники"
+        },
+        {
+          "id": 15647,
+          "title": "Схемотехника (Клименко А.В., 247БВ-24)"
+        },
+        {
+          "id": 8955,
+          "title": "Основы цифровой схемотехники"
+        },
+        {
+          "id": 11423,
+          "title": "Инженерная графика и начертательная геометрия 315"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          5125,
+          9096,
+          15647,
+          8955,
+          11423
+        ],
+        [
+          5125,
+          9096,
+          15647,
+          8955,
+          11423
+        ],
+        [
+          5125,
+          9096,
+          15647,
+          8955,
+          11423
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.8,
+        "recall_at_5": 0.5,
+        "normalized_recall_at_5": 0.8,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 0.8687949224876583
+      },
+      "seconds": [
+        0.27686179999727756,
+        1.0044258000561967,
+        0.2934510000050068
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q20",
+      "category": "topic_with_filters",
+      "question": "Дай курсы по схемотехнике института №3.",
+      "method": "GraphRAG",
+      "expected_count": 8,
+      "found": [
+        {
+          "id": 5125,
+          "title": "Схемотехника"
+        },
+        {
+          "id": 9096,
+          "title": "Основы схемотехники"
+        },
+        {
+          "id": 8976,
+          "title": "Схемотехническое проектирование электронных средств"
+        },
+        {
+          "id": 11423,
+          "title": "Инженерная графика и начертательная геометрия 315"
+        },
+        {
+          "id": 10657,
+          "title": "ОСЕНЬ 25 пус Технологии автоматизированного проектирования элементов и устройств  радиоэлектронных средств"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          5125,
+          9096,
+          8976,
+          11423,
+          10657
+        ],
+        [
+          5125,
+          9096,
+          8976,
+          11423,
+          10657
+        ],
+        [
+          5125,
+          9096,
+          8976,
+          11423,
+          10657
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.6,
+        "recall_at_5": 0.375,
+        "normalized_recall_at_5": 0.6,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 0.7227265726449518
+      },
+      "seconds": [
+        0.6156899000052363,
+        0.7509786000009626,
+        0.6364363998873159
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q21",
+      "category": "topic_with_filters",
+      "question": "Машинное обучение, только институт №8.",
+      "method": "RAG",
+      "expected_count": 30,
+      "found": [
+        {
+          "id": 14456,
+          "title": "Машинное обучение"
+        },
+        {
+          "id": 14925,
+          "title": "Машинное обучение"
+        },
+        {
+          "id": 15208,
+          "title": "Машинное обучение"
+        },
+        {
+          "id": 15853,
+          "title": "Машинное обучение"
+        },
+        {
+          "id": 15084,
+          "title": "Машинное обучение "
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          14456,
+          14925,
+          15208,
+          15853,
+          15084
+        ],
+        [
+          14456,
+          14925,
+          15208,
+          15853,
+          15084
+        ],
+        [
+          14456,
+          14925,
+          15208,
+          15853,
+          15084
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.16666666666666666,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.11523479991592467,
+        0.1141088999575004,
+        0.1621094000292942
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q21",
+      "category": "topic_with_filters",
+      "question": "Машинное обучение, только институт №8.",
+      "method": "GraphRAG",
+      "expected_count": 30,
+      "found": [
+        {
+          "id": 14456,
+          "title": "Машинное обучение"
+        },
+        {
+          "id": 14925,
+          "title": "Машинное обучение"
+        },
+        {
+          "id": 15208,
+          "title": "Машинное обучение"
+        },
+        {
+          "id": 15853,
+          "title": "Машинное обучение"
+        },
+        {
+          "id": 15084,
+          "title": "Машинное обучение "
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          14456,
+          14925,
+          15208,
+          15853,
+          15084
+        ],
+        [
+          14456,
+          14925,
+          15208,
+          15853,
+          15084
+        ],
+        [
+          14456,
+          14925,
+          15208,
+          15853,
+          15084
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.16666666666666666,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.3026821000967175,
+        0.3140910000074655,
+        0.2575222000014037
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q22",
+      "category": "topic_with_filters",
+      "question": "Нужны курсы материаловедения для аспирантуры института №11.",
+      "method": "RAG",
+      "expected_count": 5,
+      "found": [
+        {
+          "id": 10573,
+          "title": "Научно-исследовательская практика аспиранта (05.16.06 Порошковая металлургия)"
+        },
+        {
+          "id": 9277,
+          "title": "Порошковая металлургия и композиционные материалы"
+        },
+        {
+          "id": 10592,
+          "title": "Обработка металлов давлением"
+        },
+        {
+          "id": 3976,
+          "title": "Металловедение и термическая обработка металлов и сплавов"
+        },
+        {
+          "id": 10591,
+          "title": "Современное состояние и тенденции развития процессов обработки металлов давлением"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          10573,
+          9277,
+          10592,
+          3976,
+          10591
+        ],
+        [
+          10573,
+          9277,
+          10592,
+          3976,
+          10591
+        ],
+        [
+          10573,
+          9277,
+          10592,
+          3976,
+          10591
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.2,
+        "normalized_recall_at_5": 0.2,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 0.25,
+        "ndcg_at_5": 0.14606834984270647
+      },
+      "seconds": [
+        0.21795819990802556,
+        0.19377850007731467,
+        0.1645404000300914
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q22",
+      "category": "topic_with_filters",
+      "question": "Нужны курсы материаловедения для аспирантуры института №11.",
+      "method": "GraphRAG",
+      "expected_count": 5,
+      "found": [
+        {
+          "id": 10573,
+          "title": "Научно-исследовательская практика аспиранта (05.16.06 Порошковая металлургия)"
+        },
+        {
+          "id": 9277,
+          "title": "Порошковая металлургия и композиционные материалы"
+        },
+        {
+          "id": 3976,
+          "title": "Металловедение и термическая обработка металлов и сплавов"
+        },
+        {
+          "id": 10592,
+          "title": "Обработка металлов давлением"
+        },
+        {
+          "id": 10591,
+          "title": "Современное состояние и тенденции развития процессов обработки металлов давлением"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          10573,
+          9277,
+          3976,
+          10592,
+          10591
+        ],
+        [
+          10573,
+          9277,
+          3976,
+          10592,
+          10591
+        ],
+        [
+          10573,
+          9277,
+          3976,
+          10592,
+          10591
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.2,
+        "normalized_recall_at_5": 0.2,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 0.3333333333333333,
+        "ndcg_at_5": 0.1695801026368081
+      },
+      "seconds": [
+        0.2803850000491366,
+        0.35320870007853955,
+        0.23277790006250143
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q23",
+      "category": "topic_with_filters",
+      "question": "Бакалавриат: электротехника в институте №3.",
+      "method": "RAG",
+      "expected_count": 3,
+      "found": [
+        {
+          "id": 11357,
+          "title": "Электротехника и электроника 09.03.01"
+        },
+        {
+          "id": 14072,
+          "title": "Электротехника и электроника. Электроника"
+        },
+        {
+          "id": 6362,
+          "title": "Электрические машины"
+        },
+        {
+          "id": 8355,
+          "title": "Электрические аппараты"
+        },
+        {
+          "id": 8344,
+          "title": "Криогенные и сверхпроводниковые электроэнергетические устройства"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          11357,
+          14072,
+          6362,
+          8355,
+          8344
+        ],
+        [
+          11357,
+          14072,
+          6362,
+          8355,
+          8344
+        ],
+        [
+          11357,
+          14072,
+          6362,
+          8355,
+          8344
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.6666666666666666,
+        "normalized_recall_at_5": 0.6666666666666666,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 0.7653606369886218
+      },
+      "seconds": [
+        0.26196120004169643,
+        0.27655609999783337,
+        0.28880260000005364
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q23",
+      "category": "topic_with_filters",
+      "question": "Бакалавриат: электротехника в институте №3.",
+      "method": "GraphRAG",
+      "expected_count": 3,
+      "found": [
+        {
+          "id": 11357,
+          "title": "Электротехника и электроника 09.03.01"
+        },
+        {
+          "id": 8355,
+          "title": "Электрические аппараты"
+        },
+        {
+          "id": 6362,
+          "title": "Электрические машины"
+        },
+        {
+          "id": 8344,
+          "title": "Криогенные и сверхпроводниковые электроэнергетические устройства"
+        },
+        {
+          "id": 6259,
+          "title": "Преобразовательные устройства электроэнергетических комплексов"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          11357,
+          8355,
+          6362,
+          8344,
+          6259
+        ],
+        [
+          11357,
+          8355,
+          6362,
+          8344,
+          6259
+        ],
+        [
+          11357,
+          8355,
+          6362,
+          8344,
+          6259
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.3333333333333333,
+        "normalized_recall_at_5": 0.3333333333333333,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 0.4692787260227565
+      },
+      "seconds": [
+        0.43905579997226596,
+        0.5614932000171393,
+        1.153752600075677
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q24",
+      "category": "topic_with_filters",
+      "question": "Хочу изучать нейронные сети в магистратуре.",
+      "method": "RAG",
+      "expected_count": 3,
+      "found": [
+        {
+          "id": 10806,
+          "title": "Нейронные сети"
+        },
+        {
+          "id": 10802,
+          "title": "Инструментарий нейронных сетей"
+        },
+        {
+          "id": 13665,
+          "title": "Современные методы построения математических моделей на основе искусственных нейронных сетей"
+        },
+        {
+          "id": 407,
+          "title": "Методы искусственного интеллекта (3)"
+        },
+        {
+          "id": 310,
+          "title": "Структурированные кабельные сети - СКС (3)"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          10806,
+          10802,
+          13665,
+          407,
+          310
+        ],
+        [
+          10806,
+          10802,
+          13665,
+          407,
+          310
+        ],
+        [
+          10806,
+          10802,
+          13665,
+          407,
+          310
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.6,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.23107229999732226,
+        0.2220394000178203,
+        0.28532900009304285
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q24",
+      "category": "topic_with_filters",
+      "question": "Хочу изучать нейронные сети в магистратуре.",
+      "method": "GraphRAG",
+      "expected_count": 3,
+      "found": [
+        {
+          "id": 10806,
+          "title": "Нейронные сети"
+        },
+        {
+          "id": 10802,
+          "title": "Инструментарий нейронных сетей"
+        },
+        {
+          "id": 13665,
+          "title": "Современные методы построения математических моделей на основе искусственных нейронных сетей"
+        },
+        {
+          "id": 407,
+          "title": "Методы искусственного интеллекта (3)"
+        },
+        {
+          "id": 310,
+          "title": "Структурированные кабельные сети - СКС (3)"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          10806,
+          10802,
+          13665,
+          407,
+          310
+        ],
+        [
+          10806,
+          10802,
+          13665,
+          407,
+          310
+        ],
+        [
+          10806,
+          10802,
+          13665,
+          407,
+          310
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.6,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.5533991000847891,
+        0.38235179998446256,
+        0.4266220999415964
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q25",
+      "category": "topic_with_filters",
+      "question": "Курс по анализу данных у Павлова Олега: тема отдельно, преподаватель отдельно.",
+      "method": "RAG",
+      "expected_count": 2,
+      "found": [
+        {
+          "id": 15345,
+          "title": "Прикладной анализ данных"
+        },
+        {
+          "id": 14633,
+          "title": "АЯП ПИШ"
+        },
+        {
+          "id": 15181,
+          "title": "Искусственный интеллект и большие данные ПИШ МАИ"
+        },
+        {
+          "id": 2508,
+          "title": "Архитектура ЭВМ и систем (6)"
+        },
+        {
+          "id": 9993,
+          "title": "Информатика 307"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15345,
+          14633,
+          15181,
+          2508,
+          9993
+        ],
+        [
+          15345,
+          14633,
+          15181,
+          2508,
+          9993
+        ],
+        [
+          15345,
+          14633,
+          15181,
+          2508,
+          9993
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.4,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 0.9197207891481876
+      },
+      "seconds": [
+        0.16277949989307672,
+        0.13014460005797446,
+        0.16492320003453642
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q25",
+      "category": "topic_with_filters",
+      "question": "Курс по анализу данных у Павлова Олега: тема отдельно, преподаватель отдельно.",
+      "method": "GraphRAG",
+      "expected_count": 2,
+      "found": [
+        {
+          "id": 15345,
+          "title": "Прикладной анализ данных"
+        },
+        {
+          "id": 14633,
+          "title": "АЯП ПИШ"
+        },
+        {
+          "id": 15181,
+          "title": "Искусственный интеллект и большие данные ПИШ МАИ"
+        },
+        {
+          "id": 2508,
+          "title": "Архитектура ЭВМ и систем (6)"
+        },
+        {
+          "id": 9993,
+          "title": "Информатика 307"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15345,
+          14633,
+          15181,
+          2508,
+          9993
+        ],
+        [
+          15345,
+          14633,
+          15181,
+          2508,
+          9993
+        ],
+        [
+          15345,
+          14633,
+          15181,
+          2508,
+          9993
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.4,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 0.9197207891481876
+      },
+      "seconds": [
+        0.34386740007903427,
+        0.331993900006637,
+        0.3442815999733284
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q26",
+      "category": "topic_with_filters",
+      "question": "Найди Python у преподавателя Павлов Олег.",
+      "method": "RAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 15155,
+          "title": "Прикладное программирование на языке Python"
+        },
+        {
+          "id": 11710,
+          "title": "Программирование на языках высокого уровня"
+        },
+        {
+          "id": 14633,
+          "title": "АЯП ПИШ"
+        },
+        {
+          "id": 15181,
+          "title": "Искусственный интеллект и большие данные ПИШ МАИ"
+        },
+        {
+          "id": 9993,
+          "title": "Информатика 307"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15155,
+          11710,
+          14633,
+          15181,
+          9993
+        ],
+        [
+          15155,
+          11710,
+          14633,
+          15181,
+          9993
+        ],
+        [
+          15155,
+          11710,
+          14633,
+          15181,
+          9993
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.1780078000156209,
+        0.15461739990860224,
+        0.1427776999771595
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q26",
+      "category": "topic_with_filters",
+      "question": "Найди Python у преподавателя Павлов Олег.",
+      "method": "GraphRAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 15155,
+          "title": "Прикладное программирование на языке Python"
+        },
+        {
+          "id": 11710,
+          "title": "Программирование на языках высокого уровня"
+        },
+        {
+          "id": 14633,
+          "title": "АЯП ПИШ"
+        },
+        {
+          "id": 9005,
+          "title": "Программирование на С++"
+        },
+        {
+          "id": 15181,
+          "title": "Искусственный интеллект и большие данные ПИШ МАИ"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15155,
+          11710,
+          14633,
+          9005,
+          15181
+        ],
+        [
+          15155,
+          11710,
+          14633,
+          9005,
+          15181
+        ],
+        [
+          15155,
+          11710,
+          14633,
+          9005,
+          15181
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.36124729993753135,
+        0.37340290006250143,
+        0.3210044999141246
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q27",
+      "category": "topic_with_filters",
+      "question": "Нужна физика, но преподавание должно быть на английском языке.",
+      "method": "RAG",
+      "expected_count": 10,
+      "found": [
+        {
+          "id": 9161,
+          "title": "Physics"
+        },
+        {
+          "id": 6092,
+          "title": "Physics for foreign students 801"
+        },
+        {
+          "id": 11581,
+          "title": "Equations of Mathematical Physics (Rodnikov)"
+        },
+        {
+          "id": 5086,
+          "title": "Equations of Mathematical Physics (in  English)"
+        },
+        {
+          "id": 9185,
+          "title": "Specific Branches of Thermal Physics and Continuum Mechanics"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          9161,
+          6092,
+          11581,
+          5086,
+          9185
+        ],
+        [
+          9161,
+          6092,
+          11581,
+          5086,
+          9185
+        ],
+        [
+          9161,
+          6092,
+          11581,
+          5086,
+          9185
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.5,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.17454070004168898,
+        0.17948589997831732,
+        0.16786940000019968
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q27",
+      "category": "topic_with_filters",
+      "question": "Нужна физика, но преподавание должно быть на английском языке.",
+      "method": "GraphRAG",
+      "expected_count": 10,
+      "found": [
+        {
+          "id": 9161,
+          "title": "Physics"
+        },
+        {
+          "id": 6092,
+          "title": "Physics for foreign students 801"
+        },
+        {
+          "id": 6102,
+          "title": "Theoretical Mechanics"
+        },
+        {
+          "id": 4180,
+          "title": "Theoretical Mechanics"
+        },
+        {
+          "id": 11581,
+          "title": "Equations of Mathematical Physics (Rodnikov)"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          9161,
+          6092,
+          6102,
+          4180,
+          11581
+        ],
+        [
+          9161,
+          6092,
+          6102,
+          4180,
+          11581
+        ],
+        [
+          9161,
+          6092,
+          6102,
+          4180,
+          11581
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.6,
+        "recall_at_5": 0.3,
+        "normalized_recall_at_5": 0.6,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 0.6843515475204855
+      },
+      "seconds": [
+        0.25607560004573315,
+        0.290552300051786,
+        0.3912321999669075
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q28",
+      "category": "topic_with_filters",
+      "question": "Хочу русскоязычные курсы сварки в институте №11.",
+      "method": "RAG",
+      "expected_count": 22,
+      "found": [
+        {
+          "id": 1300,
+          "title": "Технология и оборудование сварки плавлением (7)"
+        },
+        {
+          "id": 1554,
+          "title": "Итоговая гос. аттестация (профиль Давление + Сварка)"
+        },
+        {
+          "id": 10622,
+          "title": "Научно-исследовательская практика аспиранта (05.02.10 Сварка)"
+        },
+        {
+          "id": 10619,
+          "title": "Научная деятельность, направленная на подготовку диссертации к защите (2.5.8. Сварка, родственные процессы и технологии)"
+        },
+        {
+          "id": 10606,
+          "title": "Научно-исследовательская работа бакалавра (Профиль Давление + Сварка)"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          1300,
+          1554,
+          10622,
+          10619,
+          10606
+        ],
+        [
+          1300,
+          1554,
+          10622,
+          10619,
+          10606
+        ],
+        [
+          1300,
+          1554,
+          10622,
+          10619,
+          10606
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.22727272727272727,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.27865999995265156,
+        0.2604863999877125,
+        0.24315220001153648
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q28",
+      "category": "topic_with_filters",
+      "question": "Хочу русскоязычные курсы сварки в институте №11.",
+      "method": "GraphRAG",
+      "expected_count": 22,
+      "found": [
+        {
+          "id": 2527,
+          "title": "Аварийно-спасательные технологии"
+        },
+        {
+          "id": 1091,
+          "title": "Учебная практика (4 сем) (каф. \"САПР и ТЛП\")"
+        },
+        {
+          "id": 2623,
+          "title": "САПР и АСУ ТП в металлургии"
+        },
+        {
+          "id": 798,
+          "title": "Ноксология (2)"
+        },
+        {
+          "id": 2256,
+          "title": "Основы организации и ведения гражданской обороны (3)"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          2527,
+          1091,
+          2623,
+          798,
+          2256
+        ],
+        [
+          2527,
+          1091,
+          2623,
+          798,
+          2256
+        ],
+        [
+          2527,
+          1091,
+          2623,
+          798,
+          2256
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.6819172999821603,
+        0.5615616000723094,
+        0.46581970003899187
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q29",
+      "category": "teacher_relation",
+      "question": "Пришли мне курсы которые ведет Павлов Олег",
+      "method": "RAG",
+      "expected_count": 13,
+      "found": [
+        {
+          "id": 15062,
+          "title": "Алгоритмы на графах"
+        },
+        {
+          "id": 2508,
+          "title": "Архитектура ЭВМ и систем (6)"
+        },
+        {
+          "id": 14633,
+          "title": "АЯП ПИШ"
+        },
+        {
+          "id": 13565,
+          "title": "Интеллектуальные технические системы"
+        },
+        {
+          "id": 14830,
+          "title": "Интеллектуальные технические системы"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15062,
+          2508,
+          14633,
+          13565,
+          14830
+        ],
+        [
+          15062,
+          2508,
+          14633,
+          13565,
+          14830
+        ],
+        [
+          15062,
+          2508,
+          14633,
+          13565,
+          14830
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.38461538461538464,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.06647950003389269,
+        0.05853640008717775,
+        0.26635200006421655
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q29",
+      "category": "teacher_relation",
+      "question": "Пришли мне курсы которые ведет Павлов Олег",
+      "method": "GraphRAG",
+      "expected_count": 13,
+      "found": [
+        {
+          "id": 15062,
+          "title": "Алгоритмы на графах"
+        },
+        {
+          "id": 2508,
+          "title": "Архитектура ЭВМ и систем (6)"
+        },
+        {
+          "id": 14633,
+          "title": "АЯП ПИШ"
+        },
+        {
+          "id": 13565,
+          "title": "Интеллектуальные технические системы"
+        },
+        {
+          "id": 14830,
+          "title": "Интеллектуальные технические системы"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15062,
+          2508,
+          14633,
+          13565,
+          14830
+        ],
+        [
+          15062,
+          2508,
+          14633,
+          13565,
+          14830
+        ],
+        [
+          15062,
+          2508,
+          14633,
+          13565,
+          14830
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.38461538461538464,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.08046979992650449,
+        0.0771820000372827,
+        0.07717089995276183
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q30",
+      "category": "teacher_relation",
+      "question": "Пришли мне курсы которые ведет Олег Павлов",
+      "method": "RAG",
+      "expected_count": 13,
+      "found": [],
+      "found_ids_by_repeat": [
+        [],
+        [],
+        []
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        0.03485739999450743,
+        0.031010099919512868,
+        0.031998999998904765
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q30",
+      "category": "teacher_relation",
+      "question": "Пришли мне курсы которые ведет Олег Павлов",
+      "method": "GraphRAG",
+      "expected_count": 13,
+      "found": [
+        {
+          "id": 15062,
+          "title": "Алгоритмы на графах"
+        },
+        {
+          "id": 2508,
+          "title": "Архитектура ЭВМ и систем (6)"
+        },
+        {
+          "id": 14633,
+          "title": "АЯП ПИШ"
+        },
+        {
+          "id": 13565,
+          "title": "Интеллектуальные технические системы"
+        },
+        {
+          "id": 14830,
+          "title": "Интеллектуальные технические системы"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15062,
+          2508,
+          14633,
+          13565,
+          14830
+        ],
+        [
+          15062,
+          2508,
+          14633,
+          13565,
+          14830
+        ],
+        [
+          15062,
+          2508,
+          14633,
+          13565,
+          14830
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.38461538461538464,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.07535019994247705,
+        0.07645829999819398,
+        0.10186709999106824
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q31",
+      "category": "teacher_relation",
+      "question": "Пришли мне курсы которые ведет Гвоздева Ольга Николаевна",
+      "method": "RAG",
+      "expected_count": 39,
+      "found": [
+        {
+          "id": 7429,
+          "title": "Авиационные материалы_(КнаАЗ)"
+        },
+        {
+          "id": 14586,
+          "title": "Биоматериалы и технологии"
+        },
+        {
+          "id": 3980,
+          "title": "Государственная итоговая аттестация аспирантов. Государственный экзамен"
+        },
+        {
+          "id": 3981,
+          "title": "Государственная итоговая аттестация аспирантов. Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации)"
+        },
+        {
+          "id": 14578,
+          "title": "Контроль структуры биоматериалов на примере титановых сплавов"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          7429,
+          14586,
+          3980,
+          3981,
+          14578
+        ],
+        [
+          7429,
+          14586,
+          3980,
+          3981,
+          14578
+        ],
+        [
+          7429,
+          14586,
+          3980,
+          3981,
+          14578
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.1282051282051282,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.05786589998751879,
+        0.08158889994956553,
+        0.0691015999764204
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q31",
+      "category": "teacher_relation",
+      "question": "Пришли мне курсы которые ведет Гвоздева Ольга Николаевна",
+      "method": "GraphRAG",
+      "expected_count": 39,
+      "found": [
+        {
+          "id": 7429,
+          "title": "Авиационные материалы_(КнаАЗ)"
+        },
+        {
+          "id": 14586,
+          "title": "Биоматериалы и технологии"
+        },
+        {
+          "id": 3980,
+          "title": "Государственная итоговая аттестация аспирантов. Государственный экзамен"
+        },
+        {
+          "id": 3981,
+          "title": "Государственная итоговая аттестация аспирантов. Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации)"
+        },
+        {
+          "id": 14578,
+          "title": "Контроль структуры биоматериалов на примере титановых сплавов"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          7429,
+          14586,
+          3980,
+          3981,
+          14578
+        ],
+        [
+          7429,
+          14586,
+          3980,
+          3981,
+          14578
+        ],
+        [
+          7429,
+          14586,
+          3980,
+          3981,
+          14578
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.1282051282051282,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.06262930005323142,
+        0.06776530004572123,
+        0.12190390005707741
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q32",
+      "category": "teacher_relation",
+      "question": "Пришли мне курсы которые ведет Лобанов Захар",
+      "method": "RAG",
+      "expected_count": 81,
+      "found": [
+        {
+          "id": 14174,
+          "title": "Python: Продвинутый уровень"
+        },
+        {
+          "id": 10663,
+          "title": "UX/UI-дизайн и прототипирование"
+        },
+        {
+          "id": 10667,
+          "title": "Анализ данных"
+        },
+        {
+          "id": 14138,
+          "title": "Архитектура информационных систем: Курсовая работа"
+        },
+        {
+          "id": 14175,
+          "title": "Базы данных II"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          14174,
+          10663,
+          10667,
+          14138,
+          14175
+        ],
+        [
+          14174,
+          10663,
+          10667,
+          14138,
+          14175
+        ],
+        [
+          14174,
+          10663,
+          10667,
+          14138,
+          14175
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.06172839506172839,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.08263929991517216,
+        0.079386500059627,
+        0.09430820005945861
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q32",
+      "category": "teacher_relation",
+      "question": "Пришли мне курсы которые ведет Лобанов Захар",
+      "method": "GraphRAG",
+      "expected_count": 81,
+      "found": [
+        {
+          "id": 14174,
+          "title": "Python: Продвинутый уровень"
+        },
+        {
+          "id": 10663,
+          "title": "UX/UI-дизайн и прототипирование"
+        },
+        {
+          "id": 10667,
+          "title": "Анализ данных"
+        },
+        {
+          "id": 14138,
+          "title": "Архитектура информационных систем: Курсовая работа"
+        },
+        {
+          "id": 14175,
+          "title": "Базы данных II"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          14174,
+          10663,
+          10667,
+          14138,
+          14175
+        ],
+        [
+          14174,
+          10663,
+          10667,
+          14138,
+          14175
+        ],
+        [
+          14174,
+          10663,
+          10667,
+          14138,
+          14175
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.06172839506172839,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.08082949998788536,
+        0.07642199995461851,
+        0.0940782999387011
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q33",
+      "category": "teacher_relation",
+      "question": "Пришли мне курсы которые ведет Фёдорова Лариса",
+      "method": "RAG",
+      "expected_count": 91,
+      "found": [],
+      "found_ids_by_repeat": [
+        [],
+        [],
+        []
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        0.06104149995371699,
+        0.0591683000093326,
+        0.046964399982243776
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q33",
+      "category": "teacher_relation",
+      "question": "Пришли мне курсы которые ведет Фёдорова Лариса",
+      "method": "GraphRAG",
+      "expected_count": 91,
+      "found": [
+        {
+          "id": 7429,
+          "title": "Авиационные материалы_(КнаАЗ)"
+        },
+        {
+          "id": 2116,
+          "title": "Автоматизация обработки биомедицинской информации"
+        },
+        {
+          "id": 502,
+          "title": "Биология человека и животных (3)"
+        },
+        {
+          "id": 2117,
+          "title": "Биоматериалы и технологии"
+        },
+        {
+          "id": 14586,
+          "title": "Биоматериалы и технологии"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          7429,
+          2116,
+          502,
+          2117,
+          14586
+        ],
+        [
+          7429,
+          2116,
+          502,
+          2117,
+          14586
+        ],
+        [
+          7429,
+          2116,
+          502,
+          2117,
+          14586
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.054945054945054944,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.0784783000126481,
+        0.058847200009040534,
+        0.05296110000927001
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q34",
+      "category": "teacher_relation",
+      "question": "Пришли мне курсы которые ведет Светлана Скворцова",
+      "method": "RAG",
+      "expected_count": 10,
+      "found": [],
+      "found_ids_by_repeat": [
+        [],
+        [],
+        []
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        0.06390370009467006,
+        0.04706040001474321,
+        0.027644900023005903
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q34",
+      "category": "teacher_relation",
+      "question": "Пришли мне курсы которые ведет Светлана Скворцова",
+      "method": "GraphRAG",
+      "expected_count": 10,
+      "found": [
+        {
+          "id": 3977,
+          "title": "Взаимосвязь химического, фазового состава, структуры и свойств материалов "
+        },
+        {
+          "id": 3980,
+          "title": "Государственная итоговая аттестация аспирантов. Государственный экзамен"
+        },
+        {
+          "id": 3981,
+          "title": "Государственная итоговая аттестация аспирантов. Представление научного доклада об основных результатах подготовленной научно-квалификационной работы (диссертации)"
+        },
+        {
+          "id": 15531,
+          "title": "Диссертационный Совет 24.2.327.04"
+        },
+        {
+          "id": 4578,
+          "title": "Кристаллография и дефекты кристаллической структуры"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          3977,
+          3980,
+          3981,
+          15531,
+          4578
+        ],
+        [
+          3977,
+          3980,
+          3981,
+          15531,
+          4578
+        ],
+        [
+          3977,
+          3980,
+          3981,
+          15531,
+          4578
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.5,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.08118239999748766,
+        0.05169290001504123,
+        0.06555469997692853
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q35",
+      "category": "multi_hop_relation",
+      "question": "Найди другие курсы тех же преподавателей, что ведут «Прикладной анализ данных».",
+      "method": "RAG",
+      "expected_count": 14,
+      "found": [
+        {
+          "id": 13879,
+          "title": "Педагогическая практика 27.06.01"
+        },
+        {
+          "id": 10921,
+          "title": "Учебная практика (Вычислительная) 09.03.01 ОЗФО (4 семестр)"
+        },
+        {
+          "id": 10905,
+          "title": "Педагогическая практика"
+        },
+        {
+          "id": 4002,
+          "title": "Базы данных"
+        },
+        {
+          "id": 13844,
+          "title": "Разработка ЛК аспиранта"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          13879,
+          10921,
+          10905,
+          4002,
+          13844
+        ],
+        [
+          13879,
+          10921,
+          10905,
+          4002,
+          13844
+        ],
+        [
+          13879,
+          10921,
+          10905,
+          4002,
+          13844
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        0.9455229999730363,
+        0.9179065999342129,
+        0.9519245999399573
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q35",
+      "category": "multi_hop_relation",
+      "question": "Найди другие курсы тех же преподавателей, что ведут «Прикладной анализ данных».",
+      "method": "GraphRAG",
+      "expected_count": 14,
+      "found": [
+        {
+          "id": 14923,
+          "title": "Математика для DataScience (не использовать)"
+        },
+        {
+          "id": 13879,
+          "title": "Педагогическая практика 27.06.01"
+        },
+        {
+          "id": 10921,
+          "title": "Учебная практика (Вычислительная) 09.03.01 ОЗФО (4 семестр)"
+        },
+        {
+          "id": 14179,
+          "title": "Математика для DataScience"
+        },
+        {
+          "id": 10905,
+          "title": "Педагогическая практика"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          14923,
+          13879,
+          10921,
+          14179,
+          10905
+        ],
+        [
+          14923,
+          13879,
+          10921,
+          14179,
+          10905
+        ],
+        [
+          14923,
+          13879,
+          10921,
+          14179,
+          10905
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.4113992999773473,
+        1.4967801000457257,
+        1.4159319000318646
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q36",
+      "category": "multi_hop_relation",
+      "question": "Какие ещё дисциплины ведут преподаватели курса «Металловедение и термическая обработка металлов и сплавов»? Нужны именно материалы и металлы.",
+      "method": "RAG",
+      "expected_count": 47,
+      "found": [
+        {
+          "id": 13602,
+          "title": "Металлургия и термическая обработка металлов"
+        },
+        {
+          "id": 13619,
+          "title": "Технология литья слитков"
+        },
+        {
+          "id": 3976,
+          "title": "Металловедение и термическая обработка металлов и сплавов"
+        },
+        {
+          "id": 10596,
+          "title": "Итоговая гос. аттестация (О-З, металлургия)"
+        },
+        {
+          "id": 13628,
+          "title": "Металлургия сварки и пайки"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          13602,
+          13619,
+          3976,
+          10596,
+          13628
+        ],
+        [
+          13602,
+          13619,
+          3976,
+          10596,
+          13628
+        ],
+        [
+          13602,
+          13619,
+          3976,
+          10596,
+          13628
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.9404213998932391,
+        1.134200300090015,
+        1.1019206999335438
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q36",
+      "category": "multi_hop_relation",
+      "question": "Какие ещё дисциплины ведут преподаватели курса «Металловедение и термическая обработка металлов и сплавов»? Нужны именно материалы и металлы.",
+      "method": "GraphRAG",
+      "expected_count": 47,
+      "found": [
+        {
+          "id": 3976,
+          "title": "Металловедение и термическая обработка металлов и сплавов"
+        },
+        {
+          "id": 13602,
+          "title": "Металлургия и термическая обработка металлов"
+        },
+        {
+          "id": 13619,
+          "title": "Технология литья слитков"
+        },
+        {
+          "id": 10596,
+          "title": "Итоговая гос. аттестация (О-З, металлургия)"
+        },
+        {
+          "id": 3564,
+          "title": "Технология кузнечно-штамповочного производства"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          3976,
+          13602,
+          13619,
+          10596,
+          3564
+        ],
+        [
+          3976,
+          13602,
+          13619,
+          10596,
+          3564
+        ],
+        [
+          3976,
+          13602,
+          13619,
+          10596,
+          3564
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.5070993000408635,
+        1.4801113000139594,
+        1.571741900057532
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q37",
+      "category": "multi_hop_relation",
+      "question": "Покажи другие курсы преподавателя курса «Программирование» с идентификатором 772.",
+      "method": "RAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 13687,
+          "title": "2022.Осень ТВиМС 1ф 207Б, 209С, 6ф 201С, 207Б, 209Б, 7ф 201Б (Игнатов А.Н.)"
+        },
+        {
+          "id": 13188,
+          "title": "2022.Весна ТВиМС-2 1ф 207Б, 7ф 201Б (Игнатов А.Н.)"
+        },
+        {
+          "id": 14899,
+          "title": "2024.Осень ТВиМС 6О-201С, 7О-211С (Денискина Г.Ю.)"
+        },
+        {
+          "id": 14614,
+          "title": "2024.Весна ТВиМС 3ф 107, 109-111, 119, 125Б, 6О-108Б (Зайцева О.Б.)"
+        },
+        {
+          "id": 14898,
+          "title": "2024.Осень ТВиМС 1ф 201Б, 213,214,231-234БВ (Рассказова В.А.)"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          13687,
+          13188,
+          14899,
+          14614,
+          14898
+        ],
+        [
+          13687,
+          13188,
+          14899,
+          14614,
+          14898
+        ],
+        [
+          13687,
+          13188,
+          14899,
+          14614,
+          14898
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        0.9813796000089496,
+        0.8691929000196978,
+        0.9527876999927685
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q37",
+      "category": "multi_hop_relation",
+      "question": "Покажи другие курсы преподавателя курса «Программирование» с идентификатором 772.",
+      "method": "GraphRAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 13687,
+          "title": "2022.Осень ТВиМС 1ф 207Б, 209С, 6ф 201С, 207Б, 209Б, 7ф 201Б (Игнатов А.Н.)"
+        },
+        {
+          "id": 14899,
+          "title": "2024.Осень ТВиМС 6О-201С, 7О-211С (Денискина Г.Ю.)"
+        },
+        {
+          "id": 14614,
+          "title": "2024.Весна ТВиМС 3ф 107, 109-111, 119, 125Б, 6О-108Б (Зайцева О.Б.)"
+        },
+        {
+          "id": 14898,
+          "title": "2024.Осень ТВиМС 1ф 201Б, 213,214,231-234БВ (Рассказова В.А.)"
+        },
+        {
+          "id": 14194,
+          "title": "2023.Осень. ТВиМС. 6ф 207Б, 209Б, 216Б 7ф 201Б, 202Б (Зайцева О.Б.)"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          13687,
+          14899,
+          14614,
+          14898,
+          14194
+        ],
+        [
+          13687,
+          14899,
+          14614,
+          14898,
+          14194
+        ],
+        [
+          13687,
+          14899,
+          14614,
+          14898,
+          14194
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.55075170006603,
+        1.3349338000407442,
+        1.611979499924928
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q38",
+      "category": "multi_hop_relation",
+      "question": "Найди курсы по конструкции самолётов в том же институте, что и «аэродинамика», id 6639.",
+      "method": "RAG",
+      "expected_count": 28,
+      "found": [
+        {
+          "id": 5834,
+          "title": "Организация и обеспечение полета 8-й семестр"
+        },
+        {
+          "id": 3664,
+          "title": "109Б \"АВИАСТРОЕНИЕ\" "
+        },
+        {
+          "id": 5401,
+          "title": "Общее проектирование двухсредных летательных аппаратов(В)"
+        },
+        {
+          "id": 5398,
+          "title": "Общее проектирование двухсредных летательных аппаратов"
+        },
+        {
+          "id": 9664,
+          "title": "aircraft design"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          5834,
+          3664,
+          5401,
+          5398,
+          9664
+        ],
+        [
+          5834,
+          3664,
+          5401,
+          5398,
+          9664
+        ],
+        [
+          5834,
+          3664,
+          5401,
+          5398,
+          9664
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        0.9382920999778435,
+        1.3823756000492722,
+        0.9987779000075534
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q38",
+      "category": "multi_hop_relation",
+      "question": "Найди курсы по конструкции самолётов в том же институте, что и «аэродинамика», id 6639.",
+      "method": "GraphRAG",
+      "expected_count": 28,
+      "found": [
+        {
+          "id": 3664,
+          "title": "109Б \"АВИАСТРОЕНИЕ\" "
+        },
+        {
+          "id": 9870,
+          "title": "Конструкция самолетов (Ларионова Е.В. )"
+        },
+        {
+          "id": 15844,
+          "title": "Конструкция самолетов (БВО 5.5)"
+        },
+        {
+          "id": 5401,
+          "title": "Общее проектирование двухсредных летательных аппаратов(В)"
+        },
+        {
+          "id": 5398,
+          "title": "Общее проектирование двухсредных летательных аппаратов"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          3664,
+          9870,
+          15844,
+          5401,
+          5398
+        ],
+        [
+          3664,
+          9870,
+          15844,
+          5401,
+          5398
+        ],
+        [
+          3664,
+          9870,
+          15844,
+          5401,
+          5398
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.07142857142857142,
+        "normalized_recall_at_5": 0.4,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 0.5,
+        "ndcg_at_5": 0.38356636737133565
+      },
+      "seconds": [
+        1.385390399955213,
+        1.8478842999320477,
+        1.823514699935913
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q39",
+      "category": "multi_hop_relation",
+      "question": "Какие ещё курсы связаны той же темой каталога, что «Основы машинного обучения», id 15537?",
+      "method": "RAG",
+      "expected_count": 45,
+      "found": [
+        {
+          "id": 14933,
+          "title": "Основы машинного обучения"
+        },
+        {
+          "id": 13740,
+          "title": "2022.Осень ТВиМС 12ф 201С, 202С (Соболь В.Р.)"
+        },
+        {
+          "id": 6052,
+          "title": "Методы и технологии машинного обучения (Институт №8)"
+        },
+        {
+          "id": 14753,
+          "title": "2024.Осень Матан 8ф 201Б, 203Б, 206-209Б, 215Б (Битюков Ю.И.)"
+        },
+        {
+          "id": 12396,
+          "title": "2021.Осень ТВиМС 12ф 201,202Б (Архипов А.С.)"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          14933,
+          13740,
+          6052,
+          14753,
+          12396
+        ],
+        [
+          14933,
+          13740,
+          6052,
+          14753,
+          12396
+        ],
+        [
+          14933,
+          13740,
+          6052,
+          14753,
+          12396
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.044444444444444446,
+        "normalized_recall_at_5": 0.4,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 0.5087403079104242
+      },
+      "seconds": [
+        1.1143038000445813,
+        1.1076210999162868,
+        1.0960474000312388
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q39",
+      "category": "multi_hop_relation",
+      "question": "Какие ещё курсы связаны той же темой каталога, что «Основы машинного обучения», id 15537?",
+      "method": "GraphRAG",
+      "expected_count": 45,
+      "found": [
+        {
+          "id": 14933,
+          "title": "Основы машинного обучения"
+        },
+        {
+          "id": 15305,
+          "title": "Концепции машинного обучения (3 курс, ФИИТ, 2025)"
+        },
+        {
+          "id": 15105,
+          "title": "Приоритет 2030 \"Основы машинного обучения\""
+        },
+        {
+          "id": 15466,
+          "title": "Машинное обучение в задачах обработки данных полезных нагрузок (7 институт)"
+        },
+        {
+          "id": 15084,
+          "title": "Машинное обучение "
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          14933,
+          15305,
+          15105,
+          15466,
+          15084
+        ],
+        [
+          14933,
+          15305,
+          15105,
+          15466,
+          15084
+        ],
+        [
+          14933,
+          15305,
+          15105,
+          15466,
+          15084
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.1111111111111111,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        1.6446465000044554,
+        1.4912665999727324,
+        1.5327657000161707
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q40",
+      "category": "multi_hop_relation",
+      "question": "Найди другие дисциплины с той же темой каталога, что «Программирование», id 772.",
+      "method": "RAG",
+      "expected_count": 283,
+      "found": [
+        {
+          "id": 6883,
+          "title": "Введение в специальность (часть 2)"
+        },
+        {
+          "id": 4035,
+          "title": "Делопроизводство (2) копия 2"
+        },
+        {
+          "id": 12111,
+          "title": "01.04.02 Вступительный междисциплинарный экзамен"
+        },
+        {
+          "id": 1795,
+          "title": "Документоведение (4) 2 семестр "
+        },
+        {
+          "id": 1935,
+          "title": "Информатика (3)3 семестр "
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          6883,
+          4035,
+          12111,
+          1795,
+          1935
+        ],
+        [
+          6883,
+          4035,
+          12111,
+          1795,
+          1935
+        ],
+        [
+          6883,
+          4035,
+          12111,
+          1795,
+          1935
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.816985800047405,
+        1.1208243001019582,
+        1.0124080000678077
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q40",
+      "category": "multi_hop_relation",
+      "question": "Найди другие дисциплины с той же темой каталога, что «Программирование», id 772.",
+      "method": "GraphRAG",
+      "expected_count": 283,
+      "found": [
+        {
+          "id": 14700,
+          "title": "БД.02 Литература"
+        },
+        {
+          "id": 6883,
+          "title": "Введение в специальность (часть 2)"
+        },
+        {
+          "id": 12070,
+          "title": "Учебная практика 4сем Ступино ИВТ (очн.)"
+        },
+        {
+          "id": 12111,
+          "title": "01.04.02 Вступительный междисциплинарный экзамен"
+        },
+        {
+          "id": 1935,
+          "title": "Информатика (3)3 семестр "
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          14700,
+          6883,
+          12070,
+          12111,
+          1935
+        ],
+        [
+          14700,
+          6883,
+          12070,
+          12111,
+          1935
+        ],
+        [
+          14700,
+          6883,
+          12070,
+          12111,
+          1935
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.5944428000366315,
+        1.4833465000847355,
+        1.5173520999960601
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q41",
+      "category": "multi_hop_relation",
+      "question": "Нужны курсы, где одновременно преподают Гвоздева Ольга и Скворцова Светлана.",
+      "method": "RAG",
+      "expected_count": 5,
+      "found": [
+        {
+          "id": 11925,
+          "title": "Студсовет"
+        },
+        {
+          "id": 3317,
+          "title": "Электронный курс по английскому языку 2 семестр БВО"
+        },
+        {
+          "id": 3319,
+          "title": "Электронный курс по английскому языку (1 -2 урок)"
+        },
+        {
+          "id": 7042,
+          "title": "Иностранный язык в профессиональной деятельности (модуль 2)"
+        },
+        {
+          "id": 1813,
+          "title": "Студентам и преподавателям ИЗО"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          11925,
+          3317,
+          3319,
+          7042,
+          1813
+        ],
+        [
+          11925,
+          3317,
+          3319,
+          7042,
+          1813
+        ],
+        [
+          11925,
+          3317,
+          3319,
+          7042,
+          1813
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.04267560003791,
+        0.9203854000661522,
+        0.9942830998916179
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q41",
+      "category": "multi_hop_relation",
+      "question": "Нужны курсы, где одновременно преподают Гвоздева Ольга и Скворцова Светлана.",
+      "method": "GraphRAG",
+      "expected_count": 5,
+      "found": [
+        {
+          "id": 11925,
+          "title": "Студсовет"
+        },
+        {
+          "id": 3317,
+          "title": "Электронный курс по английскому языку 2 семестр БВО"
+        },
+        {
+          "id": 3319,
+          "title": "Электронный курс по английскому языку (1 -2 урок)"
+        },
+        {
+          "id": 7042,
+          "title": "Иностранный язык в профессиональной деятельности (модуль 2)"
+        },
+        {
+          "id": 1813,
+          "title": "Студентам и преподавателям ИЗО"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          11925,
+          3317,
+          3319,
+          7042,
+          1813
+        ],
+        [
+          11925,
+          3317,
+          3319,
+          7042,
+          1813
+        ],
+        [
+          11925,
+          3317,
+          3319,
+          7042,
+          1813
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.4763569000642747,
+        1.3952707999851555,
+        1.3513472999911755
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q42",
+      "category": "multi_hop_relation",
+      "question": "Найди Python у тех же преподавателей, что ведут «Алгоритмы на графах», id 15062.",
+      "method": "RAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 15049,
+          "title": "Алгоритмы на Python"
+        },
+        {
+          "id": 15809,
+          "title": "Python: Продвинутый уровень "
+        },
+        {
+          "id": 14335,
+          "title": "Программирование на языке Python (1 курс)"
+        },
+        {
+          "id": 15204,
+          "title": "Python: Продвинутый уровень"
+        },
+        {
+          "id": 10672,
+          "title": "Программирование на Python"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15049,
+          15809,
+          14335,
+          15204,
+          10672
+        ],
+        [
+          15049,
+          15809,
+          14335,
+          15204,
+          10672
+        ],
+        [
+          15049,
+          15809,
+          14335,
+          15204,
+          10672
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        2.101192699978128,
+        1.5783162000589073,
+        1.0763624000828713
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q42",
+      "category": "multi_hop_relation",
+      "question": "Найди Python у тех же преподавателей, что ведут «Алгоритмы на графах», id 15062.",
+      "method": "GraphRAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 15049,
+          "title": "Алгоритмы на Python"
+        },
+        {
+          "id": 14335,
+          "title": "Программирование на языке Python (1 курс)"
+        },
+        {
+          "id": 15241,
+          "title": "Программирование на Python"
+        },
+        {
+          "id": 15809,
+          "title": "Python: Продвинутый уровень "
+        },
+        {
+          "id": 6121,
+          "title": "Программирование на Python_1"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15049,
+          14335,
+          15241,
+          15809,
+          6121
+        ],
+        [
+          15049,
+          14335,
+          15241,
+          15809,
+          6121
+        ],
+        [
+          15049,
+          14335,
+          15241,
+          15809,
+          6121
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        2.310906899976544,
+        1.597126799984835,
+        1.7099905998911709
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q43",
+      "category": "robustness",
+      "question": "Мне нужна схематехника — да, написал с ошибкой.",
+      "method": "RAG",
+      "expected_count": 40,
+      "found": [
+        {
+          "id": 7063,
+          "title": "Инженерная графика, часть 1"
+        },
+        {
+          "id": 6411,
+          "title": "Детали машин и основы конструирования 6сем Ступино ДЛА Веч"
+        },
+        {
+          "id": 6546,
+          "title": "Технологическое оборудование, 7сем, МТМ-17"
+        },
+        {
+          "id": 13664,
+          "title": "Инженерная графика"
+        },
+        {
+          "id": 7786,
+          "title": "ОПЦ.06 Процессы формообразования и инструменты"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          7063,
+          6411,
+          6546,
+          13664,
+          7786
+        ],
+        [
+          7063,
+          6411,
+          6546,
+          13664,
+          7786
+        ],
+        [
+          7063,
+          6411,
+          6546,
+          13664,
+          7786
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        0.8874827000545338,
+        0.8024430999066681,
+        0.7330657000420615
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q43",
+      "category": "robustness",
+      "question": "Мне нужна схематехника — да, написал с ошибкой.",
+      "method": "GraphRAG",
+      "expected_count": 40,
+      "found": [
+        {
+          "id": 7786,
+          "title": "ОПЦ.06 Процессы формообразования и инструменты"
+        },
+        {
+          "id": 4843,
+          "title": "Теория, технология и оборудование нанесения покрытий"
+        },
+        {
+          "id": 9273,
+          "title": "Теория, технология и оборудование нанесения покрытий"
+        },
+        {
+          "id": 7781,
+          "title": "ОПЦ.01 Инженерная графика"
+        },
+        {
+          "id": 7063,
+          "title": "Инженерная графика, часть 1"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          7786,
+          4843,
+          9273,
+          7781,
+          7063
+        ],
+        [
+          7786,
+          4843,
+          9273,
+          7781,
+          7063
+        ],
+        [
+          7786,
+          4843,
+          9273,
+          7781,
+          7063
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.2183315000729635,
+        1.1784456999739632,
+        1.1969329999992624
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q44",
+      "category": "robustness",
+      "question": "Posovetuy kursy po metallovedeniyu.",
+      "method": "RAG",
+      "expected_count": 2,
+      "found": [
+        {
+          "id": 10573,
+          "title": "Научно-исследовательская практика аспиранта (05.16.06 Порошковая металлургия)"
+        },
+        {
+          "id": 13602,
+          "title": "Металлургия и термическая обработка металлов"
+        },
+        {
+          "id": 9272,
+          "title": "Вакуумные технологии в металлургии"
+        },
+        {
+          "id": 10405,
+          "title": "Современные методы изготовления технологической оснастки в металлургии"
+        },
+        {
+          "id": 303,
+          "title": "Общая металлургия (3 з.е.) (каф. \"САПР и ТЛП\")"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          10573,
+          13602,
+          9272,
+          10405,
+          303
+        ],
+        [
+          10573,
+          13602,
+          9272,
+          10405,
+          303
+        ],
+        [
+          10573,
+          13602,
+          9272,
+          10405,
+          303
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        0.8645879999967292,
+        0.7863120000110939,
+        0.7126810000045225
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q44",
+      "category": "robustness",
+      "question": "Posovetuy kursy po metallovedeniyu.",
+      "method": "GraphRAG",
+      "expected_count": 2,
+      "found": [
+        {
+          "id": 9272,
+          "title": "Вакуумные технологии в металлургии"
+        },
+        {
+          "id": 10405,
+          "title": "Современные методы изготовления технологической оснастки в металлургии"
+        },
+        {
+          "id": 303,
+          "title": "Общая металлургия (3 з.е.) (каф. \"САПР и ТЛП\")"
+        },
+        {
+          "id": 4785,
+          "title": "Современные способы исследований металлических материалов"
+        },
+        {
+          "id": 14564,
+          "title": "Рентгеноструктурный метод исследования металлических материалов"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          9272,
+          10405,
+          303,
+          4785,
+          14564
+        ],
+        [
+          9272,
+          10405,
+          303,
+          4785,
+          14564
+        ],
+        [
+          9272,
+          10405,
+          303,
+          4785,
+          14564
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "normalized_recall_at_5": 0.0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0,
+        "ndcg_at_5": 0.0
+      },
+      "seconds": [
+        1.2447169000515714,
+        1.0588603999931365,
+        1.1059243000345305
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q45",
+      "category": "robustness",
+      "question": "Найди «  пРиКлАдНоЙ   аНаЛиЗ   ДаНнЫх  ».",
+      "method": "RAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 15345,
+          "title": "Прикладной анализ данных"
+        },
+        {
+          "id": 4841,
+          "title": "Авиационная эргономика"
+        },
+        {
+          "id": 7819,
+          "title": "БД.02 Литература КИП"
+        },
+        {
+          "id": 4898,
+          "title": "Устройства СВЧ и антенны"
+        },
+        {
+          "id": 7833,
+          "title": "ПОО.01 Родной язык"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15345,
+          4841,
+          7819,
+          4898,
+          7833
+        ],
+        [
+          15345,
+          4841,
+          7819,
+          4898,
+          7833
+        ],
+        [
+          15345,
+          4841,
+          7819,
+          4898,
+          7833
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        1.089456700021401,
+        0.8121708000544459,
+        0.9890957999741659
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q45",
+      "category": "robustness",
+      "question": "Найди «  пРиКлАдНоЙ   аНаЛиЗ   ДаНнЫх  ».",
+      "method": "GraphRAG",
+      "expected_count": 1,
+      "found": [
+        {
+          "id": 15345,
+          "title": "Прикладной анализ данных"
+        },
+        {
+          "id": 4841,
+          "title": "Авиационная эргономика"
+        },
+        {
+          "id": 7819,
+          "title": "БД.02 Литература КИП"
+        },
+        {
+          "id": 7833,
+          "title": "ПОО.01 Родной язык"
+        },
+        {
+          "id": 9974,
+          "title": "Введение в специальность"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15345,
+          4841,
+          7819,
+          7833,
+          9974
+        ],
+        [
+          15345,
+          4841,
+          7819,
+          7833,
+          9974
+        ],
+        [
+          15345,
+          4841,
+          7819,
+          7833,
+          9974
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        1.183544300030917,
+        1.2326216000365093,
+        1.3098941999487579
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q46",
+      "category": "robustness",
+      "question": "для 3 курса пришли мне 8 курсов о схемотехнике",
+      "method": "RAG",
+      "expected_count": 40,
+      "found": [
+        {
+          "id": 5125,
+          "title": "Схемотехника"
+        },
+        {
+          "id": 9507,
+          "title": "Основы схемотехники 09.03.01"
+        },
+        {
+          "id": 10325,
+          "title": "ОПЦ.06 Аналоговая схемотехника"
+        },
+        {
+          "id": 9096,
+          "title": "Основы схемотехники"
+        },
+        {
+          "id": 7853,
+          "title": "МДК.01.01 Цифровая схемотехника"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          5125,
+          9507,
+          10325,
+          9096,
+          7853
+        ],
+        [
+          5125,
+          9507,
+          10325,
+          9096,
+          7853
+        ],
+        [
+          5125,
+          9507,
+          10325,
+          9096,
+          7853
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 1.0,
+        "recall_at_5": 0.125,
+        "normalized_recall_at_5": 1.0,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 1.0
+      },
+      "seconds": [
+        0.709611100028269,
+        0.7879016000078991,
+        1.024098499910906
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q46",
+      "category": "robustness",
+      "question": "для 3 курса пришли мне 8 курсов о схемотехнике",
+      "method": "GraphRAG",
+      "expected_count": 40,
+      "found": [
+        {
+          "id": 5125,
+          "title": "Схемотехника"
+        },
+        {
+          "id": 6546,
+          "title": "Технологическое оборудование, 7сем, МТМ-17"
+        },
+        {
+          "id": 10325,
+          "title": "ОПЦ.06 Аналоговая схемотехника"
+        },
+        {
+          "id": 9096,
+          "title": "Основы схемотехники"
+        },
+        {
+          "id": 6411,
+          "title": "Детали машин и основы конструирования 6сем Ступино ДЛА Веч"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          5125,
+          6546,
+          10325,
+          9096,
+          6411
+        ],
+        [
+          5125,
+          6546,
+          10325,
+          9096,
+          6411
+        ],
+        [
+          5125,
+          6546,
+          10325,
+          9096,
+          6411
+        ]
+      ],
+      "metrics": {
+        "precision_at_5": 0.6,
+        "recall_at_5": 0.075,
+        "normalized_recall_at_5": 0.6,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 1.0,
+        "ndcg_at_5": 0.6548086577531307
+      },
+      "seconds": [
+        1.1986666999291629,
+        1.203990999958478,
+        1.2409672000212595
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q47",
+      "category": "no_answer",
+      "question": "Найди курс «Квантовое пчеловодство на Юпитере».",
+      "method": "RAG",
+      "expected_count": 0,
+      "found": [
+        {
+          "id": 15327,
+          "title": "Экология пилотируемых космических аппаратов"
+        },
+        {
+          "id": 15556,
+          "title": "Испытания космических аппаратов/Космические системы и комплексы управления космическими аппаратами"
+        },
+        {
+          "id": 12568,
+          "title": "Тепловакуумная отработка космических аппаратов"
+        },
+        {
+          "id": 122,
+          "title": "Решение контрольно-испытательных задач в научных исследованиях и при проектировании комплексов и систем ЛА"
+        },
+        {
+          "id": 15721,
+          "title": "Межпланетные перелеты с использованием солнечного паруса"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15327,
+          15556,
+          12568,
+          122,
+          15721
+        ],
+        [
+          15327,
+          15556,
+          12568,
+          122,
+          15721
+        ],
+        [
+          15327,
+          15556,
+          12568,
+          122,
+          15721
+        ]
+      ],
+      "metrics": {
+        "correct_rejection": 0.0,
+        "false_positive_count": 5
+      },
+      "seconds": [
+        1.3432315000100061,
+        0.8804390999721363,
+        0.8440850999904796
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q47",
+      "category": "no_answer",
+      "question": "Найди курс «Квантовое пчеловодство на Юпитере».",
+      "method": "GraphRAG",
+      "expected_count": 0,
+      "found": [
+        {
+          "id": 15556,
+          "title": "Испытания космических аппаратов/Космические системы и комплексы управления космическими аппаратами"
+        },
+        {
+          "id": 122,
+          "title": "Решение контрольно-испытательных задач в научных исследованиях и при проектировании комплексов и систем ЛА"
+        },
+        {
+          "id": 15721,
+          "title": "Межпланетные перелеты с использованием солнечного паруса"
+        },
+        {
+          "id": 15327,
+          "title": "Экология пилотируемых космических аппаратов"
+        },
+        {
+          "id": 12568,
+          "title": "Тепловакуумная отработка космических аппаратов"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          15556,
+          122,
+          15721,
+          15327,
+          12568
+        ],
+        [
+          15556,
+          122,
+          15721,
+          15327,
+          12568
+        ],
+        [
+          15556,
+          122,
+          15721,
+          15327,
+          12568
+        ]
+      ],
+      "metrics": {
+        "correct_rejection": 0.0,
+        "false_positive_count": 5
+      },
+      "seconds": [
+        1.481980299926363,
+        1.3071658000117168,
+        1.2281928000738844
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q48",
+      "category": "no_answer",
+      "question": "Пришли мне курсы которые ведет Несуществующий Преподаватель",
+      "method": "RAG",
+      "expected_count": 0,
+      "found": [],
+      "found_ids_by_repeat": [
+        [],
+        [],
+        []
+      ],
+      "metrics": {
+        "correct_rejection": 1.0,
+        "false_positive_count": 0
+      },
+      "seconds": [
+        0.05870100005995482,
+        0.047892100061289966,
+        0.0575171000091359
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q48",
+      "category": "no_answer",
+      "question": "Пришли мне курсы которые ведет Несуществующий Преподаватель",
+      "method": "GraphRAG",
+      "expected_count": 0,
+      "found": [],
+      "found_ids_by_repeat": [
+        [],
+        [],
+        []
+      ],
+      "metrics": {
+        "correct_rejection": 1.0,
+        "false_positive_count": 0
+      },
+      "seconds": [
+        0.04327649995684624,
+        0.03298779996111989,
+        0.04560359998140484
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q49",
+      "category": "no_answer",
+      "question": "Хочу аэродинамику из института №999.",
+      "method": "RAG",
+      "expected_count": 0,
+      "found": [],
+      "found_ids_by_repeat": [
+        [],
+        [],
+        []
+      ],
+      "metrics": {
+        "correct_rejection": 1.0,
+        "false_positive_count": 0
+      },
+      "seconds": [
+        0.14928689994849265,
+        0.10601729992777109,
+        0.10678400006145239
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q49",
+      "category": "no_answer",
+      "question": "Хочу аэродинамику из института №999.",
+      "method": "GraphRAG",
+      "expected_count": 0,
+      "found": [],
+      "found_ids_by_repeat": [
+        [],
+        [],
+        []
+      ],
+      "metrics": {
+        "correct_rejection": 1.0,
+        "false_positive_count": 0
+      },
+      "seconds": [
+        0.12205970007926226,
+        0.10713060002308339,
+        0.10843949997797608
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q50",
+      "category": "no_answer",
+      "question": "Найди курс «Телепортация межгалактических чайников».",
+      "method": "RAG",
+      "expected_count": 0,
+      "found": [
+        {
+          "id": 2285,
+          "title": "Распространение радиоволн и АФУ (8)"
+        },
+        {
+          "id": 8760,
+          "title": "Бортовые антенные системы (весна 2021-2022), М4О-506С, Е.Е. Нечаев"
+        },
+        {
+          "id": 8758,
+          "title": "Антенные системы спутниковой связи (осень, 205М, Э)"
+        },
+        {
+          "id": 5013,
+          "title": "Распространение радиоволн и антенно-фидерные устройства систем мобильной связи (Е.В.Овчинникова, весна 2021-2022)"
+        },
+        {
+          "id": 14740,
+          "title": "МДК.01.05 Радиоэлектронное оборудование воздушных судов."
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          2285,
+          8760,
+          8758,
+          5013,
+          14740
+        ],
+        [
+          2285,
+          8760,
+          8758,
+          5013,
+          14740
+        ],
+        [
+          2285,
+          8760,
+          8758,
+          5013,
+          14740
+        ]
+      ],
+      "metrics": {
+        "correct_rejection": 0.0,
+        "false_positive_count": 5
+      },
+      "seconds": [
+        1.4472343999659643,
+        0.8164715999737382,
+        1.010172300040722
+      ],
+      "errors": [],
+      "stable_ids": true
+    },
+    {
+      "id": "Q50",
+      "category": "no_answer",
+      "question": "Найди курс «Телепортация межгалактических чайников».",
+      "method": "GraphRAG",
+      "expected_count": 0,
+      "found": [
+        {
+          "id": 2285,
+          "title": "Распространение радиоволн и АФУ (8)"
+        },
+        {
+          "id": 8760,
+          "title": "Бортовые антенные системы (весна 2021-2022), М4О-506С, Е.Е. Нечаев"
+        },
+        {
+          "id": 5064,
+          "title": "Маршрутизация в адаптивных сетях передачи данных"
+        },
+        {
+          "id": 15721,
+          "title": "Межпланетные перелеты с использованием солнечного паруса"
+        },
+        {
+          "id": 14125,
+          "title": "Комплексная программа экспериментальной отработки многоразовых транспортно-космических систем"
+        }
+      ],
+      "found_ids_by_repeat": [
+        [
+          2285,
+          8760,
+          5064,
+          15721,
+          14125
+        ],
+        [
+          2285,
+          8760,
+          5064,
+          15721,
+          14125
+        ],
+        [
+          2285,
+          8760,
+          5064,
+          15721,
+          14125
+        ]
+      ],
+      "metrics": {
+        "correct_rejection": 0.0,
+        "false_positive_count": 5
+      },
+      "seconds": [
+        1.3951488999882713,
+        1.4510353000368923,
+        1.6465166999259964
+      ],
+      "errors": [],
+      "stable_ids": true
+    }
+  ]
+}

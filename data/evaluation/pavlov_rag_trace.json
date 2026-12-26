@@ -1,0 +1,30 @@
+{
+  "question": "пришли курсы которые ведет Павлов Олег",
+  "trace": [
+    {
+      "final": false,
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+          {
+            "id": "call_l1vpyhbb",
+            "function": {
+              "index": 0,
+              "name": "search_courses",
+              "arguments": "{\"institute\": \"Павлов Олег\"}"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "final": false,
+      "message": {
+        "role": "assistant",
+        "content": "{\"courses\":[]}"
+      }
+    }
+  ],
+  "answer": "Подходящих курсов по запросу не найдено."
+}
